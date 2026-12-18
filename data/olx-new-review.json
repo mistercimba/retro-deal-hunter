@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T05:24:09.870Z",
+    "generatedAt": "2026-12-18T08:25:43.177Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,31 +16,38 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83220,
-      "rotationOffset": 20,
+      "rotationSlot": 83221,
+      "rotationOffset": 39,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 262,
+    "feedbackSuppressedCount": 274,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 173,
-      "terminal-card:per-item-catalogue": 12,
-      "terminal-card:standalone-accessory": 76,
+      "terminal-card:unsupported-platform": 167,
+      "terminal-card:per-item-catalogue": 7,
+      "terminal-card:standalone-accessory": 99,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1641,
-    "candidates": 4,
-    "eligible": 119,
-    "newCandidates": 4,
+    "directLinksFound": 1524,
+    "candidates": 0,
+    "eligible": 89,
+    "newCandidates": 0,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 19910,
-    "reviewQueueRemaining": 19910,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 19984,
+    "reviewQueueRemaining": 19984,
+    "detailFailureDetails": [
+      {
+        "id": "IDJEy6y",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/game-boy-advance-lilas-com-3-jogos-nintendo-IDJEy6y.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -96,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -257,74 +264,8 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 35,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 48,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 50,
@@ -334,30 +275,52 @@
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 2,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 92,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,8 +330,63 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -378,8 +396,30 @@
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -389,8 +429,30 @@
           "truncated": true
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 5,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -400,63 +462,8 @@
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 11,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 3,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 46,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 45,
-          "seenStreak": 7,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
+          "label": "GameCube",
+          "query": "gamecube jogo",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -469,1194 +476,54 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 5,
-      "completedThisRun": 89,
-      "cacheHitsThisRun": 84,
+      "queuedForVisual": 89,
+      "attemptedListings": 1,
+      "completedThisRun": 88,
+      "cacheHitsThisRun": 88,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 0,
-      "noImagesThisRun": 1,
-      "imagesSelected": 24,
+      "deferredThisRun": 1,
+      "noImagesThisRun": 0,
+      "imagesSelected": 6,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 39630,
+      "elapsedMs": 45034,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 1,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.5-flash-lite",
+        "activeModel": "gemini-3.7-flash",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 5,
+        "fallbackApiRequests": 0,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
-        "fallbackActive": true,
-        "fallbackActivations": 1,
+        "fallbackActive": false,
+        "fallbackActivations": 0,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 250,
-        "no-images": 1
+        "completed": 186,
+        "no-images": 1,
+        "deferred": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 0,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJAhBl",
-      "url": "https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html",
-      "title": "Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual",
-      "description": "Vendo conjunto de 3 jogos originais para a consola Nintendo Wii, ideais para jogar em família ou com amigos. Todos os jogos incluem as respetivas caixas, capas e manuais de instruções. Jogos incluídos: Wii Party: Inclui mais de 80 minijogos e vários modos de jogo multiplayer (versão PAL com manual). Wii Sports: O clássico da consola com 5 modalidades (Ténis, Pop/Bowling, Golfe, Boxe e Basebol). Game Party: Coleção de jogos de salão/arcada como dardos, air hockey, ping pong, entre outros (Midway). Estado: Discos: Em bom estado de conservação e a funcionar perfeitamente. Caixas e Manuais: Em bom estado, com marcas normais de uso (ver fotos).",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/krn2vpds45nt1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/krn2vpds45nt1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4q520uf9yv073-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s325sqwpaefz2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/krn2vpds45nt1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T05:31:59.983Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 3 jogos originais para a consola Nintendo Wii, ideais para jogar em família ou com amigos. Todos os jogos incluem as respetivas caixas, capas e manuais de instruções. Jogos incluídos: Wii Party: Inclui mais de 80 minijogos e vários modos de jogo multiplayer (versão PAL com manual). Wii Sports: O clássico da consola com 5 modalidades (Ténis, Pop/Bowling, Golfe, Boxe e Basebol). Game Party: Coleção de jogos de salão/arcada como dardos, air hockey, ping pong, entre outros (Midway). Estado: Discos: Em bom estado de conservação e a funcionar perfeitamente. Caixas e Manuais: Em bom estado, com marcas normais de uso (ver fotos).",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/krn2vpds45nt1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4q520uf9yv073-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s325sqwpaefz2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/krn2vpds45nt1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Wii Party",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Game Party",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Wii Sports",
-            "platform": "Wii",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 Games Lot",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-03T02:23:53.858Z",
-        "detailSelectedAt": "2026-12-04T14:31:17.013Z",
-        "detailFetchedAt": "2026-12-18T05:31:59.983Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 10
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDIInC7",
-      "url": "https://www.olx.pt/d/anuncio/super-mario-nintendo-64-rumble-pack-IDIInC7.html",
-      "title": "Super Mario Nintendo 64 + Rumble Pack",
-      "description": "Jogo Super Mario 64 + Rumble Pack.Sem caixa e manuais. Apenas cartridge. Em perfeitas condições. Entrega em mão na zona de Cascais/Fontainhas. Envio à cobrança acresce portes de envio pagos antes via Mbway ou Transferência bancária.",
-      "price": 48,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gd1ka5mze4up2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gd1ka5mze4up2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2wwnmwagup8k2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pdmr5b9bq0nx2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hnb7mspa15ek-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kb6xlin6fc6k-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gd1ka5mze4up2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T05:30:32.360Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Super Mario Nintendo 64 + Rumble Pack",
-        "advertisedPlatform": "N64",
-        "advertisedPrice": 48,
-        "currency": "EUR",
-        "description": "Jogo Super Mario 64 + Rumble Pack.Sem caixa e manuais. Apenas cartridge. Em perfeitas condições. Entrega em mão na zona de Cascais/Fontainhas. Envio à cobrança acresce portes de envio pagos antes via Mbway ou Transferência bancária.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gd1ka5mze4up2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2wwnmwagup8k2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pdmr5b9bq0nx2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hnb7mspa15ek-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kb6xlin6fc6k-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gd1ka5mze4up2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa e manuais"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Super Mario 64",
-            "platform": "N64",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario 64",
-            "platform": "N64",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 5,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo 64 Rumble Pak",
-            "platform": "N64",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo 64 Rumble Pak",
-            "platform": "N64",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Super Mario 64",
-        "visualPlatform": "N64",
-        "visualEdition": null,
-        "visualRegion": "EUR",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Super Mario Nintendo 64 + Rumble Pack",
-          "advertisedPlatform": "N64",
-          "visualTitle": "Super Mario 64",
-          "visualPlatform": "N64",
-          "visualEdition": null,
-          "visualRegion": "EUR",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "N64",
-      "identifiedTarget": "N64",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 60,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "overlapTerms": [
-            "64"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 48,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 48,
-        "effectivePrice": 48,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 48,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 48,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-17T14:25:48.638Z",
-        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
-        "detailFetchedAt": "2026-12-18T05:30:32.360Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDz0qRn",
-      "url": "https://www.olx.pt/d/anuncio/jogos-para-consola-sony-playstation-2-ps2-buzz-gta-need-for-speed-moto-gp-outrun-disney-dragon-ball-crash-wrc-sonic-fifa-pes-tekken-sims-spongebob-IDz0qRn.html",
-      "title": "Jogos para Consola Sony Playstation 2 / ps2 : buzz gta need for speed moto gp outrun disney dragon ball crash wrc sonic fifa pes tekken sims spongebob",
-      "description": "Vendo Jogos para playstation 2 / ps2 -2k Sports NBA 2K7 -Agent Hugo : lemon twist -Agent Hugo : hula holiday -Avatar -Britney's dance beat -Call of duty 3 en marche vers paris -Captain Scarlet -Casper e o trio fantasmagorico -Centre court hardhitter -Charlie's Angels -Cid the dummy -Cocoto plataform jamp -Crash bandicoot wrath cortex -Crash nitro kart -Crash tag team racing -Crash twin sanity -Disney pixar cars -Disney pixar ratatui -Disney´s dinosaur -Dragon Ball z budokai 2 -Dragon Ball z budokai tenkaichi -Dreamworks monsters vs aliens -Dreamworks Spongebob squarepants : lights camera pants -Dreamworks Spongebob atlantis squarepantis -Fantastic four -Fantavision -Fievel um conto americano -Fifa 10 -Fifa street 2 -Formula one 2003 -Fur fighters : viggo´s revenge -Ghost rider -Gran tour racing gt-r 400 -Gran turismo 4 -Gta san andreas -Gta san andreas -Gta vice city -Harry potter e o cálice de fogo -Harry potter e o prisioneiro de azkaban -Hawk kawasaki racing -Jak X -Les rebelles de la forret -Let's make a soccer team -Living world racing -Madagascar escape 2 africa -Medal of honor : frontline -Medal of honor : rising sun -Medal of honor : vanguard -Metal gear solid 2 -Metal gear solid 3 : snake eater -Midnight club 3 dub edition remix -Moto GP 3 -Moto GP 4 -Naruto ultimate ninja 3 -Need for speed hot pursuit 2 -Need for speed Prostreet -Need for speed Most wanted -Need for speed Underground 2 -Outrun 2006 -Pes 5 -Pes 2011 -Pes 2012 -Prince of persia the sands of time -Ratchet & clank 3 -Rayman raving rabbids -Rayman Revolution -Rugrats -Scooby Doo and the spooky swamp -Shrek smash crash racing -Smack Down vs Row -Smuggler´s run 2 : hostile territory -Socom : us navy seals -Sonic gems collection -Sonic gems collection -Sonic riders -Spy vs Spy -Spyro: a hero's tail -Strawberry shortcake : the sweet dreams game -Stuntman ignition -Swat : global strike -The quest for aladdin treasure -The legend of spyro : a new beginning -The sims -The sims 2 -The sims 2 : mascotas / pets -Tmnt -Tom clancy´s ghost recon jungle storm -Tom clancy´s splinter cell pandora tomorrow -Tom clancy's Rainbow six 3 -Tokyo xtreme racer -Tekken 4 -Tekken 5 -V rally 3 -Wipeaut fusion -Woody woodpecker : escape from buzz buzzard's park -Woody woodpecker : escape from buzz buzzard's park -Worldwarzero -Wrc extreme 2 -Wrc rally evolved -Wrc 3 -XIII -Buzz The Hollywood quiz -Buzz The sports quiz -Buzz The quiz musical -Buzz The big quiz -Buzz The mega quiz -Buzz junior Festa na selva -Buzz junior Monstromania -Buzz junior Robotmania -Buzz junior Dinomania -Buzz junior Corridas loucas -Cartoon network racing (novo selado) -Agent hugo (novo selado) -Noddy e o livro magico (novo selado) -Black (sem caixa) -Buzz festa na selva / singes en delire (sem caixa - tem opção de idioma português ) -Crash bandicoot the wrath of cortex (sem caixa) -Fifa 09 (sem caixa) -Formula one 2006 (sem caixa) -Hugo bukkazoom (sem caixa) -James Pond codename robocod (sem caixa) -Need for speed Underground (sem caixa) -Pes 6 (Sem caixa) -Spider Man (sem caixa) -Spider Man 3 (tem caixa mas nao tem capa) -Teenage Mutant Ninja Turtles smash up (sem caixa) -The simpsons game (sem caixa) -187 Ride or die -Agent hugo roborumble -Air ranger rescue -Asterix at the olympic games -Call of duty 2 : big red one -Chronicles of Narnia - The Lion, The Witch & The Wardrobe -Disney's chicken little -Disney Bolt -Disney Bolt (sem caixa) -Final Fantasy X -Gt racers -Ratchet gladiator -Sonic Riders -Sonic unleashed Estão a funcionar bem Desde 5 eur",
-      "price": 5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zzeifm5s81w02-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zzeifm5s81w02-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/676ekpj9atc72-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/itqkb9avvyrr3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uiglznflj47d1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/89grfzzea5z52-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zzeifm5s81w02-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T05:30:25.935Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos para Consola Sony Playstation 2 / ps2 : buzz gta need for speed moto gp outrun disney dragon ball crash wrc sonic fifa pes tekken sims spongebob",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 5,
-        "currency": "EUR",
-        "description": "Vendo Jogos para playstation 2 / ps2 -2k Sports NBA 2K7 -Agent Hugo : lemon twist -Agent Hugo : hula holiday -Avatar -Britney's dance beat -Call of duty 3 en marche vers paris -Captain Scarlet -Casper e o trio fantasmagorico -Centre court hardhitter -Charlie's Angels -Cid the dummy -Cocoto plataform jamp -Crash bandicoot wrath cortex -Crash nitro kart -Crash tag team racing -Crash twin sanity -Disney pixar cars -Disney pixar ratatui -Disney´s dinosaur -Dragon Ball z budokai 2 -Dragon Ball z budokai tenkaichi -Dreamworks monsters vs aliens -Dreamworks Spongebob squarepants : lights camera pants -Dreamworks Spongebob atlantis squarepantis -Fantastic four -Fantavision -Fievel um conto americano -Fifa 10 -Fifa street 2 -Formula one 2003 -Fur fighters : viggo´s revenge -Ghost rider -Gran tour racing gt-r 400 -Gran turismo 4 -Gta san andreas -Gta san andreas -Gta vice city -Harry potter e o cálice de fogo -Harry potter e o prisioneiro de azkaban -Hawk kawasaki racing -Jak X -Les rebelles de la forret -Let's make a soccer team -Living world racing -Madagascar escape 2 africa -Medal of honor : frontline -Medal of honor : rising sun -Medal of honor : vanguard -Metal gear solid 2 -Metal gear solid 3 : snake eater -Midnight club 3 dub edition remix -Moto GP 3 -Moto GP 4 -Naruto ultimate ninja 3 -Need for speed hot pursuit 2 -Need for speed Prostreet -Need for speed Most wanted -Need for speed Underground 2 -Outrun 2006 -Pes 5 -Pes 2011 -Pes 2012 -Prince of persia the sands of time -Ratchet & clank 3 -Rayman raving rabbids -Rayman Revolution -Rugrats -Scooby Doo and the spooky swamp -Shrek smash crash racing -Smack Down vs Row -Smuggler´s run 2 : hostile territory -Socom : us navy seals -Sonic gems collection -Sonic gems collection -Sonic riders -Spy vs Spy -Spyro: a hero's tail -Strawberry shortcake : the sweet dreams game -Stuntman ignition -Swat : global strike -The quest for aladdin treasure -The legend of spyro : a new beginning -The sims -The sims 2 -The sims 2 : mascotas / pets -Tmnt -Tom clancy´s ghost recon jungle storm -Tom clancy´s splinter cell pandora tomorrow -Tom clancy's Rainbow six 3 -Tokyo xtreme racer -Tekken 4 -Tekken 5 -V rally 3 -Wipeaut fusion -Woody woodpecker : escape from buzz buzzard's park -Woody woodpecker : escape from buzz buzzard's park -Worldwarzero -Wrc extreme 2 -Wrc rally evolved -Wrc 3 -XIII -Buzz The Hollywood quiz -Buzz The sports quiz -Buzz The quiz musical -Buzz The big quiz -Buzz The mega quiz -Buzz junior Festa na selva -Buzz junior Monstromania -Buzz junior Robotmania -Buzz junior Dinomania -Buzz junior Corridas loucas -Cartoon network racing (novo selado) -Agent hugo (novo selado) -Noddy e o livro magico (novo selado) -Black (sem caixa) -Buzz festa na selva / singes en delire (sem caixa - tem opção de idioma português ) -Crash bandicoot the wrath of cortex (sem caixa) -Fifa 09 (sem caixa) -Formula one 2006 (sem caixa) -Hugo bukkazoom (sem caixa) -James Pond codename robocod (sem caixa) -Need for speed Underground (sem caixa) -Pes 6 (Sem caixa) -Spider Man (sem caixa) -Spider Man 3 (tem caixa mas nao tem capa) -Teenage Mutant Ninja Turtles smash up (sem caixa) -The simpsons game (sem caixa) -187 Ride or die -Agent hugo roborumble -Air ranger rescue -Asterix at the olympic games -Call of duty 2 : big red one -Chronicles of Narnia - The Lion, The Witch & The Wardrobe -Disney's chicken little -Disney Bolt -Disney Bolt (sem caixa) -Final Fantasy X -Gt racers -Ratchet gladiator -Sonic Riders -Sonic unleashed Estão a funcionar bem Desde 5 eur",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zzeifm5s81w02-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/676ekpj9atc72-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/itqkb9avvyrr3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uiglznflj47d1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/89grfzzea5z52-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zzeifm5s81w02-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa buzz festa na selva singes en delire sem caixa tem opcao de idioma portugues crash bandicoot the wrath of cortex sem caixa fifa 09 sem caixa formula one 2006 sem caixa hugo bukkazoom sem caixa james pond codename robocod sem caixa need for speed underground sem caixa pes 6 sem caixa spider man sem caixa spider man 3 tem caixa mas nao tem capa teenage mutant ninja turtles smash up sem caixa the simpsons game sem caixa 187 ride or die agent hugo roborumble air ranger rescue asterix at the olympic games call of duty 2 big red one chronicles of narnia the lion the witch the wardrobe disney s chicken little disney bolt disney bolt sem caixa final fantasy x gt racers ratchet gladiator sonic riders sonic unleashed estao a funcionar bem desde 5 eur"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "NBA 2K7",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Grand Theft Auto: San Andreas",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gran Turismo 4",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Buzz! The Hollywood Quiz",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos para Consola Sony Playstation 2 / ps2 : buzz gta need for speed moto gp outrun disney dragon ball crash wrc sonic fifa pes tekken sims spongebob",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Console lead",
-      "priority": 105,
-      "dealScore": 100,
-      "effectivePrice": 5,
-      "priceNote": "Descrição indica preços desde 5 EUR",
-      "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
-        "saleMode": "advertised",
-        "note": "Descrição indica preços desde 5 EUR"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-18T02:23:55.584Z",
-        "detailSelectedAt": "2026-12-18T05:29:42.117Z",
-        "detailFetchedAt": "2026-12-18T05:30:25.935Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLsDg",
-      "url": "https://www.olx.pt/d/anuncio/ps2-lote-de-32-jogos-IDJLsDg.html",
-      "title": "PS2 lote de 32 jogos",
-      "description": "são todos os das imagens prefiro vender o lote venda de conjuntos de 3 jogos no mínimo (€ ver última imagem) .. Jogos originais na caixa: Powershot Pinball / Gadget & Gadgetinis / International Super Karts / Smash Court Tennis Pro Tournament 2 / High School Musical 3: Senior Year DANCE! / SingStar Portugal Hits / ToCA Race Driver / Casper e o Trio Fantasmagórico / Noddy e o Livro Mágico / Pro Evolution Soccer 2008 / 2010, FIFA 07 / Football 2005, Off-Road Wide Open, Monster Trux, MXrider, Paddington Bear, SingStar '90s / Pop / Pop Hits, Sprint Car Challenge, Crescent Suzuki Racing, PDC World Championship Darts, Happy Feet, Extreme Sprint 3010, The Great British Football Quiz, SBK-07 e Dogz. Jogos originais sem caixa: Street Boyz, Groove Rider e SingStar Morangos com Açúcar Est. de conservação: Em bom estado (3 são originais mas sem caixa original) portes a combinar Preço: 78€ ** PS2 lote de 32 jogos **",
-      "price": 78,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/1f7gq19dncaq3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1f7gq19dncaq3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/g4u8yni1orxr2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0qf7iuss2f1n-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u2ac2105i0nc-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/g5jyltxq64ok2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1f7gq19dncaq3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T05:31:57.220Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "PS2 lote de 32 jogos",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 78,
-        "currency": "EUR",
-        "description": "são todos os das imagens prefiro vender o lote venda de conjuntos de 3 jogos no mínimo (€ ver última imagem) .. Jogos originais na caixa: Powershot Pinball / Gadget & Gadgetinis / International Super Karts / Smash Court Tennis Pro Tournament 2 / High School Musical 3: Senior Year DANCE! / SingStar Portugal Hits / ToCA Race Driver / Casper e o Trio Fantasmagórico / Noddy e o Livro Mágico / Pro Evolution Soccer 2008 / 2010, FIFA 07 / Football 2005, Off-Road Wide Open, Monster Trux, MXrider, Paddington Bear, SingStar '90s / Pop / Pop Hits, Sprint Car Challenge, Crescent Suzuki Racing, PDC World Championship Darts, Happy Feet, Extreme Sprint 3010, The Great British Football Quiz, SBK-07 e Dogz. Jogos originais sem caixa: Street Boyz, Groove Rider e SingStar Morangos com Açúcar Est. de conservação: Em bom estado (3 são originais mas sem caixa original) portes a combinar Preço: 78€ ** PS2 lote de 32 jogos **",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1f7gq19dncaq3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/g4u8yni1orxr2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0qf7iuss2f1n-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u2ac2105i0nc-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/g5jyltxq64ok2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1f7gq19dncaq3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa street boyz groove rider e singstar morangos com acucar est",
-            "caixa original portes a combinar preco 78 ps2 lote de 32 jogos"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "PS2 lote de jogos",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 32,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "International Super Karts",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Smash Court Tennis Pro Tournament 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "High School Musical 3: Senior Year DANCE!",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Powershot Pinball",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gadget & Gadgetinis",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Football 2005",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SBK-07 Superbike World Championship",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dogz",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar Pop Hits",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Noddy e o Livro Mágico",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Crescent Suzuki Racing",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Happy Feet",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "PDC World Championship Darts",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "PES 2008 Pro Evolution Soccer",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar Portugal Hits",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Great British Football Quiz",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Extreme Sprint 3010",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Casper e o Trio Fantasmagórico",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sprint Car Challenge",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 07",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "MotoGP 3",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "PS2 lote de 32 jogos",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "text-visual-count",
-            "severity": "high",
-            "textCount": 3,
-            "visibleCount": 32,
-            "message": "Photos and listing text disagree on the advertised item count."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 78,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 78,
-        "effectivePrice": 78,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 78,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 78,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 78,
-            "status": "unknown",
-            "evidence": "são todos os das imagens prefiro vender o lote venda de conjuntos de 3 jogos no mínimo (€ ver última imagem) .. Jogos originais na caixa: Powershot Pinball / Gadget & Gadgetinis / International Super Karts / Smash Court "
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T05:23:52.717Z",
-        "detailSelectedAt": "2026-12-18T05:29:42.117Z",
-        "detailFetchedAt": "2026-12-18T05:31:57.220Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 16
-      }
-    }
-  ],
-  "generationId": "f662ff47-d3d7-4a31-a8cc-9614b21b8141"
+  "items": [],
+  "generationId": "c41a2d6d-ac30-4aa3-8ca8-9f30e9f31064"
 }
