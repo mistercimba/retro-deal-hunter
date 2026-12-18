@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T17:25:35.914Z",
+    "generatedAt": "2026-12-18T20:25:12.865Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83222,
-      "rotationOffset": 18,
+      "rotationSlot": 83223,
+      "rotationOffset": 37,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 277,
+    "feedbackSuppressedCount": 266,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 186,
-      "terminal-card:per-item-catalogue": 15,
-      "terminal-card:standalone-accessory": 75,
+      "terminal-card:unsupported-platform": 154,
+      "terminal-card:per-item-catalogue": 9,
+      "listing:notInterested": 1,
+      "terminal-card:standalone-accessory": 101,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1624,
+    "directLinksFound": 1532,
     "candidates": 3,
-    "eligible": 112,
+    "eligible": 109,
     "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
+    "detailSuccesses": 89,
     "detailFailures": 0,
-    "detailDeferred": 19951,
-    "reviewQueueRemaining": 19951,
+    "detailDeferred": 19981,
+    "reviewQueueRemaining": 19981,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +54,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -85,8 +86,8 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
-          "seenStreak": 1,
+          "uniqueIds": 84,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -96,7 +97,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -108,7 +109,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 76,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -130,7 +131,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,7 +141,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +163,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -251,69 +252,25 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 34,
-          "seenStreak": 0,
+          "uniqueIds": 42,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -323,52 +280,107 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 95,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 9,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 42,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "game boy color consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -378,8 +390,19 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -389,78 +412,56 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 6,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 2,
+          "uniqueIds": 42,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 46,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
           "seenStreak": 5,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 46,
-          "seenStreak": 10,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,46 +470,47 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
-      "attemptedListings": 6,
-      "completedThisRun": 89,
+      "queuedForVisual": 89,
+      "attemptedListings": 4,
+      "completedThisRun": 86,
       "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
-      "noImagesThisRun": 1,
-      "imagesSelected": 24,
+      "deferredThisRun": 3,
+      "noImagesThisRun": 0,
+      "imagesSelected": 22,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 44850,
+      "elapsedMs": 50298,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
-        "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 3,
+        "transientRetries": 4,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 246,
-        "deferred": 2,
-        "no-images": 1
+        "completed": 231,
+        "no-images": 1,
+        "deferred": 3,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
-    "qualityRejected": 2,
+    "qualityRefresh": 2,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
     "reviewCount": 3,
@@ -520,39 +522,39 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDGQFGK",
-      "url": "https://www.olx.pt/d/anuncio/jogo-fifa-20-ps4-e-mais-2-jogos-ps2-IDGQFGK.html",
-      "title": "Jogo FIFA 20 ps4, e mais 2 jogos ps2",
-      "description": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4",
-      "price": 15,
+      "id": "IDJLBdu",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-master-system-IDJLBdu.html",
+      "title": "Lote de Jogos Master System",
+      "description": "Lote de jogos Master System: The Lion King The Lucky Dime Caper Starring Donald Duck Sonic the Hedgehog Tom and Jerry: The Movie Jogos sem manual Testados, a funcionar",
+      "price": 53,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/79dh7iqeokut2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/79dh7iqeokut2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0hibevrioh35-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dqaf4m6q2zdo1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q6ajn4kihpx42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/75rn6t9gi7ec-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/79dh7iqeokut2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iqmck7979eew2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mruoz45clum61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ex8vmna8wcgw-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iivvy82lw5iw-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T17:32:05.775Z",
+      "fetchedAt": "2026-12-18T20:32:01.446Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo FIFA 20 ps4, e mais 2 jogos ps2",
-        "advertisedPlatform": "PS4",
-        "advertisedPrice": 15,
+        "advertisedTitle": "Lote de Jogos Master System",
+        "advertisedPlatform": "Master System",
+        "advertisedPrice": 53,
         "currency": "EUR",
-        "description": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4",
+        "description": "Lote de jogos Master System: The Lion King The Lucky Dime Caper Starring Donald Duck Sonic the Hedgehog Tom and Jerry: The Movie Jogos sem manual Testados, a funcionar",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/79dh7iqeokut2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0hibevrioh35-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dqaf4m6q2zdo1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q6ajn4kihpx42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/75rn6t9gi7ec-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/79dh7iqeokut2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iqmck7979eew2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mruoz45clum61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ex8vmna8wcgw-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iivvy82lw5iw-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -560,75 +562,17 @@
           "materialFromPhotos": false,
           "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "manual testados a funcionar"
+          ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "FIFA 10",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 22",
-            "platform": "PS4",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 07",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 20",
-            "platform": "PS4",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 20",
-            "platform": "PS4",
+            "label": "The Lucky Dime Caper Starring Donald Duck",
+            "platform": "Master System",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -642,12 +586,12 @@
           },
           {
             "type": "game",
-            "label": "FIFA 10",
-            "platform": "PS2",
+            "label": "Le Roi Lion",
+            "platform": "Master System",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 2,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -657,12 +601,12 @@
           },
           {
             "type": "game",
-            "label": "FIFA 07",
-            "platform": "PS2",
+            "label": "Sonic The Hedgehog",
+            "platform": "Master System",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 3,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -672,12 +616,12 @@
           },
           {
             "type": "game",
-            "label": "FIFA 22",
-            "platform": "PS4",
+            "label": "Tom and Jerry: The Movie",
+            "platform": "Master System",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 4,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -687,8 +631,8 @@
           },
           {
             "type": "item-count",
-            "label": "total games visible",
-            "platform": null,
+            "label": "Master System Game Lot",
+            "platform": "Master System",
             "edition": null,
             "region": null,
             "confidence": 0.99,
@@ -710,8 +654,184 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo FIFA 20 ps4, e mais 2 jogos ps2",
-          "advertisedPlatform": "PS4",
+          "advertisedTitle": "Lote de Jogos Master System",
+          "advertisedPlatform": "Master System",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Master System",
+      "identifiedTarget": "Master System",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "overlapTerms": [
+            "master",
+            "system"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 135,
+      "effectivePrice": 53,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 53,
+        "effectivePrice": 53,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos master system"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 53,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 53,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-18T17:25:35.914Z",
+        "detailSelectedAt": "2026-12-18T20:30:16.246Z",
+        "detailFetchedAt": "2026-12-18T20:32:01.446Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHmxZU",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-para-gameboy-adanvce-IDHmxZU.html",
+      "title": "2 jogos para GameBoy Adanvce",
+      "description": "Lote de jogos para o Gameboy Advance Shrek 2 Godzilla - DOMINATION! Item em excelente estado de conservação, limpo e com pilha a funcionar. Envio por transportadora ou CTT. Não se envia à cobrança. Obrigado a TODOS os interessados!",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i4gk83jrcdxg2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iemgefkqyldh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/acarn211wzpo-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u3318g169axf3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-18T20:32:42.077Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "2 jogos para GameBoy Adanvce",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Lote de jogos para o Gameboy Advance Shrek 2 Godzilla - DOMINATION! Item em excelente estado de conservação, limpo e com pilha a funcionar. Envio por transportadora ou CTT. Não se envia à cobrança. Obrigado a TODOS os interessados!",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i4gk83jrcdxg2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iemgefkqyldh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/acarn211wzpo-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u3318g169axf3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Shrek 2",
+            "platform": "GBA",
+            "edition": null,
+            "region": "UKV",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Godzilla: Domination!",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "2 jogos para GameBoy Adanvce",
+          "advertisedPlatform": "Game Boy",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -724,18 +844,26 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 70,
+      "discoveryPriority": 120,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Bundle",
+          "query": "lote gameboy",
           "overlapTerms": [
-            "ps2"
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance",
+          "overlapTerms": [
+            "gameboy"
           ],
           "confidenceBonus": 5
         }
@@ -743,7 +871,7 @@
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
+      "dealScore": 75,
       "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
@@ -756,8 +884,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "PS2",
-          "query": "jogos ps2"
+          "label": "Bundle",
+          "query": "lote gameboy"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance"
         }
       ],
       "verdict": "REVIEW",
@@ -775,74 +907,51 @@
         "effectivePriceEur": 15,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4"
-          },
-          {
-            "priceEur": 2,
-            "status": "unknown",
-            "evidence": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Fifa 20 PS4 4€ Fifa 10 PS2 5€ Fifa 7 PS2 2€ FIFA 22 ps4 15€ Ou troca por jogos ps4"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-18T14:25:24.397Z",
-        "detailSelectedAt": "2026-12-18T17:31:06.915Z",
-        "detailFetchedAt": "2026-12-18T17:32:05.775Z",
+        "firstDirectObservedAt": "2026-12-12T23:25:38.877Z",
+        "detailSelectedAt": "2026-12-12T23:31:17.821Z",
+        "detailFetchedAt": "2026-12-18T20:32:42.077Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 0
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLsSM",
-      "url": "https://www.olx.pt/d/anuncio/pack-20-cds-sega-saturn-playstation-IDJLsSM.html",
-      "title": "Pack 20 CDs (sega saturn/ PlayStation)",
-      "description": "Vendo 2 packs de 10CDR (20 unidades) da marca MEMOREX recomendados para utilização nas consolas RETRO Sony Playstation e Sega Saturn. NOTA: aconselhadas gravações a baixas velocidades Entrega em mãos na zona de Lisboa/ Oeiras",
-      "price": 10,
+      "id": "IDJLAD9",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-ocarina-of-time-IDJLAD9.html",
+      "title": "The Legend of Zelda Ocarina of Time",
+      "description": "Jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2, numa caixa com capa ilustrada em tons de azul, verde e vermelho. Entrego em mãos mo Canidelo Gaia",
+      "price": 50,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T17:32:21.324Z",
+      "fetchedAt": "2026-12-18T20:32:00.925Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack 20 CDs (sega saturn/ PlayStation)",
-        "advertisedPlatform": "Saturn",
-        "advertisedPrice": 10,
+        "advertisedTitle": "The Legend of Zelda Ocarina of Time",
+        "advertisedPlatform": null,
+        "advertisedPrice": 50,
         "currency": "EUR",
-        "description": "Vendo 2 packs de 10CDR (20 unidades) da marca MEMOREX recomendados para utilização nas consolas RETRO Sony Playstation e Sega Saturn. NOTA: aconselhadas gravações a baixas velocidades Entrega em mãos na zona de Lisboa/ Oeiras",
+        "description": "Jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2, numa caixa com capa ilustrada em tons de azul, verde e vermelho. Entrego em mãos mo Canidelo Gaia",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -854,38 +963,7 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "Memorex CD-R LightScribe 10-pack",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Memorex CD-R LightScribe 10-pack",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -895,8 +973,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 20 CDs (sega saturn/ PlayStation)",
-          "advertisedPlatform": "Saturn",
+          "advertisedTitle": "The Legend of Zelda Ocarina of Time",
+          "advertisedPlatform": null,
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -906,33 +984,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "Saturn",
-      "identifiedTarget": "Saturn",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 72,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
-            "sega"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 10,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 50,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 50,
+        "effectivePrice": 50,
         "saleMode": "advertised",
         "note": null
       },
@@ -940,216 +1019,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Sega",
-          "query": "consola sega"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T11:26:09.832Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-18T17:32:21.324Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJugUW",
-      "url": "https://www.olx.pt/d/anuncio/vendo-lote-de-4-jogos-originais-para-a-sega-dreamcast-IDJugUW.html",
-      "title": "Vendo lote de 4 jogos originais para a Sega Dreamcast",
-      "description": "Vendo lote de 4 jogos originais para a Sega Dreamcast (versão europeia PAL). Lista de jogos incluídos: Sonic Adventure Toy Commander Snow Surfers Silent Scope Preço pelo conjunto completo: 50€ Entrega em mãos em Alcochete",
-      "price": 50,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xriw1kct5gf9-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xriw1kct5gf9-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xriw1kct5gf9-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T17:32:38.508Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Vendo lote de 4 jogos originais para a Sega Dreamcast",
-        "advertisedPlatform": "Dreamcast",
-        "advertisedPrice": 50,
-        "currency": "EUR",
-        "description": "Vendo lote de 4 jogos originais para a Sega Dreamcast (versão europeia PAL). Lista de jogos incluídos: Sonic Adventure Toy Commander Snow Surfers Silent Scope Preço pelo conjunto completo: 50€ Entrega em mãos em Alcochete",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xriw1kct5gf9-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xriw1kct5gf9-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 4,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Toy Commander",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Snow Surfers",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Adventure",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Silent Scope",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "4 jogos",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 4,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Vendo lote de 4 jogos originais para a Sega Dreamcast",
-          "advertisedPlatform": "Dreamcast",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Dreamcast",
-      "identifiedTarget": "Dreamcast",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 75,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "overlapTerms": [
-            "lote",
-            "sega"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 50,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
-        "saleMode": "whole-lot",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "lote jogos sega"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1167,30 +1038,24 @@
         "effectivePriceEur": 50,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 50,
-            "status": "unknown",
-            "evidence": "Vendo lote de 4 jogos originais para a Sega Dreamcast (versão europeia PAL). Lista de jogos incluídos: Sonic Adventure Toy Commander Snow Surfers Silent Scope Preço pelo conjunto completo: 50€ Entrega em mãos em Alcochet"
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-13T20:24:35.057Z",
-        "detailSelectedAt": "2026-12-13T23:30:43.919Z",
-        "detailFetchedAt": "2026-12-18T17:32:38.508Z",
+        "firstDirectObservedAt": "2026-12-18T20:25:12.865Z",
+        "detailSelectedAt": "2026-12-18T20:30:16.246Z",
+        "detailFetchedAt": "2026-12-18T20:32:00.925Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "ea7484d7-c13a-4485-b788-6e927dab4bee"
+  "generationId": "d1047b69-4502-4ef7-b326-8af43603990c"
 }
