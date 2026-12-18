@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T08:25:43.177Z",
+    "generatedAt": "2026-12-18T11:27:28.352Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,30 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 274,
+    "feedbackSuppressedCount": 264,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 167,
-      "terminal-card:per-item-catalogue": 7,
-      "terminal-card:standalone-accessory": 99,
+      "terminal-card:unsupported-platform": 155,
+      "terminal-card:per-item-catalogue": 8,
+      "terminal-card:standalone-accessory": 100,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1524,
-    "candidates": 0,
-    "eligible": 89,
-    "newCandidates": 0,
+    "directLinksFound": 1491,
+    "candidates": 1,
+    "eligible": 81,
+    "newCandidates": 1,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 19984,
-    "reviewQueueRemaining": 19984,
-    "detailFailureDetails": [
-      {
-        "id": "IDJEy6y",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/game-boy-advance-lilas-com-3-jogos-nintendo-IDJEy6y.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 20003,
+    "reviewQueueRemaining": 20003,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -81,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -103,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 81,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -136,7 +129,7 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -147,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -169,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -268,7 +261,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -290,7 +283,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -301,8 +294,8 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 92,
-          "seenStreak": 0,
+          "uniqueIds": 91,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -324,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -346,7 +339,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -444,8 +437,8 @@
           "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 5,
+          "uniqueIds": 42,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -456,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -467,7 +460,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -476,40 +469,40 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 89,
+      "queuedForVisual": 91,
       "attemptedListings": 1,
-      "completedThisRun": 88,
-      "cacheHitsThisRun": 88,
+      "completedThisRun": 86,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 1,
+      "failedThisRun": 1,
+      "deferredThisRun": 4,
       "noImagesThisRun": 0,
-      "imagesSelected": 6,
+      "imagesSelected": 4,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 45034,
+      "elapsedMs": 22770,
       "provider": {
-        "apiRequests": 1,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 0,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 3,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 3,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "completed": 186,
-        "no-images": 1,
-        "deferred": 1
+        "completed": 168,
+        "deferred": 4,
+        "failed": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -518,12 +511,146 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 0,
+    "reviewCount": 1,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "c41a2d6d-ac30-4aa3-8ca8-9f30e9f31064"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJEBfL",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-phantom-hourglass-nintendo-ds-IDJEBfL.html",
+      "title": "The Legend of Zelda : Phantom Hourglass - Nintendo DS",
+      "description": "Vendo jogo Legend of Zelda: Phantom Hourglass para Nintendo DS. Qualquer dúvida, não hesite em contactar. Veja meus outros anúncios.",
+      "price": 35,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/w41dpps0xjbh2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w41dpps0xjbh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kkiy32q108rl1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w41dpps0xjbh2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-18T11:35:32.240Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda : Phantom Hourglass - Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 35,
+        "currency": "EUR",
+        "description": "Vendo jogo Legend of Zelda: Phantom Hourglass para Nintendo DS. Qualquer dúvida, não hesite em contactar. Veja meus outros anúncios.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w41dpps0xjbh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kkiy32q108rl1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w41dpps0xjbh2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda : Phantom Hourglass - Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 35,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 35,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 35,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-18T11:27:28.352Z",
+        "detailSelectedAt": "2026-12-18T11:33:54.073Z",
+        "detailFetchedAt": "2026-12-18T11:35:32.240Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    }
+  ],
+  "generationId": "08f8755a-d2e7-45a9-8d40-f81f8238bf90"
 }
