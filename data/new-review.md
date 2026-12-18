@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T18:23:13.608Z
+Generated: 2026-12-18T19:22:33.373Z
 Detail provider: direct-browser
-New candidates received: 119
+New candidates received: 86
 Carried from previous queue: 299
-Review queue considered: 418
-Uncached candidates before retention: 418
+Review queue considered: 385
+Uncached candidates before retention: 385
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 118 (0 stale + 118 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 85 (0 stale + 85 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Legend of Zelda Nintendo Nes | 80.00 EUR | — | NES confirmed | Legend of Zelda Nintendo Nes - Buen estado. Solo caja. Falta una pestaña. Versión Española | — | [Open on Vinted](https://www.vinted.pt/items/11136014973-legend-of-zelda-nintendo-nes) |
 
 ## Deferred
 
@@ -30,8 +32,8 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +325,3 @@ No queued candidates have item details available yet.
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — Vinted public item returned HTTP 404; removed from persistent queue
