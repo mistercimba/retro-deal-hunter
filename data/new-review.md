@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T22:50:13.638Z
+Generated: 2026-12-18T23:22:29.321Z
 Detail provider: direct-browser
-New candidates received: 100
+New candidates received: 32
 Carried from previous queue: 299
-Review queue considered: 399
-Uncached candidates before retention: 399
+Review queue considered: 331
+Uncached candidates before retention: 331
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Evicted by queue retention: 31 (0 stale + 31 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +322,8 @@ No queued candidates have item details available yet.
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Four Swords - GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Juegos Brothers in Arms: Road to Hill 30 y Earned in Blood - PS2 (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu ps2 capcom classics collection PAL — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — Vinted public item returned HTTP 404; removed from persistent queue
+- The Legend of Zelda Collection GBA 7 jeux en 1 — Vinted public item returned HTTP 404; removed from persistent queue
