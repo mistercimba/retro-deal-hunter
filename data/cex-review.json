@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T08:34:14.297Z",
+    "generatedAt": "2026-12-18T09:24:15.384Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,28 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 241,
-    "queryCount": 7,
-    "newRequestCount": 0,
-    "cacheHitCount": 7,
+    "listingCount": 243,
+    "queryCount": 4,
+    "newRequestCount": 4,
+    "cacheHitCount": 0,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 0,
-      "currentRunPrioritySelected": 0,
+      "eligibleCount": 4,
+      "selectedCount": 4,
+      "currentRunPriorityEligible": 4,
+      "currentRunPrioritySelected": 4,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 0,
+      "neverAttemptedSelected": 4,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 2,
-      "retrySelectedShare": 1,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "partial-bundle-coverage": 2
+        "pending": 4
       },
       "bySource": {
-        "vinted": 2
+        "vinted": 4
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -44,7 +44,9 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {},
+      "cexHttpRequestsByRetryState": {
+        "pending": 4
+      },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -56,7 +58,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 7,
+      "candidateCount": 4,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -65,8 +67,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 7,
-      "cacheSkips": 7,
+      "httpAttemptsSaved": 4,
+      "cacheSkips": 4,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -144838,6 +144840,517 @@
     },
     {
       "source": "vinted",
+      "id": "11254075878",
+      "url": "https://www.vinted.pt/items/11254075878-zelda-ocarina-of-time-n64",
+      "title": "Zelda ocarina of Time N64🇪🇦",
+      "description": "",
+      "platform": "N64",
+      "price": 100,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Zelda N64",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11254075878",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Zelda ocarina of Time N64🇪🇦",
+          "platform": "N64",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-18T09:24:14.639Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "045496870041C",
+            "boxName": "Legend of Zelda: Ocarina of Time, Sem Caixa",
+            "categoryName": "Nintendo 64 Jogos",
+            "sellPrice": 40,
+            "cashPrice": 18,
+            "exchangePrice": 23,
+            "availability": [],
+            "stores": [],
+            "score": 115.7,
+            "titleScore": 0.857,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "loose",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496870041C"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496870041B",
+              "boxName": "Legend of Zelda: Ocarina of Time, Sem Manual, Caixa",
+              "categoryName": "Nintendo 64 Jogos",
+              "sellPrice": 95,
+              "cashPrice": 52,
+              "exchangePrice": 64,
+              "availability": [],
+              "stores": [],
+              "score": 105,
+              "titleScore": 0.75,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496870041B"
+            },
+            {
+              "boxId": "045496870041AB",
+              "boxName": "Legend of Zelda: Ocarina of Time, + Manual, Caixa",
+              "categoryName": "Nintendo 64 Jogos",
+              "sellPrice": 130,
+              "cashPrice": 81,
+              "exchangePrice": 94,
+              "availability": [],
+              "stores": [],
+              "score": 105,
+              "titleScore": 0.75,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496870041AB"
+            },
+            {
+              "boxId": "045496870041A",
+              "boxName": "Legend of Zelda: Ocarina of Time, Perfeito",
+              "categoryName": "Nintendo 64 Jogos",
+              "sellPrice": 175,
+              "cashPrice": 110,
+              "exchangePrice": 127,
+              "availability": [],
+              "stores": [],
+              "score": 105,
+              "titleScore": 0.75,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496870041A"
+            },
+            {
+              "boxId": "045496870041GC",
+              "boxName": "Legend of Zelda: Ocarina of Time (Gold Cart) (AUS), Sem Caixa",
+              "categoryName": "Nintendo 64 Jogos",
+              "sellPrice": 65,
+              "cashPrice": 35,
+              "exchangePrice": 44,
+              "availability": [],
+              "stores": [],
+              "score": 90,
+              "titleScore": 0.6,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496870041GC"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 40,
+      "cexCashTotal": 18,
+      "cexVoucherTotal": 23,
+      "cexBaselineSellTotal": 40,
+      "cexDiscountPct": -150,
+      "cexBaselineDiscountPct": -150,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 100,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93362
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "N64",
+              "queryTitle": "Legend of Zelda: Ocarina of Time, Sem Caixa",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 40,
+          "cashTotal": 18,
+          "voucherTotal": 23,
+          "identitySellTotal": 40,
+          "identityCashTotal": 18,
+          "identityVoucherTotal": 23
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Zelda ocarina of Time N64🇪🇦",
+              "platform": "N64",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 40,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 40,
+          "source": "CeX sell",
+          "askSpreadEur": -60,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 18,
+          "voucherEur": 23,
+          "cashSpreadEur": -82,
+          "voucherSpreadEur": -77,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": 2.5,
+        "absoluteSpreadEur": -60,
+        "components": {
+          "economics": -20,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 6,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 250% of the conservative reference (negative spread).",
+          "other Zelda priority contributes 6 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "other Zelda",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
       "id": "11154780546",
       "url": "https://www.vinted.pt/items/11154780546-the-legend-of-zelda-a-link-to-the-past-four-swords-gba-complet",
       "title": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
@@ -149791,103 +150304,201 @@
     },
     {
       "source": "vinted",
-      "id": "11224194387",
-      "url": "https://www.vinted.pt/items/11224194387-lote-3-ps2",
-      "title": "Lote 3 ps2",
-      "description": "Lote completo confirmado por análise visual\n• MaxXXed Out Racing\n• Naruto: Ultimate Ninja 3\n• WWE SmackDown! Here Comes the Pain",
-      "platform": "PS2",
-      "price": 10,
+      "id": "11254093523",
+      "url": "https://www.vinted.pt/items/11254093523-console-nintendo-wii-rvl-001-noire-bon-etat-en-loose",
+      "title": "Console Nintendo Wii rvl 001 noire bon état en loose",
+      "description": "",
+      "platform": "Wii",
+      "price": 13,
       "currency": "EUR",
-      "isBundle": true,
+      "isBundle": false,
       "sourceTriage": {
-        "category": "bundle",
+        "category": "Wii cheap console lead",
         "confidence": "high",
-        "score": 140,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "Matched bundle/lot search",
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ]
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
+        "reasons": [],
+        "warnings": []
       },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "MaxXXed Out Racing",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Naruto: Ultimate Ninja 3",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "WWE SmackDown! Here Comes the Pain",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 10,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11224194387",
+      "bundleParse": null,
+      "queueKey": "vinted:11254093523",
       "availability": null,
       "lookups": [
         {
-          "query": "MaxXXed Out Racing",
-          "platform": "PS2",
-          "expectedProductKind": "game",
+          "query": "Console Nintendo Wii rvl 001 noire bon état en loose",
+          "platform": "Wii",
+          "expectedProductKind": "hardware",
           "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:30.390Z",
+          "fetchedAt": "2026-12-18T09:24:13.470Z",
           "confidence": "none",
           "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "5036675004109",
-              "boxName": "MaXXed Out Racing",
-              "categoryName": "Playstation2 Jogos",
+              "boxId": "04549636254325",
+              "boxName": "Nintendo Wii Oficial Remote, B",
+              "categoryName": "Wii Comandos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "LA Vie Guarda",
+                "Aveiro",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "La Vie Funchal",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Madeira Shopping",
+                "Serra Shopping"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "wii"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=04549636254325"
+            },
+            {
+              "boxId": "045496890032",
+              "boxName": "Nintendo Wii Oficial Nunchuk, B",
+              "categoryName": "Wii Comandos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Estacao Viana",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Forum Coimbra",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Rio Sul Shopping",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Leiria Shopping",
+                "Leiria Shopping",
+                "Telheiras",
+                "Serra Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "wii"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496890032"
+            },
+            {
+              "boxId": "0045496890216",
+              "boxName": "Nintendo Wii Official Wheel",
+              "categoryName": "Wii Acessorios",
               "sellPrice": 2.5,
               "cashPrice": 0.4,
               "exchangePrice": 0.7,
@@ -149896,17 +150507,44 @@
                 "Disponível online"
               ],
               "stores": [
-                "Ubbo",
                 "Oeiras Parque",
-                "Madeira Shopping"
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Porto Alameda",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Porto Santa Catarina",
+                "Parque Nascente",
+                "Aqua Portimao Shopping Centre",
+                "Loures Shopping",
+                "La Vie Funchal",
+                "Vila Real Nosso",
+                "Vila Nova de Gaia Republica"
               ],
-              "score": 66.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
               "missingEditionTerms": [],
@@ -149940,14 +150578,14 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": null
+                "hardwareModel": "wii"
               },
-              "url": "https://pt.webuy.com/product-detail?id=5036675004109"
+              "url": "https://pt.webuy.com/product-detail?id=0045496890216"
             },
             {
-              "boxId": "5060125481042",
-              "boxName": "Maxxed Out Racing Nitro",
-              "categoryName": "Playstation2 Jogos",
+              "boxId": "045496890339",
+              "boxName": "Nintendo Wii Oficial Motion Plus",
+              "categoryName": "Wii Acessorios",
               "sellPrice": 10,
               "cashPrice": 2,
               "exchangePrice": 3,
@@ -149956,15 +150594,49 @@
                 "Disponível online"
               ],
               "stores": [
-                "Coimbra"
+                "Glicínias Plaza",
+                "Aqua Portimao Shopping Centre",
+                "Telheiras",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina"
               ],
-              "score": 57.1,
-              "titleScore": 0.571,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
               "missingEditionTerms": [],
@@ -149998,479 +150670,37 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": null
+                "hardwareModel": "wii"
               },
-              "url": "https://pt.webuy.com/product-detail?id=5060125481042"
+              "url": "https://pt.webuy.com/product-detail?id=045496890339"
             }
           ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Naruto: Ultimate Ninja 3",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:32.572Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "3296580805501",
-            "boxName": "Naruto: Ultimate Ninja 3",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 8,
-            "cashPrice": 1.9,
-            "exchangePrice": 3,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "La Vie Funchal",
-              "Forum Montijo",
-              "Olhao Algarve Outlet",
-              "Estacao Viana",
-              "Barreiro B Planet",
-              "Avenida Sao Joao Da Madeira",
-              "Forum Madeira",
-              "Loures Shopping",
-              "Forum Castelo Branco",
-              "Centro Vasco Da Gama",
-              "Parque Nascente"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "3"
-            ],
-            "resultNumbering": [
-              "3"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=3296580805501"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "3391891967273",
-              "boxName": "Naruto Shippuden Ultimate Ninja Storm 3",
-              "categoryName": "Playstation3 Jogos",
-              "sellPrice": 4,
-              "cashPrice": 0.9,
-              "exchangePrice": 1.5,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Aqua Portimao Shopping Centre",
-                "Lisboa Almirante",
-                "Coimbra",
-                "Estacao Viana",
-                "Olhao Algarve Outlet",
-                "LA Vie Guarda",
-                "Almada Forum",
-                "Avenida Sao Joao Da Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Maia Shopping",
-                "Braga Parque",
-                "Torres Vedras Arena Shopping",
-                "Serra Shopping",
-                "Telheiras",
-                "Centro Vasco Da Gama",
-                "Leiria Shopping",
-                "Oeiras Parque",
-                "Parque Nascente"
-              ],
-              "score": 80,
-              "titleScore": 0.8,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3391891967273"
-            },
-            {
-              "boxId": "3391891972215",
-              "boxName": "Naruto Shippuden: Ultimate Ninja Storm 3 (S)",
-              "categoryName": "PC Jogos",
-              "sellPrice": 3,
-              "cashPrice": 0.4,
-              "exchangePrice": 0.9,
-              "availability": [],
-              "stores": [],
-              "score": 80,
-              "titleScore": 0.8,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3391891972215"
-            },
-            {
-              "boxId": "3391891967372",
-              "boxName": "Naruto Shippuden Ultimate Ninja Storm 3",
-              "categoryName": "Xbox 360 Jogos",
-              "sellPrice": 8,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping",
-                "Centro Vasco Da Gama",
-                "Lisboa Almirante"
-              ],
-              "score": 80,
-              "titleScore": 0.8,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3391891967372"
-            },
-            {
-              "boxId": "3391891972116",
-              "boxName": "Naruto Shippuden Ultimate Ninja Storm 3 - Full Burst",
-              "categoryName": "Playstation3 Jogos",
-              "sellPrice": 5,
-              "cashPrice": 1.7,
-              "exchangePrice": 2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Aveiro",
-                "Braga Avenida Central",
-                "Estacao Viana",
-                "Olhao Algarve Outlet",
-                "Alegro Sintra",
-                "Guimaraes Shopping",
-                "Ubbo",
-                "La Vie Funchal",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Serra Shopping",
-                "Centro Vasco Da Gama",
-                "Leiria Shopping",
-                "Parque Nascente",
-                "Oeiras Parque",
-                "Rio Sul Shopping"
-              ],
-              "score": 66.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3391891972116"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "WWE SmackDown! Here Comes the Pain",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:33.456Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "4005209050340",
-            "boxName": "WWE Smackdown! Here Comes The Pain",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 12,
-            "cashPrice": 2,
-            "exchangePrice": 4,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Oeiras Parque",
-              "Leiria Shopping",
-              "Barra Shopping",
-              "Forum Coimbra",
-              "Braga Parque",
-              "Avenida Sao Joao Da Madeira",
-              "Lisboa Chiado",
-              "Coimbra",
-              "Lisboa Almirante"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=4005209050340"
-          },
-          "baseline": null,
-          "alternatives": [],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 3,
-      "cexMatchedCount": 2,
-      "cexSellTotal": 20,
-      "cexCashTotal": 3.9,
-      "cexVoucherTotal": 7,
-      "cexBaselineSellTotal": 20,
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": false,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 10,
+        "askPrice": 13,
         "currency": "EUR",
-        "inferredCondition": "Unknown",
+        "inferredCondition": "Loose",
         "pricecharting": {
           "mode": "local-first",
           "looseEur": null,
           "cibEur": null,
           "newEur": null,
-          "selectedCondition": "Unknown",
+          "selectedCondition": "Loose",
           "selectedReferenceEur": null,
           "localReferenceCount": 0,
           "remoteFallbackCount": 0,
@@ -150481,19 +150711,19 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
-          "matchedCount": 2,
+          "targetCount": 1,
+          "matchedCount": 0,
           "usableCount": 0,
           "fullMatchCoverage": false,
           "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
+          "selectedCondition": "Loose",
           "selectedReferenceEur": null,
           "currentSelectedReferenceEur": null,
           "differencePct": null,
           "references": [
             {
-              "platform": "PS2",
-              "queryTitle": "MaxXXed Out Racing",
+              "platform": "Wii",
+              "queryTitle": "Console Nintendo Wii rvl 001 noire bon état en loose",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -150506,47 +150736,7 @@
               "looseEur": null,
               "cibEur": null,
               "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "Naruto: Ultimate Ninja 3",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Naruto Ultimate Ninja 3",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/naruto-ultimate-ninja-3",
-              "looseUsd": 10.62,
-              "cibUsd": 18.3,
-              "newUsd": 52.24,
-              "looseEur": 9.92,
-              "cibEur": 17.09,
-              "newEur": 48.77,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "WWE Smackdown! Here Comes The Pain",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "WWE Smackdown Here Comes the Pain",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/wwe-smackdown-here-comes-the-pain",
-              "looseUsd": 6.73,
-              "cibUsd": 12.27,
-              "newUsd": 178.73,
-              "looseEur": 6.28,
-              "cibEur": 11.46,
-              "newEur": 166.87,
-              "selectedCondition": "Unknown",
+              "selectedCondition": "Loose",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
@@ -150557,16 +150747,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 20,
-          "identityCashTotal": 3.9,
-          "identityVoucherTotal": 7
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
         },
         "coverage": {
-          "targetCount": 3,
-          "cexIdentityExactCount": 2,
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 2,
+          "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -150575,47 +150765,18 @@
         },
         "safety": {
           "mediaType": "optical",
-          "conditionVerificationRequired": true,
+          "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "MaxXXed Out Racing",
-              "platform": "PS2",
-              "condition": "Unknown",
+              "query": "Console Nintendo Wii rvl 001 noire bon état en loose",
+              "platform": "Wii",
+              "condition": "Loose",
               "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Naruto: Ultimate Ninja 3",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "WWE SmackDown! Here Comes the Pain",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
+              "pricechartingCondition": "Loose"
             }
           ],
-          "cexConditionMismatchCount": 2,
-          "cexConditionMismatches": [
-            {
-              "query": "Naruto: Ultimate Ninja 3",
-              "boxName": "Naruto: Ultimate Ninja 3",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "WWE SmackDown! Here Comes the Pain",
-              "boxName": "WWE Smackdown! Here Comes The Pain",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            }
-          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -150633,7 +150794,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 3,
+          "targetCount": 1,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -150660,29 +150821,27 @@
           "pricechartingCoverage": -1,
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
-          "condition": -3,
-          "bundle": -5,
-          "targetPriority": 2,
+          "condition": 2,
+          "bundle": 0,
+          "targetPriority": 1,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
+          "supported Nintendo priority contributes 1 point.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+          "Optical-media listing is loose/disc-only without an exceptional condition-compatible deal (reference must be at least 20 EUR and ask at most 30% of it).",
+          "Games-only buyer profile suppresses ordinary console hardware."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "game",
+          "kind": "console",
           "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
+          "allowAlert": false,
+          "reason": "ordinary-console-hardware",
           "gamesOnlyClass": null
         },
         "signals": {
@@ -150693,37 +150852,37 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
-          "inferredCondition": "Unknown",
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Loose",
           "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/3",
-          "cexIdentityMatchCoverage": "2/3",
-          "cexConditionMismatchCount": 2,
-          "pricechartingCoverage": "0/3",
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": true,
+          "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
+          "opticalDiscOnly": true,
           "opticalDiscOnlyExceptional": false,
           "provisionalConditionWatch": false,
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "complete"
+          "buyerProfileKind": "console",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "loose"
         }
       },
       "pricechartingDeferred": false,
@@ -150732,373 +150891,65 @@
     },
     {
       "source": "vinted",
-      "id": "11228496520",
-      "url": "https://www.vinted.pt/items/11228496520-lote-4-juegos-ps2",
-      "title": "🇪🇸Lote 4 juegos PS2",
-      "description": "Lote completo confirmado por análise visual\n• Mission: Impossible - Operation Surma\n• Piratas del Caribe: La Leyenda de Jack Sparrow\n• Syphon Filter: The Omega Strain\n• True Crime: New York City",
-      "platform": "PS2",
-      "price": 40,
+      "id": "11254044984",
+      "url": "https://www.vinted.pt/items/11254044984-console-nintendo-wii-noire",
+      "title": "Console Nintendo Wii noire",
+      "description": "",
+      "platform": "Wii",
+      "price": 20,
       "currency": "EUR",
-      "isBundle": true,
+      "isBundle": false,
       "sourceTriage": {
-        "category": "bundle",
+        "category": "Wii cheap console lead",
         "confidence": "high",
-        "score": 140,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "Matched bundle/lot search",
-          "PS2 is explicit in title"
-        ],
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
+        "reasons": [],
         "warnings": []
       },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Mission: Impossible - Operation Surma",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Piratas del Caribe: La Leyenda de Jack Sparrow",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Syphon Filter: The Omega Strain",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "True Crime: New York City",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11228496520",
+      "bundleParse": null,
+      "queueKey": "vinted:11254044984",
       "availability": null,
       "lookups": [
         {
-          "query": "Mission: Impossible - Operation Surma",
-          "platform": "PS2",
-          "expectedProductKind": "game",
+          "query": "Console Nintendo Wii noire",
+          "platform": "Wii",
+          "expectedProductKind": "hardware",
           "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:31.720Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "3546430104989",
-            "boxName": "Mission Impossible Operation Surma",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 3,
-            "cashPrice": 0.4,
-            "exchangePrice": 0.9,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "La Vie Funchal",
-              "Forum Viseu",
-              "Oeiras Parque",
-              "Forum Castelo Branco",
-              "Forum Coimbra",
-              "Lisboa Chiado"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=3546430104989"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "3546430105030",
-              "boxName": "Mission Impossible Operation Surma",
-              "categoryName": "Xbox Jogos",
-              "sellPrice": 3,
-              "cashPrice": 0.4,
-              "exchangePrice": 0.9,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Vila Nova de Gaia Republica",
-                "Coimbra",
-                "Barreiro B Planet",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Braga Parque",
-                "Aqua Portimao Shopping Centre"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3546430105030"
-            },
-            {
-              "boxId": "3546430104903",
-              "boxName": "Mission Impossible Operation Surma",
-              "categoryName": "GameCube Jogos",
-              "sellPrice": 8,
-              "cashPrice": 1.9,
-              "exchangePrice": 3,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3546430104903"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Piratas del Caribe: La Leyenda de Jack Sparrow",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:33.020Z",
+          "fetchedAt": "2026-12-18T09:24:13.872Z",
           "confidence": "none",
           "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "5060050945718",
-              "boxName": "George De La Jungla",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 3,
-              "cashPrice": 0.4,
-              "exchangePrice": 0.9,
+              "boxId": "04549636254325",
+              "boxName": "Nintendo Wii Oficial Remote, B",
+              "categoryName": "Wii Comandos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Parque Nascente",
-                "Madeira Shopping"
+                "LA Vie Guarda",
+                "Aveiro",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "La Vie Funchal",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Madeira Shopping",
+                "Serra Shopping"
               ],
-              "score": 50,
-              "titleScore": 0.2,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5060050945718"
-            },
-            {
-              "boxId": "8421394410787",
-              "boxName": "Leyenda de la Casa del Infierno, La (1973)",
-              "categoryName": "Blu-Ray Filmes",
-              "sellPrice": 10,
-              "cashPrice": 4,
-              "exchangePrice": 5,
-              "availability": [],
-              "stores": [],
-              "score": 46.2,
-              "titleScore": 0.462,
+              "score": 80,
+              "titleScore": 0.8,
               "platformMatch": false,
-              "productKind": null,
+              "productKind": "accessory",
               "productKindMatch": false,
-              "hardwareModelMatch": true,
+              "hardwareModelMatch": false,
               "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
@@ -151133,36 +150984,153 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": null
+                "hardwareModel": "wii"
               },
-              "url": "https://pt.webuy.com/product-detail?id=8421394410787"
+              "url": "https://pt.webuy.com/product-detail?id=04549636254325"
             },
             {
-              "boxId": "8717418390JAC",
-              "boxName": "Disney Infinity Jack Sparrow Character",
-              "categoryName": "Figuras NFC",
-              "sellPrice": 1,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
+              "boxId": "045496890032",
+              "boxName": "Nintendo Wii Oficial Nunchuk, B",
+              "categoryName": "Wii Comandos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Estacao Viana",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Forum Coimbra",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Rio Sul Shopping",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Leiria Shopping",
+                "Leiria Shopping",
+                "Telheiras",
+                "Serra Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "wii"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496890032"
+            },
+            {
+              "boxId": "0045496890216",
+              "boxName": "Nintendo Wii Official Wheel",
+              "categoryName": "Wii Acessorios",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
                 "Oeiras Parque",
-                "Leiria Shopping",
+                "Barra Shopping",
                 "Centro Vasco Da Gama",
                 "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
                 "Rio Sul Shopping",
-                "Lisboa Chiado",
-                "Coimbra"
+                "Forum Viseu",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Porto Alameda",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Porto Santa Catarina",
+                "Parque Nascente",
+                "Aqua Portimao Shopping Centre",
+                "Loures Shopping",
+                "La Vie Funchal",
+                "Vila Real Nosso",
+                "Vila Nova de Gaia Republica"
               ],
-              "score": 33.3,
-              "titleScore": 0.333,
+              "score": 80,
+              "titleScore": 0.8,
               "platformMatch": false,
-              "productKind": null,
+              "productKind": "accessory",
               "productKindMatch": false,
-              "hardwareModelMatch": true,
+              "hardwareModelMatch": false,
               "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
@@ -151197,31 +151165,64 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": null
+                "hardwareModel": "wii"
               },
-              "url": "https://pt.webuy.com/product-detail?id=8717418390JAC"
+              "url": "https://pt.webuy.com/product-detail?id=0045496890216"
             },
             {
-              "boxId": "8717418323066",
-              "boxName": "Piratas del Caribe 4: En mareas misteriosas (2011) 3D + BR (Com Sub PT)",
-              "categoryName": "Blu-Ray Filmes",
-              "sellPrice": 20,
-              "cashPrice": 9,
-              "exchangePrice": 11,
+              "boxId": "045496890339",
+              "boxName": "Nintendo Wii Oficial Motion Plus",
+              "categoryName": "Wii Acessorios",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
+                "Glicínias Plaza",
+                "Aqua Portimao Shopping Centre",
+                "Telheiras",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Lisboa Almirante",
                 "Aveiro",
-                "Glicínias Plaza"
+                "Coimbra",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina"
               ],
-              "score": 31.6,
-              "titleScore": 0.316,
+              "score": 80,
+              "titleScore": 0.8,
               "platformMatch": false,
-              "productKind": null,
+              "productKind": "accessory",
               "productKindMatch": false,
-              "hardwareModelMatch": true,
+              "hardwareModelMatch": false,
               "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
@@ -151256,338 +151257,29 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": null
+                "hardwareModel": "wii"
               },
-              "url": "https://pt.webuy.com/product-detail?id=8717418323066"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Syphon Filter: The Omega Strain",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:33.880Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "711719643944",
-            "boxName": "Syphon Filter: The Omega Strain",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 10,
-            "cashPrice": 2,
-            "exchangePrice": 3,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Oeiras Parque",
-              "Avenida Sao Joao Da Madeira",
-              "Rio Sul Shopping",
-              "Barreiro B Planet",
-              "Lisboa Chiado",
-              "Lisboa Almirante"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=711719643944"
-          },
-          "baseline": null,
-          "alternatives": [],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "True Crime: New York City",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-18T07:24:34.304Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "5030917033667",
-            "boxName": "True Crime - New York City",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 18,
-            "cashPrice": 4,
-            "exchangePrice": 6,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Guimaraes Shopping",
-              "Vila Nova de Gaia Republica",
-              "Estacao Viana",
-              "Torres Vedras Arena Shopping",
-              "Parque Nascente"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5030917033667"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5030917031441",
-              "boxName": "True Crime New York City",
-              "categoryName": "Xbox Jogos",
-              "sellPrice": 12,
-              "cashPrice": 2,
-              "exchangePrice": 4,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917031441"
-            },
-            {
-              "boxId": "4041377402390",
-              "boxName": "True Crime New York City",
-              "categoryName": "PC Jogos",
-              "sellPrice": 2,
-              "cashPrice": 0.3,
-              "exchangePrice": 0.6,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4041377402390"
-            },
-            {
-              "boxId": "5030917031526",
-              "boxName": "True Crime New York City",
-              "categoryName": "GameCube Jogos",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917031526"
+              "url": "https://pt.webuy.com/product-detail?id=045496890339"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 4,
-      "cexMatchedCount": 3,
-      "cexSellTotal": 31,
-      "cexCashTotal": 6.4,
-      "cexVoucherTotal": 9.9,
-      "cexBaselineSellTotal": 31,
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 40,
+        "askPrice": 20,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -151606,8 +151298,8 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 4,
-          "matchedCount": 3,
+          "targetCount": 1,
+          "matchedCount": 0,
           "usableCount": 0,
           "fullMatchCoverage": false,
           "fullPriceCoverage": false,
@@ -151617,28 +151309,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "PS2",
-              "queryTitle": "Mission Impossible Operation Surma",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Mission Impossible Operation Surma",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/mission-impossible-operation-surma",
-              "looseUsd": 3.88,
-              "cibUsd": 4.06,
-              "newUsd": 28.73,
-              "looseEur": 3.62,
-              "cibEur": 3.79,
-              "newEur": 26.82,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "Piratas del Caribe: La Leyenda de Jack Sparrow",
+              "platform": "Wii",
+              "queryTitle": "Console Nintendo Wii noire",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -151655,46 +151327,6 @@
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "Syphon Filter: The Omega Strain",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "medium",
-              "matchedBy": "token-equivalent",
-              "localTitle": "Syphon Filter Omega Strain",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/syphon-filter-omega-strain",
-              "looseUsd": 10.04,
-              "cibUsd": 10.76,
-              "newUsd": 53.3,
-              "looseEur": 9.37,
-              "cibEur": 10.05,
-              "newEur": 49.76,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "True Crime - New York City",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "True Crime New York City",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/true-crime-new-york-city",
-              "looseUsd": 6.76,
-              "cibUsd": 13.91,
-              "newUsd": 54.27,
-              "looseEur": 6.31,
-              "cibEur": 12.99,
-              "newEur": 50.67,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
             }
           ]
         },
@@ -151702,16 +151334,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 31,
-          "identityCashTotal": 6.4,
-          "identityVoucherTotal": 9.9
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
         },
         "coverage": {
-          "targetCount": 4,
-          "cexIdentityExactCount": 3,
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 3,
+          "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -151723,58 +151355,15 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Mission: Impossible - Operation Surma",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Piratas del Caribe: La Leyenda de Jack Sparrow",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Syphon Filter: The Omega Strain",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "True Crime: New York City",
-              "platform": "PS2",
+              "query": "Console Nintendo Wii noire",
+              "platform": "Wii",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 3,
-          "cexConditionMismatches": [
-            {
-              "query": "Mission: Impossible - Operation Surma",
-              "boxName": "Mission Impossible Operation Surma",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "Syphon Filter: The Omega Strain",
-              "boxName": "Syphon Filter: The Omega Strain",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "True Crime: New York City",
-              "boxName": "True Crime - New York City",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            }
-          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -151792,7 +151381,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 4,
+          "targetCount": 1,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -151820,21 +151409,487 @@
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
           "condition": -3,
-          "bundle": -5,
-          "targetPriority": 2,
+          "bundle": 0,
+          "targetPriority": 1,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
+          "supported Nintendo priority contributes 1 point.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "3 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
+          "Games-only buyer profile suppresses ordinary console hardware."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "console",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "ordinary-console-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "console",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "10658615866",
+      "url": "https://www.vinted.pt/items/10658615866-the-legend-of-zelda-nes-nintendo",
+      "title": "The Legend of Zelda Nes Nintendo",
+      "description": "The Legend of Zelda Nes Nintendo - Vends jeu original The Legend of Zelda sur Nintendo NES.\nJeu testé et fonctionnel (voir photo du jeu en fonctionnement).\nCartouche dorée d'origine avec son boîtier de protection Nintendo officiel.\nNES-ZL-FRA\nÉtat correct pour son âge avec traces d'usage normales.\nVersion PAL européenne.\nSauvegarde vérifiée.\nEnvoi soigné.\nCollection rétro Nintendo.",
+      "platform": "NES",
+      "price": 75,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "zelda-nes",
+        "confidence": "high",
+        "score": 170,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:10658615866",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "The Legend of Zelda Nes Nintendo",
+          "platform": "NES",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-18T09:24:14.259Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SNINGBAG053C",
+              "boxName": "Legend Of Zelda - NES Classic, Sem Caixa",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 60,
+              "cashPrice": 33,
+              "exchangePrice": 40,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053C"
+            },
+            {
+              "boxId": "SNINGBAG053B",
+              "boxName": "Legend Of Zelda - NES Classic, Sem Manual, Caixa",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 70,
+              "cashPrice": 38,
+              "exchangePrice": 47,
+              "availability": [],
+              "stores": [],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053B"
+            },
+            {
+              "boxId": "SNINGBAG053AB",
+              "boxName": "Legend Of Zelda - NES Classic, + Manual, Caixa",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 95,
+              "cashPrice": 52,
+              "exchangePrice": 64,
+              "availability": [],
+              "stores": [],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053AB"
+            },
+            {
+              "boxId": "SNINGBAG053A",
+              "boxName": "Legend Of Zelda - NES Classic, Perfeito",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 110,
+              "cashPrice": 60,
+              "exchangePrice": 74,
+              "availability": [],
+              "stores": [],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053A"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 75,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93362
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "NES",
+              "queryTitle": "The Legend of Zelda Nes Nintendo",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "The Legend of Zelda Nes Nintendo",
+              "platform": "NES",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 8,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Zelda NES priority contributes 8 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
@@ -151852,26 +151907,26 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
+          "targetPriority": "Zelda NES",
           "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/4",
-          "cexIdentityMatchCoverage": "3/4",
-          "cexConditionMismatchCount": 3,
-          "pricechartingCoverage": "0/4",
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": true,
+          "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
@@ -151882,7 +151937,7 @@
           "gameCubeCollectorWatch": false,
           "buyerProfileKind": "game",
           "buyerProfileAllowsAlert": true,
-          "listingContents": "complete"
+          "listingContents": "unknown"
         }
       },
       "pricechartingDeferred": false,
@@ -151891,5 +151946,5 @@
     }
   ],
   "errors": [],
-  "generationId": "bbeb760e-ea30-47ef-a54d-f4852887529a"
+  "generationId": "91c38155-64b3-4398-a287-4af0c67cb521"
 }

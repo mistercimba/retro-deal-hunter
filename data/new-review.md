@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T08:22:31.429Z
+Generated: 2026-12-18T09:22:50.342Z
 Detail provider: direct-browser
-New candidates received: 40
+New candidates received: 47
 Carried from previous queue: 299
-Review queue considered: 339
-Uncached candidates before retention: 338
+Review queue considered: 346
+Uncached candidates before retention: 345
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 38 (0 stale + 38 over capacity)
+Evicted by queue retention: 45 (0 stale + 45 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une cartouche unique. Cette compilation Zelda demeure la plus complète jamais sortie sur GBA — de la NES origi… | — | [Open on Vinted](https://www.vinted.pt/items/11246132633-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda NES | The Legend of Zelda Nes Nintendo | 75.00 EUR | — | NES confirmed | The Legend of Zelda Nes Nintendo - Vends jeu original The Legend of Zelda sur Nintendo NES. Jeu testé et fonctionnel (voir photo du jeu en fonctionnement). Cartouche dorée d'origine avec son boîtier … | — | [Open on Vinted](https://www.vinted.pt/items/10658615866-the-legend-of-zelda-nes-nintendo) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +323,9 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Skyward Sword Edition limitée - Nintendo Wii - Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Ocarina of Time 3D Nintendo 3DS – cartouche EUR + boîtier d’un autre Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Zelda link’s Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda ocarina of Time N64🇪🇦 — remains in bounded persistent queue; detail budget exhausted for this run
 - Playstation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- accessoires wii — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo Wii — Obvious non-game/accessory/packaging listing
