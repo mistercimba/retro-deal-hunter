@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-18T02:32:05.894Z
+Generated: 2026-12-18T05:32:43.953Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 11; selected 11; deferred 0
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -110,13 +110,14 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos ps3 e ps2 10€ todos](https://www.olx.pt/d/anuncio/jogos-ps3-e-ps2-10-todos-IDH4LY4.html) | PS1/PS2, Bundles, High Priority | 2026-09-19T13:36:04.384Z | 2026-09-20T19:39:04.863Z | 30.05 | 12 | — | detail-queue-capacity |
 | [Jogos Nintendo DS](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDGYLrM.html) | Bundles, High Priority | 2026-09-19T15:35:46.209Z | 2026-09-20T21:35:30.693Z | 29.996 | 12 | — | detail-queue-capacity |
 | [Pack Consola Nintendo Wii Branca + Wii Balance Board + Acessórios e Jogos (Excelente Estado)](https://www.olx.pt/d/anuncio/pack-consola-nintendo-wii-branca-wii-balance-board-acessrios-e-jogos-excelente-estado-IDJCAPX.html) | Bundles, High Priority | 2026-10-06T17:26:31.060Z | 2026-10-12T02:46:57.310Z | 129.341 | 11 | Pass | detail-queue-capacity |
-| [Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual](https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html) | Bundles, High Priority | 2026-09-30T11:24:06.132Z | 2026-10-04T02:59:15.619Z | 87.586 | 11 | Pass | detail-queue-capacity |
+| [Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual](https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html) | Bundles, High Priority | 2026-09-30T11:24:06.132Z | 2026-10-04T02:59:15.619Z | 87.586 | 11 | — | detail-queue-capacity |
 | [Consola Playstation 2,com 1 comando e 11 jogos](https://www.olx.pt/d/anuncio/consola-playstation-2-com-1-comando-e-11-jogos-IDJJE02.html) | PS1/PS2, Bundles, High Priority | 2026-11-27T11:24:30.146Z | 2026-11-30T05:32:08.502Z | 66.127 | 11 | — | detail-queue-capacity |
 | [Consola PlayStation 2 (PS2 Fat) + Comando Original + 7 Jogos + Cabos](https://www.olx.pt/d/anuncio/consola-playstation-2-ps2-fat-comando-original-7-jogos-cabos-IDJIuIK.html) | PS1/PS2, Bundles, High Priority | 2026-11-18T23:24:28.791Z | 2026-11-21T17:32:04.606Z | 66.127 | 11 | — | detail-queue-capacity |
 | [Sega Mega Drive II + Comando Original + Mega Games 6 + Cabos](https://www.olx.pt/d/anuncio/sega-mega-drive-ii-comando-original-mega-games-6-consola-retro-IDJC0pl.html) | Bundles, High Priority | 2026-10-02T11:24:02.744Z | 2026-10-08T03:09:25.264Z | 135.756 | 10 | — | detail-queue-capacity |
 | [Nintendo Switch com jogo Zelda e acessórios](https://www.olx.pt/d/anuncio/nintendo-switch-com-jogo-zelda-e-acessrios-IDJBp7T.html) | Zelda, Bundles, High Priority | 2026-09-24T23:24:04.233Z | 2026-09-27T11:31:55.382Z | 60.131 | 10 | — | detail-queue-capacity |
 | [Pack inteiro de consola Wii + 2 comandos + 1 comando clássico pro + 2 acessórios nunchuk](https://www.olx.pt/d/anuncio/pack-inteiro-de-consola-wii-2-comandos-1-comando-clssico-pro-2-acessrios-nunchuk-IDJB28L.html) | Bundles, High Priority | 2026-09-22T11:24:23.704Z | 2026-09-24T23:31:58.798Z | 60.126 | 10 | — | detail-queue-capacity |
 | [Conjunto jogo Wii Sports + Acessórios Nintendo Wii](https://www.olx.pt/d/anuncio/conjunto-jogo-wii-sports-acessrios-nintendo-wii-IDJ67yB.html) | Bundles, High Priority | 2026-09-21T05:36:59.206Z | 2026-09-22T23:31:17.695Z | 41.905 | 10 | — | detail-queue-capacity |
+| [Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual](https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html) | Bundles, High Priority | 2026-12-03T02:23:53.858Z | 2026-12-04T14:31:17.013Z | 36.123 | 10 | Pass | partial-bundle-coverage |
 | [Conjunto Nintendo Wii::Consola e acessórios](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-e-acessrios-IDJL6oq.html) | Bundles, High Priority | 2026-12-11T02:24:08.249Z | 2026-12-12T08:29:52.395Z | 30.096 | 10 | — | detail-queue-capacity |
 | [Conjunto Nintendo Wii::Consola, Jogos e acessórios](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-jogos-e-acessrios-IDJL6Ai.html) | Bundles, High Priority | 2026-12-10T23:25:19.722Z | 2026-12-12T05:29:20.143Z | 30.067 | 10 | — | detail-queue-capacity |
 | [23 jogos para a Playstation 2 (ps2)](https://www.olx.pt/d/anuncio/23-jogos-para-a-playstation-2-ps2-IDJBEhc.html) | PS1/PS2, Bundles, High Priority | 2026-09-30T23:23:58.095Z | 2026-10-04T02:59:15.619Z | 75.588 | 9 | — | detail-queue-capacity |
@@ -441,9 +442,9 @@ Reconciled: eligible true; selected true; deferred true
 | [lote de jogos ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDAG8eu.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJCqs3.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
-| [Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild](https://www.olx.pt/d/anuncio/nintendo-switch-oled-como-nova-com-caixa-the-legend-of-zelda-breath-of-the-wild-IDJEvaZ.html) | Zelda, Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | Pass | detail-queue-capacity |
 | [Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos difere](https://www.olx.pt/d/anuncio/jogo-51-worldwide-games-para-nintendo-switch-uma-coleo-diversificada-de-jogos-de-tabuleiro-e-outros-passatempos-inclui-51-jogos-difere-IDJuTu2.html) | Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | — | detail-queue-capacity |
 | [3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)](https://www.olx.pt/d/anuncio/3-jogos-nintendo-3ds-posso-vender-os-jogos-em-separado-tbm-IDJbA9s.html) | Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | 🔥 Strong Deal | detail-queue-capacity |
+| [Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild](https://www.olx.pt/d/anuncio/nintendo-switch-oled-como-nova-com-caixa-the-legend-of-zelda-breath-of-the-wild-IDJEvaZ.html) | Zelda, Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | Pass | detail-queue-capacity |
 | [PS2 lote de jogos](https://www.olx.pt/d/anuncio/ps2-lote-de-jogos-IDJLtSj.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
 | [Lote de jogos Ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDJLtTZ.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
 | [The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html) | Zelda, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | Pass | detail-queue-capacity |
@@ -493,33 +494,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 2
-- **Current post-deploy instrumented rows:** 2
-- **Persisted snapshot/history rows considered:** 1192
-- **Known timing timelines (historical + rigorous):** 823
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
+- **Persisted snapshot/history rows considered:** 1194
+- **Known timing timelines (historical + rigorous):** 824
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 759
+- **Unique post-deploy instrumented timelines:** 760
 - **Complete T0 → T4 timelines:** 97 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 759 | 97 | 28.1% | 74.011 | 77.04 |
-| High Priority | 676 | 75 | 29.4% | 62.005 | 50.142 |
+| All eligible | 760 | 97 | 28.0% | 72.122 | 77.04 |
+| High Priority | 677 | 75 | 29.4% | 62.005 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 200 | 63 | 56.0% | 6.144 | 12.229 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 221 | 0 | 19.0% | 78.009 | 126.312 |
-| Bundles | 472 | 15 | 20.3% | 70.001 | 144.226 |
+| Bundles | 473 | 15 | 20.3% | 70.001 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 11
-- **selected_total:** 11
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 1
+- **fresh_unattempted_selected:** 1
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -533,24 +534,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 4
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 11
+- **eligible_retry_state_partial_bundle:** 4
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 11
-- **retry_selected_share:** 1
+- **retry_selected_total:** 4
+- **retry_selected_share:** 0.8
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 7 | 0 | 0.06 | 3.01 | 3.01 |
-| queue_to_first_valuation_attempt | 11 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 1 | 0.01 | 0.01 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 97 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 759 | 6.11 | 21.59 | 74.01 | 1752.08 |
-| t1_to_t2_detail_fetch | 759 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 760 | 6.11 | 21.59 | 72.12 | 1752.08 |
+| t1_to_t2_detail_fetch | 760 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 97 | 0.06 | 0.09 | 3.02 | 99.04 |
 | t3_to_t4_final_decision | 97 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 305 | 6.19 | 36.16 | 77.04 | 1752.13 |
