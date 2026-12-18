@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T20:25:12.865Z",
+    "generatedAt": "2026-12-18T23:25:24.050Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 266,
+    "feedbackSuppressedCount": 262,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 154,
-      "terminal-card:per-item-catalogue": 9,
-      "listing:notInterested": 1,
+      "terminal-card:unsupported-platform": 151,
+      "terminal-card:per-item-catalogue": 8,
       "terminal-card:standalone-accessory": 101,
+      "listing:notInterested": 1,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1532,
-    "candidates": 3,
-    "eligible": 109,
-    "newCandidates": 3,
+    "directLinksFound": 1534,
+    "candidates": 4,
+    "eligible": 105,
+    "newCandidates": 4,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
+    "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19981,
-    "reviewQueueRemaining": 19981,
+    "detailDeferred": 19992,
+    "reviewQueueRemaining": 19992,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -86,7 +86,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -97,7 +97,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -120,7 +120,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -141,7 +141,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -163,7 +163,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -229,7 +229,7 @@
           "query": "lote gameboy advance",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
+          "uniqueIds": 79,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
@@ -241,7 +241,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -263,7 +263,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -274,7 +274,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -284,8 +284,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
+          "uniqueIds": 51,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -306,7 +306,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -317,7 +317,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 95,
+          "uniqueIds": 93,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -339,7 +339,7 @@
           "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -351,7 +351,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -362,7 +362,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -373,7 +373,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -439,7 +439,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -461,7 +461,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 44,
-          "seenStreak": 5,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,20 +470,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 89,
-      "attemptedListings": 4,
-      "completedThisRun": 86,
+      "queuedForVisual": 93,
+      "attemptedListings": 7,
+      "completedThisRun": 89,
       "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 3,
+      "deferredThisRun": 4,
       "noImagesThisRun": 0,
-      "imagesSelected": 22,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50298,
+      "elapsedMs": 85561,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -492,9 +492,9 @@
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 2,
         "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 3,
-        "transientRetries": 4,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
@@ -502,18 +502,17 @@
       },
       "statusCounts": {
         "completed": 231,
-        "no-images": 1,
-        "deferred": 3,
-        "missing": 1
+        "deferred": 4,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -522,262 +521,33 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLBdu",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-master-system-IDJLBdu.html",
-      "title": "Lote de Jogos Master System",
-      "description": "Lote de jogos Master System: The Lion King The Lucky Dime Caper Starring Donald Duck Sonic the Hedgehog Tom and Jerry: The Movie Jogos sem manual Testados, a funcionar",
-      "price": 53,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iqmck7979eew2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mruoz45clum61-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ex8vmna8wcgw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iivvy82lw5iw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-18T20:32:01.446Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de Jogos Master System",
-        "advertisedPlatform": "Master System",
-        "advertisedPrice": 53,
-        "currency": "EUR",
-        "description": "Lote de jogos Master System: The Lion King The Lucky Dime Caper Starring Donald Duck Sonic the Hedgehog Tom and Jerry: The Movie Jogos sem manual Testados, a funcionar",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iqmck7979eew2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mruoz45clum61-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ex8vmna8wcgw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iivvy82lw5iw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8a63tzpjqq47-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "manual testados a funcionar"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Lucky Dime Caper Starring Donald Duck",
-            "platform": "Master System",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Le Roi Lion",
-            "platform": "Master System",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic The Hedgehog",
-            "platform": "Master System",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tom and Jerry: The Movie",
-            "platform": "Master System",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Master System Game Lot",
-            "platform": "Master System",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 4,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de Jogos Master System",
-          "advertisedPlatform": "Master System",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Master System",
-      "identifiedTarget": "Master System",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "overlapTerms": [
-            "master",
-            "system"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 135,
-      "effectivePrice": 53,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 53,
-        "effectivePrice": 53,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos master system"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 53,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 53,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-18T17:25:35.914Z",
-        "detailSelectedAt": "2026-12-18T20:30:16.246Z",
-        "detailFetchedAt": "2026-12-18T20:32:01.446Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHmxZU",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-para-gameboy-adanvce-IDHmxZU.html",
-      "title": "2 jogos para GameBoy Adanvce",
-      "description": "Lote de jogos para o Gameboy Advance Shrek 2 Godzilla - DOMINATION! Item em excelente estado de conservação, limpo e com pilha a funcionar. Envio por transportadora ou CTT. Não se envia à cobrança. Obrigado a TODOS os interessados!",
+      "id": "IDIxuTm",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDIxuTm.html",
+      "title": "2 jogos Nintendo DS",
+      "description": "Usados mas em bom estado, vende se só o lote pelo valor do anúncio preço fixo acresce os portes.",
       "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qyujanvgof2f-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i4gk83jrcdxg2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iemgefkqyldh2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/acarn211wzpo-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u3318g169axf3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qyujanvgof2f-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/op5pau4n2om73-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qyujanvgof2f-PT/image;s=1200x0;r=270"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T20:32:42.077Z",
+      "fetchedAt": "2026-12-18T23:32:49.373Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 jogos para GameBoy Adanvce",
-        "advertisedPlatform": "Game Boy",
+        "advertisedTitle": "2 jogos Nintendo DS",
+        "advertisedPlatform": "DS",
         "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Lote de jogos para o Gameboy Advance Shrek 2 Godzilla - DOMINATION! Item em excelente estado de conservação, limpo e com pilha a funcionar. Envio por transportadora ou CTT. Não se envia à cobrança. Obrigado a TODOS os interessados!",
+        "description": "Usados mas em bom estado, vende se só o lote pelo valor do anúncio preço fixo acresce os portes.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i4gk83jrcdxg2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iemgefkqyldh2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/acarn211wzpo-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u3318g169axf3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/y36qrzhnbfgs2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qyujanvgof2f-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/op5pau4n2om73-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qyujanvgof2f-PT/image;s=1200x0;r=270"
         ],
         "textEvidence": {
           "bundle": true,
@@ -792,10 +562,10 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Shrek 2",
-            "platform": "GBA",
+            "label": "High School Musical: Makin' the Cut!",
+            "platform": "DS",
             "edition": null,
-            "region": "UKV",
+            "region": "EUR",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -807,13 +577,28 @@
           },
           {
             "type": "game",
-            "label": "Godzilla: Domination!",
-            "platform": "GBA",
+            "label": "Pony Friends",
+            "platform": "DS",
             "edition": null,
             "region": "EUR",
             "confidence": 0.99,
-            "sourceImageIndex": 3,
+            "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 jogos Nintendo DS",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 2,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -830,8 +615,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 jogos para GameBoy Adanvce",
-          "advertisedPlatform": "Game Boy",
+          "advertisedTitle": "2 jogos Nintendo DS",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -844,26 +629,18 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Game Boy",
-      "identifiedTarget": "Game Boy",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 120,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote gameboy",
+          "query": "lote nintendo ds",
           "overlapTerms": [
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "gameboy"
+            "ds"
           ],
           "confidenceBonus": 5
         }
@@ -871,7 +648,7 @@
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 75,
+      "dealScore": 105,
       "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
@@ -885,11 +662,11 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote gameboy"
+          "query": "lote nintendo ds"
         },
         {
           "label": "Bundle",
-          "query": "lote gameboy advance"
+          "query": "lote jogos nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -914,47 +691,53 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-12T23:25:38.877Z",
-        "detailSelectedAt": "2026-12-12T23:31:17.821Z",
-        "detailFetchedAt": "2026-12-18T20:32:42.077Z",
+        "firstDirectObservedAt": "2026-12-13T02:24:05.569Z",
+        "detailSelectedAt": "2026-12-13T05:29:05.774Z",
+        "detailFetchedAt": "2026-12-18T23:32:49.373Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLAD9",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-ocarina-of-time-IDJLAD9.html",
-      "title": "The Legend of Zelda Ocarina of Time",
-      "description": "Jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2, numa caixa com capa ilustrada em tons de azul, verde e vermelho. Entrego em mãos mo Canidelo Gaia",
-      "price": 50,
+      "id": "IDIxuSN",
+      "url": "https://www.olx.pt/d/anuncio/3-jogos-nintendo-3ds-2-super-mario-e-ridge-racer-IDIxuSN.html",
+      "title": "3 jogos Nintendo 3DS (2 Super Mario e Ridge Racer)",
+      "description": "Usados mas em bom estado, vende se só o lote pelo valor do anúncio preço fixo acresce os portes.",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/l7fcpui25mjk3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l7fcpui25mjk3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vv720e6y324-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n9imsup33i19-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vbl4bh3e5ojf1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l7fcpui25mjk3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-18T20:32:00.925Z",
+      "fetchedAt": "2026-12-18T23:32:47.768Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda Ocarina of Time",
-        "advertisedPlatform": null,
-        "advertisedPrice": 50,
+        "advertisedTitle": "3 jogos Nintendo 3DS (2 Super Mario e Ridge Racer)",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "Jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2, numa caixa com capa ilustrada em tons de azul, verde e vermelho. Entrego em mãos mo Canidelo Gaia",
+        "description": "Usados mas em bom estado, vende se só o lote pelo valor do anúncio preço fixo acresce os portes.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1rn7kn1kn4a-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l7fcpui25mjk3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vv720e6y324-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n9imsup33i19-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vbl4bh3e5ojf1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l7fcpui25mjk3-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -963,7 +746,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Ridge Racer 3D",
+            "platform": "3DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario 3D Land",
+            "platform": "3DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "New Super Mario Bros. 2",
+            "platform": "3DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -973,8 +802,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda Ocarina of Time",
-          "advertisedPlatform": null,
+          "advertisedTitle": "3 jogos Nintendo 3DS (2 Super Mario e Ridge Racer)",
+          "advertisedPlatform": "3DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -984,34 +813,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "3DS",
+      "identifiedTarget": "3DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote nintendo 3ds",
           "overlapTerms": [
-            "zelda"
+            "3ds"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 50,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 30,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
         "saleMode": "advertised",
         "note": null
       },
@@ -1019,8 +848,16 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo 3ds"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1033,9 +870,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 30,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1045,17 +882,598 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-18T20:25:12.865Z",
-        "detailSelectedAt": "2026-12-18T20:30:16.246Z",
-        "detailFetchedAt": "2026-12-18T20:32:00.925Z",
+        "firstDirectObservedAt": "2026-12-13T02:24:05.569Z",
+        "detailSelectedAt": "2026-12-13T05:29:05.774Z",
+        "detailFetchedAt": "2026-12-18T23:32:47.768Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLu8G",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-lite-verde-11-jogos-IDJLu8G.html",
+      "title": "Nintendo DS Lite Verde + 11 Jogos",
+      "description": "Nintendo DS Lite Verde + Jogos Funciona perfeitamente Inclui: 11 Jogos carregador 1 Caneta. Tudo testado e funcionando perfeitamente. Entrega em mãos na zona da Lourinha, Marteleira e Torres Vedras. Envíos feitos por CTT Correio registado (Acresce 6 Euros custos de envio)",
+      "price": 75,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/o4sss2q55y193-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o4sss2q55y193-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/951ekv2oaqxs-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6ee9vqodah382-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/oime8v7tqt0l3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/azslmamsxzf03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o4sss2q55y193-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-18T23:32:54.603Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo DS Lite Verde + 11 Jogos",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 75,
+        "currency": "EUR",
+        "description": "Nintendo DS Lite Verde + Jogos Funciona perfeitamente Inclui: 11 Jogos carregador 1 Caneta. Tudo testado e funcionando perfeitamente. Entrega em mãos na zona da Lourinha, Marteleira e Torres Vedras. Envíos feitos por CTT Correio registado (Acresce 6 Euros custos de envio)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o4sss2q55y193-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/951ekv2oaqxs-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6ee9vqodah382-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/oime8v7tqt0l3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/azslmamsxzf03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o4sss2q55y193-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 11,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo DS Lite",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo DS Lite Stylus",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "USB Charging Cable",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Intervilles",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Art Academy",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Léa Passion Vétérinaire 2",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Programme d'Entraînement Cérébral du Dr Kawashima",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "More Brain Training from Dr Kawashima",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Asterix: Ils sont fous ces romains!",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Alexandra Ledermann",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lapins Cretins Show",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Fort Boyard Le Jeu",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Volt",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Koken met Dora",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "11 Games total",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 11,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo DS Lite Verde + 11 Jogos",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 75,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 75,
+        "effectivePrice": 75,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 75,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 75,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-16T17:26:06.551Z",
+        "detailSelectedAt": "2026-12-18T23:30:51.741Z",
+        "detailFetchedAt": "2026-12-18T23:32:54.603Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 18
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLb1k",
+      "url": "https://www.olx.pt/d/anuncio/bundle-4-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html",
+      "title": "Bundle 4 jogos Game Boy Advance e Game Boy Color",
+      "description": "Bundle com 4 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color Preço pelo conjunto: 22€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+      "price": 22,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-18T23:32:29.212Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Bundle 4 jogos Game Boy Advance e Game Boy Color",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 22,
+        "currency": "EUR",
+        "description": "Bundle com 4 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color Preço pelo conjunto: 22€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Beyblade GRevolution",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade VForce",
+            "platform": "GBA",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Football 2004",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Game & Watch Gallery 3",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Bundle 4 jogos Game Boy Advance e Game Boy Color",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote game boy color",
+          "overlapTerms": [
+            "boy",
+            "color"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 22,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 22,
+        "effectivePrice": 22,
+        "saleMode": "whole-lot",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote game boy color"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 22,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 22,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Bundle com 4 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color Preço pelo conjunto: 22€. Também es"
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-11T20:25:35.124Z",
+        "detailSelectedAt": "2026-12-11T23:30:37.852Z",
+        "detailFetchedAt": "2026-12-18T23:32:29.212Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "d1047b69-4502-4ef7-b326-8af43603990c"
+  "generationId": "91704f59-dead-4aee-b5c0-40cc9605ebac"
 }
