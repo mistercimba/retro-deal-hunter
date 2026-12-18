@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T15:22:29.360Z
+Generated: 2026-12-18T16:22:27.027Z
 Detail provider: direct-browser
-New candidates received: 100
+New candidates received: 84
 Carried from previous queue: 299
-Review queue considered: 399
-Uncached candidates before retention: 399
+Review queue considered: 383
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES cartouche dorée PAL FRA | 79.00 EUR | — | NES confirmed | The Legend of Zelda NES cartouche dorée PAL FRA - The Legend of Zelda sur Nintendo NES, la fameuse cartouche dorée, version PAL française (NES-ZL-FRA). Cartouche seule (loose), étiquette en bon état,… | — | [Open on Vinted](https://www.vinted.pt/items/11202411059-the-legend-of-zelda-nes-cartouche-doree-pal-fra) |
+| Zelda NES | The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel | 79.00 EUR | — | NES confirmed | The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel - Zelda 1 sur NES (PAL FRA), version française, édition "Classic Series", cartouche + fourreau. ✅ 100% auth… | — | [Open on Vinted](https://www.vinted.pt/items/11194639497-the-legend-of-zelda-jeu-nintendo-nes-fra-avec-fourreau-100-authentique-fonctionnel) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -312,6 +311,7 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +325,9 @@ Terminal detail failures evicted: 0
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux wii u zelda breath of the wild — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Wii remote — Obvious non-game/accessory/packaging listing
+- Wii remote — Obvious non-game/accessory/packaging listing
+- Lot manettes Wii : 2 Wiimotes (dont 1 MotionPlus Inside) + 2 Nunchuks — Obvious non-game/accessory/packaging listing
