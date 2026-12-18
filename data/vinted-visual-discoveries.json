@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T10:23:32.171Z",
-    "sourceReviewGeneratedAt": "2026-12-18T10:22:34.725Z",
-    "sourceCandidatesGeneratedAt": "2026-12-18T10:21:20.027Z",
+    "generatedAt": "2026-12-18T11:25:13.184Z",
+    "sourceReviewGeneratedAt": "2026-12-18T11:23:32.103Z",
+    "sourceCandidatesGeneratedAt": "2026-12-18T11:22:02.340Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 43,
-    "visualInputCount": 44,
+    "freshCandidateInputCount": 68,
+    "visualInputCount": 69,
     "enabled": true,
-    "eligibleCount": 44,
+    "eligibleCount": 69,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 18,
-      "bundle": 10,
-      "other": 12
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 41,
+      "bundle": 2,
+      "other": 22
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 1,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 17,
-      "bundle": 9,
-      "other": 12
+      "ps1-ps2": 39,
+      "bundle": 1,
+      "other": 22
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 38,
+    "deferredByBudget": 63,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,46 +55,301 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
+      "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
+      "fallbackApiRequests": 2,
       "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
       "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 3
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11254381545",
-      "title": "Zelda collection nintendo GameCube",
-      "price": "45.00",
+      "listingId": "11254723537",
+      "title": "Lote 3 juegos de carreras para Ps2",
+      "price": "14.95",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11254381545-zelda-collection-nintendo-gamecube",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11254723537-lote-3-juegos-de-carreras-para-ps2",
       "components": [
         {
-          "label": "The Legend of Zelda: Collector's Edition",
+          "label": "Colin McRae Rally 2005",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MotoGP3",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "TOCA Race Driver",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Colin McRae Rally 2005",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "TOCA Race Driver",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 14.95,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.98,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2007
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 14.95,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "06cbc17320050604b99b4a3c018dbfe09c89038512617ef671d3f9118f55b684"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11254947232",
+      "title": "Lote 3 juegos Tom Clancy's PS2 - Splinter Cell 1 y 2 + Rainbow Six 3 (PAL)",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11254947232-lote-3-juegos-tom-clancys-ps2-splinter-cell-1-y-2-rainbow-six-3-pal",
+      "components": [
+        {
+          "label": "Tom Clancy's Rainbow Six 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell Pandora Tomorrow",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tom Clancy's Rainbow Six 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell Pandora Tomorrow",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c50bce4668850df6adb67430a978463049944d461d63e8b92b29ab36af2399f8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11254664002",
+      "title": "Titre : Jeu Minecraft : Wii U Edition + Pack Super Mario (Nintendo Wii U)",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11254664002-titre-jeu-minecraft-wii-u-edition-pack-super-mario-nintendo-wii-u",
+      "components": [
+        {
+          "label": "Minecraft: Wii U Edition",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -107,14 +362,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Collector's Edition",
-            "platform": "GameCube",
+            "title": "Minecraft: Wii U Edition",
+            "platform": "Wii U",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -132,13 +387,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 45,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -147,231 +402,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0ddf8aad7190ac663f48abeaf64a16881568ccbc5101bfe06b6e6edd95f8aade"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11254382769",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11254382769-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "The Legend of Zelda Collection (Bootleg / Unofficial Multi-cart)",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "74a6d3a4af2874674bbd1222fa8156a8e83bd29d13a1a02928c30b4ef546d668"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11254453955",
-      "title": "lot notices wii mario Kart wii Sports wii fit Mario Party red Steel manuel Console nintendo",
-      "price": "3.56",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11254453955-lot-notices-wii-mario-kart-wii-sports-wii-fit-mario-party-red-steel-manuel-console-nintendo",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "Manuals / inserts lot only (no games or consoles)",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "320b0837372648e3535531f7dc68e56bbebadf9b0af27610c405802608d04607"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11254227551",
-      "title": "CMTS - 4 jeux Playstation 1 - 3 photos",
-      "price": "42.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11254227551-cmts-4-jeux-playstation-1-3-photos",
-      "components": [
-        {
-          "label": "Creatures",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monte Carlo Games Compendium",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Scooby-Doo and the Cyber Chase",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tintin: Objectif Aventure",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Creatures",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monte Carlo Games Compendium",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Scooby-Doo and the Cyber Chase",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tintin: Objectif Aventure",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 42,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0952
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 42,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
+      "visualPlatformCorrection": {
+        "platform": "Wii U",
+        "category": "wii-u",
+        "label": "Wii U",
+        "source": "visual"
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0f4871b5ed870bb6265974d9b512bfe3c1d36692639d469c71d8c78836679983"
+      "visualInputFingerprint": "8899b8426bea13d795d971171e525a069a7843f9494164f5ddb548aac6ab8a2e"
     }
   ]
 }
