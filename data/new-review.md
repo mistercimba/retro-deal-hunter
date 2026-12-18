@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T19:22:33.373Z
+Generated: 2026-12-18T20:22:57.160Z
 Detail provider: direct-browser
-New candidates received: 86
+New candidates received: 108
 Carried from previous queue: 299
-Review queue considered: 385
-Uncached candidates before retention: 385
+Review queue considered: 407
+Uncached candidates before retention: 406
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 85 (0 stale + 85 over capacity)
+Evicted by queue retention: 106 (0 stale + 106 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Legend of Zelda Nintendo Nes | 80.00 EUR | — | NES confirmed | Legend of Zelda Nintendo Nes - Buen estado. Solo caja. Falta una pestaña. Versión Española | — | [Open on Vinted](https://www.vinted.pt/items/11136014973-legend-of-zelda-nintendo-nes) |
+| Zelda NES | The legend of Zelda nes ita | 80.00 EUR | — | NES confirmed | The legend of Zelda nes ita - The legend of Zelda nes ita testato e funzionante. | — | [Open on Vinted](https://www.vinted.pt/items/10886962070-the-legend-of-zelda-nes-ita) |
 
 ## Deferred
 
@@ -34,7 +34,7 @@ Terminal detail failures evicted: 0
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda - Nintendo NES - FR - mtr2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -284,6 +284,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
-- Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot Action Replay Nintendo GameCube – 3 boîtiers – Superbe état — Obvious non-game/accessory/packaging listing

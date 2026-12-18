@@ -1,29 +1,29 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T19:23:37.899Z",
-    "sourceReviewGeneratedAt": "2026-12-18T19:22:33.373Z",
-    "sourceCandidatesGeneratedAt": "2026-12-18T19:21:27.350Z",
+    "generatedAt": "2026-12-18T20:23:35.462Z",
+    "sourceReviewGeneratedAt": "2026-12-18T20:22:57.160Z",
+    "sourceCandidatesGeneratedAt": "2026-12-18T20:21:32.299Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 70,
-    "visualInputCount": 71,
+    "freshCandidateInputCount": 86,
+    "visualInputCount": 87,
     "enabled": true,
-    "eligibleCount": 71,
+    "eligibleCount": 87,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 66,
-      "bundle": 1,
-      "other": 0
+      "gamecube": 2,
+      "ps1-ps2": 76,
+      "bundle": 3,
+      "other": 4
     },
     "selectedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 65,
-      "bundle": 0,
-      "other": 0
+      "ps1-ps2": 75,
+      "bundle": 2,
+      "other": 4
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 65,
+    "deferredByBudget": 81,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,31 +73,33 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
     "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11259346092",
-      "title": "The legend of zelda: breath of the wild nintendo wii u multilingua con italiano",
-      "price": "29.90",
+      "listingId": "10886962070",
+      "title": "The legend of Zelda nes ita",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11259346092-the-legend-of-zelda-breath-of-the-wild-nintendo-wii-u-multilingua-con-italiano",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10886962070-the-legend-of-zelda-nes-ita",
       "components": [
         {
-          "label": "The Legend of Zelda: Breath of the Wild",
+          "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": "ITA",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1,
+            2,
+            3
           ]
         }
       ],
@@ -107,17 +109,19 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Wii U",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1,
+              2,
+              3
             ]
           }
         ],
@@ -132,13 +136,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 29.9,
+        "effectiveListingPrice": 80,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 29.9,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0334
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
@@ -147,7 +151,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 29.9,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -155,60 +159,36 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "745376b1730c60269ac9749f373010a771d49e539a70bd87da3a453111d0f6c2"
+      "visualInputFingerprint": "b2888ab3729fd66569d34f864caf2c1eae93e362228c368423119bef6152caff"
     },
     {
       "source": "vinted",
-      "listingId": "11259126005",
-      "title": "Lote mandos Buzz ps2 y SingStar + juegos",
-      "price": "20.00",
+      "listingId": "11259383512",
+      "title": "Lot jeu vidéo gamecube",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11259126005-lote-mandos-buzz-ps2-y-singstar-juegos",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11259383512-lot-jeu-video-gamecube",
       "components": [
         {
-          "label": "Buzz! Buzzers",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Microphones",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Party",
+          "label": "Harry Potter and the Chamber of Secrets",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "SingStar Pop",
+          "label": "Harry Potter and the Prisoner of Azkaban",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -221,85 +201,57 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Buzz! Buzzers",
-            "platform": "PS2",
+            "title": "Harry Potter and the Chamber of Secrets",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "SingStar Microphones",
-            "platform": "PS2",
+            "title": "Harry Potter and the Prisoner of Azkaban",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Party",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Pop",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -307,16 +259,16 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "15f6945fc59851875591ee242f41dba22fe8a5bbf08c0b307fbf02e271f2bbcc"
+      "visualInputFingerprint": "e634100060355a1cabef05a7128b137c4f069c6152da25d115d4cf9d4f86b325"
     },
     {
       "source": "vinted",
-      "listingId": "11258380658",
-      "title": "Nintendo Wii U 32GB Splatoon Premium Pack in doos + kabels",
-      "price": "108.40",
+      "listingId": "11259810732",
+      "title": "Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector",
+      "price": "350.00",
       "currency": "EUR",
       "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11258380658-nintendo-wii-u-32gb-splatoon-premium-pack-in-doos-kabels",
+      "url": "https://www.vinted.pt/items/11259810732-nintendo-wii-u-edition-limitee-zelda-wind-waker-hd-pack-collector",
       "components": [
         {
           "label": "Wii U GamePad",
@@ -324,31 +276,19 @@
           "platform": "Wii U",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo Wii U 32GB Console",
+          "label": "Nintendo Wii U Zelda Wind Waker HD Limited Edition",
           "type": "console",
           "platform": "Wii U",
-          "edition": "Splatoon Premium Pack",
+          "edition": "Zelda Wind Waker HD Limited Edition",
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Splatoon",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -368,36 +308,154 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo Wii U 32GB Console",
+            "title": "Nintendo Wii U Zelda Wind Waker HD Limited Edition",
             "platform": "Wii U",
-            "edition": "Splatoon Premium Pack",
+            "edition": "Zelda Wind Waker HD Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 350,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 175,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0057
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 350,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii U",
+        "category": "wii-u",
+        "label": "Wii U",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b21f052d714d3078502a9e8b5f03444655d3421de706712dbb94cf99d2b3c4ff"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11259506436",
+      "title": "Console Ps2 Pack Gran Turismo complet Nettoyée et Révisée",
+      "price": "249.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11259506436-console-ps2-pack-gran-turismo-complet-nettoyee-et-revisee",
+      "components": [
+        {
+          "label": "PlayStation 2 DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Gran Turismo 3 A-Spec Racing Pack",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Gran Turismo Pack",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 3: A-Spec",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 DualShock 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Splatoon",
-            "platform": "Wii U",
+            "title": "PlayStation 2 Gran Turismo 3 A-Spec Racing Pack",
+            "platform": "PS2",
+            "edition": "Gran Turismo Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -411,13 +469,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 108.4,
+        "effectiveListingPrice": 249,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 36.13,
+          "bundleUnitPrice": 83,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0277
+          "identifiedValueDensity": 0.012
         },
         "evidence": {
           "positive": {
@@ -426,7 +484,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 108.4,
+            "listingWideAskingPrice": 249,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -434,90 +492,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "16fae9ca48b8906cae9b90be5955b701fbfb86e861dc5a37f95e29e61d0fe531"
-    },
-    {
-      "source": "vinted",
-      "listingId": "9845608563",
-      "title": "Tales of Symphonia – Nintendo GameCube",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/9845608563",
-      "components": [
-        {
-          "label": "Tales of Symphonia",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Tales of Symphonia",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "56f8ace60029e04caae488689febf300a1fbe9aea6205d8751519b49618eac37"
+      "visualInputFingerprint": "8b069e2d1a6661bc77f34ea1b854e52110e3941c604a4e8dffdcf8d003fbb5bb"
     }
   ]
 }
