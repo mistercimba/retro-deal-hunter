@@ -1,37 +1,36 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T17:22:58.141Z
+Generated: 2026-12-18T18:23:13.608Z
 Detail provider: direct-browser
-New candidates received: 101
+New candidates received: 119
 Carried from previous queue: 299
-Review queue considered: 400
-Uncached candidates before retention: 397
+Review queue considered: 418
+Uncached candidates before retention: 418
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 97 (0 stale + 97 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 118 (0 stale + 118 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II: The Adventure of Link per Nintendo nes | 79.90 EUR | — | NES confirmed | Zelda II: The Adventure of Link per Nintendo nes - Cartuccia originale Zelda II: The Adventure of Link per Nintendo nes, versione ita Mattel. Perfettamente funzionante. SCONTI SU ACQUISTI IN SET. Spe… | — | [Open on Vinted](https://www.vinted.pt/items/11175357588-zelda-ii-the-adventure-of-link-per-nintendo-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -262,6 +261,7 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +323,7 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux wii u zelda breath of the wild — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Nintendo 3ds adventurer's pouch kit — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- 1 Wiimote & 1 Nunchuk Nintendo Wii Wii U — Obvious non-game/accessory/packaging listing
-- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
-- 4 Wiimotes Remote Blanches Noires White Black Wii Wii U — Obvious non-game/accessory/packaging listing
+- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — Vinted public item returned HTTP 404; removed from persistent queue
