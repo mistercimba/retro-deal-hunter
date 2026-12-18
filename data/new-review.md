@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T16:22:27.027Z
+Generated: 2026-12-18T17:22:58.141Z
 Detail provider: direct-browser
-New candidates received: 84
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 383
-Uncached candidates before retention: 380
+Review queue considered: 400
+Uncached candidates before retention: 397
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Evicted by queue retention: 97 (0 stale + 97 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel | 79.00 EUR | — | NES confirmed | The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel - Zelda 1 sur NES (PAL FRA), version française, édition "Classic Series", cartouche + fourreau. ✅ 100% auth… | — | [Open on Vinted](https://www.vinted.pt/items/11194639497-the-legend-of-zelda-jeu-nintendo-nes-fra-avec-fourreau-100-authentique-fonctionnel) |
+| Zelda NES | Zelda II: The Adventure of Link per Nintendo nes | 79.90 EUR | — | NES confirmed | Zelda II: The Adventure of Link per Nintendo nes - Cartuccia originale Zelda II: The Adventure of Link per Nintendo nes, versione ita Mattel. Perfettamente funzionante. SCONTI SU ACQUISTI IN SET. Spe… | — | [Open on Vinted](https://www.vinted.pt/items/11175357588-zelda-ii-the-adventure-of-link-per-nintendo-nes) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +324,10 @@ Terminal detail failures evicted: 0
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux wii u zelda breath of the wild — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nintendo 3ds adventurer's pouch kit — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Wii remote — Obvious non-game/accessory/packaging listing
-- Wii remote — Obvious non-game/accessory/packaging listing
-- Lot manettes Wii : 2 Wiimotes (dont 1 MotionPlus Inside) + 2 Nunchuks — Obvious non-game/accessory/packaging listing
+- 1 Wiimote & 1 Nunchuk Nintendo Wii Wii U — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Blanches Noires White Black Wii Wii U — Obvious non-game/accessory/packaging listing

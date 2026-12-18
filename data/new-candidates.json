@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T16:21:17.772Z",
+    "generatedAt": "2026-12-18T17:21:29.972Z",
     "source": "Vinted public catalog via ordinary browser",
     "discoveryProvider": "direct-browser",
     "country": "PT",
@@ -140,9 +140,9 @@
     "retryAttempts": 0,
     "estimatedCreditsUsed": 0,
     "stopAfterSeen": 5,
-    "uniqueListings": 695,
-    "newCount": 135,
-    "seenCount": 138510,
+    "uniqueListings": 690,
+    "newCount": 139,
+    "seenCount": 138649,
     "feedbackSuppressedCount": 0,
     "feedbackSuppressedReasons": {},
     "pagination": [
@@ -156,7 +156,7 @@
         "paginationPriority": 100,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 155
+        "lastSeenCount": 152
       },
       {
         "name": "Zelda GBA",
@@ -168,7 +168,7 @@
         "paginationPriority": 90,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 137
+        "lastSeenCount": 138
       },
       {
         "name": "Bundle Retro",
@@ -180,7 +180,7 @@
         "paginationPriority": 71,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 152
+        "lastSeenCount": 154
       },
       {
         "name": "PS2",
@@ -192,7 +192,7 @@
         "paginationPriority": 76,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 58
+        "lastSeenCount": 60
       },
       {
         "name": "Wii U",
@@ -204,107 +204,71 @@
         "paginationPriority": 0,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 128
+        "lastSeenCount": 116
       }
     ],
     "errors": [],
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 135,
+    "reviewCount": 139,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     },
-    "triagedAt": "2026-12-18T16:21:18.983Z",
-    "candidateCount": 482,
-    "newCandidateCount": 84
+    "triagedAt": "2026-12-18T17:21:31.541Z",
+    "candidateCount": 487,
+    "newCandidateCount": 101
   },
   "items": [
     {
-      "id": "11257233634",
-      "title": "Lot 4 Jeux Gamecube japonais complets",
-      "price": "45.00",
+      "id": "11257789371",
+      "title": "Zelda Nintendo 3ds adventurer's pouch kit",
+      "price": "99.99",
       "currency": "EUR",
-      "brand": null,
+      "brand": "PowerA",
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Novo com etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0098f_VJ79ZATwWNfmY1j1LnFRnuWf/310x430/da41cb81.webp?s=53db09047872930a7656b636861720529a680413",
-      "url": "https://www.vinted.pt/items/11257233634-lot-4-jeux-gamecube-japonais-complets",
+      "photoUrl": "https://images1.vinted.net/t/06_002d0_UjeHyt6SnHaFNV24Fz2hknE5/310x430/2a646580.webp?s=afa55fb7051ce4d1871e20b892a2fd5d1e864608",
+      "url": "https://www.vinted.pt/items/11257789371-zelda-nintendo-3ds-adventurers-pouch-kit",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "bundle",
-        "label": "GameCube bundle",
-        "platform": "GameCube",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 140,
-        "confidence": "high",
-        "reasons": [
-          "Matched bundle/lot search",
-          "GameCube is explicit in title"
-        ],
-        "warnings": [
-          "Possible Japanese/NTSC-J version"
-        ],
-        "sourceIndex": 6
-      }
-    },
-    {
-      "id": "11257538052",
-      "title": "Zelda link to the pass gba",
-      "price": "35.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_012ea_7UfE7APZ4eaPV55raxpzudFb/310x430/6faef5a9.webp?s=fd6a48aab07bdaa556b4b1062d836d139f6562ac",
-      "url": "https://www.vinted.pt/items/11257538052-zelda-link-to-the-pass-gba",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
+        "Zelda NES",
         "Zelda GBA"
       ],
       "triage": {
-        "category": "zelda-gba",
-        "label": "Zelda GBA",
-        "platform": "GBA",
+        "category": "zelda-3ds",
+        "label": "Zelda 3DS",
+        "platform": "3DS",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 122,
         "confidence": "high",
         "reasons": [
-          "GBA is explicit in title"
+          "3DS is explicit in title",
+          "Explicit 3DS title evidence overrides Zelda NES search inference"
         ],
         "warnings": [],
-        "sourceIndex": 1
+        "sourceIndex": 3
       }
     },
     {
-      "id": "11257630455",
-      "title": "PS2 Gun",
-      "price": "6.00",
+      "id": "11258002853",
+      "title": "PS2 moto GP 4",
+      "price": "5.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_009b1_FD4kQhHfBaPhJhcXhVz9c5cZ/310x430/43315faf.webp?s=1e0fe55b98e0441b80dc6f5f758cda34f08d55b4",
-      "url": "https://www.vinted.pt/items/11257630455-ps2-gun",
+      "photoUrl": "https://images1.vinted.net/t/02_0095d_1Fxt7tMgV86nyhovXqFDTXEx/310x430/3a742f68.webp?s=ac22039b6bf4feb10dff5430dfaa6890a632fb7a",
+      "url": "https://www.vinted.pt/items/11258002853-ps2-moto-gp-4",
       "seller": {
         "username": null,
         "rating": null,
@@ -328,59 +292,97 @@
           "Console lead: ask whether the seller has games, accessories or old card collections",
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 16
+        "sourceIndex": 96
       }
     },
     {
-      "id": "11257647851",
-      "title": "PS2 Hitman Blood Money",
-      "price": "8.00",
+      "id": "11257820620",
+      "title": "Wii Fit – Nintendo Wii",
+      "price": "5.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_0087d_yrfpwJJZQPbf3BvGVeNSogJw/310x430/7a12eda1.webp?s=9913adc26c854bc7471d49b6a56abeda1ec56577",
-      "url": "https://www.vinted.pt/items/11257647851-ps2-hitman-blood-money",
+      "photoUrl": "https://images1.vinted.net/t/01_01946_7gvyzoJxb8VhSJgjpyr79L6R/310x430/cdf71e58.webp?s=0c4d34a127812cd65c88f914271836afe7045e15",
+      "url": "https://www.vinted.pt/items/11257820620-wii-fit-nintendo-wii",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS2"
+        "Wii U"
       ],
       "triage": {
         "category": "console-lead",
-        "label": "PS2 cheap console lead",
-        "platform": "PS2",
+        "label": "Wii cheap console lead",
+        "platform": "Wii",
         "isBundle": false,
         "isConsoleLead": true,
         "score": 118,
         "confidence": "high",
         "reasons": [
-          "Standalone PS2 is below the lead threshold"
+          "Standalone Wii is below the lead threshold"
         ],
         "warnings": [
           "Console lead: ask whether the seller has games, accessories or old card collections",
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 11
+        "sourceIndex": 133
       }
     },
     {
-      "id": "11257280700",
-      "title": "Wii remote",
+      "id": "11257842489",
+      "title": "Wii Fit Plus – Nintendo Wii",
+      "price": "6.50",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_005ad_7KrmdZasZBQ3W9xnSPjtv6k6/310x430/6eaa9a7d.webp?s=7efbddc39a3afc776b9ae80ef446100974fa9baa",
+      "url": "https://www.vinted.pt/items/11257842489-wii-fit-plus-nintendo-wii",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "Wii cheap console lead",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone Wii is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections",
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 132
+      }
+    },
+    {
+      "id": "11257985667",
+      "title": "Wii party (wii U)",
       "price": "13.00",
       "currency": "EUR",
-      "brand": "Konix",
+      "brand": null,
       "size": null,
-      "condition": "Novo sem etiquetas",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01a95_ZUNb8j6RVHF85hfBNuHns5Wc/310x430/07ff4857.webp?s=32fad8b1679394c6587540c4fd2561fbe62c6187",
-      "url": "https://www.vinted.pt/items/11257280700-wii-remote",
+      "photoUrl": "https://images1.vinted.net/t/01_0089a_fb6EBxM9jvisjmFLoLcBasHF/310x430/1dc18a7f.webp?s=9fb99c7bbe5021635e27d1f1c5a87493eae4f46c",
+      "url": "https://www.vinted.pt/items/11257985667-wii-party-wii-u",
       "seller": {
         "username": null,
         "rating": null,
@@ -391,34 +393,34 @@
       ],
       "triage": {
         "category": "console-lead",
-        "label": "Wii cheap console lead",
-        "platform": "Wii",
+        "label": "Wii U cheap console lead",
+        "platform": "Wii U",
         "isBundle": false,
         "isConsoleLead": true,
         "score": 118,
         "confidence": "high",
         "reasons": [
-          "Standalone Wii is below the lead threshold"
+          "Standalone Wii U is below the lead threshold"
         ],
         "warnings": [
           "Console lead: ask whether the seller has games, accessories or old card collections",
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 128
+        "sourceIndex": 124
       }
     },
     {
-      "id": "11257309193",
-      "title": "Wii remote",
-      "price": "21.00",
+      "id": "11258124708",
+      "title": "Wii/Wii U Official Remote Motion Plus Black Nintendo",
+      "price": "23.99",
       "currency": "EUR",
-      "brand": "Konix",
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Novo sem etiquetas",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01da5_Q4XSjyKEsHmNeCUJwMZGxeDM/310x430/1686e52f.webp?s=716ea8bec1e3aaeb9a10f30300fc1a027dc81977",
-      "url": "https://www.vinted.pt/items/11257309193-wii-remote",
+      "photoUrl": "https://images1.vinted.net/t/05_0096f_QMpZ8F8qVN5Gdx2gPsHuLYEp/310x430/fef14164.webp?s=8463a6e3bbbe46e0d98c5547c616f93c8376157a",
+      "url": "https://www.vinted.pt/items/11258124708-wiiwii-u-official-remote-motion-plus-black-nintendo",
       "seller": {
         "username": null,
         "rating": null,
@@ -429,24 +431,61 @@
       ],
       "triage": {
         "category": "console-lead",
-        "label": "Wii cheap console lead",
-        "platform": "Wii",
+        "label": "Wii U cheap console lead",
+        "platform": "Wii U",
         "isBundle": false,
         "isConsoleLead": true,
         "score": 118,
         "confidence": "high",
         "reasons": [
-          "Standalone Wii is below the lead threshold"
+          "Standalone Wii U is below the lead threshold"
         ],
         "warnings": [
           "Console lead: ask whether the seller has games, accessories or old card collections"
         ],
-        "sourceIndex": 127
+        "sourceIndex": 108
       }
     },
     {
-      "id": "11257659311",
-      "title": "PlayStation 2",
+      "id": "11257934400",
+      "title": "PS2 console usata",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": "PlayStation",
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01c5b_xV74QvS3mgNZGU92Kp63NHCZ/310x430/29989e46.webp?s=60699fd953edd5d69e02baec22973a50417a758a",
+      "url": "https://www.vinted.pt/items/11257934400-ps2-console-usata",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "PS2 cheap console lead",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone PS2 is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections"
+        ],
+        "sourceIndex": 99
+      }
+    },
+    {
+      "id": "11258127958",
+      "title": "Playstation 2",
       "price": "30.00",
       "currency": "EUR",
       "brand": "PlayStation",
@@ -454,8 +493,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00306_Yxv68BnF56yaxmVg6gyUooR5/310x430/0c906d73.webp?s=4b13d65559315bbad9fc7109ee43e2eb1d9a2b01",
-      "url": "https://www.vinted.pt/items/11257659311-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/01_022c8_AzwWTSojSmtUEMwZwLAx3vYi/310x430/a69d081e.webp?s=197f7d045318668e900b6fcee8d33981578834d1",
+      "url": "https://www.vinted.pt/items/11258127958-playstation-2",
       "seller": {
         "username": null,
         "rating": null,
@@ -478,21 +517,21 @@
         "warnings": [
           "Console lead: ask whether the seller has games, accessories or old card collections"
         ],
-        "sourceIndex": 9
+        "sourceIndex": 22
       }
     },
     {
-      "id": "11257628835",
-      "title": "Big PS2 games lot 16 pieces",
-      "price": "31.99",
+      "id": "11258072067",
+      "title": "Bundle of 3 original PlayStation 2 games",
+      "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Satisfatório",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00dbe_FhCB3eAJ1mLmWC2k2mXFeXMM/310x430/258e0bfa.webp?s=1224161a1d743441a82ed1a4ca83a7f2890a72b8",
-      "url": "https://www.vinted.pt/items/11257628835-big-ps2-games-lot-16-pieces",
+      "photoUrl": "https://images1.vinted.net/t/06_014f6_pKaMbCxR6otwG7Yvb8wfFEaA/310x430/6595ba56.webp?s=9debb5e564c368eab6b83c2b419bfb705ffac424",
+      "url": "https://www.vinted.pt/items/11258072067-bundle-of-3-original-playstation-2-games",
       "seller": {
         "username": null,
         "rating": null,
@@ -513,22 +552,62 @@
           "PS2 is explicit in title",
           "Bundle/lot signal in title"
         ],
-        "warnings": [],
-        "sourceIndex": 15
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 73
       }
     },
     {
-      "id": "11257660638",
-      "title": "Lot manettes Wii : 2 Wiimotes (dont 1 MotionPlus Inside) + 2 Nunchuks",
-      "price": "48.00",
+      "id": "11258048524",
+      "title": "Bundle of 4 Original PlayStation 2 (PS2) Games",
+      "price": "5.00",
       "currency": "EUR",
-      "brand": "Nintendo",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_008b2_ZTuqWDVfBAjNSvJy2vss4moA/310x430/fdb3098c.webp?s=e82aa3b59393096e210b14012c7c32027264cbde",
+      "url": "https://www.vinted.pt/items/11258048524-bundle-of-4-original-playstation-2-ps2-games",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2 bundle",
+        "platform": "PS2",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 70
+      }
+    },
+    {
+      "id": "11257881756",
+      "title": "Lot Wii Fit + Wii Fit Plus – Nintendo Wii",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_01ed0_GMHwzVu8E7HmgPd6RQ27xCDm/310x430/9e8ab676.webp?s=c72645a3f5367f5733cdcaaa22707eb30e0be849",
-      "url": "https://www.vinted.pt/items/11257660638-lot-manettes-wii-2-wiimotes-dont-1-motionplus-inside-2-nunchuks",
+      "photoUrl": "https://images1.vinted.net/t/05_025f2_qqTUodqQ5kXMbARgwykVsMzV/310x430/720fd404.webp?s=ecb321c0de0c0b93f8fb942c1af5e4a90d18c6f7",
+      "url": "https://www.vinted.pt/items/11257881756-lot-wii-fit-wii-fit-plus-nintendo-wii",
       "seller": {
         "username": null,
         "rating": null,
@@ -549,22 +628,24 @@
           "Wii is explicit in title",
           "Bundle/lot signal in title"
         ],
-        "warnings": [],
-        "sourceIndex": 107
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 131
       }
     },
     {
-      "id": "11257531692",
-      "title": "Pack PlayStation 2+ jeux",
-      "price": "80.00",
+      "id": "11258085574",
+      "title": "Lots 4 jeux vidéo complet playstation 2 fonctionne très bien livraison rapide et soigné",
+      "price": "27.00",
       "currency": "EUR",
-      "brand": "PlayStation",
+      "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Novo sem etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0048e_5mX3eMJGsdzJAgABzqkMaoXj/310x430/7b6c14cf.webp?s=a527dfa29c3c4a87e6f13c73dfc21eef8688ace5",
-      "url": "https://www.vinted.pt/items/11257531692-pack-playstation-2-jeux",
+      "photoUrl": "https://images1.vinted.net/t/01_00794_bzDD431J83FgvU88w8WVC3Ps/310x430/97b30c13.webp?s=8e043bff61e520ac277a98f7b422906b8a1a2020",
+      "url": "https://www.vinted.pt/items/11258085574-lots-4-jeux-video-complet-playstation-2-fonctionne-tres-bien-livraison-rapide-et-soigne",
       "seller": {
         "username": null,
         "rating": null,
@@ -586,63 +667,100 @@
           "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 29
+        "sourceIndex": 87
       }
     },
     {
-      "id": "11257363626",
-      "title": "Groot lot PS2 Games! Apart verkrijgbaar in de shop!",
+      "id": "11258088012",
+      "title": "Conjunto PS2 com bandhero +gta san andreas e vice city",
       "price": "100.00",
+      "currency": "EUR",
+      "brand": "PlayStation",
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_011c2_wTSvrWYAUzBwtGFXHv1sniaw/310x430/eb52ce7b.webp?s=0da7c0acbd0720a7c62035df24e802b341756628",
+      "url": "https://www.vinted.pt/items/11258088012-conjunto-ps2-com-bandhero-gta-san-andreas-e-vice-city",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2 bundle",
+        "platform": "PS2",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 38
+      }
+    },
+    {
+      "id": "11258076771",
+      "title": "Lot jeux ps2",
+      "price": "100.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0104a_edQUVnTUpV68EddAhhMWn1sq/310x430/137cc36e.webp?s=024c573f07ebb865e5153c55b264f23aab39b23e",
+      "url": "https://www.vinted.pt/items/11258076771-lot-jeux-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2 bundle",
+        "platform": "PS2",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 90
+      }
+    },
+    {
+      "id": "11258130208",
+      "title": "Nintendo Wii U + 59 Jeux installés",
+      "price": "140.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_00183_h9kY8m8ca8Mp13NL9NuxLTH5/310x430/f1fbef74.webp?s=719a79e3bd2d47c7bcabab0902bbd9491e86aed4",
-      "url": "https://www.vinted.pt/items/11257363626-groot-lot-ps2-games-apart-verkrijgbaar-in-de-shop",
+      "photoUrl": "https://images1.vinted.net/t/06_0231d_pqkFBhSUtdvzyn8dTR1RZUkR/310x430/28b56eb8.webp?s=f09cac27e985d6388256d137630d340b5869eb1a",
+      "url": "https://www.vinted.pt/items/11258130208-nintendo-wii-u-59-jeux-installes",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2 bundle",
-        "platform": "PS2",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 108,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title",
-          "Bundle/lot signal in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 98
-      }
-    },
-    {
-      "id": "11257111805",
-      "title": "Manette de jeu Nintendo Wii U GamePad pour console WUP-010 (EUR)",
-      "price": "150.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00d7b_qWTEN8x8YMAzfQQSvT5Af3Ly/310x430/053518f5.webp?s=4556cd358d5176b8035197d75b091e75a1513bb8",
-      "url": "https://www.vinted.pt/items/11257111805-manette-de-jeu-nintendo-wii-u-gamepad-pour-console-wup-010-eur",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
+        "Zelda NES",
         "Wii U"
       ],
       "triage": {
@@ -658,21 +776,21 @@
           "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 129
+        "sourceIndex": 0
       }
     },
     {
-      "id": "11257523706",
-      "title": "Jeux PlayStation 2",
-      "price": "3.00",
+      "id": "11258076386",
+      "title": "ot de 3 jeux Silent Hill – PS2 / PS3 – Collection",
+      "price": "240.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00de3_1mBdxgrM1BrAQzs1UogNiquo/310x430/27b6ce4e.webp?s=6211f7000511a6acc2bd735aad97cb63ec2039a0",
-      "url": "https://www.vinted.pt/items/11257523706-jeux-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/01_00c42_kxc9u8wq58XJ2Q3vuS62unMC/310x430/6aec43b4.webp?s=9688781e5bbfdb1ff26f93d8273784a983b2d198",
+      "url": "https://www.vinted.pt/items/11258076386-ot-de-3-jeux-silent-hill-ps2-ps3-collection",
       "seller": {
         "username": null,
         "rating": null,
@@ -683,70 +801,32 @@
       ],
       "triage": {
         "category": "ps2",
-        "label": "PS2",
+        "label": "PS2 bundle",
         "platform": "PS2",
-        "isBundle": false,
+        "isBundle": true,
         "isConsoleLead": false,
-        "score": 70,
+        "score": 108,
         "confidence": "high",
         "reasons": [
-          "PS2 is explicit in title"
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 43
+        "warnings": [],
+        "sourceIndex": 89
       }
     },
     {
-      "id": "11257491550",
-      "title": "Jeu PlayStation 2",
-      "price": "3.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_0036e_L6hRgTMsTg5iqu28Q3LAxL1K/310x430/c81dc742.webp?s=57ac9cd3abc40f1e2fc802f0da19e2b5ef5ecaa6",
-      "url": "https://www.vinted.pt/items/11257491550-jeu-playstation-2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 70
-      }
-    },
-    {
-      "id": "11257428648",
-      "title": "Splinter Cell ps2",
-      "price": "3.00",
+      "id": "11258151724",
+      "title": "Jeu ps2 pes6",
+      "price": "2.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0054c_VnAzuPvohCVFJS1LwDzzaeCv/310x430/3b50fcbf.webp?s=0b7572fa958661e31f0cec2b468d10e3242e6587",
-      "url": "https://www.vinted.pt/items/11257428648-splinter-cell-ps2",
+      "photoUrl": "https://images1.vinted.net/t/05_01c44_tSf3QrXdnCQeHasmBvLRwomT/310x430/c7779efd.webp?s=2075ecab30c3f92a6506f76a3fd515c71272a3a5",
+      "url": "https://www.vinted.pt/items/11258151724-jeu-ps2-pes6",
       "seller": {
         "username": null,
         "rating": null,
@@ -769,409 +849,40 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 74
+        "sourceIndex": 39
       }
     },
     {
-      "id": "11242374849",
-      "title": "Vari demo ps2",
+      "id": "11258119730",
+      "title": "Jeu Game Boy Advance GBA - 2 en 1 : Le Monde de Nemo + Les Indestructibles",
       "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00445_4NsSfHhzcLW2wEoaVGWKpew7/310x430/497755fa.webp?s=68919f8e76d472ea214cf6c9c93d395169bbb4d7",
-      "url": "https://www.vinted.pt/items/11242374849-vari-demo-ps2",
+      "photoUrl": "https://images1.vinted.net/t/06_00ef6_9nnrGRKEbRUnTbQVNEignBfn/310x430/5210ea6c.webp?s=bfdbcf04666ddecf94f069b029796c78538ce942",
+      "url": "https://www.vinted.pt/items/11258119730-jeu-game-boy-advance-gba-2-en-1-le-monde-de-nemo-les-indestructibles",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 80
-      }
-    },
-    {
-      "id": "11257364525",
-      "title": "Pro evolution soccer 5 PS2",
-      "price": "3.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01ec1_yRq2K7sDtxVm44c26ZxzMyAR/310x430/03ed62a0.webp?s=52322306baccfde57efb024cfd095d6fdee88448",
-      "url": "https://www.vinted.pt/items/11257364525-pro-evolution-soccer-5-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 96
-      }
-    },
-    {
-      "id": "11257572280",
-      "title": "giochi Wii nintendo",
-      "price": "3.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_019f9_9j4PCQsTDshsa2zQRNYWvVym/310x430/9837783a.webp?s=e423d7b31d92d38a5f53ee9ae300b92e6ccdee96",
-      "url": "https://www.vinted.pt/items/11257572280-giochi-wii-nintendo",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
+        "PS2",
         "Wii U"
       ],
       "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 108
-      }
-    },
-    {
-      "id": "11257355211",
-      "title": "Pro evolution soccer 4 PS2",
-      "price": "4.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_013de_T8jdFUdkQWB78Gjt2MwAeyhQ/310x430/4c4f4d15.webp?s=ea8b91d07f7b24e3c85347199feded1b9cb3daf3",
-      "url": "https://www.vinted.pt/items/11257355211-pro-evolution-soccer-4-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 97
-      }
-    },
-    {
-      "id": "11257328179",
-      "title": "Wii game",
-      "price": "4.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01567_VxEGiaWoQCW2iHT8BBioc3dS/310x430/d5b27521.webp?s=e8543b35541cca4b518e9a716e4220e0a01d2614",
-      "url": "https://www.vinted.pt/items/11257328179-wii-game",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 126
-      }
-    },
-    {
-      "id": "11254327897",
-      "title": "Juego Spyhunter para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_026ca_pqzPQX7ySwqrZSErJV3ZcMnU/310x430/8c4a6d29.webp?s=d6b1544231651deea0faa9eae0da5ddc9b36c838",
-      "url": "https://www.vinted.pt/items/11254327897-juego-spyhunter-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 41
-      }
-    },
-    {
-      "id": "11254279688",
-      "title": "Juego completo Medal of Honor European Assault para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0217a_D8DEBEmmUKzGUgJoD7HMAgox/310x430/58513739.webp?s=12c2784c3fac323a5445032b39648e415ea9df6b",
-      "url": "https://www.vinted.pt/items/11254279688-juego-completo-medal-of-honor-european-assault-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 44
-      }
-    },
-    {
-      "id": "11254243961",
-      "title": "Juego Godai Elemental Force para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0210d_fUWhfSoPVaTQwFhmyD3mHU82/310x430/614ab6f2.webp?s=2330e8892d26850d4e7dc4a4e4849cc22a290053",
-      "url": "https://www.vinted.pt/items/11254243961-juego-godai-elemental-force-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 49
-      }
-    },
-    {
-      "id": "11254213372",
-      "title": "Juego Mercenaries para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_000af_tcmWgAt6niRVXETwhbxUyfyZ/310x430/4a87e0ec.webp?s=7d974b1da7ddf61b77e4f127c5c1c0c9a0c3bad7",
-      "url": "https://www.vinted.pt/items/11254213372-juego-mercenaries-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 51
-      }
-    },
-    {
-      "id": "11254127520",
-      "title": "Juego Enter The Matrix para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_000e5_DSv82EsrsvWWq9nRZw3rMuq8/310x430/f457e8d9.webp?s=f1a03b45956291478fff47aa0fd805642ae1530f",
-      "url": "https://www.vinted.pt/items/11254127520-juego-enter-the-matrix-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 52
-      }
-    },
-    {
-      "id": "11248761325",
-      "title": "Black Market Bowling para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00b43_dXwByLCd5BixgFk1F24NUhjm/310x430/1bfffcbf.webp?s=c354c25a06c3556d7616121756ebb3fe1df20721",
-      "url": "https://www.vinted.pt/items/11248761325-black-market-bowling-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
+          "GBA is explicit in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
@@ -1180,1312 +891,17 @@
       }
     },
     {
-      "id": "11248697384",
-      "title": "Juego Virtua Fighter 4 para Playstation 2 PS2",
-      "price": "4.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Satisfatório",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0138f_sezg41XroHmDS2XRuM3tiWUB/310x430/d3cf0f59.webp?s=ccd959c2e34c026121e3a6013c3c619a94a11b9a",
-      "url": "https://www.vinted.pt/items/11248697384-juego-virtua-fighter-4-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 60
-      }
-    },
-    {
-      "id": "11257418552",
-      "title": "GTA liberty city stories gioco per PS2 Play Station 2",
-      "price": "5.00",
+      "id": "11182021463",
+      "title": "MotoGP Ps2",
+      "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_025e8_2CxWdXLaSkDHs5hmbXh89D4P/310x430/980ed55f.webp?s=b79b703b02f78f51fa62844214a612c49fc6dfec",
-      "url": "https://www.vinted.pt/items/11257418552-gta-liberty-city-stories-gioco-per-ps2-play-station-2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 82
-      }
-    },
-    {
-      "id": "11257412741",
-      "title": "Resident Evil 4 – PlayStation 2 (READ)",
-      "price": "5.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00022_gTn2CFhAak5gE18dvoP9DZoa/310x430/42cad1e7.webp?s=b422791b3f883f59b83f0dc099d2628da1580d8b",
-      "url": "https://www.vinted.pt/items/11257412741-resident-evil-4-playstation-2-read",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 85
-      }
-    },
-    {
-      "id": "11257437241",
-      "title": "Sports Connection Wii U",
-      "price": "5.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_000cc_6642HRcQxEu8ELvr6HTU281N/310x430/377cd3a6.webp?s=bc626466317473d59a7662f8026217e6a2afc1e9",
-      "url": "https://www.vinted.pt/items/11257437241-sports-connection-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 114
-      }
-    },
-    {
-      "id": "11256277708",
-      "title": "The Hulk : Jeu pour Ps2 en VF",
-      "price": "6.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00406_DV8aRp7yFLMvhFjikFCGsMW1/310x430/e404f0e8.webp?s=d4aad7a038749d4301a1384174f9057e591f9333",
-      "url": "https://www.vinted.pt/items/11256277708",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 65
-      }
-    },
-    {
-      "id": "11257436682",
-      "title": "Jeu Wii U",
-      "price": "6.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01fef_e5dZjAokhJzqXbWN9BrvBPZS/310x430/9cba0422.webp?s=a22ed96ba778d113e5f4b66dae7081b8ebb625b5",
-      "url": "https://www.vinted.pt/items/11257436682-jeu-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 117
-      }
-    },
-    {
-      "id": "11257409117",
-      "title": "Oreillette filaire gaming micro compatible PS4, Xbox One, Wii U et Switch",
-      "price": "6.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_011bb_xyonaEM5hT1VPQ42BbTqUmTK/310x430/243e6e02.webp?s=a38db792066ffc772e5e61220312f21014131567",
-      "url": "https://www.vinted.pt/items/11257409117-oreillette-filaire-gaming-micro-compatible-ps4-xbox-one-wii-u-et-switch",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 122
-      }
-    },
-    {
-      "id": "11257371109",
-      "title": "Naruto Uzumaki chronicles (Ps2)",
-      "price": "7.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_015f1_UUKj4gK6k3XFrx9H4Tjws3Rz/310x430/fe491788.webp?s=086f9c617df80db933ac79149e38b20e3b27d2f0",
-      "url": "https://www.vinted.pt/items/11257371109-naruto-uzumaki-chronicles-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 94
-      }
-    },
-    {
-      "id": "11257323697",
-      "title": "Jeu ps2 Shrek 2",
-      "price": "7.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01853_fukyXQ11ir8L2k7cgd64jSaN/310x430/87482bdf.webp?s=92267d2b6f8347bc546e717293ca27eac9c43e8c",
-      "url": "https://www.vinted.pt/items/11257323697-jeu-ps2-shrek-2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 105
-      }
-    },
-    {
-      "id": "11257390421",
-      "title": "Juego ps2",
-      "price": "7.50",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01ae4_kuriQJ7gBLdWjWQbZNa9NN6M/310x430/f0784d8a.webp?s=d75964db9759fe06198206dd8d6d7643c9db4676",
-      "url": "https://www.vinted.pt/items/11257390421-juego-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 86
-      }
-    },
-    {
-      "id": "11257156938",
-      "title": "Mario tennis wii u",
-      "price": "7.50",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01b2b_GFuCzKd4ZXY1p6BCCaSfuhgg/310x430/97005a27.webp?s=b68913bfb412f6ed41c1295cdd8ff8c5b2541de7",
-      "url": "https://www.vinted.pt/items/11257156938-mario-tennis-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 132
-      }
-    },
-    {
-      "id": "11257497707",
-      "title": "FIFA 06 PlayStation 2 PS2 Pal ITA Completo Manuale Testato Funzionante",
-      "price": "7.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02433_4esP9aPovNo1psugjMQTvJub/310x430/3473b312.webp?s=3f16016d05ddb4b9507b453b1dd42058d8ca9174",
-      "url": "https://www.vinted.pt/items/11257497707-fifa-06-playstation-2-ps2-pal-ita-completo-manuale-testato-funzionante",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 55
-      }
-    },
-    {
-      "id": "11257443891",
-      "title": "NBA Live 2005 EA Sports PlayStation 2 PS2 Pal ITA Completo Testato Funzionante",
-      "price": "7.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_018a4_7vJxc5jfXrEtWDWkA4s1RcH2/310x430/7031af2e.webp?s=ff82348d198e32c29bb7190cd5ad9e16121724d8",
-      "url": "https://www.vinted.pt/items/11257443891-nba-live-2005-ea-sports-playstation-2-ps2-pal-ita-completo-testato-funzionante",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 78
-      }
-    },
-    {
-      "id": "11239145232",
-      "title": "Marvel Super Hero Squad - Ps2 Pal ITA",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00a18_LSTxipRF4UWqZKoaqWjFdFtc/310x430/339a6548.webp?s=62e47483e55e0046dc0d5d95ec4e08942b1c6f4e",
-      "url": "https://www.vinted.pt/items/11239145232-marvel-super-hero-squad-ps2-pal-ita",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 48
-      }
-    },
-    {
-      "id": "11257479116",
-      "title": "The Legend of Spyro l'alba del drago Ps2",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_017a5_psnioxgzn38y82oLqDvQcTMN/310x430/7cb723b5.webp?s=6d0cd901aa380e0de78c03fa17641e540800b12a",
-      "url": "https://www.vinted.pt/items/11257479116-the-legend-of-spyro-lalba-del-drago-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 71
-      }
-    },
-    {
-      "id": "11257325857",
-      "title": "Tenchu PS2",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00eb4_MXPypsC9cm8xt8eVquCXX2yG/310x430/eb05464b.webp?s=19e8086b3ccff19b2219720022187b5b406616de",
-      "url": "https://www.vinted.pt/items/11257325857-tenchu-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 102
-      }
-    },
-    {
-      "id": "11257335532",
-      "title": "Harry Potter e il prigioniero di Azkaban PS2 (4842)",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_02443_E9mKfoxMdY7EuZUnb7zNSpRA/310x430/412e83c7.webp?s=0dfcfcf881964f273c27c9c98bcfad81e42489b6",
-      "url": "https://www.vinted.pt/items/11257335532-harry-potter-e-il-prigioniero-di-azkaban-ps2-4842",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 104
-      }
-    },
-    {
-      "id": "11257340144",
-      "title": "Mando a distancia DVD ,Playstation 2",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_021c4_56DpKN8F2v9qsyHCL3Z3419J/310x430/aaabfd79.webp?s=a9f0684f724e37b42818a6618d8e2d6656dd4328",
-      "url": "https://www.vinted.pt/items/11257340144-mando-a-distancia-dvd-playstation-2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 106
-      }
-    },
-    {
-      "id": "11248855538",
-      "title": "Juego Ghosthunter para Playstation 2 PS2",
-      "price": "9.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_022be_w3q9FKsRZMXddG4L6Z5uuLbi/310x430/b289729b.webp?s=97d504a90eaecad2dc32f0db20bd1d89bad43579",
-      "url": "https://www.vinted.pt/items/11248855538-juego-ghosthunter-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 56
-      }
-    },
-    {
-      "id": "11248622442",
-      "title": "Juego Summoner para Playstation 2 PS2",
-      "price": "9.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01d22_C3h5sKz6LeexB1Zd9wishxLr/310x430/9cb3f2bb.webp?s=8a37f8eb908e842f769880536aaf97727a62cd0a",
-      "url": "https://www.vinted.pt/items/11248622442-juego-summoner-para-playstation-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 62
-      }
-    },
-    {
-      "id": "11257114265",
-      "title": "Super Mario 3D World - Nintendo Wii U",
-      "price": "9.95",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0270d_DhRoRcqbVf9Rd1HLHRApGCYg/310x430/51905524.webp?s=8bc48bfbbc89904fff0dd8489593fc8bfcc22277",
-      "url": "https://www.vinted.pt/items/11257114265-super-mario-3d-world-nintendo-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 133
-      }
-    },
-    {
-      "id": "11257161194",
-      "title": "Les indestructibles Pixar Disney Nintendo GameCube",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo sem etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_0007f_Y4y8VRfKpKQp21AHLu3U2vyU/310x430/50c6e4c9.webp?s=a234035d0b76deb95b541a63e15da2e60ef2c187",
-      "url": "https://www.vinted.pt/items/11257161194-les-indestructibles-pixar-disney-nintendo-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 8
-      }
-    },
-    {
-      "id": "11257506586",
-      "title": "Lotto giochi PS2 PS3 Xbox PC e tanti altri dischi singoli",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0197c_ocg3z4hm4YkzFxL1Sbz7nPTq/310x430/96cfbf9a.webp?s=f22612142ebba36efe24869ba0f8da4a7fa2a27f",
-      "url": "https://www.vinted.pt/items/11257506586-lotto-giochi-ps2-ps3-xbox-pc-e-tanti-altri-dischi-singoli",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 47
-      }
-    },
-    {
-      "id": "11257511643",
-      "title": "Shox (rally estremo) ps2",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0112e_1nKJ36h6sZxuQcktYqjQ9ena/310x430/bacd0152.webp?s=722e49d160d6558665d484a6602edc514daefaa9",
-      "url": "https://www.vinted.pt/items/11257511643-shox-rally-estremo-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 50
-      }
-    },
-    {
-      "id": "11257491109",
-      "title": "Nappe lecteur CD PS2 FAT",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": "Sony",
-      "size": null,
-      "condition": "Novo sem etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_02252_TdXiQELBuKcJ4DYMPiiEoxcu/310x430/ff2d9233.webp?s=a34001ea85edcb794835e452c17c3695dfeeb6d1",
-      "url": "https://www.vinted.pt/items/11257491109-nappe-lecteur-cd-ps2-fat",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 61
-      }
-    },
-    {
-      "id": "11257481402",
-      "title": "The sims 2 PS2",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_005b8_QwYHjFnwet881YDJyPXNG3WJ/310x430/a0584e07.webp?s=a2b3130bc636c7393caf387abb96a9240ef322a0",
-      "url": "https://www.vinted.pt/items/11257481402-the-sims-2-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 69
-      }
-    },
-    {
-      "id": "11257450317",
-      "title": "The Legend of Spyro: The Eternal Night - PS2 (PlayStation 2) Prima Stampa",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02393_LkYdGsJmqGYvpoQcLk6FeFEB/310x430/2c2bf12a.webp?s=f758dbea784a72f23586bee9f648fd6dbb6ded96",
-      "url": "https://www.vinted.pt/items/11257450317-the-legend-of-spyro-the-eternal-night-ps2-playstation-2-prima-stampa",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 76
-      }
-    },
-    {
-      "id": "11257402696",
-      "title": "Spider-Man 3 PS2",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01767_MeFjU6iov6iC6uP6KF4vdtsy/310x430/c514d80f.webp?s=fd2a1051e90f9964cf4a8be59dfcd17b22baaa6e",
-      "url": "https://www.vinted.pt/items/11257402696-spider-man-3-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 88
-      }
-    },
-    {
-      "id": "11257377242",
-      "title": "Bob L'Eponge La Créature du Crabe Croustillant PS2 complet",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_018f4_KKHx6XVHxSW9YQubibfjYjpZ/310x430/144c66e8.webp?s=f57976fd42d1e3ae83aa4a7b1a2f3b8edf3e4381",
-      "url": "https://www.vinted.pt/items/11257377242-bob-leponge-la-creature-du-crabe-croustillant-ps2-complet",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 93
-      }
-    },
-    {
-      "id": "11257433152",
-      "title": "Mario et Sonic aux jeux olympiques 2016 Wii U",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_01c2c_Qh2ANAakfpaMeLXdtRmgF3K9/310x430/72f38efd.webp?s=b9f0f464011e32589c4d9270bca044154ecb5f25",
-      "url": "https://www.vinted.pt/items/11257433152-mario-et-sonic-aux-jeux-olympiques-2016-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 118
-      }
-    },
-    {
-      "id": "11257428195",
-      "title": "Super Mario 3D World Wii U",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_01926_nffxSMVnA6bbBmeUpyQhjXYq/310x430/f252b57f.webp?s=0ad639800314721716384673e6d551322e4397b6",
-      "url": "https://www.vinted.pt/items/11257428195-super-mario-3d-world-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 119
-      }
-    },
-    {
-      "id": "11257422618",
-      "title": "Mario kart 8 Wii U",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_02560_Stf3ajJ1GYdAynEvJf8ZKFfM/310x430/fa063e4c.webp?s=e7fd8344f76184d124b01a0135e6d3da53234f8b",
-      "url": "https://www.vinted.pt/items/11257422618-mario-kart-8-wii-u",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 120
-      }
-    },
-    {
-      "id": "11251562901",
-      "title": "Jeu Nintendo switch - All star Brawl",
-      "price": "10.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo com etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_011a9_VzujXoP8tbdfNPUEGW6FX6Fo/310x430/64284fb1.webp?s=9fdedcf7081b8648746e505b569bc6236af964c8",
-      "url": "https://www.vinted.pt/items/11251562901",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda GBA"
-      ],
-      "triage": {
-        "category": "switch",
-        "label": "Switch",
-        "platform": "Switch",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Switch is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 3
-      }
-    },
-    {
-      "id": "11251513072",
-      "title": "Jeu Nintendo switch Doctor & Nurses",
-      "price": "10.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo com etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_000d5_hfr1B7uzqKUkZ1gpYZe5XFFb/310x430/fb0655cf.webp?s=8697aec2d87b7ce7f93cad16cdd91a7bc058eae5",
-      "url": "https://www.vinted.pt/items/11251513072",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda GBA"
-      ],
-      "triage": {
-        "category": "switch",
-        "label": "Switch",
-        "platform": "Switch",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Switch is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 4
-      }
-    },
-    {
-      "id": "11256509566",
-      "title": "G1 jockey 3 ps2",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_012de_MuDc14XJSnXxR5D6uQ2KVLZK/310x430/6cae4603.webp?s=7a480d617e1e04d34be4f0bfc88774f4076830f5",
-      "url": "https://www.vinted.pt/items/11256509566-g1-jockey-3-ps2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 23
-      }
-    },
-    {
-      "id": "11257501561",
-      "title": "Il Padrino PlayStation 2",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01572_5VBmzuwUY1VKQNpdnBStwapS/310x430/56d9e5c5.webp?s=87e459f91348b83abb53c3e9f7cf00e7188cba52",
-      "url": "https://www.vinted.pt/items/11257501561-il-padrino-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/06_020d7_spfUR4oaoq3z4EFePFEqEp7H/310x430/479d6524.webp?s=dc93a14b268e3253229b5e2ae4d374c303e5a8b5",
+      "url": "https://www.vinted.pt/items/11182021463-motogp-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2512,54 +928,17 @@
       }
     },
     {
-      "id": "11257536351",
-      "title": "8 giochi wii francesi",
-      "price": "12.00",
+      "id": "11180599677",
+      "title": "FIFA Football 2005 PS2",
+      "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00946_6wM4puqevns6gkm5iyzPJpRw/310x430/cbe01e87.webp?s=dea43d803650c272b4f382372ce860c12804b0e6",
-      "url": "https://www.vinted.pt/items/11257536351-8-giochi-wii-francesi",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 111
-      }
-    },
-    {
-      "id": "11257411091",
-      "title": "Daemon Summoner – PlayStation 2",
-      "price": "13.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_026f3_BduJPhZ4hS3im3cRRhkVfzqP/310x430/0851beb1.webp?s=eb1d6649bac165e6efe4b428c2d06df677a72934",
-      "url": "https://www.vinted.pt/items/11257411091-daemon-summoner-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/05_00ff6_q4DfN7GQWPZxT2PMXq9fFYPu/310x430/e01f46d3.webp?s=cc8f834dc9bce8aa34151841300e5cc3ea997bd8",
+      "url": "https://www.vinted.pt/items/11180599677-fifa-football-2005-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2582,58 +961,132 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 87
+        "sourceIndex": 63
       }
     },
     {
-      "id": "11249698019",
-      "title": "Jeu Wii super Mario galaxy 2",
-      "price": "14.90",
+      "id": "11180604138",
+      "title": "Pro Tennis WTA Tour PS2",
+      "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0105f_PaFmouSsX29G3Mrx27omimUW/310x430/ec3994c0.webp?s=60d18b5bc84945148af697447ea3b77e0e93a2cf",
-      "url": "https://www.vinted.pt/items/11249698019",
+      "photoUrl": "https://images1.vinted.net/t/06_02292_SenDp5Bm6mvQSsVdwza6Zz7g/310x430/4a8ac605.webp?s=f6b3581553447c05fd9123120d8c57b836e328c3",
+      "url": "https://www.vinted.pt/items/11180604138-pro-tennis-wta-tour-ps2",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Wii U"
+        "PS2"
       ],
       "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "Wii is explicit in title"
+          "PS2 is explicit in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 134
+        "sourceIndex": 67
       }
     },
     {
-      "id": "11257391016",
-      "title": "Mando DualShock 2 PlayStation 2",
-      "price": "15.00",
+      "id": "11181783992",
+      "title": "EyeToy Play PS2",
+      "price": "3.00",
       "currency": "EUR",
-      "brand": "Sony",
+      "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_02642_xggEPDPTZ7TpTg8XioyAXerW/310x430/fd5e6017.webp?s=ecef832824968d6e3228b09ac65b8c1c80254996",
-      "url": "https://www.vinted.pt/items/11257391016-mando-dualshock-2-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/05_00dc9_4LKeo3z4RQ9YwGQp13dq9nzN/310x430/a1da16db.webp?s=b189594320195147a0f6f6f3aff167c341ea5ce3",
+      "url": "https://www.vinted.pt/items/11181783992-eyetoy-play-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 69
+      }
+    },
+    {
+      "id": "11180590284",
+      "title": "Tom Clancy's Splinter Cell PS2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00231_gcqmy6ZKXAGTgmRzNn47hToc/310x430/44cf6685.webp?s=a609ec15d5f986c97f6f6295c866e8cf398db879",
+      "url": "https://www.vinted.pt/items/11180590284-tom-clancys-splinter-cell-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 75
+      }
+    },
+    {
+      "id": "11181808109",
+      "title": "SingStar ABBA Ps2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01a31_hMCmRs3G4N5zFWM891yX5w1C/310x430/874a43bc.webp?s=7fae1d2eb3905043302d2e9d0c716f6e5be7c21c",
+      "url": "https://www.vinted.pt/items/11181808109-singstar-abba-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2660,17 +1113,17 @@
       }
     },
     {
-      "id": "11257423398",
-      "title": "Jackie Chan Adventures PS2",
-      "price": "15.00",
+      "id": "11181798545",
+      "title": "Disney High School Musical Sing It! Ps2",
+      "price": "3.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_014aa_WghZAS5JnKvCMoewoDRGtVoc/310x430/8eb41265.webp?s=c0a11ccbaea4862afd37c113a06a9efed957b247",
-      "url": "https://www.vinted.pt/items/11257423398-jackie-chan-adventures-ps2",
+      "photoUrl": "https://images1.vinted.net/t/01_0145a_cFV6En6HaAdfGzVcto946JtZ/310x430/2a81fe3e.webp?s=5ab16dbec609f63ee0bdcf173bd4b254e0aa3c38",
+      "url": "https://www.vinted.pt/items/11181798545-disney-high-school-musical-sing-it-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2697,17 +1150,17 @@
       }
     },
     {
-      "id": "11257499701",
-      "title": "Multitap oficial de Sony para PlayStation 2",
-      "price": "16.00",
+      "id": "11180594610",
+      "title": "Ski Springen 2004 PS2",
+      "price": "3.00",
       "currency": "EUR",
-      "brand": "PlayStation",
+      "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00879_WV6tnsbxq31Ve5Jd6WqLcGLn/310x430/ccd92e94.webp?s=112cc3f367bc1750eb049f4bb5ffedbec870c055",
-      "url": "https://www.vinted.pt/items/11257499701-multitap-oficial-de-sony-para-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/02_003a0_uV93bEy3FGvGouWmQ7uu3nMK/310x430/0a034f8d.webp?s=1a22b0b040172612d9c59055f94b369d0136ab43",
+      "url": "https://www.vinted.pt/items/11180594610-ski-springen-2004-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2730,21 +1183,169 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 59
+        "sourceIndex": 83
       }
     },
     {
-      "id": "11257566064",
-      "title": "Super Mario Galaxy 2 – Nintendo Wii",
-      "price": "16.00",
+      "id": "11258014187",
+      "title": "Just dance WII U",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_001c3_kcFLmu5261YAQX54xfKJrptq/310x430/134056b3.webp?s=65728d450d2ae313755be3f6d4fb4f14e38ef74d",
+      "url": "https://www.vinted.pt/items/11258014187-just-dance-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 119
+      }
+    },
+    {
+      "id": "11258143551",
+      "title": "Kelly Slater's Pro Surfer PS2",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01c33_CfStQN3GG8EHhitUq7ZFjH3W/310x430/3d7866e3.webp?s=ad27ea568549beadc7727fe959c52e0208cd95e2",
+      "url": "https://www.vinted.pt/items/11258143551-kelly-slaters-pro-surfer-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 40
+      }
+    },
+    {
+      "id": "11181793631",
+      "title": "Les Sims 2 Animaux & Cie Ps2",
+      "price": "4.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_02315_6n73BL8Z2EVyvonLNsT6RbEm/310x430/c9f032eb.webp?s=181b11d1714f530a7fa7256dad1618d1ee3edc1b",
-      "url": "https://www.vinted.pt/items/11257566064-super-mario-galaxy-2-nintendo-wii",
+      "photoUrl": "https://images1.vinted.net/t/05_01da7_nNs75f7viCjsFjXqeNtvvuxF/310x430/e6c20ade.webp?s=734426431d11f09bab63b055e1a266bd3cc8e94b",
+      "url": "https://www.vinted.pt/items/11181793631-les-sims-2-animaux-cie-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 84
+      }
+    },
+    {
+      "id": "11181810327",
+      "title": "MX vs. ATV Unleashed Ps2",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01bf9_2iYuTDNpwJv4F2mJbaE52t1X/310x430/ad1c87d8.webp?s=69fc5ddcf7f7a2e0d083d8b44b8d5841ab064541",
+      "url": "https://www.vinted.pt/items/11181810327-mx-vs-atv-unleashed-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 85
+      }
+    },
+    {
+      "id": "11257989654",
+      "title": "Jeux de WII Super Mario maker",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_013a2_VpRupXELARquib2p53pCreko/310x430/3e103786.webp?s=12e6b2a16d768e19fcbe03d92c762a77f2253732",
+      "url": "https://www.vinted.pt/items/11257989654-jeux-de-wii-super-mario-maker",
       "seller": {
         "username": null,
         "rating": null,
@@ -2767,58 +1368,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 109
+        "sourceIndex": 125
       }
     },
     {
-      "id": "11256229495",
-      "title": "Marc Ecko's Getting Up : Jeu complet pour Ps2 en VF",
-      "price": "17.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_02610_UTRGs2RHLVEKY3qwZiNKGKDq/310x430/22b1a4c0.webp?s=536edc1fdeaefa5bf09d525e31496095a3b276d6",
-      "url": "https://www.vinted.pt/items/11256229495",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS2"
-      ],
-      "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS2 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 66
-      }
-    },
-    {
-      "id": "11257630290",
-      "title": "Jeu ps2 - need for speed most wanted",
-      "price": "18.00",
+      "id": "11258197187",
+      "title": "Jeu ps2 - star wars racer revenge",
+      "price": "5.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0073c_uVQcnEVgStmacavsWrcQd4wW/310x430/143ccddf.webp?s=5f013ddc37c6f3321e10fd0df97dc9435971934d",
-      "url": "https://www.vinted.pt/items/11257630290-jeu-ps2-need-for-speed-most-wanted",
+      "photoUrl": "https://images1.vinted.net/t/01_00c2b_SsGAtojGMQYQwdNiHQ6jSwd9/310x430/c69a4db4.webp?s=0065d0af266a19ff5f5e025013fa63eeb4370e6e",
+      "url": "https://www.vinted.pt/items/11258197187-jeu-ps2-star-wars-racer-revenge",
       "seller": {
         "username": null,
         "rating": null,
@@ -2841,21 +1405,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 17
+        "sourceIndex": 14
       }
     },
     {
-      "id": "11257562601",
-      "title": "The Legend of Spyro: L'Alba del Drago ps2 (Completo Ita - Testato)",
-      "price": "20.00",
+      "id": "11258108788",
+      "title": "Jeu ps2 - red faction",
+      "price": "5.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00cf9_VndRqUWkQMokXxqQcDF1W4cM/310x430/1b459400.webp?s=3df1927c53031a293972095a9eeef5b18b22dee2",
-      "url": "https://www.vinted.pt/items/11257562601-the-legend-of-spyro-lalba-del-drago-ps2-completo-ita-testato",
+      "photoUrl": "https://images1.vinted.net/t/02_009c2_G3E2D7MabihZmiq9dpd1XR7q/310x430/9b14714a.webp?s=9be46ce3d5bc60c3cf93ef65d39486d96102b02b",
+      "url": "https://www.vinted.pt/items/11258108788-jeu-ps2-red-faction",
       "seller": {
         "username": null,
         "rating": null,
@@ -2875,29 +1439,1437 @@
         "reasons": [
           "PS2 is explicit in title"
         ],
-        "warnings": [],
-        "sourceIndex": 32
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 54
       }
     },
     {
-      "id": "11257168801",
-      "title": "Final Fantasy Crystal Chronicles Nintendo GameCube",
-      "price": "22.00",
+      "id": "11182015936",
+      "title": "ATV Offroad Fury 4 Ps2",
+      "price": "5.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00e2f_BoMZipH9b4uufsiVYVE3TeXz/310x430/c472146e.webp?s=1d13f9dd2151b79e5ec8765f78246c1add838dcc",
-      "url": "https://www.vinted.pt/items/11257168801-final-fantasy-crystal-chronicles-nintendo-gamecube",
+      "photoUrl": "https://images1.vinted.net/t/02_00136_Urkk2ZbNX8Bwn9vLc5yZVs1n/310x430/42b4b2f4.webp?s=c01575d2d4f882a74d8a4c9bc9c6a5bfb8928d41",
+      "url": "https://www.vinted.pt/items/11182015936-atv-offroad-fury-4-ps2",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Bundle Retro"
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 60
+      }
+    },
+    {
+      "id": "11181801179",
+      "title": "SingStar Deutsch Rock-Pop Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_0237b_ayw2mVFGsfdBNGUdj5w85Jpy/310x430/d71e977f.webp?s=d800e735f5d0189556bcd162864c2c2ffe3099d1",
+      "url": "https://www.vinted.pt/items/11181801179-singstar-deutsch-rock-pop-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 61
+      }
+    },
+    {
+      "id": "11182012467",
+      "title": "Gran Turismo 4 Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00dbd_MH53GSM9wh73psdjCvhhdRH2/310x430/9a8a50d3.webp?s=8ba37e8c359a6bba6bc2d2f85558219007cb9e50",
+      "url": "https://www.vinted.pt/items/11182012467-gran-turismo-4-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 62
+      }
+    },
+    {
+      "id": "11181289337",
+      "title": "SSX 3 Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_015b7_AnWBZbPouLR4PyYsfMnJzeoo/310x430/52af7c01.webp?s=27e57b4a70822e94ed08b8b2f7d3d4322cdf654e",
+      "url": "https://www.vinted.pt/items/11181289337-ssx-3-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 68
+      }
+    },
+    {
+      "id": "11257737996",
+      "title": "True Crime PS2 - Gioco Multilingua ITA Completo Ottimo",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_020fd_x2tmsAF2iG5eUD98JEEMSCu6/310x430/e2393f71.webp?s=674b99d479ce48adcd4f2b3593c50a39f0518323",
+      "url": "https://www.vinted.pt/items/11257737996-true-crime-ps2-gioco-multilingua-ita-completo-ottimo",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 74
+      }
+    },
+    {
+      "id": "11180571798",
+      "title": "Ford vs. Chevy PS2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_02181_cfm6iyUGAfkfx9T4EEGN32UG/310x430/ef79fff3.webp?s=eff6e524d0e1f104d4f8e433912a7c1fdb871d3e",
+      "url": "https://www.vinted.pt/items/11180571798-ford-vs-chevy-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 76
+      }
+    },
+    {
+      "id": "11181803534",
+      "title": "SingStar Deutsch Rock-Pop Vol. 2 Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00cc7_A93M1A1NPHDDU8Ks8M9VF9kK/310x430/485c15b5.webp?s=f538c4f05020ad1f57356b94af6dd802736a53bd",
+      "url": "https://www.vinted.pt/items/11181803534-singstar-deutsch-rock-pop-vol-2-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 78
+      }
+    },
+    {
+      "id": "11180562002",
+      "title": "FIFA Street Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01543_pFYrd5q7zXPHw5EoLB5X1pYn/310x430/6cdc32fb.webp?s=22122352f0244169a1e6614fb2d6442143504782",
+      "url": "https://www.vinted.pt/items/11180562002-fifa-street-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 79
+      }
+    },
+    {
+      "id": "11181825069",
+      "title": "MX 2002 featuring Ricky Carmichael Ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_018d1_Rkk1T11Txj7VEa1xrnZfbiDY/310x430/6bc53051.webp?s=b08731ab9a7db2adedc24f33c39d29fd26e7947b",
+      "url": "https://www.vinted.pt/items/11181825069-mx-2002-featuring-ricky-carmichael-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 82
+      }
+    },
+    {
+      "id": "11258063831",
+      "title": "Gioco PlayStation 2 “WRC extreme”",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00d12_yvdM2hKR67xesD7XRFow8Taq/310x430/14e75b4d.webp?s=a02308df7a2942b9a49ac602e09464e90392729e",
+      "url": "https://www.vinted.pt/items/11258063831-gioco-playstation-2-wrc-extreme",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 97
+      }
+    },
+    {
+      "id": "11258024825",
+      "title": "Gikco ping pong ps2",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_00b32_fQ71L9gJhdH1XmZ19NjYvUHW/310x430/5463599a.webp?s=22ab73bea6345101adff7f5caaa2f3e95f92c449",
+      "url": "https://www.vinted.pt/items/11258024825-gikco-ping-pong-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 98
+      }
+    },
+    {
+      "id": "11258150759",
+      "title": "Trauma Center Second Opinion Nintendo Wii Wii U",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_020b2_hFYRTxogiJV7UDiRYhumynwd/310x430/d8b965bb.webp?s=742259351c6fd1c50fb4feb2aa471567ae40ec74",
+      "url": "https://www.vinted.pt/items/11258150759-trauma-center-second-opinion-nintendo-wii-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 105
+      }
+    },
+    {
+      "id": "11257754482",
+      "title": "Maximum Impact PS2 - Gioco Italiano solo Disco Funzionante",
+      "price": "5.90",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_019a2_SndngXx11sRpSGfYQiJmrAJG/310x430/0cf8e9e3.webp?s=615d8f50af1edd18ed30e57d50986cfdd477f816",
+      "url": "https://www.vinted.pt/items/11257754482-maximum-impact-ps2-gioco-italiano-solo-disco-funzionante",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 26
+      }
+    },
+    {
+      "id": "11258178231",
+      "title": "Jeu ps2 - gran turismo 4",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00150_6tLeaUgeRZZexFh1ninpPU15/310x430/a9a8d208.webp?s=256fba20038b0f86cb6976b2214629c883a2ff20",
+      "url": "https://www.vinted.pt/items/11258178231-jeu-ps2-gran-turismo-4",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 19
+      }
+    },
+    {
+      "id": "11258166420",
+      "title": "Gioco playstation 2",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_0229c_DNbfmyKf9ouxA8W8QDUnoL6J/310x430/a81101dc.webp?s=1664e979b6ccd460c34771ea11bec123cd0880af",
+      "url": "https://www.vinted.pt/items/11258166420-gioco-playstation-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 30
+      }
+    },
+    {
+      "id": "11258151407",
+      "title": "Jeu ps2 - mission impossible opération surma",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02263_KUZGiJK4bT7A57B8AnUZXFLS/310x430/3f174432.webp?s=a0429366a85887e94ba6c0ad7e1a7f4d38c282e4",
+      "url": "https://www.vinted.pt/items/11258151407-jeu-ps2-mission-impossible-operation-surma",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 37
+      }
+    },
+    {
+      "id": "11258139615",
+      "title": "Jeu ps2 - Space invader invasion day",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01791_JVbixR79S28kUed5xrnXFUt6/310x430/5f59d1e0.webp?s=380b90051577a76cc717d76de6ddbb46af043e0e",
+      "url": "https://www.vinted.pt/items/11258139615-jeu-ps2-space-invader-invasion-day",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 41
+      }
+    },
+    {
+      "id": "11258122227",
+      "title": "Jeu ps2 - medal of honor en premiere ligne",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_0259a_3NRifw3LqnrGsmRC1kdvRhb7/310x430/a7bcea1a.webp?s=74d27e7271ea5dd22678912deebf1b4f14ee95e6",
+      "url": "https://www.vinted.pt/items/11258122227-jeu-ps2-medal-of-honor-en-premiere-ligne",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 48
+      }
+    },
+    {
+      "id": "11258023241",
+      "title": "Jeu ps2 - the fall of max payne",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01ee2_UFXiH1APFoFWBdnnx2SkXWyj/310x430/6eeabf02.webp?s=51e55fef2fc810fa4c979989f3b7b64ee53c6135",
+      "url": "https://www.vinted.pt/items/11258023241-jeu-ps2-the-fall-of-max-payne",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 95
+      }
+    },
+    {
+      "id": "11257972604",
+      "title": "Jeux de WII donkey Kong country tropical freeze",
+      "price": "6.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00905_Sugr6zApCSVs7oUn63jxsw3Q/310x430/0fdcfceb.webp?s=40b4eb46594aebd7f0532b744e02ac9640bf7cff",
+      "url": "https://www.vinted.pt/items/11257972604-jeux-de-wii-donkey-kong-country-tropical-freeze",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 127
+      }
+    },
+    {
+      "id": "11257746749",
+      "title": "Hot Wheels World Race PS2 - Gioco Italiano Completo Funzionante",
+      "price": "6.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01cbf_T7y3brydDZXgpjR4hkN71P2d/310x430/9f3b4302.webp?s=2af2f773ecdf8e72b50f4037d6ecdcb20c372f27",
+      "url": "https://www.vinted.pt/items/11257746749-hot-wheels-world-race-ps2-gioco-italiano-completo-funzionante",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 51
+      }
+    },
+    {
+      "id": "11258204550",
+      "title": "Jeu PS2 Harry Potter et la coupe de feu",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00759_HbEbWTWs3PLJwqnYWz389VUT/310x430/40a5ae8d.webp?s=15bc6cd8a4d3a33f7b98faf26fbd4a56048a5aa0",
+      "url": "https://www.vinted.pt/items/11258204550-jeu-ps2-harry-potter-et-la-coupe-de-feu",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 11
+      }
+    },
+    {
+      "id": "11258090303",
+      "title": "Jeu ps2 - brother in arms road to hill 30",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00d64_vpZgVo1JqpidgUxJvHtiCiEP/310x430/675d868e.webp?s=d9e6311354d00436fe0138cc4d9a4047ee868bd6",
+      "url": "https://www.vinted.pt/items/11258090303-jeu-ps2-brother-in-arms-road-to-hill-30",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 72
+      }
+    },
+    {
+      "id": "11258095075",
+      "title": "Gioco PlayStation 2",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_002c8_BA6w1AuMkjFCqCktFvhkUBUi/310x430/fde82974.webp?s=646cd5d05fdcbf471c6ff1529f71ade448dacce3",
+      "url": "https://www.vinted.pt/items/11258095075-gioco-playstation-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 80
+      }
+    },
+    {
+      "id": "11258066740",
+      "title": "Jeu ps2 - need for speed pro street",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00a19_x2dH8fSnhofU4XKPYmCVaEJ1/310x430/1361a671.webp?s=54b72ef8b55ea0db63d85fc44fab4976d01a095b",
+      "url": "https://www.vinted.pt/items/11258066740-jeu-ps2-need-for-speed-pro-street",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 86
+      }
+    },
+    {
+      "id": "11258001394",
+      "title": "Jeux de WII Sonic lost world",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01526_MqAETZ7y1YCkFStGKe4v7Tzw/310x430/128657b0.webp?s=edfbf753e1f9f416a06794454c7c063b6ed765ed",
+      "url": "https://www.vinted.pt/items/11258001394-jeux-de-wii-sonic-lost-world",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 123
+      }
+    },
+    {
+      "id": "11257734505",
+      "title": "Gran Turismo 3 A-Spec PS2 - Gioco Italiano Completo Funzionante",
+      "price": "7.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_00273_qN4HEYMW9yJ2nss1QXqEVV2t/310x430/e58b7c34.webp?s=c375a7b4f7963e0cb8fb72ce12b64b54302028df",
+      "url": "https://www.vinted.pt/items/11257734505-gran-turismo-3-a-spec-ps2-gioco-italiano-completo-funzionante",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 42
+      }
+    },
+    {
+      "id": "11258201990",
+      "title": "Vendo gioco PlayStation 2",
+      "price": "8.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01d95_p1gDx3txjmkLeL7UJE8LoSJs/310x430/00667794.webp?s=1f8dc4fdf76036ef23f2d2ff9e2d944fe16783dc",
+      "url": "https://www.vinted.pt/items/11258201990-vendo-gioco-playstation-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 15
+      }
+    },
+    {
+      "id": "11258164595",
+      "title": "Jeu ps2 - Naruto ultimate ninja 2",
+      "price": "8.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_014ae_1oQWjjjn3DCTFjggHXkLRHgf/310x430/fcb242ff.webp?s=d1b1f05f1db3bc8d970b369fc5c75b6b2a4ef60a",
+      "url": "https://www.vinted.pt/items/11258164595-jeu-ps2-naruto-ultimate-ninja-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 27
+      }
+    },
+    {
+      "id": "11258130473",
+      "title": "Jeu ps2 star wars épisode 3",
+      "price": "8.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00717_Nisn7Y7w46ffqtJsiC1ixRJT/310x430/13e2c648.webp?s=50fd4cc8e18c90aee47e2d2eea29a00191ac7eb6",
+      "url": "https://www.vinted.pt/items/11258130473-jeu-ps2-star-wars-episode-3",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 45
+      }
+    },
+    {
+      "id": "11258225803",
+      "title": "New Super Mario Bros U Wii U",
+      "price": "9.90",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_01a25_2ud5WgvqhyuFFE8oZRf2Z4w7/310x430/03f5465d.webp?s=7f466fc7ef2bb61645b8abbc8522a03aee3e06dd",
+      "url": "https://www.vinted.pt/items/11258225803-new-super-mario-bros-u-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 103
+      }
+    },
+    {
+      "id": "11258231563",
+      "title": "Jeu Les Sims 2 PS2 PAL - Sans Notice",
+      "price": "9.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01111_T5bBai9y3Shzi2vvfGMDCjY5/310x430/90a09d0e.webp?s=44811ee714e0f16b4e6877d268e6d381ac6a254c",
+      "url": "https://www.vinted.pt/items/11258231563-jeu-les-sims-2-ps2-pal-sans-notice",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 9
+      }
+    },
+    {
+      "id": "11258215773",
+      "title": "Eye Toy PlayStation2",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_001bc_jgqSsF27DS1DUe7mg5oeofah/310x430/760d986a.webp?s=650fe994673e9a07271c88f9d4605d4856d9247f",
+      "url": "https://www.vinted.pt/items/11258215773-eye-toy-playstation2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 10
+      }
+    },
+    {
+      "id": "11258181266",
+      "title": "Harry Potter and the prisoner of Azkaban jeu complet PS2",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01f0b_dLA8Sxzp6J8JRga2Hp8z4Nzj/310x430/a24489fe.webp?s=a4c265430275173a6db1539e8e2e342ae41a8563",
+      "url": "https://www.vinted.pt/items/11258181266-harry-potter-and-the-prisoner-of-azkaban-jeu-complet-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 20
+      }
+    },
+    {
+      "id": "11257973386",
+      "title": "Nintendo Land ( Wii u)",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00672_wV9FjFBkJGYMVFHirgz9h8E6/310x430/fa6930e8.webp?s=38e2128c584033f72a73b9443de296ba6aa9deb7",
+      "url": "https://www.vinted.pt/items/11257973386-nintendo-land-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 126
+      }
+    },
+    {
+      "id": "11257682190",
+      "title": "Gioco wii U",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_00d19_sUBV7D68EWvmoz4VEkTubZJm/310x430/0e343d11.webp?s=19f55c34eab1fd4d4ad3f87176cbea9fc315ad72",
+      "url": "https://www.vinted.pt/items/11257682190-gioco-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 135
+      }
+    },
+    {
+      "id": "11258166824",
+      "title": "Giochi PlayStation 2",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_001ea_xxuR9PSjydDzTuaZkeGgHnta/310x430/b768d25e.webp?s=46d0ec0443128f0b22c914d265f8c5b0103743c2",
+      "url": "https://www.vinted.pt/items/11258166824-giochi-playstation-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 29
+      }
+    },
+    {
+      "id": "11258019869",
+      "title": "Mario party 10 (wii U)",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_015f1_V6qFtfi3Fjjz4XsHHQRE7fnY/310x430/ddfd03ae.webp?s=783b4ef26ae7c23218afcaf8622801a4980111c8",
+      "url": "https://www.vinted.pt/items/11258019869-mario-party-10-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 117
+      }
+    },
+    {
+      "id": "10996092776",
+      "title": "Desert Storm II GameCube",
+      "price": "12.50",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00e7c_FTGLmrTFTLN2hMt3h3VzF12j/310x430/1ab89e75.webp?s=3337b6f8fbe6428df0b9e0f0b5ad3d2b851c8a6e",
+      "url": "https://www.vinted.pt/items/10996092776-desert-storm-ii-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
       ],
       "triage": {
         "category": "gamecube",
@@ -2910,22 +2882,357 @@
         "reasons": [
           "GameCube is explicit in title"
         ],
-        "warnings": [],
-        "sourceIndex": 7
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 25
       }
     },
     {
-      "id": "11257538393",
-      "title": "Resident Evil 4 PS2 PlayStation 2 Pal ITA Completo Capcom Testato Funzionante",
-      "price": "24.90",
+      "id": "11258006707",
+      "title": "New super Mario bros. U (Wii U)",
+      "price": "13.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01c06_6KjcHzQmdmUrqDDk4k3yw7ot/310x430/6d4c8bf9.webp?s=24709009d96033fa2488e36867377b767fc9ffd0",
-      "url": "https://www.vinted.pt/items/11257538393-resident-evil-4-ps2-playstation-2-pal-ita-completo-capcom-testato-funzionante",
+      "photoUrl": "https://images1.vinted.net/t/05_022d1_RBLNsnuJotoSksjGGn2L9Go6/310x430/7dc95ee0.webp?s=01d09bf008d4b8d26baf1a2622dbe55efecbe5bf",
+      "url": "https://www.vinted.pt/items/11258006707-new-super-mario-bros-u-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 121
+      }
+    },
+    {
+      "id": "11257676313",
+      "title": "Gioco wii U",
+      "price": "14.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01bfb_uCy9f5eAkbfP4j7gx7LFBaoM/310x430/5452a216.webp?s=b32df2164741317e62a129083393875f192c6864",
+      "url": "https://www.vinted.pt/items/11257676313-gioco-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 137
+      }
+    },
+    {
+      "id": "11257670712",
+      "title": "Gioco wii U",
+      "price": "14.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01162_W7uTAMTY6jy3JBVqVuYBh2UV/310x430/9de22649.webp?s=34ad0813957cb305b912aa1b6dda157e3ef37aa3",
+      "url": "https://www.vinted.pt/items/11257670712-gioco-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 138
+      }
+    },
+    {
+      "id": "11258074206",
+      "title": "Joypad originale Nintendo wii idea regalo per natale",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_02244_DyDfeN9SGm16SkpegkLbBtjr/310x430/01f98516.webp?s=a790a5215b75925c592df963514129bc2fab828b",
+      "url": "https://www.vinted.pt/items/11258074206-joypad-originale-nintendo-wii-idea-regalo-per-natale",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 113
+      }
+    },
+    {
+      "id": "11258035113",
+      "title": "Splatoon ( wii U)",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_01b07_5oBGpx9TRSfSiC8b4uoXncnq/310x430/c3cf8845.webp?s=e7bb986e011cfc9183bfd2bbd80dc52aa9cc7dfd",
+      "url": "https://www.vinted.pt/items/11258035113-splatoon-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 116
+      }
+    },
+    {
+      "id": "11257958227",
+      "title": "Super Mario 3D world ( wii u)",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_02595_sDFoGXqAbCqUNx37BtBb5PoH/310x430/8d34e67d.webp?s=6f4c3905f94b032210e405d40421e0f9a2236d22",
+      "url": "https://www.vinted.pt/items/11257958227-super-mario-3d-world-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 128
+      }
+    },
+    {
+      "id": "11257940419",
+      "title": "Lego city undercover (wiiU)",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01e4f_GxRToHgbqbmo9uQBdACbZj9W/310x430/713e4be8.webp?s=7ba5526ca33612b155c4d83236add61878b76f46",
+      "url": "https://www.vinted.pt/items/11257940419-lego-city-undercover-wiiu",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 129
+      }
+    },
+    {
+      "id": "11257918249",
+      "title": "Mincraft (wiiU) java édition",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00911_S7fWdBwD5dsQ7687ro8T6MMV/310x430/70247023.webp?s=c3780381813a01c3d65045c77d86b828c149c59c",
+      "url": "https://www.vinted.pt/items/11257918249-mincraft-wiiu-java-edition",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 130
+      }
+    },
+    {
+      "id": "11258160573",
+      "title": "1 Wiimote & 1 Nunchuk Nintendo Wii Wii U",
+      "price": "16.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00d08_weGsJmVmU7w5EKRap3JZu4HX/310x430/01572c2f.webp?s=592729e42c6a902399d42f86674714b8b461fde1",
+      "url": "https://www.vinted.pt/items/11258160573-1-wiimote-1-nunchuk-nintendo-wii-wii-u",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii U"
+      ],
+      "triage": {
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii U is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 104
+      }
+    },
+    {
+      "id": "11258100002",
+      "title": "Yu-Gi-Oh Capsule Monster Coliseo - PlayStation 2 PS2",
+      "price": "16.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_02299_aMU9LUVZDT1FuFEkbAPXKiXg/310x430/fa0deaf4.webp?s=1e0e446c9fc672c2545434d75430a76e6714f78d",
+      "url": "https://www.vinted.pt/items/11258100002-yu-gi-oh-capsule-monster-coliseo-playstation-2-ps2",
       "seller": {
         "username": null,
         "rating": null,
@@ -2945,22 +3252,61 @@
         "reasons": [
           "PS2 is explicit in title"
         ],
-        "warnings": [],
-        "sourceIndex": 36
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 71
       }
     },
     {
-      "id": "11257623336",
-      "title": "2 mandos ps2",
-      "price": "29.00",
+      "id": "10997049361",
+      "title": "Hitman 2 GameCube",
+      "price": "17.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01e36_76TXDoEiS8VfH37JtX6HN22V/310x430/683f40a5.webp?s=927804b9019397536e6c5d32695d99f36567e6b0",
-      "url": "https://www.vinted.pt/items/11257623336-2-mandos-ps2",
+      "photoUrl": "https://images1.vinted.net/t/03_020a3_dinTie6gwXHrWGezJHxNNdmP/310x430/326ccfc0.webp?s=1c7d6bf2c72da8d5a4c4b16f233013b4bce823b0",
+      "url": "https://www.vinted.pt/items/10997049361-hitman-2-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 32
+      }
+    },
+    {
+      "id": "11258188372",
+      "title": "Harry Potter et le Prince de Sang Mêlé Playstation 2 complet",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0266d_NNBZ75MzUP1xEyBE5X4PgnbK/310x430/5773dbaf.webp?s=e7623a995f3df8246f1da2d98e65e43a8d4312fb",
+      "url": "https://www.vinted.pt/items/11258188372-harry-potter-et-le-prince-de-sang-mele-playstation-2-complet",
       "seller": {
         "username": null,
         "rating": null,
@@ -2985,17 +3331,17 @@
       }
     },
     {
-      "id": "11254163321",
-      "title": "Juego OutRun 2006 Coast 2 Coast para Playstation 2 PS2",
-      "price": "29.95",
+      "id": "11258127499",
+      "title": "Jak 3 PS2 completo Pal España",
+      "price": "24.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00d29_XyXpQHyvmJRnoRb4YuXo1LPn/310x430/49f8361d.webp?s=f7b022e36902e79a700c82cad00e3c5ca1e15fc9",
-      "url": "https://www.vinted.pt/items/11254163321-juego-outrun-2006-coast-2-coast-para-playstation-2-ps2",
+      "photoUrl": "https://images1.vinted.net/t/06_004f9_Z3VTb6v1GdEWFH52WCHsZnE8/310x430/d3dfb5db.webp?s=3b8df05c720681408a696e6cd60de02bbd782c98",
+      "url": "https://www.vinted.pt/items/11258127499-jak-3-ps2-completo-pal-espana",
       "seller": {
         "username": null,
         "rating": null,
@@ -3016,21 +3362,128 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 53
+        "sourceIndex": 47
       }
     },
     {
-      "id": "11079358830",
-      "title": "The Suffering PS2 Pal Ita (leggere descrizione)",
-      "price": "30.00",
+      "id": "11258157123",
+      "title": "Crash bandicoot la venganza de Cortex ps2 completo",
+      "price": "24.90",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_02447_vqQgF5Ekri1tQoXrW2fX6qJS/310x430/b23a3f47.webp?s=95c66ed8e3c155c25a8c5bb71da0bd56b897df02",
+      "url": "https://www.vinted.pt/items/11258157123-crash-bandicoot-la-venganza-de-cortex-ps2-completo",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 33
+      }
+    },
+    {
+      "id": "11258191450",
+      "title": "Metal Slug 3 PS2 Import Japonais SNK",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_0236a_AxEexhSfTJhZqDshSUAw8VTW/310x430/641dc7f2.webp?s=da20120b683e4d928876d9bbd69c4d6de55857ef",
+      "url": "https://www.vinted.pt/items/11258191450-metal-slug-3-ps2-import-japonais-snk",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Possible Japanese/NTSC-J version"
+        ],
+        "sourceIndex": 16
+      }
+    },
+    {
+      "id": "10997008533",
+      "title": "Lara Croft Tomb Raider GameCube",
+      "price": "25.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00b60_XBTSAXLcQfAJvG5hmj6A7CTZ/310x430/a9bd1455.webp?s=ae8f8c8ae49f5627a050c70f2dee253894c9ecf0",
-      "url": "https://www.vinted.pt/items/11079358830-the-suffering-ps2-pal-ita-leggere-descrizione",
+      "photoUrl": "https://images1.vinted.net/t/06_00cf1_5r1EVdCEUAW4BLkEf2HrmPne/310x430/17d33626.webp?s=3c42cd82b14b924d5357b0381443590f2474ad32",
+      "url": "https://www.vinted.pt/items/10997008533-lara-croft-tomb-raider-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 28
+      }
+    },
+    {
+      "id": "11258119059",
+      "title": "x2 Spyro PlayStation 2",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01f0b_v3Tk6hfbQJf6GUWQjDs64Guz/310x430/a75671f2.webp?s=4acff6987ba1717021ea412946cb2f81eb38d480",
+      "url": "https://www.vinted.pt/items/11258119059-x2-spyro-playstation-2",
       "seller": {
         "username": null,
         "rating": null,
@@ -3051,161 +3504,231 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 10
+        "sourceIndex": 59
       }
     },
     {
-      "id": "11256693370",
-      "title": "Pikmin 3 wii u",
+      "id": "11257702770",
+      "title": "Drakengard PS2 - Gioco Multilingua ITA Completo Ottimo",
+      "price": "29.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0067a_UgXenVhSife4zEURbV2KoxEv/310x430/84efb8cd.webp?s=4ccb343ea6968dc188b14a10b45a6c7c697b893c",
+      "url": "https://www.vinted.pt/items/11257702770-drakengard-ps2-gioco-multilingua-ita-completo-ottimo",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 46
+      }
+    },
+    {
+      "id": "11258147042",
+      "title": "Jeux vidéo playstation 2 complet fifa 13 fonctionne très bien livraison rapide et soigné",
+      "price": "38.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01b8c_4fLY6aKxEtvcjhXUKtQZPFGR/310x430/2d0ac0d7.webp?s=4766bd73c3636d736aee5b1ea3cb8017e3cec833",
+      "url": "https://www.vinted.pt/items/11258147042-jeux-video-playstation-2-complet-fifa-13-fonctionne-tres-bien-livraison-rapide-et-soigne",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 44
+      }
+    },
+    {
+      "id": "11258231979",
+      "title": "Lotto 8 Giochi PS2 PlayStation 2 (Saint Seiya, Naruto, Tekken 4, XIII, Prince of Persia)",
       "price": "39.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Novo sem etiquetas",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_018ad_NDPBQdNpLaWZuUA7PoeQ5s6b/310x430/5a88130c.webp?s=7d9b25b6b47894917e1cdea184ca2f417a3fdcff",
-      "url": "https://www.vinted.pt/items/11256693370-pikmin-3-wii-u",
+      "photoUrl": "https://images1.vinted.net/t/03_0205f_ZeSrBLts5cNu5J6tNCzGskvC/310x430/b1d80340.webp?s=41b865cfddb004873adeae90823ad7ee9311e2d7",
+      "url": "https://www.vinted.pt/items/11258231979-lotto-8-giochi-ps2-playstation-2-saint-seiya-naruto-tekken-4-xiii-prince-of-persia",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Wii U"
+        "PS2"
       ],
       "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "Wii U is explicit in title"
+          "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 112
+        "sourceIndex": 8
       }
     },
     {
-      "id": "11257068796",
-      "title": "Bayonetta 1 + 2 édition spéciale Wii U, coffret complet",
+      "id": "11258121170",
+      "title": "4 Wiimotes Remote Noires Blanches Black White Wii Wii U",
       "price": "40.00",
       "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo sem etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01008_t9YRoSUU6wifNTQVWqZkzmg4/310x430/83d816ec.webp?s=7eafc1e77a6eaf29219d52ee0d89c672cff03598",
-      "url": "https://www.vinted.pt/items/11257068796-bayonetta-1-2-edition-speciale-wii-u-coffret-complet",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii U"
-      ],
-      "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii U is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 125
-      }
-    },
-    {
-      "id": "11257488031",
-      "title": "Devil my cry 3 (ps2) realese",
-      "price": "45.00",
-      "currency": "EUR",
-      "brand": null,
+      "brand": "Bigben",
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_008c4_CLD5vRU9vdCwpG5rN8DB3YuE/310x430/56776184.webp?s=50089b9add73eaf8cd68aaea55fe7808ee0450a8",
-      "url": "https://www.vinted.pt/items/11257488031-devil-my-cry-3-ps2-realese",
+      "photoUrl": "https://images1.vinted.net/t/02_024ac_8X1hY3jKhe5Vhk4BugNpo4WQ/310x430/4b23532a.webp?s=324ddfcb1524817cafa9bcb6625fbf8f76463ea4",
+      "url": "https://www.vinted.pt/items/11258121170-4-wiimotes-remote-noires-blanches-black-white-wii-wii-u",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS2"
+        "Wii U"
       ],
       "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS2 is explicit in title"
+          "Wii U is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 68
+        "sourceIndex": 109
       }
     },
     {
-      "id": "11257388852",
-      "title": "Gta playstation 2",
-      "price": "45.00",
+      "id": "11258114165",
+      "title": "4 Wiimotes Remote Blanches Noires White Black Wii Wii U",
+      "price": "40.00",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Bigben",
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00ae9_kapqRXiqWRzK4eKjCRcW2ngV/310x430/3591f39e.webp?s=0d63372958687b408f4412b4f2e54f6b5fad66d9",
-      "url": "https://www.vinted.pt/items/11257388852-gta-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/03_01363_Qztcwa6A4AaB6vkdMADnTm6W/310x430/02042594.webp?s=365a6f9c976916b4c2187a716843eb6b245ca16d",
+      "url": "https://www.vinted.pt/items/11258114165-4-wiimotes-remote-blanches-noires-white-black-wii-wii-u",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS2"
+        "Wii U"
       ],
       "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
+        "category": "wii-u",
+        "label": "Wii U",
+        "platform": "Wii U",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS2 is explicit in title"
+          "Wii U is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 91
+        "sourceIndex": 111
       }
     },
     {
-      "id": "11257470848",
-      "title": "Silent Hill 4: The Room PS2 PAL italiano completo e testato",
+      "id": "11257672668",
+      "title": "Sega GameCube pocket station",
+      "price": "50.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_02492_nsLF2d4qM2F1FfzPT2QeazH3/310x430/05504ef6.webp?s=6a70eb4074e3e46b9c21f416f2928faee5839350",
+      "url": "https://www.vinted.pt/items/11257672668-sega-gamecube-pocket-station",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 5
+      }
+    },
+    {
+      "id": "11258104148",
+      "title": "Cover plate varie per new Nintendo 3ds",
       "price": "79.00",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Bom",
+      "condition": "Novo sem etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0152c_uFguqsw7BHNnS9HaeX6U8Mqo/310x430/51090d62.webp?s=811251a4799b72ad4fabbf2688b0daeebbf07c4f",
-      "url": "https://www.vinted.pt/items/11257470848-silent-hill-4-the-room-ps2-pal-italiano-completo-e-testato",
+      "photoUrl": "https://images1.vinted.net/t/04_016ed_sTDSxTEyLmx89enhYutCs3pY/310x430/468442a1.webp?s=56ba3615c8db619b6e63fbaca4c6eb2b53008f32",
+      "url": "https://www.vinted.pt/items/11258104148-cover-plate-varie-per-new-nintendo-3ds",
       "seller": {
         "username": null,
         "rating": null,
@@ -3215,67 +3738,103 @@
         "PS2"
       ],
       "triage": {
-        "category": "ps2",
-        "label": "PS2",
-        "platform": "PS2",
+        "category": "3ds",
+        "label": "3DS",
+        "platform": "3DS",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS2 is explicit in title"
+          "3DS is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 75
+        "sourceIndex": 64
       }
     },
     {
-      "id": "11257190601",
-      "title": "Xenoblade Chronicles X – Limited Edition | Nintendo Wii U",
+      "id": "11258120358",
+      "title": "Wacky Racers ps1 PlayStation pal español",
       "price": "79.99",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Novo com etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0081c_kX5FQ1oo8o9kViazroy7CTa6/310x430/5cfc8796.webp?s=fbc8a5f5a9a9eff01f7c2e6d6b8de0df83b4a9dd",
-      "url": "https://www.vinted.pt/items/11257190601-xenoblade-chronicles-x-limited-edition-nintendo-wii-u",
+      "photoUrl": "https://images1.vinted.net/t/05_02437_uVkyQ4YBNDCjWm6UAwxftXGy/310x430/73998a96.webp?s=7e3cbc4c0bcee14665fede47b00a6c25cc422c90",
+      "url": "https://www.vinted.pt/items/11258120358-wacky-racers-ps1-playstation-pal-espanol",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Wii U"
+        "PS2"
       ],
       "triage": {
-        "category": "wii-u",
-        "label": "Wii U",
-        "platform": "Wii U",
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "Wii U is explicit in title"
+          "PS1 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 130
+        "sourceIndex": 55
       }
     },
     {
-      "id": "11257608517",
-      "title": "Giochi PlayStation 2",
-      "price": "80.00",
+      "id": "11257782038",
+      "title": "Super Mario Sunshine Nintendo GameCube Complet Usa",
+      "price": "85.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_024e6_jcHegLjZzeZU4TMLco6xd2WC/310x430/9a36f6d1.webp?s=4b6024cf4eb35525e5fa85ec83429cc8875decf4",
+      "url": "https://www.vinted.pt/items/11257782038-super-mario-sunshine-nintendo-gamecube-complet-usa",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Bundle Retro",
+        "Wii U"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 4
+      }
+    },
+    {
+      "id": "11258034303",
+      "title": "Virtua Cop Elite Edition Ps2 avec 2 pistolets jeu à 2 joueurs fonctionnel",
+      "price": "89.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00a44_xHsuLk5jDwqFB6S66FCbaegq/310x430/861fa0c4.webp?s=c5d3deed360fa31dee5519fd967f10c0bd71dc07",
-      "url": "https://www.vinted.pt/items/11257608517-giochi-playstation-2",
+      "photoUrl": "https://images1.vinted.net/t/06_01964_mDSMPetfe6UK9ap2TLf8ofBz/310x430/d8584a74.webp?s=0d61c1264fef571823be47d473d5dd2a3be45aa9",
+      "url": "https://www.vinted.pt/items/11258034303-virtua-cop-elite-edition-ps2-avec-2-pistolets-jeu-a-2-joueurs-fonctionnel",
       "seller": {
         "username": null,
         "rating": null,
@@ -3296,7 +3855,77 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 26
+        "sourceIndex": 100
+      }
+    },
+    {
+      "id": "11258120097",
+      "title": "Harry Potter e la Pietra Filosofale Sony PlayStation 2 ps2",
+      "price": "100.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_018b0_N8BiEo7GNWU2NfS1duoDEH1c/310x430/7db8508a.webp?s=10aa67ed7a692d5f03a764b9659f23fdbf29a8f3",
+      "url": "https://www.vinted.pt/items/11258120097-harry-potter-e-la-pietra-filosofale-sony-playstation-2-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 56
+      }
+    },
+    {
+      "id": "11258085333",
+      "title": "Sony PlayStation 2 SCPH-50004 SS Satin Silver Silver Prestige Line con scatola e accessori",
+      "price": "250.00",
+      "currency": "EUR",
+      "brand": "PlayStation",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_01ad5_Vdn6q7s9Fu1ZZZX8KeYuXXy5/310x430/d0c57baf.webp?s=eee0e239966b217a5cd6ffd56a9f1c9381c95ee8",
+      "url": "https://www.vinted.pt/items/11258085333-sony-playstation-2-scph-50004-ss-satin-silver-silver-prestige-line-con-scatola-e-accessori",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 43
       }
     }
   ]
