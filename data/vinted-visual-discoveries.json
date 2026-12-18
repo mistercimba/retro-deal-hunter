@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T13:24:03.135Z",
-    "sourceReviewGeneratedAt": "2026-12-18T13:22:58.125Z",
-    "sourceCandidatesGeneratedAt": "2026-12-18T13:21:22.837Z",
+    "generatedAt": "2026-12-18T14:23:39.432Z",
+    "sourceReviewGeneratedAt": "2026-12-18T14:22:31.360Z",
+    "sourceCandidatesGeneratedAt": "2026-12-18T14:21:20.790Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 90,
-    "visualInputCount": 91,
+    "freshCandidateInputCount": 87,
+    "visualInputCount": 88,
     "enabled": true,
-    "eligibleCount": 91,
+    "eligibleCount": 88,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 8,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 71,
-      "bundle": 7,
-      "other": 4
+      "ps1-ps2": 83,
+      "bundle": 2,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 5,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 70,
-      "bundle": 6,
-      "other": 4
+      "ps1-ps2": 80,
+      "bundle": 1,
+      "other": 1
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 85,
+    "deferredByBudget": 82,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,256 +75,21 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11255581566",
-      "title": "The legend of zelda botw jeux vidéo Wii u",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11255581566-the-legend-of-zelda-botw-jeux-video-wii-u",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Breath of the Wild",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8288ebf7e65817f1ce1ad2eb7cf0c82dfb4c15ea9257d94c9984608027b101d8"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11157481508",
-      "title": "The Legend of Zelda Twilight Princess HD - Edition collector Nintendo Wii U - Pal",
-      "price": "219.99",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11157481508",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Twilight Princess HD Limited Edition",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Twilight Princess HD Limited Edition",
-            "platform": "Wii U",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 219.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 219.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0045
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 219.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f08d0bb0fac7d4a967b3e8768420cde8c642540486a2e3c06d9d436a87cda189"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11157397669",
-      "title": "Steamworld Collection - Nintendo Wii U - Pal fr",
-      "price": "39.99",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11157397669",
-      "components": [
-        {
-          "label": "SteamWorld Collection",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "SteamWorld Collection",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 39.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8eb17aae849f5cd4741c5f8846dca09329e302f1413b6488b6bbf4165c907b1d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11256015314",
-      "title": "PS2 set 6 games compleet LOTR Spyro Avatar ProStreet",
-      "price": "40.00",
+      "listingId": "11256368107",
+      "title": "Lote 5 Juegos PS2 (PlayStation 2)",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11256015314-ps2-set-6-games-compleet-lotr-spyro-avatar-prostreet",
+      "url": "https://www.vinted.pt/items/11256368107-lote-5-juegos-ps2-playstation-2",
       "components": [
         {
-          "label": "Avatar: The Last Airbender",
+          "label": "Buzz! The Sports Quiz",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -336,7 +101,7 @@
           ]
         },
         {
-          "label": "Brothers in Arms: Earned in Blood",
+          "label": "Dance Factory",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -348,7 +113,7 @@
           ]
         },
         {
-          "label": "Colin McRae Rally 2005",
+          "label": "EyeToy: Play",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -360,7 +125,7 @@
           ]
         },
         {
-          "label": "The Lord of the Rings: The Third Age",
+          "label": "High School Musical 3: Senior Year Dance!",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -372,22 +137,10 @@
           ]
         },
         {
-          "label": "Need for Speed ProStreet",
+          "label": "SingStar",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spyro: Enter the Dragonfly",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -402,7 +155,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Avatar: The Last Airbender",
+            "title": "Buzz! The Sports Quiz",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -416,7 +169,7 @@
             ]
           },
           {
-            "title": "Brothers in Arms: Earned in Blood",
+            "title": "Dance Factory",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -430,7 +183,7 @@
             ]
           },
           {
-            "title": "Colin McRae Rally 2005",
+            "title": "EyeToy: Play",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -444,7 +197,7 @@
             ]
           },
           {
-            "title": "The Lord of the Rings: The Third Age",
+            "title": "High School Musical 3: Senior Year Dance!",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -458,23 +211,8 @@
             ]
           },
           {
-            "title": "Need for Speed ProStreet",
+            "title": "SingStar",
             "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spyro: Enter the Dragonfly",
-            "platform": "PS2",
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -487,20 +225,99 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8ebfe337d8f6fd0569ba804319fc8257ee1ccac8014fe2b1199b602f1e3e532e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11253654867",
+      "title": "collection Harry potter - playstation 2",
+      "price": "59.99",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11253654867",
+      "components": [
+        {
+          "label": "Harry Potter Collection",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Collection",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Harry Potter Collection",
+            "platform": "PS2",
+            "edition": "Collection",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 59.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 59.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0167
         },
         "evidence": {
           "positive": {
@@ -509,27 +326,111 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 59.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "391de4dca97f1f5d09fa319104c236b18a231f132bb9803f7df1677f8883aaeb"
+      "visualInputFingerprint": "c9f1c2432cb5f016fe07694dd4c76c429143f0a05f420af29979f97560c4138b"
     },
     {
       "source": "vinted",
-      "listingId": "11255981239",
-      "title": "Prince of Persia Les Deux Royaumes / The Two Thrones sur GameCube",
-      "price": "9.99",
+      "listingId": "11256208220",
+      "title": "Consola Nintendo Wii preta Sports Resort Pack + caixa + 2 comandos + 5 jogos + uDraw + extras",
+      "price": "170.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11255981239-prince-of-persia-les-deux-royaumes-the-two-thrones-sur-gamecube",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11256208220-consola-nintendo-wii-preta-sports-resort-pack-caixa-2-comandos-5-jogos-udraw-extras",
       "components": [
         {
-          "label": "Prince of Persia: Les Deux Royaumes",
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": "Sports Resort Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "edition": "Sports Resort Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 170,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 170,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0059
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 170,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ee80da217448153f8147a2f24c88c4c4357a9013f07dba44369a974a2a15d332"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11256333689",
+      "title": "Baldur's Gate Dark Alliance cube complet jeux vidéo GameCube",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11256333689-baldurs-gate-dark-alliance-cube-complet-jeux-video-gamecube",
+      "components": [
+        {
+          "label": "Baldur's Gate: Dark Alliance",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -547,7 +448,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Prince of Persia: Les Deux Royaumes",
+            "title": "Baldur's Gate: Dark Alliance",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -572,13 +473,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.99,
+        "effectiveListingPrice": 45,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.99,
+          "bundleUnitPrice": 45,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1001
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -587,7 +488,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.99,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -595,7 +496,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f04285c620155e9265d4f509f46e66abaed28c0ddaf7dee8e6732ded44f609f6"
+      "visualInputFingerprint": "d3cd8dcd62554f9884e53ec231b663f8f7a3d99d45fb5a920b5c00579b83bc44"
     }
   ]
 }

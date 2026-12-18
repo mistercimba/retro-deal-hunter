@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T13:22:58.125Z
+Generated: 2026-12-18T14:22:31.360Z
 Detail provider: direct-browser
-New candidates received: 141
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 440
-Uncached candidates before retention: 440
+Review queue considered: 400
+Uncached candidates before retention: 400
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 140 (0 stale + 140 over capacity)
+Evicted by queue retention: 100 (0 stale + 100 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche assez rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux ex… | — | [Open on Vinted](https://www.vinted.pt/items/11249242421-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | The Legend of Zelda sur Nintendo NES | 79.00 EUR | — | NES confirmed | The Legend of Zelda sur Nintendo NES - Je vends le jeu The Legend of Zelda sur Nintendo NES, idéal pour les amateurs de jeux rétro et d'aventure. - Titre : The Legend of Zelda - Type de produit : Jeu… | — | [Open on Vinted](https://www.vinted.pt/items/11234213104-the-legend-of-zelda-sur-nintendo-nes) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance GBA SP Zelda + Chargeur + The Minish Cap TBE De Fonctionnement — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES cartouche dorée PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda botw jeux vidéo Wii u — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 5 Juegos PS2 (PlayStation 2) — remains in bounded persistent queue; detail budget exhausted for this run
