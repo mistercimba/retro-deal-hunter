@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T07:24:27.449Z",
-    "sourceReviewGeneratedAt": "2026-12-18T07:23:35.941Z",
-    "sourceCandidatesGeneratedAt": "2026-12-18T07:21:45.137Z",
+    "generatedAt": "2026-12-18T08:23:33.862Z",
+    "sourceReviewGeneratedAt": "2026-12-18T08:22:31.429Z",
+    "sourceCandidatesGeneratedAt": "2026-12-18T08:21:30.417Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 120,
-    "visualInputCount": 121,
+    "freshCandidateInputCount": 24,
+    "visualInputCount": 25,
     "enabled": true,
-    "eligibleCount": 121,
+    "eligibleCount": 25,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 1,
-      "ps1-ps2": 55,
-      "bundle": 34,
-      "other": 28
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 19,
+      "bundle": 3,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "gamecube": 0,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 52,
-      "bundle": 33,
-      "other": 28
+      "ps1-ps2": 15,
+      "bundle": 2,
+      "other": 2
     },
-    "completedCount": 5,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 115,
+    "deferredByBudget": 19,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,619 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 5,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 5,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 2
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11238477992",
-      "title": "Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move )",
-      "price": "115.00",
-      "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11238477992-console-nintendo-game-boy-pocket-argentee-3-jeux-zelda-tetris-bust-a-move",
-      "components": [
-        {
-          "label": "Nintendo Game Boy Pocket",
-          "type": "console",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 2,
-          "sourceImageIndexes": [
-            2
-          ]
-        },
-        {
-          "label": "Bust-A-Move 3 DX",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Link's Awakening",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Tetris",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Game Boy Pocket",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 2,
-            "sourceImageIndexes": [
-              2
-            ]
-          },
-          {
-            "title": "Bust-A-Move 3 DX",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Link's Awakening",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Tetris",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 115,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 28.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0348
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 115,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "768cd88b227e790444c9f42f74a6ef444bc96686390ab5d86e59b7c515a8a605"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11224194387",
-      "title": "Lote 3 ps2",
-      "price": "10.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11224194387-lote-3-ps2",
-      "components": [
-        {
-          "label": "MaxXXed Out Racing",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Naruto: Ultimate Ninja 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "WWE SmackDown! Here Comes the Pain",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "MaxXXed Out Racing",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Naruto: Ultimate Ninja 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "WWE SmackDown! Here Comes the Pain",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 10,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "27e3a308f6b6f5c13f252b125a73a45d03eb790fb8ab46fce03caef4d34a50b1"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11228496520",
-      "title": "🇪🇸Lote 4 juegos PS2",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11228496520-lote-4-juegos-ps2",
-      "components": [
-        {
-          "label": "Mission: Impossible - Operation Surma",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Piratas del Caribe: La Leyenda de Jack Sparrow",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Syphon Filter: The Omega Strain",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "True Crime: New York City",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mission: Impossible - Operation Surma",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Piratas del Caribe: La Leyenda de Jack Sparrow",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Syphon Filter: The Omega Strain",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "True Crime: New York City",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d942c3e2cf5103e1b27e1ee496d48b8a93dccb702b16eaa99c6f42ad2e76fb6e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11228830613",
-      "title": "Lote de 11 juegos de Playstation 2 y 3 + cámara",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11228830613-lote-de-11-juegos-de-playstation-2-y-3-camara",
-      "components": [
-        {
-          "label": "Grand Theft Auto: San Andreas",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Grand Theft Auto: San Andreas",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 50,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1ca0af239a90b3584cc060e11a38438e3cedadcf4af18f2e9edf0aecab297255"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11249307356",
-      "title": "Pokemon Colosseum + Pokemon Box Gamecube",
-      "price": "185.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11249307356-pokemon-colosseum-pokemon-box-gamecube",
-      "components": [
-        {
-          "label": "Pokemon Colosseum",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pokemon Colosseum",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 185,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 185,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0054
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 185,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e5b91c8d3c33918708e4c6ef8447b0404eeea57de1330cc84ad99e4e6fa1d2fc"
-    }
-  ]
+  "items": []
 }

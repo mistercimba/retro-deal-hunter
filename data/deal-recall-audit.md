@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-18T07:24:34.862Z
+Generated: 2026-12-18T08:23:37.132Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Queue selection: eligible 3; selected 3; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -118,7 +118,6 @@ Reconciled: eligible true; selected true; deferred true
 | [Nintendo Switch com jogo Zelda e acessórios](https://www.olx.pt/d/anuncio/nintendo-switch-com-jogo-zelda-e-acessrios-IDJBp7T.html) | Zelda, Bundles, High Priority | 2026-09-24T23:24:04.233Z | 2026-09-27T11:31:55.382Z | 60.131 | 10 | — | detail-queue-capacity |
 | [Pack inteiro de consola Wii + 2 comandos + 1 comando clássico pro + 2 acessórios nunchuk](https://www.olx.pt/d/anuncio/pack-inteiro-de-consola-wii-2-comandos-1-comando-clssico-pro-2-acessrios-nunchuk-IDJB28L.html) | Bundles, High Priority | 2026-09-22T11:24:23.704Z | 2026-09-24T23:31:58.798Z | 60.126 | 10 | — | detail-queue-capacity |
 | [Conjunto jogo Wii Sports + Acessórios Nintendo Wii](https://www.olx.pt/d/anuncio/conjunto-jogo-wii-sports-acessrios-nintendo-wii-IDJ67yB.html) | Bundles, High Priority | 2026-09-21T05:36:59.206Z | 2026-09-22T23:31:17.695Z | 41.905 | 10 | — | detail-queue-capacity |
-| [Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual](https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html) | Bundles, High Priority | 2026-12-03T02:23:53.858Z | 2026-12-04T14:31:17.013Z | 36.123 | 10 | Pass | partial-bundle-coverage |
 | [Conjunto Nintendo Wii::Consola e acessórios](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-e-acessrios-IDJL6oq.html) | Bundles, High Priority | 2026-12-11T02:24:08.249Z | 2026-12-12T08:29:52.395Z | 30.096 | 10 | — | detail-queue-capacity |
 | [Conjunto Nintendo Wii::Consola, Jogos e acessórios](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-jogos-e-acessrios-IDJL6Ai.html) | Bundles, High Priority | 2026-12-10T23:25:19.722Z | 2026-12-12T05:29:20.143Z | 30.067 | 10 | — | detail-queue-capacity |
 | [23 jogos para a Playstation 2 (ps2)](https://www.olx.pt/d/anuncio/23-jogos-para-a-playstation-2-ps2-IDJBEhc.html) | PS1/PS2, Bundles, High Priority | 2026-09-30T23:23:58.095Z | 2026-10-04T02:59:15.619Z | 75.588 | 9 | — | detail-queue-capacity |
@@ -496,33 +495,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
 - **Persisted snapshot/history rows considered:** 1196
-- **Known timing timelines (historical + rigorous):** 826
+- **Known timing timelines (historical + rigorous):** 825
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 762
+- **Unique post-deploy instrumented timelines:** 761
 - **Complete T0 → T4 timelines:** 97 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 762 | 97 | 28.0% | 72.122 | 77.04 |
-| High Priority | 679 | 75 | 29.3% | 62.005 | 50.142 |
+| All eligible | 761 | 97 | 28.0% | 72.122 | 77.04 |
+| High Priority | 678 | 75 | 29.3% | 62.005 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 200 | 63 | 56.0% | 6.144 | 12.229 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 222 | 0 | 18.9% | 78.009 | 126.312 |
-| Bundles | 475 | 15 | 20.2% | 70.001 | 144.226 |
+| Bundles | 474 | 15 | 20.3% | 70.001 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 3
+- **selected_total:** 3
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 8
-- **fresh_unattempted_selected:** 8
+- **fresh_unattempted_total:** 3
+- **fresh_unattempted_selected:** 3
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -536,24 +535,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.1111
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0 | 0.01 | 0.01 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 3 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 3 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 97 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 762 | 6.11 | 21.59 | 72.12 | 1752.08 |
-| t1_to_t2_detail_fetch | 762 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 761 | 6.11 | 21.59 | 72.12 | 1752.08 |
+| t1_to_t2_detail_fetch | 761 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 97 | 0.06 | 0.09 | 3.02 | 99.04 |
 | t3_to_t4_final_decision | 97 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 305 | 6.19 | 36.16 | 77.04 | 1752.13 |

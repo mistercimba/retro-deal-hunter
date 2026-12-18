@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T07:23:35.941Z
+Generated: 2026-12-18T08:22:31.429Z
 Detail provider: direct-browser
-New candidates received: 172
+New candidates received: 40
 Carried from previous queue: 299
-Review queue considered: 471
-Uncached candidates before retention: 469
+Review queue considered: 339
+Uncached candidates before retention: 338
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 169 (0 stale + 169 over capacity)
+Evicted by queue retention: 38 (0 stale + 38 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Game Boy | Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) | 115.00 EUR | — | Game Boy confirmed | Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) - Je vends ma console Nintendo Game Boy Pocket (modèle argenté) accompagnée de 3 jeux Game Boy : Console Game Boy Pock… | — | [Open on Vinted](https://www.vinted.pt/items/11238477992-console-nintendo-game-boy-pocket-argentee-3-jeux-zelda-tetris-bust-a-move) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une cartouche unique. Cette compilation Zelda demeure la plus complète jamais sortie sur GBA — de la NES origi… | — | [Open on Vinted](https://www.vinted.pt/items/11246132633-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,8 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Skyward Sword Edition limitée - Nintendo Wii - Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Ocarina of Time 3D Nintendo 3DS – cartouche EUR + boîtier d’un autre Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Zelda link’s Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
+- Playstation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Oportunidades Lote número 1 juegos de pc precio 4e por unidad — Explicit unsupported platform in title
-- Lote 2 Juegos PC Pro Cycling Manager 08 Snowboard — Explicit unsupported platform in title
+- accessoires wii — Obvious non-game/accessory/packaging listing
