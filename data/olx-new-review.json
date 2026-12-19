@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T02:24:03.087Z",
+    "generatedAt": "2026-12-19T05:24:06.992Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 252,
+    "feedbackSuppressedCount": 251,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 166,
+      "terminal-card:unsupported-platform": 164,
       "terminal-card:per-item-catalogue": 14,
-      "terminal-card:standalone-accessory": 70,
+      "terminal-card:standalone-accessory": 71,
       "listing:notInterested": 1,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1578,
-    "candidates": 1,
-    "eligible": 91,
-    "newCandidates": 1,
+    "directLinksFound": 1577,
+    "candidates": 4,
+    "eligible": 118,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 20009,
-    "reviewQueueRemaining": 20009,
+    "detailDeferred": 19979,
+    "reviewQueueRemaining": 19979,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -86,7 +86,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -97,7 +97,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -120,7 +120,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -141,7 +141,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -219,7 +219,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -252,7 +252,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -274,7 +274,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -296,7 +296,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -361,7 +361,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -470,28 +470,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 4,
-      "completedThisRun": 91,
-      "cacheHitsThisRun": 87,
+      "queuedForVisual": 90,
+      "attemptedListings": 5,
+      "completedThisRun": 89,
+      "cacheHitsThisRun": 84,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 0,
-      "noImagesThisRun": 0,
-      "imagesSelected": 13,
+      "noImagesThisRun": 1,
+      "imagesSelected": 19,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 24368,
+      "elapsedMs": 32356,
       "provider": {
-        "apiRequests": 5,
+        "apiRequests": 6,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 4,
+        "fallbackApiRequests": 5,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -501,7 +501,8 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 228
+        "completed": 256,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -510,7 +511,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,37 +520,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIqxyo",
-      "url": "https://www.olx.pt/d/anuncio/lote-cds-de-euro-demos-ps1-IDIqxyo.html",
-      "title": "Lote cds de Euro Demos ps1",
-      "description": "Lote de Euro demos Euro demos do n°50 ao 80 Euro demo n°46 ao 72. OPSM demo do n73 ao 80 Três cds demos aparte Total de 33 cds de demos 4€ por cada cd",
-      "price": 4,
+      "id": "IDJAahc",
+      "url": "https://www.olx.pt/d/anuncio/8-jogos-gamecube-IDJAahc.html",
+      "title": "8 jogos gamecube",
+      "description": "8 jogos gamecube todos em bom estado, 6 deles com manuais, o mickey e o wwe so tem aquele manual preto gamecube, o preco é por todos e so vao todos juntos, posso mandar por ctt com portes ja incluidos so em correio normal, registado é por conta do comprador, entrego em mao na ilha terceira num local a combinar.",
+      "price": 55,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/n3wtekiju2o41-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/iyqwexgmolq23-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/n3wtekiju2o41-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/n3wtekiju2o41-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iyqwexgmolq23-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iyqwexgmolq23-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T02:33:22.771Z",
+      "fetchedAt": "2026-12-19T05:30:30.798Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote cds de Euro Demos ps1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": 4,
+        "advertisedTitle": "8 jogos gamecube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": 55,
         "currency": "EUR",
-        "description": "Lote de Euro demos Euro demos do n°50 ao 80 Euro demo n°46 ao 72. OPSM demo do n73 ao 80 Três cds demos aparte Total de 33 cds de demos 4€ por cada cd",
+        "description": "8 jogos gamecube todos em bom estado, 6 deles com manuais, o mickey e o wwe so tem aquele manual preto gamecube, o preco é por todos e so vao todos juntos, posso mandar por ctt com portes ja incluidos so em correio normal, registado é por conta do comprador, entrego em mao na ilha terceira num local a combinar.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/n3wtekiju2o41-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/n3wtekiju2o41-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iyqwexgmolq23-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iyqwexgmolq23-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 8,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -558,8 +559,8 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Euro Demo / OPSM Demo Discs Lot",
-            "platform": "PS1",
+            "label": "Harry Potter and the Goblet of Fire",
+            "platform": "GameCube",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
@@ -569,17 +570,122 @@
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Scorpion King: Rise of the Akkadian",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Magical Mirror Starring Mickey Mouse",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyond Good & Evil",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "WWE WrestleMania X8 / Day of Reckoning (Day of Reckoning)",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "RedCard 2003",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "NHL 2004",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Resident Evil Zero",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
           },
           {
             "type": "item-count",
-            "label": "Demo Discs",
-            "platform": "PS1",
+            "label": "8 jogos gamecube",
+            "platform": "GameCube",
             "edition": null,
             "region": null,
-            "confidence": 0.9,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 33,
+            "count": 8,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -596,8 +702,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote cds de Euro Demos ps1",
-          "advertisedPlatform": "PS1",
+          "advertisedTitle": "8 jogos gamecube",
+          "advertisedPlatform": "GameCube",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -606,41 +712,43 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS1",
-      "identifiedTarget": "PS1",
+      "platform": "GameCube",
+      "identifiedTarget": "GameCube",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 80,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps1",
+          "label": "GameCube",
+          "query": "jogos gamecube",
           "overlapTerms": [
-            "lote",
-            "ps1"
+            "gamecube"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "overlapTerms": [
+            "gamecube"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 4,
+      "dealScore": 100,
+      "effectivePrice": 55,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 4,
-        "effectivePrice": 4,
+        "advertisedPrice": 55,
+        "effectivePrice": 55,
         "saleMode": "advertised",
         "note": null
       },
@@ -648,8 +756,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote ps1"
+          "label": "GameCube",
+          "query": "jogos gamecube"
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo"
         }
       ],
       "verdict": "REVIEW",
@@ -662,27 +774,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 4,
+        "headlinePriceEur": 55,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 4,
+        "effectivePriceEur": 55,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Lote de Euro demos Euro demos do n°50 ao 80 Euro demo n°46 ao 72. OPSM demo do n73 ao 80 Três cds demos aparte Total de 33 cds de demos 4€ por cada cd"
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-14T23:25:31.983Z",
-        "detailSelectedAt": "2026-12-14T23:30:36.230Z",
-        "detailFetchedAt": "2026-12-19T02:33:22.771Z",
+        "firstDirectObservedAt": "2026-12-11T17:26:06.294Z",
+        "detailSelectedAt": "2026-12-11T17:31:09.285Z",
+        "detailFetchedAt": "2026-12-19T05:30:30.798Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -690,7 +796,735 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIx0y3",
+      "url": "https://www.olx.pt/d/anuncio/carregador-nintendo-ds-game-boy-advance-sp-IDIx0y3.html",
+      "title": "Carregador Nintendo DS / Game Boy Advance SP",
+      "description": "Carregador Nintendo DS / Game Boy Advance SP Novo (100% testado). Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vp9xjpk6ux0z-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vp9xjpk6ux0z-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/aakqjkpcun4k3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nzfh66dvnc3a2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n3m38acwlkyp1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lcfuffkj56wg3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vp9xjpk6ux0z-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-19T05:31:37.437Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Carregador Nintendo DS / Game Boy Advance SP",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Carregador Nintendo DS / Game Boy Advance SP Novo (100% testado). Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vp9xjpk6ux0z-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/aakqjkpcun4k3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nzfh66dvnc3a2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n3m38acwlkyp1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lcfuffkj56wg3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vp9xjpk6ux0z-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Nintendo DS / Game Boy Advance SP Charger",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Carregador Nintendo DS / Game Boy Advance SP",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA SP",
+      "identifiedTarget": "GBA SP",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 108,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "overlapTerms": [
+            "boy",
+            "advance",
+            "sp"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Console lead",
+      "priority": 105,
+      "dealScore": 100,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHIIKL",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-jogos-originais-playstation-1-IDHIIKL.html",
+      "title": "Conjunto de jogos originais PlayStation 1",
+      "description": "Vendo conjunto de jogos originais para PlayStation 1. FORD TRUCK MANIA GRAND TURISMO 2 GP CHALLENGE MOTOCROSS MANIA 2 THE ITALIAN JOB V-RALLY V-RALLY 2 Entrego em mão na zona da Figueira da Foz.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/j9wzcew4shsh2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j9wzcew4shsh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j9wzcew4shsh2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-19T05:30:28.993Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Conjunto de jogos originais PlayStation 1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "Vendo conjunto de jogos originais para PlayStation 1. FORD TRUCK MANIA GRAND TURISMO 2 GP CHALLENGE MOTOCROSS MANIA 2 THE ITALIAN JOB V-RALLY V-RALLY 2 Entrego em mão na zona da Figueira da Foz.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j9wzcew4shsh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j9wzcew4shsh2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Ford Truck Mania",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 2",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Italian Job",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "V-Rally 2 Championship Edition",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "V-Rally",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "GP Challenge",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Motocross Mania 2",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Grand Theft Auto: Vice City",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto de jogos originais PlayStation 1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-19T02:24:03.087Z",
+        "detailSelectedAt": "2026-12-19T05:29:34.514Z",
+        "detailFetchedAt": "2026-12-19T05:30:28.993Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLkWJ",
+      "url": "https://www.olx.pt/d/anuncio/lote-8-jogos-originais-ps1-playstation-1-pal-kurushi-epidemic-colony-wars-IDJLkWJ.html",
+      "title": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+      "description": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Marca de lista Namco Museum Vol. 3 – 22 € Marca de lista Colony Wars (caixa dupla) – 15 € Marca de lista Destruction Derby 2 – 12 € Marca de lista Spice World – 10 € Marca de lista Formula 1 – 8 € Marca de lista Adidas Power Soccer – 7 € Preço pelo lote completo (os 8 jogos): 110 €",
+      "price": 110,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mvl5y1ktbsoe-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/49iv9nfz0qd2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-19T05:31:36.545Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 110,
+        "currency": "EUR",
+        "description": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Marca de lista Namco Museum Vol. 3 – 22 € Marca de lista Colony Wars (caixa dupla) – 15 € Marca de lista Destruction Derby 2 – 12 € Marca de lista Spice World – 10 € Marca de lista Formula 1 – 8 € Marca de lista Adidas Power Soccer – 7 € Preço pelo lote completo (os 8 jogos): 110 €",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mvl5y1ktbsoe-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/49iv9nfz0qd2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 8,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Destruction Derby 2",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Kurushi",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Epidemic",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Colony Wars",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Formula 1",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Namco Museum Vol. 3",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Adidas Power Soccer",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spice World",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "8 jogos PS1",
+            "platform": "PS1",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 8,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps1",
+          "overlapTerms": [
+            "lote",
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 60,
+      "effectivePrice": 110,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 110,
+        "effectivePrice": 110,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps1"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 110,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 110,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 32,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 28,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 110,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+        "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+        "detailFetchedAt": "2026-12-19T05:31:36.545Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 17
+      }
     }
   ],
-  "generationId": "cb35cd19-17fc-4d94-9f05-3862e3e6c1b5"
+  "generationId": "b4406a49-21f6-47e7-9c8b-e6071c9d6f97"
 }
