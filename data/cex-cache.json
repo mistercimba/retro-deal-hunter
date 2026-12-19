@@ -331297,14 +331297,337 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|wrc ii extreme": {
-      "fetchedAt": "2026-12-18T23:23:42.287Z",
+      "fetchedAt": "2026-12-19T02:33:55.570Z",
       "query": "WRC II Extreme",
       "platform": "PS2",
-      "confidence": "none",
-      "match": null,
+      "confidence": "low",
+      "match": {
+        "boxId": "711719418924",
+        "boxName": "World Rally Championship II Extreme",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 3.5,
+        "cashPrice": 0.5,
+        "exchangePrice": 1,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Oeiras Parque",
+          "Centro Vasco Da Gama",
+          "Forum Coimbra",
+          "Telheiras",
+          "Serra Shopping",
+          "Barreiro B Planet",
+          "Forum Montijo",
+          "Alegro Sintra",
+          "Lisboa Almirante"
+        ],
+        "score": 80,
+        "titleScore": 0.5,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "ii"
+        ],
+        "resultNumbering": [
+          "ii"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=711719418924"
+      },
       "baseline": null,
-      "alternatives": [],
-      "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a6c1eab55c1a5cfb\",\"error_code",
+      "alternatives": [
+        {
+          "boxId": "3455196416833C",
+          "boxName": "Extreme G 2, Sem Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3455196416833C"
+        },
+        {
+          "boxId": "5603625283220",
+          "boxName": "WRC 2 World Rally Championships",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Maia Shopping",
+            "Loures Shopping",
+            "Rio Sul Shopping",
+            "Barreiro B Planet",
+            "Lisboa Chiado",
+            "Ubbo",
+            "Almada Forum",
+            "Guimaraes Shopping",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Aveiro",
+            "Braga Parque",
+            "Aqua Portimao Shopping Centre",
+            "Glicínias Plaza",
+            "Forum Algarve",
+            "Barra Shopping",
+            "Leiria Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625283220"
+        },
+        {
+          "boxId": "5029988005901B",
+          "boxName": "Rush 2 Extreme Racing, Sem Manual, Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 72,
+          "cashPrice": 39,
+          "exchangePrice": 48,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5029988005901B"
+        },
+        {
+          "boxId": "5029988005901AB",
+          "boxName": "Rush 2 Extreme Racing, + Manual, Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5029988005901AB"
+        }
+      ],
+      "error": null,
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|fifa football 2003 nintendo gamecube players choice completo con manual": {
@@ -337532,5 +337855,5 @@
       "deferred": false
     }
   },
-  "generationId": "17a8eee5-9492-4123-ad94-eb817d8d27be"
+  "generationId": "a4782888-cd66-4aae-9042-04cf02e6e9a1"
 }
