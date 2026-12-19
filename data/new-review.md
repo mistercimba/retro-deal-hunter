@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T15:22:34.915Z
+Generated: 2026-12-19T16:22:42.498Z
 Detail provider: direct-browser
-New candidates received: 93
+New candidates received: 69
 Carried from previous queue: 299
-Review queue considered: 392
-Uncached candidates before retention: 392
+Review queue considered: 368
+Uncached candidates before retention: 368
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 92 (0 stale + 92 over capacity)
+Evicted by queue retention: 68 (0 stale + 68 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette collection. Une seule cartouche. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés sur GBA… | — | [Open on Vinted](https://www.vinted.pt/items/11258431344-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | The legend of Zelda nes | 70.00 EUR | — | NES confirmed | The legend of Zelda nes - Totalement fonctionnel | — | [Open on Vinted](https://www.vinted.pt/items/11259053252-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -32,13 +32,13 @@ Terminal detail failures evicted: 0
 - The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda – nintendo nes – cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -270,6 +270,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo PlayStation gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
@@ -282,7 +283,6 @@ Terminal detail failures evicted: 0
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
