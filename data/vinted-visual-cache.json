@@ -1,6 +1,180 @@
 {
   "version": 1,
   "entries": {
+    "3e2bfb166751c6b3776ea27449eb74c433a74c02f489a8d8c7413ba02c213220": {
+      "createdAt": "2026-12-19T12:24:26.463Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Sony PlayStation 2 Slim",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Memory Card 8MB",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Power Supply and Cables",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "18affa8bffcc8e0e5e8b0cf7d94c1068de228c2ce9f897c075f4c445a1badbc0": {
+      "createdAt": "2026-12-19T12:24:20.220Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Peter Pan: Return to Neverland",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Prince of Persia: The Sands of Time",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Terminator 3: Rise of the Machines",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Lord of the Rings: The Return of the King",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Lot 4 jeux Game Boy Advance",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "1ad80a9af5df4783c7d3248cd6300bd4af7eafe3f60d70f26f12ae68522ac290": {
+      "createdAt": "2026-12-19T12:24:13.246Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Metal Gear 20th Anniversary Metal Gear Solid Collection",
+          "platform": "PlayStation 2",
+          "edition": "20th Anniversary",
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "4971ca8de4812c5a3cae4af419ddc7930b4923cde3b2c626c115c20b5110b41d": {
+      "createdAt": "2026-12-19T12:24:06.783Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube RF Switch / RF Modulator",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "3226fffcbc3787bcea6b7aba712a7bc082b9f6a4c99c3c01e17eed8cd1f0892d": {
       "createdAt": "2026-12-19T11:24:21.334Z",
       "model": "gemini-3.5-flash-lite",
@@ -89532,210 +89706,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "97bd717f21a51633e9d8c690ef37c9b6d0c8971e24c625df9379364b72dba6b7": {
-      "createdAt": "2026-10-14T22:46:06.287Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Zelda II: The Adventure of Link",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "Nintendo Entertainment System",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Zelda II: The Adventure of Link",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "Nintendo Entertainment System",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 3,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "a307b4cfb58c9ac2bf58fd2cc5513497f4ada785997747be8d44f4084dd397ce": {
-      "createdAt": "2026-10-14T13:11:16.607Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Ocarina of Time",
-          "platform": "Nintendo 64",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Majora's Mask",
-          "platform": "Nintendo 64",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 games",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "395896c0ed1068a0caaac4600108e2d0adc31df045351d4d7a1e73d4303785e2": {
-      "createdAt": "2026-10-14T13:11:10.089Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": []
-    },
-    "9f7627fb5ecf52bab8720e2f453ce772fbfe7343046d4784d229eb4bdffde605": {
-      "createdAt": "2026-10-14T13:11:02.404Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Disney Chicken Little",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mouse Trophy",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Inspecteur Gadget: L'Invasion des Robots Mad",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Astérix & Obélix XXL 2: Mission : Las Vegum",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "4 jogos ps2",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 4,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-19T11:24:21.334Z"
+  "updatedAt": "2026-12-19T12:24:26.463Z"
 }
