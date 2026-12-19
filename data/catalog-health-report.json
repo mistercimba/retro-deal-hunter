@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:53:56.994Z",
+  "generatedAt": "2026-12-19T09:41:25.763Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
       "generatedAt": "2026-12-16T06:54:12.401Z",
       "lastSuccessfulRefresh": "2026-12-16T06:54:12.401Z",
-      "ageHours": 71.99572,
+      "ageHours": 74.787045,
       "freshnessState": "stale",
       "freshnessLimitHours": 4,
       "productCount": 16535,
@@ -36,7 +36,7 @@
         "changedProducts": 0
       },
       "latestEventScan": {
-        "generatedAt": "2026-12-19T06:53:56.562Z",
+        "generatedAt": "2026-12-19T09:41:25.454Z",
         "freshnessState": "unavailable",
         "bootstrap": false,
         "eventCount": 0,
@@ -44,18 +44,18 @@
         "countsByType": {}
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-19T05:32:19.688Z",
-        "queryCount": 71,
-        "liveApiRequests": 16,
-        "liveApiRequestRate": 0.2254,
-        "cacheHits": 55,
-        "cacheHitRate": 0.7746,
+        "generatedAt": "2026-12-19T09:25:10.531Z",
+        "queryCount": 39,
+        "liveApiRequests": 2,
+        "liveApiRequestRate": 0.0513,
+        "cacheHits": 37,
+        "cacheHitRate": 0.9487,
         "localReplay": {
           "scope": "current-catalog-vs-latest-review-queries",
-          "targetCount": 332,
+          "targetCount": 302,
           "localHits": 0,
           "localMisses": 0,
-          "staleTargets": 332,
+          "staleTargets": 302,
           "unavailableTargets": 0,
           "localHitRate": 0
         }
@@ -65,7 +65,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 393.565276,
+      "ageHours": 396.356601,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
@@ -354,10 +354,10 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-19T05:32:19.688Z",
-        "candidateCount": 60,
+        "generatedAt": "2026-12-19T09:25:10.531Z",
+        "candidateCount": 33,
         "httpAttempts": 0,
-        "httpAttemptsSaved": 60,
+        "httpAttemptsSaved": 33,
         "cacheHits": 0,
         "successfulFills": 0,
         "completedNegatives": 0,
@@ -368,46 +368,46 @@
     }
   },
   "timeToDeal": {
-    "latestMarketplaceRunGeneratedAt": "2026-12-19T05:32:19.688Z",
+    "latestMarketplaceRunGeneratedAt": "2026-12-19T09:25:10.531Z",
     "freshListingToFirstValuationAttemptHours": {
-      "count": 10,
-      "p50": 0.008577,
-      "p75": 0.011736,
-      "p90": 0.030247,
-      "max": 0.030749
+      "count": 8,
+      "p50": 0.00483,
+      "p75": 0.030239,
+      "p90": 0.04707,
+      "max": 0.04707
     },
     "valuationQueueWaitHours": {
-      "count": 12,
-      "p50": 0.008575,
-      "p75": 0.008576,
-      "p90": 0.010443,
-      "max": 0.010444
+      "count": 9,
+      "p50": 0.002016,
+      "p75": 0.004829,
+      "p90": 0.00483,
+      "max": 0.00483
     },
     "discoveryToQueueHours": {
-      "count": 10,
+      "count": 8,
       "p50": 0,
-      "p75": 0.009712,
-      "p90": 0.028223,
-      "max": 0.028724
+      "p75": 0.028223,
+      "p90": 0.046109,
+      "max": 0.046109
     },
     "historicalTimeline": {
       "trackedListings": 30000,
       "firstObservationToReferenceHours": {
-        "count": 246,
-        "p50": 1.052964,
-        "p75": 2.061748,
-        "p90": 22.051837,
+        "count": 250,
+        "p50": 1.053583,
+        "p75": 2.061866,
+        "p90": 22.041628,
         "max": 986.032261
       },
       "firstObservationToWatchOrBetterHours": {
-        "count": 104,
-        "p50": 1.055071,
+        "count": 106,
+        "p50": 1.061736,
         "p75": 3.041931,
         "p90": 149.69133,
         "max": 906.023109
       },
       "firstObservationToNotificationHours": {
-        "count": 29574,
+        "count": 29579,
         "p50": 0,
         "p75": 0,
         "p90": 0,
