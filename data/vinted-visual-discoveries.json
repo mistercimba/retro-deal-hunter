@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T21:23:16.632Z",
-    "sourceReviewGeneratedAt": "2026-12-19T21:22:38.499Z",
-    "sourceCandidatesGeneratedAt": "2026-12-19T21:21:21.693Z",
+    "generatedAt": "2026-12-19T22:23:34.835Z",
+    "sourceReviewGeneratedAt": "2026-12-19T22:22:56.019Z",
+    "sourceCandidatesGeneratedAt": "2026-12-19T22:21:41.623Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 76,
-    "visualInputCount": 76,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 66,
+    "visualInputCount": 67,
     "enabled": true,
-    "eligibleCount": 76,
+    "eligibleCount": 67,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 75,
+      "ps1-ps2": 65,
       "bundle": 0,
       "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 5,
+      "ps1-ps2": 4,
       "bundle": 0,
       "other": 0
     },
@@ -32,7 +32,7 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 70,
+      "ps1-ps2": 61,
       "bundle": 0,
       "other": 0
     },
@@ -40,7 +40,7 @@
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 70,
+    "deferredByBudget": 61,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -76,20 +76,125 @@
       "listingTimeouts": 0
     },
     "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 6
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11270310859",
-      "title": "Lot jeux ps2",
-      "price": "9.90",
+      "listingId": "10887795259",
+      "title": "The legend of Zelda jeu NES",
+      "price": "85.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11270310859-lot-jeux-ps2",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10887795259-the-legend-of-zelda-jeu-nes",
       "components": [
         {
-          "label": "Gran Turismo 3: A-Spec",
+          "label": "Nintendo Entertainment System",
+          "type": "console",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Entertainment System",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 85,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0235
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 85,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e943fbe1620778785d18ccaca59d678ec36d23631f672c696a5cc0b70f70c7e7"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11270598800",
+      "title": "Pack 3 Juegos PS2 Fútbol - PES 2009 + PES 4 + This Is Football",
+      "price": "3.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11270598800-pack-3-juegos-ps2-futbol-pes-2009-pes-4-this-is-football",
+      "components": [
+        {
+          "label": "PES 2009: Pro Evolution Soccer",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -101,7 +206,7 @@
           ]
         },
         {
-          "label": "MTX Mototrax",
+          "label": "Pro Evolution Soccer 4",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -113,12 +218,12 @@
           ]
         },
         {
-          "label": "Tiger Woods PGA Tour 2002",
+          "label": "This Is Football 2004",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -131,7 +236,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Gran Turismo 3: A-Spec",
+            "title": "PES 2009: Pro Evolution Soccer",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -145,7 +250,7 @@
             ]
           },
           {
-            "title": "MTX Mototrax",
+            "title": "Pro Evolution Soccer 4",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -159,14 +264,14 @@
             ]
           },
           {
-            "title": "Tiger Woods PGA Tour 2002",
+            "title": "This Is Football 2004",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -180,165 +285,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.9,
+        "effectiveListingPrice": 3,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.3,
+          "bundleUnitPrice": 1,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.303
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "28032c9c530400a40b67cc302d56d84ee28dd81dd2552aea30a9601aaf597045"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11270249177",
-      "title": "Lote deportes JAPO PS2",
-      "price": "16.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11270249177-lote-deportes-japo-ps2",
-      "components": [
-        {
-          "label": "Jikkyou Powerful Pro Yakyuu 7",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Minna no Golf 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Minna no Tennis",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Professional Yakyuu 2002",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Jikkyou Powerful Pro Yakyuu 7",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Minna no Golf 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Minna no Tennis",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Professional Yakyuu 2002",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 16,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
+          "identifiedValueDensity": 1
         },
         "evidence": {
           "positive": {
@@ -347,7 +300,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -355,252 +308,19 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4e92af03ec1606d5101af6eccbb4a3515a125f47adefda5090c88aeb661ec158"
+      "visualInputFingerprint": "67c9a3e399bd615e1afabab57966350da229a10b0128b362cc2d86db196e74c8"
     },
     {
       "source": "vinted",
-      "listingId": "11270069810",
-      "title": "Lot de 7 jeux PS2 – PlayStation 2",
-      "price": "19.99",
+      "listingId": "11270569645",
+      "title": "Lot jeux ps2",
+      "price": "6.90",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11270069810-lot-de-7-jeux-ps2-playstation-2",
+      "url": "https://www.vinted.pt/items/11270569645-lot-jeux-ps2",
       "components": [
         {
-          "label": "Bakugan Battle Brawlers",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Crash Mind Over Mutant",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "George of the Jungle and the Search for the Secret",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 6",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ratatouille",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Winter Sports 2009: The Next Challenge",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bakugan Battle Brawlers",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Crash Mind Over Mutant",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "George of the Jungle and the Search for the Secret",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 4",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 6",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ratatouille",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Winter Sports 2009: The Next Challenge",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 7,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19.99,
-        "signals": {
-          "totalUnits": 7,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.86,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3502
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "74f4572bc2b3f4c5b80f78c8e2f05f2256ed5c6a68ce8b1a434746befee5f6cd"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11270221365",
-      "title": "Jeu ps2 capcom classics collection PAL",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11270221365-jeu-ps2-capcom-classics-collection-pal",
-      "components": [
-        {
-          "label": "Capcom Classics Collection",
+          "label": "Tom Clancy's Ghost Recon",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -618,7 +338,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Capcom Classics Collection",
+            "title": "Tom Clancy's Ghost Recon",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -643,13 +363,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 6.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 6.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.1449
         },
         "evidence": {
           "positive": {
@@ -658,7 +378,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 6.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -666,35 +386,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f958d0fce3d9f7d4f992837f121c7a157a11768b5c569c3dfc73dc97bd501893"
+      "visualInputFingerprint": "d58b20a8587a30a99f6dede0c4e4d03abb64e6f81046e4e8eec6968f7572793b"
     },
     {
       "source": "vinted",
-      "listingId": "11270336507",
-      "title": "Lot consoles PS3 Slim + PS2 Fat fonctionnelles (bruyantes / à réviser) + accessoires",
-      "price": "60.00",
+      "listingId": "11270614607",
+      "title": "Lot jeu ps2",
+      "price": "10.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11270336507-lot-consoles-ps3-slim-ps2-fat-fonctionnelles-bruyantes-a-reviser-accessoires",
+      "url": "https://www.vinted.pt/items/11270614607-lot-jeu-ps2",
       "components": [
         {
-          "label": "PlayStation Controller and Cables",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Fat",
-          "type": "console",
+          "label": "TOCA Race Driver 2",
+          "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": null,
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -702,11 +410,35 @@
           ]
         },
         {
-          "label": "PlayStation 3 Slim",
-          "type": "console",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
+          "label": "Tourist Trophy",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WRC Sebastien Loeb Edition",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WWE SmackDown vs. Raw 2009",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -720,22 +452,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation Controller and Cables",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Fat",
+            "title": "TOCA Race Driver 2",
             "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -748,8 +467,39 @@
             ]
           },
           {
-            "title": "PlayStation 3 Slim",
-            "platform": null,
+            "title": "Tourist Trophy",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WRC Sebastien Loeb Edition",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WWE SmackDown vs. Raw 2009",
+            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -762,20 +512,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
@@ -784,85 +534,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "93f7b30f6cccc081abf895bad2d46c07021ff8db6ba4b27ccb9b609087dfa4fe"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a443bfebb3098733b1f072111bce51ec8ad506352913533efaee66193e7a14cc"
     },
     {
       "source": "vinted",
-      "listingId": "11270107581",
-      "title": "Nintendo Game cube met 3 games",
-      "price": "180.00",
+      "listingId": "11270544053",
+      "title": "Pack Juegos PS2: Gran Turismo 4 + Need for Speed Undercover",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11270107581-nintendo-game-cube-met-3-games",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11270544053-pack-juegos-ps2-gran-turismo-4-need-for-speed-undercover",
       "components": [
         {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
+          "label": "Gran Turismo 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Disney's Winnie de Poeh en het Honingpotje in zijn Hoofd",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Golf: Toadstool Tour",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Sunshine",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -871,90 +568,116 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
+            "title": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Disney's Winnie de Poeh en het Honingpotje in zijn Hoofd",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Golf: Toadstool Tour",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario Sunshine",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 180,
+        "effectiveListingPrice": 12,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0833
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1643137695f890c3b345eadf07c5a53afa0b13695cecda5c6b1d7a72ca025fa6"
+    },
+    {
+      "source": "vinted",
+      "listingId": "10680100055",
+      "title": "Pokémon Colosseum Nintendo gamecube Japan japanese game cube Gc",
+      "price": "36.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10680100055",
+      "components": [
+        {
+          "label": "Pokemon Colosseum",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pokemon Colosseum",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 36,
+        "signals": {
+          "totalUnits": 1,
           "boxedUnits": 0,
           "bundleUnitPrice": 36,
           "boxedUnitPrice": null,
@@ -967,20 +690,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 180,
+            "listingWideAskingPrice": 36,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "885fd0b0f33b89dcfc25fc83e58e414347de58c80478ca6e548ec3619a410eef"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f2ecf2bc26fc1c716ba42222b80938a704fbac0cdb6eef41329754828fca406b"
     }
   ]
 }

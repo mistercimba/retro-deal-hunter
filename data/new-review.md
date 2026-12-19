@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T21:22:38.499Z
+Generated: 2026-12-19T22:22:56.019Z
 Detail provider: direct-browser
-New candidates received: 88
+New candidates received: 66
 Carried from previous queue: 299
-Review queue considered: 387
-Uncached candidates before retention: 386
+Review queue considered: 365
+Uncached candidates before retention: 365
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 86 (0 stale + 86 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 65 (0 stale + 65 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The legend of Zelda jeu NES | 85.00 EUR | — | NES confirmed | The legend of Zelda jeu NES - Jeu nes The legend of Zelda Avec notice En très belle état ! | — | [Open on Vinted](https://www.vinted.pt/items/10887795259-the-legend-of-zelda-jeu-nes) |
 
 ## Deferred
 
@@ -36,7 +38,6 @@ No queued candidates have item details available yet.
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +324,4 @@ No queued candidates have item details available yet.
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game cube met 3 games — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- the legend of zelda – nintendo nes – cartouche dorée — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Wiimote Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Pack 3 Juegos PS2 Fútbol - PES 2009 + PES 4 + This Is Football — remains in bounded persistent queue; detail budget exhausted for this run
