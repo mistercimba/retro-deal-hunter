@@ -1,6 +1,6 @@
 # CeX Portugal vs PriceCharting value scout
 
-Generated: 2026-12-19T00:52:27.902Z
+Generated: 2026-12-19T01:41:15.120Z
 CeX category source: live-facet
 CeX fetch completeness: 0/2159 (incomplete)
 CeX online-stock games: 0
