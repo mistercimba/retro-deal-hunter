@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T08:26:42.181Z",
+    "generatedAt": "2026-12-19T11:26:57.055Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 257,
+    "feedbackSuppressedCount": 253,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 150,
-      "terminal-card:per-item-catalogue": 8,
-      "terminal-card:standalone-accessory": 97,
+      "terminal-card:unsupported-platform": 146,
+      "terminal-card:per-item-catalogue": 11,
+      "terminal-card:standalone-accessory": 93,
       "listing:notInterested": 1,
-      "terminal-card:wanted-only": 1
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1533,
+    "directLinksFound": 1534,
     "candidates": 3,
-    "eligible": 82,
+    "eligible": 65,
     "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 20051,
-    "reviewQueueRemaining": 20051,
+    "detailDeferred": 20065,
+    "reviewQueueRemaining": 20065,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -86,8 +86,8 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 0,
+          "uniqueIds": 85,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -97,7 +97,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -108,7 +108,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 76,
+          "uniqueIds": 75,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
@@ -141,7 +141,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -163,7 +163,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -196,6 +196,17 @@
           "query": "lote nintendo 64",
           "pageCap": 4,
           "pagesFetched": 2,
+          "uniqueIds": 78,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "pageCap": 4,
+          "pagesFetched": 2,
           "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
@@ -204,7 +215,7 @@
         },
         {
           "label": "Bundle",
-          "query": "lote gameboy",
+          "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -215,22 +226,11 @@
         },
         {
           "label": "Bundle",
-          "query": "lote game boy color",
-          "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 78,
-          "seenStreak": 6,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Bundle",
           "query": "lote gameboy advance",
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -241,7 +241,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -263,7 +263,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 45,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -274,7 +274,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 45,
-          "seenStreak": 10,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -285,7 +285,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -306,8 +306,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
+          "uniqueIds": 52,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -328,7 +328,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -339,8 +339,8 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 96,
-          "seenStreak": 0,
+          "uniqueIds": 93,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -362,7 +362,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -417,7 +417,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -428,7 +428,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -439,7 +439,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -450,7 +450,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -461,7 +461,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,40 +470,38 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
+      "queuedForVisual": 93,
       "attemptedListings": 5,
-      "completedThisRun": 87,
-      "cacheHitsThisRun": 84,
+      "completedThisRun": 93,
+      "cacheHitsThisRun": 88,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 3,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 18,
+      "imagesSelected": 20,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 135113,
+      "elapsedMs": 38024,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 7,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 5,
-        "fallbackApiRequests": 3,
-        "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 2,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 1,
+        "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 172,
-        "no-images": 1,
-        "deferred": 3
+        "completed": 166
       }
     },
     "qualityFilterVersion": 5,
@@ -565,7 +563,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lapins Crétins Retour vers le Passé",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Wii Remote",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -586,9 +630,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "GameCube",
       "identifiedTarget": "GameCube",
@@ -615,6 +658,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 155,
       "effectivePrice": 50,
@@ -633,16 +677,8 @@
           "query": "gamecube consola jogos"
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast"
-        },
-        {
           "label": "Console Lead",
           "query": "consola gamecube"
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn"
         }
       ],
       "verdict": "REVIEW",
@@ -680,33 +716,39 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJtSMm",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-nintendo-switch-e-3ds-novos-e-selados-c-selo-igac-IDJtSMm.html",
-      "title": "Lote Jogos Nintendo Switch e 3DS (Novos e Selados c/ selo IGAC)",
-      "description": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos valores indicados ou faço desconto na compra do lote. JOGOS NINTENDO SWITCH: Super Mario 3D All-Stars — 100€ JOGOS NINTENDO 3DS: Yo-Kai Watch 2: Bony Spirits — 75€ Mario Party: The Top 100 — 65€ The Legend of Zelda: Tri Force Heroes — 60€ Yo-Kai Watch — 40€ Super Mario Maker for Nintendo 3DS (Nintendo Selects) — 30€ Mario Party: Island Tour (Nintendo Selects) — 30€ Dou preferência a negócio em mãos na zona de Aveiro ou Albergaria. Posso enviar por CTT (portes a cargo do comprador) mediante pagamento prévio por MBWay ou Transferência. Aceito trocas (com eventuais acertos de valor para qualquer uma das partes) por consolas e artigos gaming, como Nintendo Switch, Nintendo 3DS, Nintendo DS, PlayStation Portal, entre outros. Qualquer dúvida, envie mensagem.",
-      "price": 30,
+      "id": "IDHERmc",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-jogos-para-wii-ou-individual-IDHERmc.html",
+      "title": "Conjunto Jogos para Wii (ou individual)",
+      "description": "Jogos testados e funcionais: - Wii Sports --> 15€ - Tak --> 10€ - PES --> 5€ Posso trocar por consola ( Gameboy Micro, Xbox One ou clássica) ou por jogos preferêncialmente retro (NES, SNES, N64, Game Cube, Gameboy, Gameboy color, Gameboy advance, Nintendo DS ou outras consolas)",
+      "price": 25,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i9pphp2l66mc-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bl0auku6pkf03-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i9pphp2l66mc-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iccvqnd8d6l82-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i9pphp2l66mc-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bl0auku6pkf03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7lebal9fky5w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n4210y3ghu552-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0t57jlpbs9yo1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v1run4v041fo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bl0auku6pkf03-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T08:34:43.149Z",
+      "fetchedAt": "2026-12-19T11:34:20.135Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos Nintendo Switch e 3DS (Novos e Selados c/ selo IGAC)",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 30,
+        "advertisedTitle": "Conjunto Jogos para Wii (ou individual)",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 25,
         "currency": "EUR",
-        "description": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos valores indicados ou faço desconto na compra do lote. JOGOS NINTENDO SWITCH: Super Mario 3D All-Stars — 100€ JOGOS NINTENDO 3DS: Yo-Kai Watch 2: Bony Spirits — 75€ Mario Party: The Top 100 — 65€ The Legend of Zelda: Tri Force Heroes — 60€ Yo-Kai Watch — 40€ Super Mario Maker for Nintendo 3DS (Nintendo Selects) — 30€ Mario Party: Island Tour (Nintendo Selects) — 30€ Dou preferência a negócio em mãos na zona de Aveiro ou Albergaria. Posso enviar por CTT (portes a cargo do comprador) mediante pagamento prévio por MBWay ou Transferência. Aceito trocas (com eventuais acertos de valor para qualquer uma das partes) por consolas e artigos gaming, como Nintendo Switch, Nintendo 3DS, Nintendo DS, PlayStation Portal, entre outros. Qualquer dúvida, envie mensagem.",
+        "description": "Jogos testados e funcionais: - Wii Sports --> 15€ - Tak --> 10€ - PES --> 5€ Posso trocar por consola ( Gameboy Micro, Xbox One ou clássica) ou por jogos preferêncialmente retro (NES, SNES, N64, Game Cube, Gameboy, Gameboy color, Gameboy advance, Nintendo DS ou outras consolas)",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i9pphp2l66mc-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iccvqnd8d6l82-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i9pphp2l66mc-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bl0auku6pkf03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7lebal9fky5w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n4210y3ghu552-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0t57jlpbs9yo1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v1run4v041fo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bl0auku6pkf03-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -721,23 +763,8 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Super Mario Maker for Nintendo 3DS",
-            "platform": "3DS",
-            "edition": "Nintendo Selects",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Party: The Top 100",
-            "platform": "3DS",
+            "label": "Wii Sports",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -751,12 +778,12 @@
           },
           {
             "type": "game",
-            "label": "Yo-Kai Watch",
-            "platform": "3DS",
+            "label": "Wii Sports",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -766,12 +793,12 @@
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda: Tri Force Heroes",
-            "platform": "3DS",
+            "label": "Tak and the Guardians of Gross",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -781,12 +808,12 @@
           },
           {
             "type": "game",
-            "label": "Yo-Kai Watch 2: Bony Spirits",
-            "platform": "3DS",
+            "label": "PES 2012 Pro Evolution Soccer",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -796,12 +823,12 @@
           },
           {
             "type": "game",
-            "label": "Mario Party: Island Tour",
-            "platform": "3DS",
-            "edition": "Nintendo Selects",
+            "label": "Tak and the Guardians of Gross",
+            "platform": "Wii",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 3,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -811,28 +838,13 @@
           },
           {
             "type": "game",
-            "label": "Super Mario 3D All-Stars",
-            "platform": "Switch",
+            "label": "PES 2012 Pro Evolution Soccer",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 3,
             "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lot of 7 Nintendo games",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 7,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -849,8 +861,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos Nintendo Switch e 3DS (Novos e Selados c/ selo IGAC)",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "Conjunto Jogos para Wii (ou individual)",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -863,40 +875,22 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds",
-          "overlapTerms": [
-            "lote",
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
+      "discoveryPriority": 108,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
+      "priority": 120,
       "dealScore": 105,
-      "effectivePrice": 30,
+      "effectivePrice": 25,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 25,
+        "effectivePrice": 25,
         "saleMode": "advertised",
         "note": null
       },
@@ -904,12 +898,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds"
+          "label": "Console Lead",
+          "query": "nintendo nes consola"
         }
       ],
       "verdict": "REVIEW",
@@ -922,46 +912,26 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 25,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 25,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 100,
+            "priceEur": 15,
             "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
+            "evidence": "Jogos testados e funcionais: - Wii Sports --> 15€ - Tak --> 10€ - PES --> 5€ Posso trocar por consola ( Gameboy Micro, Xbox One ou clássica) ou por jogos preferêncialmente retro (NES, SNES, N64, Game Cube, Gameboy, Gameb"
           },
           {
-            "priceEur": 75,
+            "priceEur": 10,
             "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
+            "evidence": "Jogos testados e funcionais: - Wii Sports --> 15€ - Tak --> 10€ - PES --> 5€ Posso trocar por consola ( Gameboy Micro, Xbox One ou clássica) ou por jogos preferêncialmente retro (NES, SNES, N64, Game Cube, Gameboy, Gameb"
           },
           {
-            "priceEur": 65,
+            "priceEur": 5,
             "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
-          },
-          {
-            "priceEur": 40,
-            "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
-          },
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
-          },
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Vendo conjunto de jogos para Nintendo Switch e Nintendo 3DS. Atenção: Todos os jogos estão rigorosamente NOVOS, selados de fábrica e com o selo original do IGAC. São excelentes peças de coleção. Vendo em separado pelos v"
+            "evidence": "Jogos testados e funcionais: - Wii Sports --> 15€ - Tak --> 10€ - PES --> 5€ Posso trocar por consola ( Gameboy Micro, Xbox One ou clássica) ou por jogos preferêncialmente retro (NES, SNES, N64, Game Cube, Gameboy, Gameb"
           }
         ],
         "conditionNotes": [
@@ -972,9 +942,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-13T14:25:34.183Z",
-        "detailSelectedAt": "2026-12-13T17:30:36.653Z",
-        "detailFetchedAt": "2026-12-19T08:34:43.149Z",
+        "firstDirectObservedAt": "2026-12-16T11:26:09.832Z",
+        "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+        "detailFetchedAt": "2026-12-19T11:34:20.135Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -985,33 +955,31 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDHYSZp",
-      "url": "https://www.olx.pt/d/anuncio/jogos-e-acessrios-game-boy-IDHYSZp.html",
-      "title": "Jogos e acessórios game boy",
-      "description": "Jogos game boy 30 euros cada. Os três jogos 70 euros. Acessórios 50 euros todos.",
-      "price": 30,
+      "id": "IDJHg9t",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJHg9t.html",
+      "title": "Zelda Breath of the Wild",
+      "description": "Jogo Nintendo switch 2 Zelda Breath of the Wild",
+      "price": 44,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d7xuussanbc43-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hyfvlj0eixgk3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d7xuussanbc43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oxs6udw7j4sl2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d7xuussanbc43-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hyfvlj0eixgk3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hyfvlj0eixgk3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T08:35:10.560Z",
+      "fetchedAt": "2026-12-19T08:34:00.425Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos e acessórios game boy",
-        "advertisedPlatform": "Game Boy",
-        "advertisedPrice": 30,
+        "advertisedTitle": "Zelda Breath of the Wild",
+        "advertisedPlatform": null,
+        "advertisedPrice": 44,
         "currency": "EUR",
-        "description": "Jogos game boy 30 euros cada. Os três jogos 70 euros. Acessórios 50 euros todos.",
+        "description": "Jogo Nintendo switch 2 Zelda Breath of the Wild",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d7xuussanbc43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oxs6udw7j4sl2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d7xuussanbc43-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hyfvlj0eixgk3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hyfvlj0eixgk3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1025,123 +993,18 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Tomb Raider",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mission: Impossible",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "F1 World Grand Prix II",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Light Master Color",
-            "platform": "GBC",
+            "type": "fake-risk",
+            "label": "Fake Nintendo Switch 2 Edition cover art",
+            "platform": "Switch",
             "edition": null,
             "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Game Boy Color Speaker/Amplifier Accessory",
-            "platform": "GBC",
-            "edition": null,
-            "region": null,
-            "confidence": 0.85,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mission: Impossible",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 2,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": false,
+            "blocksAutomatedValuation": true,
             "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "F1 World Grand Prix II",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomb Raider",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
+            "fakeRisk": true,
             "packagingOnly": false
           }
         ],
@@ -1154,8 +1017,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos e acessórios game boy",
-          "advertisedPlatform": "Game Boy",
+          "advertisedTitle": "Zelda Breath of the Wild",
+          "advertisedPlatform": null,
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1164,50 +1027,45 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Game Boy",
-      "identifiedTarget": "Game Boy",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "overlapTerms": [
-            "boy"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 100,
+      "matchedQueryEvidence": [],
       "dealType": "Single",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 0,
-      "effectivePrice": 30,
+      "priority": 100,
+      "dealScore": 40,
+      "effectivePrice": 44,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 44,
+        "effectivePrice": 44,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "Switch",
+          "query": "jogos nintendo switch"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -1215,17 +1073,29 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 44,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 44,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-19T08:26:42.181Z",
+        "detailSelectedAt": "2026-12-19T08:32:55.327Z",
+        "detailFetchedAt": "2026-12-19T08:34:00.425Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "cabafd65-c05d-4c12-8997-5ff8eac64d35"
+  "generationId": "7bbe9bc7-92f7-48e3-9e5c-e1f189276660"
 }
