@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T18:22:49.077Z
+Generated: 2026-12-19T19:22:40.531Z
 Detail provider: direct-browser
-New candidates received: 91
+New candidates received: 82
 Carried from previous queue: 299
-Review queue considered: 390
-Uncached candidates before retention: 390
+Review queue considered: 381
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 90 (0 stale + 90 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda Nintendo NES | 80.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES - Cartouche + fourreau Nintendo. La pile 🔋 de sauvegarde fonctionne voir avant dernière photo il y a 2 parties enregistrées. Le jeu a été testé le 22 Octobre 2026, i… | — | [Open on Vinted](https://www.vinted.pt/items/10488127262-the-legend-of-zelda-nintendo-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -32,10 +30,10 @@ Terminal detail failures evicted: 0
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 1 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda – nintendo nes – cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +322,12 @@ Terminal detail failures evicted: 0
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Cartouche Nintendo nes dorée légend of Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Chargeur secteur GBA pour Nintendo gameboy advance sp — Obvious non-game/accessory/packaging listing

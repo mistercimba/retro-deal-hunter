@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-19T18:23:47.193Z
+Generated: 2026-12-19T19:23:25.588Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 12; selected 12; deferred 0
+Queue selection: eligible 10; selected 10; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -475,6 +475,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Caixa Hori - 24 jogos Nintendo Switch](https://www.olx.pt/d/anuncio/caixa-hori-24-jogos-nintendo-switch-IDI2yPO.html) | Bundles, High Priority | 2026-12-19T11:26:57.055Z | 2026-12-19T14:32:07.836Z | 3.086 | 1 | — | detail-queue-capacity |
 | [Assassins creed colecao de jogos para nintendo switch](https://www.olx.pt/d/anuncio/assassins-creed-colecao-de-jogos-para-nintendo-switch-IDJIcsN.html) | Bundles, High Priority | 2026-12-16T02:23:57.840Z | 2026-12-16T05:29:06.749Z | 3.086 | 1 | — | detail-queue-capacity |
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
+| [2 Jogos "God of War" Ps2](https://www.olx.pt/d/anuncio/2-jogos-god-of-war-ps2-IDJLDP3.html) | PS1/PS2, Bundles, High Priority | 2026-12-19T14:25:41.136Z | 2026-12-19T17:30:46.080Z | 3.085 | 1 | Pass | partial-bundle-coverage |
 | [6 Jogos para Ps2](https://www.olx.pt/d/anuncio/6-jogos-para-ps2-IDJLDTJ.html) | PS1/PS2, Bundles, High Priority | 2026-12-19T14:25:41.136Z | 2026-12-19T17:30:46.080Z | 3.085 | 1 | — | detail-queue-capacity |
 | [Bundle 4 jogos Game Boy Advance e Game Boy Color](https://www.olx.pt/d/anuncio/bundle-4-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html) | Bundles, High Priority | 2026-12-11T20:25:35.124Z | 2026-12-11T23:30:37.852Z | 3.084 | 1 | — | detail-queue-capacity |
 | [Lote 3 jogos PS2 – Mace Griffin, Paris-Dakar Rally, Terminator 3: Rise of the Machines](https://www.olx.pt/d/anuncio/lote-3-jogos-ps2-mace-griffin-paris-dakar-rally-terminator-3-rise-of-the-machines-IDJHJYQ.html) | PS1/PS2, Bundles, High Priority | 2026-12-11T14:26:08.589Z | 2026-12-11T17:31:09.285Z | 3.084 | 1 | — | detail-queue-capacity |
@@ -504,33 +505,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1215
-- **Known timing timelines (historical + rigorous):** 839
+- **Known timing timelines (historical + rigorous):** 840
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 775
+- **Unique post-deploy instrumented timelines:** 776
 - **Complete T0 → T4 timelines:** 98 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 775 | 98 | 28.1% | 72.085 | 77.04 |
-| High Priority | 692 | 76 | 29.5% | 60.131 | 50.142 |
+| All eligible | 776 | 98 | 28.1% | 72.085 | 77.04 |
+| High Priority | 693 | 76 | 29.4% | 60.131 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 204 | 64 | 56.9% | 6.144 | 12.202 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
-| PS1/PS2 | 228 | 0 | 18.9% | 78.009 | 108.142 |
-| Bundles | 482 | 15 | 20.1% | 68.04 | 144.226 |
+| PS1/PS2 | 229 | 0 | 18.8% | 78.009 | 108.142 |
+| Bundles | 483 | 15 | 20.1% | 68.04 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 12
-- **selected_total:** 12
+- **eligible_total:** 10
+- **selected_total:** 10
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 6
-- **fresh_unattempted_selected:** 6
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -544,24 +545,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 7
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
+- **retry_selected_total:** 5
 - **retry_selected_share:** 0.5
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 8 | 0 | 0 | 0.03 | 0.03 |
-| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0.01 |
+| discovery_to_queue | 7 | 0 | 0.02 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 10 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 98 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 775 | 6.11 | 21.59 | 72.08 | 1752.08 |
-| t1_to_t2_detail_fetch | 775 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 776 | 6.11 | 21.59 | 72.08 | 1752.08 |
+| t1_to_t2_detail_fetch | 776 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 98 | 0.06 | 0.09 | 3.02 | 99.04 |
 | t3_to_t4_final_decision | 98 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 311 | 6.19 | 36.17 | 77.04 | 1752.13 |
