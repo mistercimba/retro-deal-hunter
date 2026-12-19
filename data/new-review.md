@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T10:22:40.478Z
+Generated: 2026-12-19T11:23:16.804Z
 Detail provider: direct-browser
-New candidates received: 138
+New candidates received: 185
 Carried from previous queue: 299
-Review queue considered: 437
-Uncached candidates before retention: 437
+Review queue considered: 484
+Uncached candidates before retention: 483
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 137 (0 stale + 137 over capacity)
+Evicted by queue retention: 183 (0 stale + 183 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -27,9 +27,9 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Nintendo Switch Zelda Tears of the Kingdom, Donkey Kong Country et Luigi Mansion 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda - Nintendo NES - FR - mtr2 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,10 +303,10 @@ No queued candidates have item details available yet.
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,9 +321,13 @@ No queued candidates have item details available yet.
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Là-haut jeu Wii Disney Mario sonic Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
+- Pochette de transport et de protection Zelda pour Nintendo switch — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Gamecube Game Cube Grise Argent Platine Silver — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of zelda twilight princess wii pal ITA nintendo gioco completo — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Zelda Nes — Vinted public item returned HTTP 404; removed from persistent queue
+- The legend of Zelda - Nintendo NES - FR - mtr2 — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Custodia medievil 1 connsopertine originali ps1 gioco — Obvious non-game/accessory/packaging listing
