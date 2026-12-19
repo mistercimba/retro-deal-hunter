@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T08:24:50.487Z",
-    "sourceReviewGeneratedAt": "2026-12-19T08:23:11.852Z",
-    "sourceCandidatesGeneratedAt": "2026-12-19T08:21:30.851Z",
+    "generatedAt": "2026-12-19T09:25:07.817Z",
+    "sourceReviewGeneratedAt": "2026-12-19T09:22:45.376Z",
+    "sourceCandidatesGeneratedAt": "2026-12-19T09:21:22.214Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 64,
-    "visualInputCount": 65,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 61,
+    "visualInputCount": 61,
     "enabled": true,
-    "eligibleCount": 65,
+    "eligibleCount": 61,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 5,
-      "gamecube": 9,
-      "ps1-ps2": 33,
-      "bundle": 17,
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 6,
+      "ps1-ps2": 47,
+      "bundle": 6,
       "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 8,
-      "ps1-ps2": 31,
-      "bundle": 16,
+      "zelda-other": 1,
+      "gamecube": 5,
+      "ps1-ps2": 44,
+      "bundle": 5,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 1,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 5,
     "notConfiguredCount": 0,
-    "deferredByBudget": 59,
+    "deferredByBudget": 55,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -73,128 +73,28 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 5
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11262624150",
-      "title": "Lot Jeux 🎮 PlayStation 2",
-      "price": "3.50",
+      "listingId": "11262909072",
+      "title": "The legend of zelda twilight princess wii pal ITA nintendo gioco completo",
+      "price": "18.90",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11262624150-lot-jeux-playstation-2",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11262909072-the-legend-of-zelda-twilight-princess-wii-pal-ita-nintendo-gioco-completo",
       "components": [
         {
-          "label": "Qui Veut Gagner des Millions : Seconde Édition",
+          "label": "The Legend of Zelda: Twilight Princess",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Wii",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Trivial Pursuit Déjanté",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Qui Veut Gagner des Millions : Seconde Édition",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Trivial Pursuit Déjanté",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.5,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5714
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ea826506bbb879a23e58e07637ab95325c9c94dd04a56793d895419f68abb785"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11230728367",
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch avec boîte #1835",
-      "price": "39.99",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11230728367",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Tears of the Kingdom",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -207,14 +107,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Tears of the Kingdom",
-            "platform": "Switch",
+            "title": "The Legend of Zelda: Twilight Princess",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -232,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 39.99,
+        "effectiveListingPrice": 18.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 39.99,
+          "bundleUnitPrice": 18.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0529
         },
         "evidence": {
           "positive": {
@@ -247,7 +147,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39.99,
+            "listingWideAskingPrice": 18.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -255,39 +155,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "279b8b20a22838affb70ad606a58ad107cdbf46b3e3ddbc57bcda7781c0efdca"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11223963885",
-      "title": "Marvel Maximum collection nintendo switch",
-      "price": "65.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11223963885",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Marvel Maximum Collection bootleg / unofficial release",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "07e06926cfea8ddb78369f90b55513e371336b5971d24d43ee03a4871d6bd701"
+      "visualInputFingerprint": "10f3904bb76188bb9b16952603391b0ba8793f4cad672ed30c4b0b59e21d7848"
     }
   ]
 }
