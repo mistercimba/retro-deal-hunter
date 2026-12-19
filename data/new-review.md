@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T17:22:31.445Z
+Generated: 2026-12-19T18:22:49.077Z
 Detail provider: direct-browser
-New candidates received: 76
+New candidates received: 91
 Carried from previous queue: 299
-Review queue considered: 375
-Uncached candidates before retention: 374
+Review queue considered: 390
+Uncached candidates before retention: 390
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 74 (0 stale + 74 over capacity)
+Evicted by queue retention: 90 (0 stale + 90 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Wii U | Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector | 350.00 EUR | — | Wii U explicit/inferred in search listing | Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector - Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector Je mets en vente ma Nintendo Wii U édition limitée The Legend… | — | [Open on Vinted](https://www.vinted.pt/items/11259810732-nintendo-wii-u-edition-limitee-zelda-wind-waker-hd-pack-collector) |
+| Zelda NES | The Legend of Zelda Nintendo NES | 80.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES - Cartouche + fourreau Nintendo. La pile 🔋 de sauvegarde fonctionne voir avant dernière photo il y a 2 parties enregistrées. Le jeu a été testé le 22 Octobre 2026, i… | — | [Open on Vinted](https://www.vinted.pt/items/10488127262-the-legend-of-zelda-nintendo-nes) |
 
 ## Deferred
 
@@ -35,7 +35,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Action Replay Max Evo Edition PS2 — Obvious non-game/accessory/packaging listing
+- Lot 3 jeux PS2 — remains in bounded persistent queue; detail budget exhausted for this run
