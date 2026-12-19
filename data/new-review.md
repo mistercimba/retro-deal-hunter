@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T22:22:56.019Z
+Generated: 2026-12-19T23:22:18.254Z
 Detail provider: direct-browser
-New candidates received: 66
+New candidates received: 53
 Carried from previous queue: 299
-Review queue considered: 365
-Uncached candidates before retention: 365
+Review queue considered: 352
+Uncached candidates before retention: 352
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 65 (0 stale + 65 over capacity)
+Evicted by queue retention: 52 (0 stale + 52 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The legend of Zelda jeu NES | 85.00 EUR | — | NES confirmed | The legend of Zelda jeu NES - Jeu nes The legend of Zelda Avec notice En très belle état ! | — | [Open on Vinted](https://www.vinted.pt/items/10887795259-the-legend-of-zelda-jeu-nes) |
+| Zelda GameCube | Zelda collection GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection GameCube - Jeu Nintendo GameCube compatible Wii The légende of Zelda collector GameCube contient 4jeux complet Zelda 1nes Zelda 2snes Zelda ocarina of Time n64 Des démos et vidéos ex… | — | [Open on Vinted](https://www.vinted.pt/items/11263304770-zelda-collection-gamecube) |
 
 ## Deferred
 
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo Switch Zelda Tears of the Kingdom, Donkey Kong Country et Luigi Mansion 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +322,6 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote retro Nintendo 64 + Game Boy Color + Wii + Zelda Majora's Mask + Pokémon — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game cube met 3 games — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack 3 Juegos PS2 Fútbol - PES 2009 + PES 4 + This Is Football — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Gameboy Advance SP Zelda Pokemon Leaf Green — remains in bounded persistent queue; detail budget exhausted for this run
