@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T12:24:26.505Z",
-    "sourceReviewGeneratedAt": "2026-12-19T12:23:12.273Z",
-    "sourceCandidatesGeneratedAt": "2026-12-19T12:21:22.149Z",
+    "generatedAt": "2026-12-19T14:23:55.606Z",
+    "sourceReviewGeneratedAt": "2026-12-19T14:23:04.691Z",
+    "sourceCandidatesGeneratedAt": "2026-12-19T14:21:32.994Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 141,
-    "visualInputCount": 142,
+    "freshCandidateInputCount": 123,
+    "visualInputCount": 124,
     "enabled": true,
-    "eligibleCount": 142,
+    "eligibleCount": 124,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 9,
-      "gamecube": 3,
-      "ps1-ps2": 107,
-      "bundle": 13,
-      "other": 9
+      "zelda-nes": 3,
+      "zelda-other": 5,
+      "gamecube": 6,
+      "ps1-ps2": 98,
+      "bundle": 12,
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
+      "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 8,
-      "gamecube": 2,
-      "ps1-ps2": 105,
-      "bundle": 12,
-      "other": 9
+      "zelda-nes": 2,
+      "zelda-other": 3,
+      "gamecube": 5,
+      "ps1-ps2": 97,
+      "bundle": 11,
+      "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 136,
+    "deferredByBudget": 118,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 3,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 1
     },
     "itemCount": 4,
     "promotedVisualOnlyReviewCount": 4
@@ -81,134 +81,32 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11264344417",
-      "title": "Nintendo Gamecube Connettore RF / Modulatore RF",
-      "price": "25.00",
+      "listingId": "11264891234",
+      "title": "2 jeux Zelda sur Gameboy advance",
+      "price": "190.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11264344417-nintendo-gamecube-connettore-rf-modulatore-rf",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11264891234-2-jeux-zelda-sur-gameboy-advance",
       "components": [
         {
-          "label": "Nintendo GameCube RF Switch / RF Modulator",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube RF Switch / RF Modulator",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4dbbda3913f29302350b76784ce69c01863531b181834c3d478b4ba66e55e943"
-    },
-    {
-      "source": "vinted",
-      "listingId": "10882354052",
-      "title": "Lot 4 jeux Game Boy Advance - Prince of Persia Terminator Lord of the Rings",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/10882354052",
-      "components": [
         {
-          "label": "The Lord of the Rings: The Return of the King",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
           "platform": "GBA",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Peter Pan: Return to Neverland",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Prince of Persia: The Sands of Time",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Terminator 3: Rise of the Machines",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.9,
+          "region": "NTSC-J",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -221,76 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Lord of the Rings: The Return of the King",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Peter Pan: Return to Neverland",
+            "title": "The Legend of Zelda: The Minish Cap",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prince of Persia: The Sands of Time",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Terminator 3: Rise of the Machines",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 190,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.25,
+          "bundleUnitPrice": 95,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.16
+          "identifiedValueDensity": 0.0105
         },
         "evidence": {
           "positive": {
@@ -299,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 190,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -307,19 +177,43 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fd5bc5d108a8cc3a707025f68e439647f50b61c85f7495889f66d136ddafa793"
+      "visualInputFingerprint": "b7a19cf4c4c7dc7650716817c9cd2bd60d6db341730267a470292d75121a2bc1"
     },
     {
       "source": "vinted",
-      "listingId": "11262898099",
-      "title": "Sony PlayStation 2 Slim (SCPH-77004 PAL) originale + Memory Card 8MB, cavi e bundle giochi opzionale",
-      "price": "45.00",
+      "listingId": "11264910911",
+      "title": "PlayStation 2 avec son lot complet",
+      "price": "60.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11262898099-sony-playstation-2-slim-scph-77004-pal-originale-memory-card-8mb-cavi-e-bundle-giochi-opzionale",
+      "url": "https://www.vinted.pt/items/11264910911-playstation-2-avec-son-lot-complet",
       "components": [
         {
-          "label": "PlayStation 2 Memory Card 8MB",
+          "label": "PlayStation 2 Controller (Black)",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Controller (Grey)",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 EyeToy Camera",
           "type": "accessory",
           "platform": "PS2",
           "edition": null,
@@ -331,7 +225,7 @@
           ]
         },
         {
-          "label": "PlayStation 2 Power Supply and Cables",
+          "label": "PlayStation 2 Memory Card",
           "type": "accessory",
           "platform": "PS2",
           "edition": null,
@@ -343,7 +237,7 @@
           ]
         },
         {
-          "label": "Sony PlayStation 2 Slim",
+          "label": "PlayStation 2 Slim Console",
           "type": "console",
           "platform": "PS2",
           "edition": null,
@@ -361,35 +255,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Memory Card 8MB",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Power Supply and Cables",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sony PlayStation 2 Slim",
+            "title": "PlayStation 2 Controller (Black)",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -397,6 +263,350 @@
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Controller (Grey)",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 EyeToy Camera",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim Console",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 60,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0833
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 60,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4726139c616bd4764829f943273842ce4058136661cfe22f69a423b0fe98413f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11264777781",
+      "title": "Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo",
+      "price": "80.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11264777781-nintendo-gamecube-dol-001-console-de-jeux-retro-nintendo",
+      "components": [
+        {
+          "label": "AV Cable with Scart Adapter",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "AV Cable with Scart Adapter",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 80,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 80,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "9261e9bc1c985be6702ff14ac7b2893566199b646270e399f4c36580a3ef4d58"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11265574394",
+      "title": "Lot Sega Master System 2 + 1 manette + 3 jeux + câbles d'origines",
+      "price": "85.00",
+      "currency": "EUR",
+      "platform": "Master System",
+      "url": "https://www.vinted.pt/items/11265574394-lot-sega-master-system-2-1-manette-3-jeux-cables-dorigines",
+      "components": [
+        {
+          "label": "Sega Master System II Controller",
+          "type": "accessory",
+          "platform": "Master System",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sega Master System II",
+          "type": "console",
+          "platform": "Master System",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "World Grand Prix",
+          "type": "game",
+          "platform": "Master System",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Sega Master System II Controller",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sega Master System II",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "World Grand Prix",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -410,13 +620,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 85,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 28.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0353
         },
         "evidence": {
           "positive": {
@@ -425,7 +635,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 85,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -433,91 +643,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "Master System",
+        "category": "master-system",
+        "label": "Master System",
         "source": "visual"
       },
-      "visualInputFingerprint": "ac6dbd91d0283afc2c6880246992382a13c6fae6e6550df06bb27c92a4fb1a9e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11262006725",
-      "title": "Metal gear solid collection 20th anniversary PlayStation 2",
-      "price": "120.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11262006725",
-      "components": [
-        {
-          "label": "Metal Gear 20th Anniversary Metal Gear Solid Collection",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "20th Anniversary",
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Metal Gear 20th Anniversary Metal Gear Solid Collection",
-            "platform": "PS2",
-            "edition": "20th Anniversary",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 120,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0083
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "864851b1c3a0708e67252f93849a6d7a5cfc6dc4d2fb40070729176aa44a2a97"
+      "visualInputFingerprint": "a4ae27933c34ccbd2129876b6e08c3f66138c2cdf482c86cc6b7083fa25618b7"
     }
   ]
 }

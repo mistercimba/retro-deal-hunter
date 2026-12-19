@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T12:23:12.273Z
+Generated: 2026-12-19T14:23:04.691Z
 Detail provider: direct-browser
-New candidates received: 231
+New candidates received: 141
 Carried from previous queue: 299
-Review queue considered: 530
-Uncached candidates before retention: 528
+Review queue considered: 440
+Uncached candidates before retention: 439
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 228 (0 stale + 228 over capacity)
+Evicted by queue retention: 139 (0 stale + 139 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,16 +22,19 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda Nintendo NES | 80.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES - En bon état de fonctionnement Date de sortie : 1987 | — | [Open on Vinted](https://www.vinted.pt/items/10501516544-the-legend-of-zelda-nintendo-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies au sein de cette collection. Une cartouche unique. Cette compilation Zelda regroupe le plus grand nombre de titres jamais publiés s… | — | [Open on Vinted](https://www.vinted.pt/items/11258618556-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo Switch Zelda Tears of the Kingdom, Donkey Kong Country et Luigi Mansion 3 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Wii U Édition Limitée Zelda Wind Waker HD – Pack Collector — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -250,13 +253,13 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette de jeu pour console game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,16 +320,12 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote de 3 juegos de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Là-haut jeu Wii Disney Mario sonic Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
-- Pochette de transport et de protection Zelda pour Nintendo switch — remains in bounded persistent queue; detail budget exhausted for this run
-- Cartucho Zelda Link's Awakening DX Nintendo Game Boy, Game Boy Color y Game Boy Advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo Gamecube Game Cube Grise Argent Platine Silver — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Action Replay Gran Turismo 4 [PS2/PAL] — Obvious non-game/accessory/packaging listing
