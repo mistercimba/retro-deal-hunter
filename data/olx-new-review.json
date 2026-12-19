@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T20:25:38.908Z",
+    "generatedAt": "2026-12-19T23:24:59.467Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 267,
+    "feedbackSuppressedCount": 276,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 162,
-      "terminal-card:standalone-accessory": 94,
+      "terminal-card:unsupported-platform": 166,
+      "terminal-card:standalone-accessory": 98,
       "terminal-card:per-item-catalogue": 9,
-      "terminal-card:wanted-only": 1,
+      "terminal-card:wanted-only": 2,
       "listing:notInterested": 1
     },
-    "directLinksFound": 1573,
-    "candidates": 5,
-    "eligible": 97,
-    "newCandidates": 5,
+    "directLinksFound": 1568,
+    "candidates": 3,
+    "eligible": 105,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 20081,
-    "reviewQueueRemaining": 20081,
+    "detailDeferred": 20087,
+    "reviewQueueRemaining": 20087,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -64,7 +64,7 @@
           "query": "lote jogos retro",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -76,7 +76,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -86,8 +86,8 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 3,
+          "uniqueIds": 85,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -97,8 +97,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 3,
+          "uniqueIds": 85,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -119,7 +119,7 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -141,8 +141,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
-          "seenStreak": 0,
+          "uniqueIds": 87,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -163,7 +163,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -197,7 +197,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,8 +207,8 @@
           "query": "lote gameboy",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -229,8 +229,8 @@
           "query": "lote gameboy advance",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 0,
+          "uniqueIds": 78,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -263,7 +263,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -285,7 +285,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 4,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -296,7 +296,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -318,7 +318,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -340,7 +340,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -350,8 +350,8 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 0,
+          "uniqueIds": 91,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -361,7 +361,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 92,
+          "uniqueIds": 93,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -395,7 +395,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -406,7 +406,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,28 +470,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
+      "queuedForVisual": 92,
       "attemptedListings": 6,
       "completedThisRun": 89,
-      "cacheHitsThisRun": 84,
+      "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 3,
       "noImagesThisRun": 0,
-      "imagesSelected": 26,
+      "imagesSelected": 31,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 100638,
+      "elapsedMs": 47644,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 4,
-        "fallbackApiRequests": 4,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
         "primaryTransientRetries": 1,
         "fallbackTransientRetries": 0,
         "transientRetries": 1,
@@ -502,16 +502,16 @@
       },
       "statusCounts": {
         "completed": 222,
-        "deferred": 2
+        "deferred": 3
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 5,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -520,31 +520,33 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJj4Qi",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-ds-testados-entre-3-49-e-9-99-cada-IDJj4Qi.html",
-      "title": "Conjunto de Jogos Nintendo DS testados entre 3,49 e 9,99 cada",
-      "description": "Preço Unitário. Envio pelo correio (acrescem portes na modalidade escolhida) ou entrego em mão em Penafiel ou Vila Nova de Famalicão (a combinar) Todos os jogos foram testados, estão completo e estão totalmente funcionais Se comprar mais do que um faço desconto Lista: - Barbie Horse Adventures: Riding Camp (6,99) - Imagina Ser Mamã (3,49) - Dora the Explorer: Dora Saves the Snow Princess (6,99) - Tinkerbell & The Lost Treasure (6,99)",
-      "price": 3.49,
+      "id": "IDJLFhx",
+      "url": "https://www.olx.pt/d/anuncio/3-jogos-nintendo-wii-por-15-IDJLFhx.html",
+      "title": "3 jogos Nintendo Wii por 15€",
+      "description": "Conjunto de três jogos para a consola Nintendo Wii. Valor pelo conjunto, posso vender individualmente por 5€. - MySims Agents - Dora a Exploradora: Joyeux Anniversaire - Just Dance Disney Party Irei colocar mais jogos, consolas e acessórios da Sega (Mega Drive, Dreamcast e Sega Saturn) Nintendo, Gameboy, Microsoft (Xbox One e Xbox 360) Playstation (PS1, PS2, PS3, PS4 e PS5).",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sykxqrng5wi92-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/01ft7k57wklh3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sykxqrng5wi92-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sykxqrng5wi92-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/01ft7k57wklh3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f4hvsfnp5j7p-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/01ft7k57wklh3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T20:33:43.632Z",
+      "fetchedAt": "2026-12-19T23:32:12.499Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto de Jogos Nintendo DS testados entre 3,49 e 9,99 cada",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 3.49,
+        "advertisedTitle": "3 jogos Nintendo Wii por 15€",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Preço Unitário. Envio pelo correio (acrescem portes na modalidade escolhida) ou entrego em mão em Penafiel ou Vila Nova de Famalicão (a combinar) Todos os jogos foram testados, estão completo e estão totalmente funcionais Se comprar mais do que um faço desconto Lista: - Barbie Horse Adventures: Riding Camp (6,99) - Imagina Ser Mamã (3,49) - Dora the Explorer: Dora Saves the Snow Princess (6,99) - Tinkerbell & The Lost Treasure (6,99)",
+        "description": "Conjunto de três jogos para a consola Nintendo Wii. Valor pelo conjunto, posso vender individualmente por 5€. - MySims Agents - Dora a Exploradora: Joyeux Anniversaire - Just Dance Disney Party Irei colocar mais jogos, consolas e acessórios da Sega (Mega Drive, Dreamcast e Sega Saturn) Nintendo, Gameboy, Microsoft (Xbox One e Xbox 360) Playstation (PS1, PS2, PS3, PS4 e PS5).",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sykxqrng5wi92-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sykxqrng5wi92-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/01ft7k57wklh3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f4hvsfnp5j7p-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/01ft7k57wklh3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -559,314 +561,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "New Super Mario Bros.",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Carnival Funfair Games",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "42 All-Time Classics",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Classic Collection",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Rooms: The Main Building",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Art Academy",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Honeycomb Beat",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "New Carnival Funfair Games",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo DS cartridge case",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto de Jogos Nintendo DS testados entre 3,49 e 9,99 cada",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 50,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 3.49,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 3.49,
-        "effectivePrice": 3.49,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 3.49,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 3.49,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-19T20:25:38.908Z",
-        "detailSelectedAt": "2026-12-19T20:32:12.069Z",
-        "detailFetchedAt": "2026-12-19T20:33:43.632Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJo1PU",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-wii-wii-u-pokmon-ben-10-c-volante-skylanders-e-angry-birds-IDJo1PU.html",
-      "title": "Lote de Jogos Nintendo Wii / Wii U – Pokémon, Ben 10 (c/ Volante), Skylanders e Angry Birds",
-      "description": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo.",
-      "price": 5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s1slf1v0f4fd-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s1slf1v0f4fd-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0w0gbsva30wp2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s1slf1v0f4fd-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-19T20:32:19.429Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de Jogos Nintendo Wii / Wii U – Pokémon, Ben 10 (c/ Volante), Skylanders e Angry Birds",
-        "advertisedPlatform": "Wii U",
-        "advertisedPrice": 5,
-        "currency": "EUR",
-        "description": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s1slf1v0f4fd-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0w0gbsva30wp2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s1slf1v0f4fd-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Ben 10 Galactic Racing",
+            "label": "MySims Agents",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Wii Wheel / Steering Wheel",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokkén Tournament",
-            "platform": "Wii U",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 1,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -877,11 +576,11 @@
           },
           {
             "type": "game",
-            "label": "Skylanders SuperChargers Racing",
+            "label": "Dora a Exploradora: Joyeux Anniversaire",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 1,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -892,11 +591,11 @@
           },
           {
             "type": "game",
-            "label": "Angry Birds Trilogy",
+            "label": "Just Dance Disney Party",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 1,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -907,13 +606,13 @@
           },
           {
             "type": "item-count",
-            "label": "Total Games",
-            "platform": null,
+            "label": "3 jogos Nintendo Wii",
+            "platform": "Wii",
             "edition": null,
             "region": null,
-            "confidence": 0.99,
+            "confidence": 1,
             "sourceImageIndex": 0,
-            "count": 4,
+            "count": 3,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -930,8 +629,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de Jogos Nintendo Wii / Wii U – Pokémon, Ben 10 (c/ Volante), Skylanders e Angry Birds",
-          "advertisedPlatform": "Wii U",
+          "advertisedTitle": "3 jogos Nintendo Wii por 15€",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -944,39 +643,31 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii U",
-      "identifiedTarget": "Wii U",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
             "wii"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 5,
+      "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
         "saleMode": "advertised",
         "note": null
       },
@@ -985,11 +676,31 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "query": "ps2 consola jogos"
         },
         {
           "label": "Bundle",
-          "query": "lote nintendo wii"
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola"
         }
       ],
       "verdict": "REVIEW",
@@ -1002,44 +713,27 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
+        "headlinePriceEur": 15,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
+        "effectivePriceEur": 15,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo."
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo."
-          },
-          {
             "priceEur": 5,
             "status": "unknown",
-            "evidence": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo."
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Ben 10 + Volante (na caixa) 15€ Pokkén Tournament (Wii U) 10€ Skylanders Racing (Wii) 5€ Angry Birds Trilogy (Wii) 10€ O volante nunca foi 1 2 vezes no maximo."
+            "evidence": "Conjunto de três jogos para a consola Nintendo Wii. Valor pelo conjunto, posso vender individualmente por 5€. - MySims Agents - Dora a Exploradora: Joyeux Anniversaire - Just Dance Disney Party Irei colocar mais jogos, c"
           }
         ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-07T20:25:43.226Z",
-        "detailSelectedAt": "2026-12-07T20:31:41.652Z",
-        "detailFetchedAt": "2026-12-19T20:32:19.429Z",
+        "firstDirectObservedAt": "2026-12-19T23:24:59.467Z",
+        "detailSelectedAt": "2026-12-19T23:30:25.345Z",
+        "detailFetchedAt": "2026-12-19T23:32:12.499Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1050,42 +744,38 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIvUHn",
-      "url": "https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-tekken-4-edio-especial-2-disco-IDIvUHn.html",
-      "title": "Jogo consola Sony Playstation 2 PS2 Tekken 4 - Edição especial 2 disco",
-      "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Tekken 4, edição especial 2 discos, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
-      "price": 12.5,
+      "id": "IDJLDTJ",
+      "url": "https://www.olx.pt/d/anuncio/6-jogos-para-ps2-IDJLDTJ.html",
+      "title": "6 Jogos para Ps2",
+      "description": "Conjunto composto por seis jogos para a consola PlayStation 2. Completos com manuais. 36€ preço do conjunto. Entrego em mão em Leiria.",
+      "price": 36,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bvhojr40kj15-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bvhojr40kj15-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9drp344cmcoh-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5mr0jwp3krzg2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ocuzvofdh9lg1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/94la56oljaeu2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bvhojr40kj15-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/onehjbvyw9br-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yh36e2s2wqib-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T20:34:39.611Z",
+      "fetchedAt": "2026-12-19T17:32:28.270Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Tekken 4 - Edição especial 2 disco",
+        "advertisedTitle": "6 Jogos para Ps2",
         "advertisedPlatform": "PS2",
-        "advertisedPrice": 12.5,
+        "advertisedPrice": 36,
         "currency": "EUR",
-        "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Tekken 4, edição especial 2 discos, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+        "description": "Conjunto composto por seis jogos para a consola PlayStation 2. Completos com manuais. 36€ preço do conjunto. Entrego em mão em Leiria.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bvhojr40kj15-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9drp344cmcoh-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5mr0jwp3krzg2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ocuzvofdh9lg1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/94la56oljaeu2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bvhojr40kj15-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/onehjbvyw9br-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yh36e2s2wqib-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -1097,9 +787,9 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Tekken 4",
+            "label": "War Chess",
             "platform": "PS2",
-            "edition": "Special Edition",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.99,
             "sourceImageIndex": 0,
@@ -1109,25 +799,115 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gun",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mercenaries: Playground of Destruction",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Offroad Extreme!",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Destroy All Humans!",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Red Faction",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "6 Jogos para Ps2",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 6,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
           }
         ],
-        "visualTitle": "Tekken 4",
-        "visualPlatform": "PS2",
-        "visualEdition": "Special Edition",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Tekken 4 - Edição especial 2 disco",
+          "advertisedTitle": "6 Jogos para Ps2",
           "advertisedPlatform": "PS2",
-          "visualTitle": "Tekken 4",
-          "visualPlatform": "PS2",
-          "visualEdition": "Special Edition",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
@@ -1139,7 +919,7 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 130,
-      "identifiedTargetPriority": 75,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
@@ -1166,14 +946,15 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 75,
-      "dealScore": 45,
-      "effectivePrice": 12.5,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 36,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 12.5,
-        "effectivePrice": 12.5,
+        "advertisedPrice": 36,
+        "effectivePrice": 36,
         "saleMode": "advertised",
         "note": null
       },
@@ -1203,68 +984,76 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 12.5,
+        "headlinePriceEur": 36,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 12.5,
+        "effectivePriceEur": 36,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
+        "priceVariants": [
+          {
+            "priceEur": 36,
+            "status": "unknown",
+            "evidence": "Conjunto composto por seis jogos para a consola PlayStation 2. Completos com manuais. 36€ preço do conjunto. Entrego em mão em Leiria."
+          }
+        ],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-17T11:26:41.243Z",
-        "detailSelectedAt": "2026-12-19T20:32:12.069Z",
-        "detailFetchedAt": "2026-12-19T20:34:39.611Z",
+        "firstDirectObservedAt": "2026-12-19T14:25:41.136Z",
+        "detailSelectedAt": "2026-12-19T17:30:46.080Z",
+        "detailFetchedAt": "2026-12-19T17:32:28.270Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 19
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLEMo",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-IDJLEMo.html",
-      "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
-      "description": "Vendo jogo original The Legend of Zelda: Breath of the Wild para Nintendo Switch. Um dos melhores jogos da Nintendo, em que acompanhas Link numa aventura de mundo aberto, com exploração, desafios e muita liberdade de jogo. * Jogo original Nintendo. * Inclui caixa e cartucho. * Totalmente funcional. * Em muito bom estado de conservação. Possibilidade de entrega em mão em Portugal (Sacavém, Expo ou Lisboa) ou envio por transportadora",
-      "price": 40,
+      "id": "IDJLF6q",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-oled-14-jogos-mario-zelda-xenoblade-conjunto-completo-IDJLF6q.html",
+      "title": "Nintendo Switch OLED + 14 Jogos – Mario, Zelda, Xenoblade – Conjunto Completo",
+      "description": "Conjunto Nintendo Switch OLED com 14 jogos, incluindo títulos das séries Mario, Zelda e Xenoblade.",
+      "price": 280,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/avgiif215o1h1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i2f7fq3wcmeo3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/avgiif215o1h1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6at7162oor6z-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/szwxldaf723b2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/abap9n60qh67-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/avgiif215o1h1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i2f7fq3wcmeo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vy0vwvytpjao-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l5dpo7zkjo421-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/akh09kxf1ne4-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/13ghlno1ud211-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i2f7fq3wcmeo3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-19T20:33:19.501Z",
+      "fetchedAt": "2026-12-19T23:31:42.799Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
+        "advertisedTitle": "Nintendo Switch OLED + 14 Jogos – Mario, Zelda, Xenoblade – Conjunto Completo",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 40,
+        "advertisedPrice": 280,
         "currency": "EUR",
-        "description": "Vendo jogo original The Legend of Zelda: Breath of the Wild para Nintendo Switch. Um dos melhores jogos da Nintendo, em que acompanhas Link numa aventura de mundo aberto, com exploração, desafios e muita liberdade de jogo. * Jogo original Nintendo. * Inclui caixa e cartucho. * Totalmente funcional. * Em muito bom estado de conservação. Possibilidade de entrega em mão em Portugal (Sacavém, Expo ou Lisboa) ou envio por transportadora",
+        "description": "Conjunto Nintendo Switch OLED com 14 jogos, incluindo títulos das séries Mario, Zelda e Xenoblade.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/avgiif215o1h1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6at7162oor6z-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/szwxldaf723b2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/abap9n60qh67-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/avgiif215o1h1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i2f7fq3wcmeo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vy0vwvytpjao-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l5dpo7zkjo421-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/akh09kxf1ne4-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/13ghlno1ud211-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i2f7fq3wcmeo3-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 14,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -1272,11 +1061,11 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
+            "type": "console",
+            "label": "Nintendo Switch OLED Model",
             "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
+            "edition": "OLED Model",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -1285,25 +1074,40 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo Switch game cartridges",
+            "platform": "Switch",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 14,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Breath of the Wild",
-        "visualPlatform": "Switch",
+        "visualTitle": null,
+        "visualPlatform": null,
         "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
+          "advertisedTitle": "Nintendo Switch OLED + 14 Jogos – Mario, Zelda, Xenoblade – Conjunto Completo",
           "advertisedPlatform": "Switch",
-          "visualTitle": "The Legend of Zelda: Breath of the Wild",
-          "visualPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
           "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
@@ -1315,7 +1119,7 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 40,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Switch",
@@ -1326,14 +1130,14 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 40,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 280,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
+        "advertisedPrice": 280,
+        "effectivePrice": 280,
         "saleMode": "advertised",
         "note": null
       },
@@ -1354,164 +1158,10 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-19T20:25:38.908Z",
-        "detailSelectedAt": "2026-12-19T20:32:12.069Z",
-        "detailFetchedAt": "2026-12-19T20:33:19.501Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJ4hAd",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-phantom-hourglass-nintendo-ds-2007-complete-IDJ4hAd.html",
-      "title": "The Legend of Zelda: Phantom Hourglass [Nintendo DS, 2007] Complete",
-      "description": "Set sail for adventure in The Legend of Zelda: Phantom Hourglass, PAL French edition for Nintendo DS. This cel-shaded action-adventure title continues the story of The Wind Waker and features French-language packaging, manual, and full in-game French text, offering a fully localized experience for collectors and fans across France and French-speaking regions. Collector Highlights • PAL FR version with French box, manual, and full in-game French localization • Released in France on 19 October 2007, published by Nintendo • Play as Toon Link, navigating mysterious seas to rescue Tetra and uncover the secrets of the Phantom Hourglass • Innovative touchscreen controls for movement, combat, and puzzle-solving • Use the stylus to draw paths, mark maps, and launch boomerangs • Explore dungeons, fight bosses, and sail between islands in real time • French packaging includes translated instructions and promotional text • Compatible with Nintendo DS, DS Lite, DSi, 3DS, and 2DS consoles (PAL region) This edition is a must-have for Zelda fans and DS collectors seeking a French-presented release of one of the most charming and innovative entries in the franchise.",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/60zjcoud8s602-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/60zjcoud8s602-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8th3mvkofsqn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2o0w0f2mz916-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3s3ymnyhldhb1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8we3c6g5k91e1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/60zjcoud8s602-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-19T20:33:17.770Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Phantom Hourglass [Nintendo DS, 2007] Complete",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Set sail for adventure in The Legend of Zelda: Phantom Hourglass, PAL French edition for Nintendo DS. This cel-shaded action-adventure title continues the story of The Wind Waker and features French-language packaging, manual, and full in-game French text, offering a fully localized experience for collectors and fans across France and French-speaking regions. Collector Highlights • PAL FR version with French box, manual, and full in-game French localization • Released in France on 19 October 2007, published by Nintendo • Play as Toon Link, navigating mysterious seas to rescue Tetra and uncover the secrets of the Phantom Hourglass • Innovative touchscreen controls for movement, combat, and puzzle-solving • Use the stylus to draw paths, mark maps, and launch boomerangs • Explore dungeons, fight bosses, and sail between islands in real time • French packaging includes translated instructions and promotional text • Compatible with Nintendo DS, DS Lite, DSi, 3DS, and 2DS consoles (PAL region) This edition is a must-have for Zelda fans and DS collectors seeking a French-presented release of one of the most charming and innovative entries in the franchise.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/60zjcoud8s602-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8th3mvkofsqn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2o0w0f2mz916-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3s3ymnyhldhb1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8we3c6g5k91e1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/60zjcoud8s602-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Phantom Hourglass",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Phantom Hourglass",
-        "visualPlatform": "DS",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Phantom Hourglass [Nintendo DS, 2007] Complete",
-          "advertisedPlatform": "DS",
-          "visualTitle": "The Legend of Zelda: Phantom Hourglass",
-          "visualPlatform": "DS",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 105,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 60,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 60,
-        "effectivePrice": 60,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 60,
+        "headlinePriceEur": 280,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 60,
+        "effectivePriceEur": 280,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1522,16 +1172,16 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-19T20:25:38.908Z",
-        "detailSelectedAt": "2026-12-19T20:32:12.069Z",
-        "detailFetchedAt": "2026-12-19T20:33:17.770Z",
+        "detailSelectedAt": "2026-12-19T23:30:25.345Z",
+        "detailFetchedAt": "2026-12-19T23:31:42.799Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "d3723a63-a3f8-4ad9-8072-5265611108b4"
+  "generationId": "a21c475d-1b0d-401c-8dc3-4ec222e8d83d"
 }
