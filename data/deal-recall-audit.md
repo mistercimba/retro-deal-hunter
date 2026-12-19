@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-19T17:23:47.454Z
+Generated: 2026-12-19T17:34:34.169Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 17; selected 17; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 3; selected 3; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -75,10 +75,11 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos PS2 - WRC 3 -Spec - SingStar Summer Party -PlayStation 2](https://www.olx.pt/d/anuncio/jogos-ps2-wrc-3-spec-singstar-summer-party-playstation-2-IDHHQ1t.html) | PS1/PS2, Bundles, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | — | detail-queue-capacity |
 | [Jogos ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps2-usados-IDHPbpR.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
 | [Jogo consola Sony Playstation 2 PS2 Tekken 4 - Edição especial 2 disco](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-tekken-4-edio-especial-2-disco-IDIvUHn.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
-| [Jogo consola Sony Playstation 2 PS2 Alone In The Dark](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-alone-in-the-dark-IDIvIkd.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
 | [Jogo consola Sony Playstation 2 PS2 Prince of Persia TRILOGY](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-prince-of-persia-trilogy-IDIvUJK.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
 | [Jogo consola Sony Playstation 2 PS2 Kessen II](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-kessen-ii-IDIvIdA.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
+| [Jogo consola Sony Playstation 2 PS2 Alone In The Dark](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-alone-in-the-dark-IDIvIkd.html) | PS1/PS2, High Priority | 2026-09-18T09:34:41.909Z | 2026-09-20T11:36:34.422Z | 50.031 | 19 | Pass | detail-queue-capacity |
 | [Nintendo DS Lite Verde + 11 Jogos](https://www.olx.pt/d/anuncio/nintendo-ds-lite-verde-11-jogos-IDJLu8G.html) | Bundles, High Priority | 2026-12-16T17:26:06.551Z | 2026-12-18T23:30:51.741Z | 54.079 | 18 | — | detail-queue-capacity |
+| [Jogo consola Sony Playstation 2 PS2 Alone In The Dark](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-alone-in-the-dark-IDIvIkd.html) | PS1/PS2, High Priority | 2026-12-17T11:26:41.243Z | 2026-12-19T17:30:46.080Z | 54.068 | 18 | Pass | detail-queue-capacity |
 | [Jogos PS2 usado.](https://www.olx.pt/d/anuncio/jogos-ps2-usado-IDGqfWG.html) | PS1/PS2, High Priority | 2026-09-17T21:33:46.728Z | 2026-09-19T21:36:38.969Z | 48.048 | 18 | Pass | detail-queue-capacity |
 | [Jogos ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps2-usados-IDJf370.html) | PS1/PS2, High Priority | 2026-09-18T19:37:37.787Z | 2026-09-20T19:39:04.863Z | 48.024 | 18 | Pass | detail-queue-capacity |
 | [Mario & Sonic Jogos Olímpicos Nintendo Wii](https://www.olx.pt/d/anuncio/mario-sonic-jogos-olmpicos-nintendo-wii-IDJADeN.html) | Bundles, High Priority | 2026-09-17T19:38:32.200Z | 2026-09-19T19:37:40.182Z | 47.986 | 18 | — | detail-queue-capacity |
@@ -474,6 +475,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Caixa Hori - 24 jogos Nintendo Switch](https://www.olx.pt/d/anuncio/caixa-hori-24-jogos-nintendo-switch-IDI2yPO.html) | Bundles, High Priority | 2026-12-19T11:26:57.055Z | 2026-12-19T14:32:07.836Z | 3.086 | 1 | — | detail-queue-capacity |
 | [Assassins creed colecao de jogos para nintendo switch](https://www.olx.pt/d/anuncio/assassins-creed-colecao-de-jogos-para-nintendo-switch-IDJIcsN.html) | Bundles, High Priority | 2026-12-16T02:23:57.840Z | 2026-12-16T05:29:06.749Z | 3.086 | 1 | — | detail-queue-capacity |
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
+| [2 Jogos "God of War" Ps2](https://www.olx.pt/d/anuncio/2-jogos-god-of-war-ps2-IDJLDP3.html) | PS1/PS2, Bundles, High Priority | 2026-12-19T14:25:41.136Z | 2026-12-19T17:30:46.080Z | 3.085 | 1 | Pass | partial-bundle-coverage |
 | [Bundle 4 jogos Game Boy Advance e Game Boy Color](https://www.olx.pt/d/anuncio/bundle-4-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html) | Bundles, High Priority | 2026-12-11T20:25:35.124Z | 2026-12-11T23:30:37.852Z | 3.084 | 1 | — | detail-queue-capacity |
 | [Lote 3 jogos PS2 – Mace Griffin, Paris-Dakar Rally, Terminator 3: Rise of the Machines](https://www.olx.pt/d/anuncio/lote-3-jogos-ps2-mace-griffin-paris-dakar-rally-terminator-3-rise-of-the-machines-IDJHJYQ.html) | PS1/PS2, Bundles, High Priority | 2026-12-11T14:26:08.589Z | 2026-12-11T17:31:09.285Z | 3.084 | 1 | — | detail-queue-capacity |
 | [Conjunto Nintendo 64 - Não testado](https://www.olx.pt/d/anuncio/conjunto-nintendo-64-no-testado-IDJLiH9.html) | Bundles, High Priority | 2026-12-13T17:25:19.961Z | 2026-12-13T20:30:01.977Z | 3.078 | 1 | Pass | detail-queue-capacity |
@@ -502,33 +504,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1211
-- **Known timing timelines (historical + rigorous):** 836
+- **Current known timing rows:** 3
+- **Current post-deploy instrumented rows:** 3
+- **Persisted snapshot/history rows considered:** 1212
+- **Known timing timelines (historical + rigorous):** 839
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 772
+- **Unique post-deploy instrumented timelines:** 775
 - **Complete T0 → T4 timelines:** 98 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 772 | 98 | 28.1% | 72.085 | 77.04 |
-| High Priority | 689 | 76 | 29.5% | 62.005 | 50.142 |
+| All eligible | 775 | 98 | 28.1% | 72.085 | 77.04 |
+| High Priority | 692 | 76 | 29.5% | 60.131 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 203 | 64 | 56.6% | 6.144 | 12.202 |
+| Zelda | 204 | 64 | 56.9% | 6.144 | 12.202 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
-| PS1/PS2 | 226 | 0 | 19.0% | 78.009 | 126.312 |
-| Bundles | 481 | 15 | 20.2% | 68.04 | 144.226 |
+| PS1/PS2 | 228 | 0 | 18.9% | 78.009 | 108.142 |
+| Bundles | 482 | 15 | 20.1% | 68.04 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 17
-- **selected_total:** 17
+- **eligible_total:** 3
+- **selected_total:** 3
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 7
-- **fresh_unattempted_selected:** 7
+- **fresh_unattempted_total:** 3
+- **fresh_unattempted_selected:** 3
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -542,27 +544,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 8
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 10
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 10
-- **retry_selected_share:** 0.5882
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 14 | 0 | 0 | 0.02 | 3.01 |
-| queue_to_first_valuation_attempt | 17 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 3 | 0.04 | 0.04 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 3 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 98 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 772 | 6.11 | 21.59 | 72.08 | 1752.08 |
-| t1_to_t2_detail_fetch | 772 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 775 | 6.11 | 21.59 | 72.08 | 1752.08 |
+| t1_to_t2_detail_fetch | 775 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 98 | 0.06 | 0.09 | 3.02 | 99.04 |
 | t3_to_t4_final_decision | 98 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 309 | 6.19 | 36.16 | 77.04 | 1752.13 |
+| t0_to_t4_time_to_deal | 311 | 6.19 | 36.17 | 77.04 | 1752.13 |
 
 ## PriceCharting backlog / debt
 
