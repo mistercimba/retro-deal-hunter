@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T07:23:47.374Z",
-    "sourceReviewGeneratedAt": "2026-12-20T07:22:51.111Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T07:21:22.079Z",
+    "generatedAt": "2026-12-20T08:24:32.254Z",
+    "sourceReviewGeneratedAt": "2026-12-20T08:22:26.279Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T08:21:28.740Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 73,
-    "visualInputCount": 73,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 18,
+    "visualInputCount": 19,
     "enabled": true,
-    "eligibleCount": 73,
+    "eligibleCount": 19,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 47,
-      "bundle": 19,
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 15,
+      "bundle": 0,
       "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 3,
-      "bundle": 1,
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 5,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 44,
-      "bundle": 18,
+      "gamecube": 0,
+      "ps1-ps2": 10,
+      "bundle": 0,
       "other": 3
     },
-    "completedCount": 5,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 67,
+    "deferredByBudget": 13,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,310 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 5
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11251243476",
-      "title": "Lote 3 juegos PS1 PAL V-Rally Trick'n Snowboarder Formula 1",
-      "price": "19.98",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11251243476-lote-3-juegos-ps1-pal-v-rally-trickn-snowboarder-formula-1",
-      "components": [
-        {
-          "label": "Formula 1",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Trick'n Snowboarder",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "V-Rally",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Formula 1",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Trick'n Snowboarder",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "V-Rally",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19.98,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 6.66,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1502
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.98,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "256e7a1fd2119a87d6a6df170c291d54d87c2bdc79d0c8d9499b9ee3fad0a234"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11246027088",
-      "title": "Lote Konami TwinBee RPG Mitsumete Knight 1993 1998 Japón",
-      "price": "21.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11246027088-lote-konami-twinbee-rpg-mitsumete-knight-1993-1998-japon",
-      "components": [
-        {
-          "label": "TwinBee RPG Promotional Clear File / Folder",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "TwinBee RPG Promotional Clear File / Folder",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 21,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 21,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0476
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 21,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cc766d4b1d3098fdc1f35dbb939ecb01522ea428e26f1e3afbda489afec3a48a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11270954251",
-      "title": "Freekstyle Nintendo GameCube Pal Eur Completo EA Sports BIG",
-      "price": "18.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11270954251-freekstyle-nintendo-gamecube-pal-eur-completo-ea-sports-big",
-      "components": [
-        {
-          "label": "Freekstyle",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Freekstyle",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 18,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 18,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ba962e1252e8bb6fdd25d3de07674a73b84a3b313fd2901d4898a60f503ea9d6"
-    }
-  ]
+  "items": []
 }
