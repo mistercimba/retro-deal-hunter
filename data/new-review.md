@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T14:22:42.229Z
+Generated: 2026-12-20T15:22:31.706Z
 Detail provider: direct-browser
-New candidates received: 85
+New candidates received: 83
 Carried from previous queue: 299
-Review queue considered: 384
-Uncached candidates before retention: 384
+Review queue considered: 382
+Uncached candidates before retention: 381
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 84 (0 stale + 84 over capacity)
+Evicted by queue retention: 81 (0 stale + 81 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 1 nes | 60.00 EUR | — | NES confirmed | Zelda 1 nes - L’étiquette et l’avant de la cartouche sont abîmé mais elle fonctionne parfaitement ! N’hésitez pas si vous avez la moindre question. | — | [Open on Vinted](https://www.vinted.pt/items/11268922573-zelda-1-nes) |
+| Zelda GBA SP | Lot Game Boy Advance sp zelda + 3 jeux | 120.00 EUR | — | GBA SP explicit/inferred in search listing | Lot Game Boy Advance sp zelda + 3 jeux - Nintendo Game Boy Advance SP Édition Limitée The Legend of Zelda (dorée) avec son chargeur secteur officiel et 3 jeux en cartouche (sans boîte ni notice). Dét… | — | [Open on Vinted](https://www.vinted.pt/items/11269618947-lot-game-boy-advance-sp-zelda-3-jeux) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Game Boy Advance sp zelda + 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -280,6 +279,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,6 +300,7 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +314,7 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +325,7 @@ Terminal detail failures evicted: 0
 - Lote de 3 juegos de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- lot 10 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot de 4 manettes compatibles Nintendo GameCube — Obvious non-game/accessory/packaging listing

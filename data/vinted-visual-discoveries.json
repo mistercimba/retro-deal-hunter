@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T14:23:46.551Z",
-    "sourceReviewGeneratedAt": "2026-12-20T14:22:42.229Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T14:21:19.924Z",
+    "generatedAt": "2026-12-20T15:23:35.336Z",
+    "sourceReviewGeneratedAt": "2026-12-20T15:22:31.706Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T15:21:23.236Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 74,
-    "visualInputCount": 75,
+    "freshCandidateInputCount": 80,
+    "visualInputCount": 81,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 81,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 0,
-      "ps1-ps2": 63,
-      "bundle": 1,
-      "other": 6
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 3,
+      "ps1-ps2": 64,
+      "bundle": 4,
+      "other": 8
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 61,
-      "bundle": 0,
-      "other": 6
+      "zelda-other": 0,
+      "gamecube": 1,
+      "ps1-ps2": 63,
+      "bundle": 3,
+      "other": 8
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 75,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,10 +56,10 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 0,
       "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
@@ -75,87 +75,35 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11276183375",
-      "title": "Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid",
-      "price": "29.99",
+      "listingId": "11276989471",
+      "title": "Lot de 4 manettes compatibles Nintendo GameCube",
+      "price": "50.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11276183375-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game cartridge and custom case",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3d1776fe9a02050b9a7246375f39e5e969b215b50b2f112f975b4570eac615f0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11276002250",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11276002250-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game cartridge and custom case",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "61a409195b8b552b06820e08d078533ec332d4b1175d201afaa50bb856b787bf"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11276310207",
-      "title": "Lote PS2/PS3",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11276310207-lote-ps2ps3",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11276989471-lot-de-4-manettes-compatibles-nintendo-gamecube",
       "components": [
         {
-          "label": "EyeToy Camera",
+          "label": "GameCube Controller",
           "type": "accessory",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "GameCube Controller Black Box and Compatible Controller",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -165,21 +113,116 @@
           ]
         },
         {
-          "label": "SingStar USB Microphones",
+          "label": "Under Control GameCube Compatible Controller",
           "type": "accessory",
-          "platform": "PlayStation",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "GameCube Controller Black Box and Compatible Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Under Control GameCube Compatible Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 16.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.06
         },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6e0f2787e355a4d10e4a985967c42a060a06d5c0885a5b847bbf48495f053317"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11276798968",
+      "title": "Lot 2 jeux Zelda",
+      "price": "23.50",
+      "currency": "EUR",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11276798968-lot-2-jeux-zelda",
+      "components": [
         {
-          "label": "Alexandra Ledermann: École des Champions",
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -189,33 +232,9 @@
           ]
         },
         {
-          "label": "Harry Potter and the Goblet of Fire",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
-          "platform": "PSP",
-          "edition": "Essentials",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "O Senhor dos Anéis: As Duas Torres",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -231,36 +250,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "EyeToy Camera",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar USB Microphones",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Alexandra Ledermann: École des Champions",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -273,37 +264,8 @@
             ]
           },
           {
-            "title": "Harry Potter and the Goblet of Fire",
-            "platform": null,
-            "edition": "Essentials",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "O Senhor dos Anéis: As Duas Torres",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -316,98 +278,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 23.5,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5.83,
+          "bundleUnitPrice": 11.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1714
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ef195944873df7fea0cc4fd71d243a249af089f5787559d467a2b207ef6c3522"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11275707330",
-      "title": "Kenseiden Master System - Boîte et cartouche",
-      "price": "48.00",
-      "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11275707330-kenseiden-master-system-boite-et-cartouche",
-      "components": [
-        {
-          "label": "Kenseiden",
-          "type": "game",
-          "platform": "Master System",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Kenseiden",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 48,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 48,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0208
+          "identifiedValueDensity": 0.0851
         },
         "evidence": {
           "positive": {
@@ -416,15 +300,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 48,
+            "listingWideAskingPrice": 23.5,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2eed3fc4e232646d709b862f657af7e3d5d43d06ca3d2d0cb3e3ca236862bafd"
+      "visualInputFingerprint": "4ad9b19e2e5b69a07b51e821dabfc5f0909ba1f4829ce74372d9bad2056eed92"
     }
   ]
 }
