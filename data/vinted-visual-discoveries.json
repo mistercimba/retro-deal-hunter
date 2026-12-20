@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T10:24:47.742Z",
-    "sourceReviewGeneratedAt": "2026-12-20T10:22:40.973Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T10:21:18.498Z",
+    "generatedAt": "2026-12-20T11:23:15.599Z",
+    "sourceReviewGeneratedAt": "2026-12-20T11:22:36.661Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T11:21:20.625Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 58,
-    "visualInputCount": 59,
+    "freshCandidateInputCount": 74,
+    "visualInputCount": 75,
     "enabled": true,
-    "eligibleCount": 59,
+    "eligibleCount": 75,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 34,
-      "bundle": 7,
-      "other": 16
+      "ps1-ps2": 54,
+      "bundle": 6,
+      "other": 14
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 3,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 31,
-      "bundle": 6,
-      "other": 16
+      "ps1-ps2": 50,
+      "bundle": 5,
+      "other": 14
     },
-    "completedCount": 0,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 53,
+    "deferredByBudget": 69,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,28 +55,472 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 1,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 5
+      "listingTimeouts": 0
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11274153067",
+      "title": "Conjunto Parafusos Originais Sony PlayStation 1 (PS1 SCPH-7002)",
+      "price": "3.90",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11274153067-conjunto-parafusos-originais-sony-playstation-1-ps1-scph-7002",
+      "components": [
+        {
+          "label": "PlayStation 1 Original Screws Set",
+          "type": "accessory",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 1 Original Screws Set",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2564
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a2cf4b748dba956162db9842e548f5b137020062e482533dcad3ab78e55696a3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11274045121",
+      "title": "resident evil – carte mémoire ps2 8 mb – collection de sauvegardes complètes",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11274045121-resident-evil-carte-memoire-ps2-8-mb-collection-de-sauvegardes-completes",
+      "components": [
+        {
+          "label": "PlayStation 2 8MB Memory Card (Resident Evil 2 sticker)",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 8MB Memory Card (Resident Evil 2 sticker)",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d90d7c56b3970d824aeba1e81d7327bf9e0254c06e22f003bfd018406e440705"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11274143959",
+      "title": "Lot PlayStation 1 jeux vidéo",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11274143959-lot-playstation-1-jeux-video",
+      "components": [
+        {
+          "label": "De Sang Froid",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Elemental Pinball",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sampras Extreme Tennis",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "De Sang Froid",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Elemental Pinball",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sampras Extreme Tennis",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.15
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8d1599324aab84420e3edc02db746097755c8399f42176590717990ecdd46b2b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11274088358",
+      "title": "Lot 4 jeux Megadrive",
+      "price": "12.00",
+      "currency": "EUR",
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11274088358-lot-4-jeux-megadrive",
+      "components": [
+        {
+          "label": "Bulls vs Blazers and the NBA Playoffs",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "EA Hockey",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Live 95",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Showdown '94",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Bulls vs Blazers and the NBA Playoffs",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EA Hockey",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA Live 95",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA Showdown '94",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "84e64eacfc9c12fe034fd51e5f69a748aaaaf36dd63b421c492784537fa42160"
+    }
+  ]
 }

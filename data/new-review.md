@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T10:22:40.973Z
+Generated: 2026-12-20T11:22:36.661Z
 Detail provider: direct-browser
-New candidates received: 127
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 426
-Uncached candidates before retention: 426
+Review queue considered: 400
+Uncached candidates before retention: 400
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 126 (0 stale + 126 over capacity)
+Evicted by queue retention: 100 (0 stale + 100 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons | 30.00 EUR | — | GBC confirmed | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons - Reproductions sur PCB moderne des deux Zelda Oracle of Ages et Seasons. Les deux jeux sont en version française; sauvegarde fonc… | — | [Open on Vinted](https://www.vinted.pt/items/11266308053-repros-game-boy-color-lot-zelda-oracle-of-ages-oracle-of-seasons) |
+| Zelda NES | 🇫🇷 zelda Super NES | 43.00 EUR | — | NES confirmed | 🇫🇷 zelda Super NES - Jeu fonctionnelle,pas de négociation a -35e merci | — | [Open on Vinted](https://www.vinted.pt/items/11265419141-fr-zelda-super-nes) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Game Boy Advance sp zelda + 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,5 @@ Terminal detail failures evicted: 0
 - Nintendo Game cube met 3 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gameboy Advance SP Zelda Pokemon Leaf Green — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of Seasons Nintendo Gameboy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu ps1 individuel ou lot — remains in bounded persistent queue; detail budget exhausted for this run
+- Conjunto Parafusos Originais Sony PlayStation 1 (PS1 SCPH-7002) — remains in bounded persistent queue; detail budget exhausted for this run
