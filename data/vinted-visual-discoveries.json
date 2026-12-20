@@ -1,38 +1,38 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T19:23:16.157Z",
-    "sourceReviewGeneratedAt": "2026-12-20T19:22:36.249Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T19:21:25.475Z",
+    "generatedAt": "2026-12-20T20:23:20.655Z",
+    "sourceReviewGeneratedAt": "2026-12-20T20:22:35.866Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T20:21:27.078Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 85,
-    "visualInputCount": 85,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 80,
+    "visualInputCount": 81,
     "enabled": true,
-    "eligibleCount": 85,
+    "eligibleCount": 81,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 76,
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 3,
+      "ps1-ps2": 72,
       "bundle": 1,
       "other": 4
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 2,
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 74,
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 69,
       "bundle": 0,
       "other": 4
     },
@@ -40,12 +40,12 @@
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 79,
+    "deferredByBudget": 75,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,86 +75,126 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
+    "itemCount": 6,
     "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11279959579",
-      "title": "Lot jeux de gamecube",
-      "price": "40.00",
+      "listingId": "10675288970",
+      "title": "Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR",
+      "price": "86.90",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11279959579-lot-jeux-de-gamecube",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10675288970-zelda-ii-the-adventure-of-link-mattel-nintendo-nes-pal-a-gbr",
       "components": [
         {
-          "label": "Casper Spirit Dimensions",
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "semicolon",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 86.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 86.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0115
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 86.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b13fe41bdebb3bccf44bdd91e065a24180b2fe7c8a993ff81a0b90c455605447"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11280386826",
+      "title": "Lot de 3 jeux Gamecube",
+      "price": "16.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
+      "components": [
+        {
+          "label": "FIFA Street",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Disney's Winnie Puuh Kunterbunte Abenteuer",
+          "label": "SSX 3",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Große Haie - Kleine Fische",
+          "label": "Tony Hawk's American Wasteland",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Madden 2005",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Rogue Leader: Rogue Squadron II",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "UEFA Champions League 2004-2005",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -167,104 +207,62 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Casper Spirit Dimensions",
+            "title": "FIFA Street",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Disney's Winnie Puuh Kunterbunte Abenteuer",
+            "title": "SSX 3",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Große Haie - Kleine Fische",
+            "title": "Tony Hawk's American Wasteland",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Madden 2005",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Rogue Leader: Rogue Squadron II",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "UEFA Champions League 2004-2005",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 16,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
+          "bundleUnitPrice": 5.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
+          "identifiedValueDensity": 0.1875
         },
         "evidence": {
           "positive": {
@@ -273,7 +271,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -281,234 +279,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "613757df5ec1c7368243c1067f8c54ea7f9aa102e85440fc74cdfb157e88a7b5"
+      "visualInputFingerprint": "2978143cdd214049bda458fe000a27c89f3d37739799060514b97fe08d38906d"
     },
     {
       "source": "vinted",
-      "listingId": "11279832666",
-      "title": "Lot Nintendo GameCube orange jap + 2 manettes + 7 jeux",
-      "price": "300.00",
+      "listingId": "11280555266",
+      "title": "PlayStation 2 Pro Évolution Soccer 5",
+      "price": "2.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11279832666-lot-nintendo-gamecube-orange-jap-2-manettes-7-jeux",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11280555266-playstation-2-pro-evolution-soccer-5",
       "components": [
         {
-          "label": "Nintendo GameCube Controller (Spice Orange)",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": "Spice Orange",
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console (Spice Orange)",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Spice Orange",
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: The Wind Waker",
+          "label": "Pro Evolution Soccer 5",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Luigi's Mansion",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Metal Gear Solid: The Twin Snakes",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Sunshine",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller (Spice Orange)",
-            "platform": "GameCube",
-            "edition": "Spice Orange",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console (Spice Orange)",
-            "platform": "GameCube",
-            "edition": "Spice Orange",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Luigi's Mansion",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Metal Gear Solid: The Twin Snakes",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario Sunshine",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 300,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 300,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "9e08fc6fccb8840b031742c8f51310353e06b4930e52525201f1ba2af5b9f7d3"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11279642915",
-      "title": "Zelda a link to the past",
-      "price": "75.00",
-      "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11279642915-zelda-a-link-to-the-past",
-      "components": [
-        {
-          "label": "The Legend of Zelda: A Link to the Past",
-          "type": "game",
-          "platform": "SNES",
-          "edition": null,
-          "region": "FAH",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -522,8 +309,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past",
-            "platform": "SNES",
+            "title": "Pro Evolution Soccer 5",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -547,13 +334,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 2,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 75,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0133
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
@@ -562,7 +349,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 2,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -570,120 +357,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dc34cd5c4165cfce996626df5c0b9841767ca24122e770f94bb358fbd4f7705b"
+      "visualInputFingerprint": "16c25483721cee2fce7ffb21be327a12726d0e8b3fd9c83344702833154f83d2"
     },
     {
       "source": "vinted",
-      "listingId": "11279981316",
-      "title": "Lot Playstation 1",
-      "price": "60.00",
+      "listingId": "11280558410",
+      "title": "ps2 arcade USA",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11279981316-lot-playstation-1",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11280558410-ps2-arcade-usa",
       "components": [
         {
-          "label": "Demain Ne Meurt Jamais",
+          "label": "Arcade USA",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Hidden & Dangerous",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lucky Luke",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Moorhuhn 3",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Moto Racer World Tour",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sherif Fais-Moi Peur 2",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Silent Bomber",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sports Car GT",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -692,150 +383,42 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Demain Ne Meurt Jamais",
-            "platform": null,
+            "title": "Arcade USA",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Hidden & Dangerous",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lucky Luke",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Moorhuhn 3",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Moto Racer World Tour",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sherif Fais-Moi Peur 2",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Silent Bomber",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sports Car GT",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 9,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 9,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -844,29 +427,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7f037a946aac9a2c7e0da28852e8a897e40891e9f7075f677f44b4bf1accacfd"
+      "visualInputFingerprint": "0b69d4a30e649b60dd03afa44497db9c6acad8a0aa3d1c7f13c9ff60f57ce5df"
     },
     {
       "source": "vinted",
-      "listingId": "11280026615",
-      "title": "Sega Master System complete with games",
-      "price": "100.00",
+      "listingId": "11280611520",
+      "title": "Pack PlayStation 2 (PS2 Fat) complète + 2 manettes + carte mémoire + 7 jeux (Testée OK)",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11280026615-sega-master-system-complete-with-games",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11280611520-pack-playstation-2-ps2-fat-complete-2-manettes-carte-memoire-7-jeux-testee-ok",
       "components": [
         {
-          "label": "Sega Master System Control Pad",
+          "label": "PlayStation 2 Controller",
           "type": "accessory",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.99,
@@ -876,9 +459,9 @@
           ]
         },
         {
-          "label": "Sega Master System",
+          "label": "PlayStation 2 Fat",
           "type": "console",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.99,
@@ -888,48 +471,48 @@
           ]
         },
         {
-          "label": "F-16 Fighter",
+          "label": "FIFA Football 2004",
           "type": "game",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "The Ninja",
+          "label": "Gran Turismo 3: A-Spec",
           "type": "game",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Strider",
+          "label": "Gran Turismo 4",
           "type": "game",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Super Tennis",
+          "label": "Pro Evolution Soccer 2",
           "type": "game",
-          "platform": "Master System",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -942,8 +525,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sega Master System Control Pad",
-            "platform": null,
+            "title": "PlayStation 2 Controller",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -956,8 +539,8 @@
             ]
           },
           {
-            "title": "Sega Master System",
-            "platform": null,
+            "title": "PlayStation 2 Fat",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -970,56 +553,56 @@
             ]
           },
           {
-            "title": "F-16 Fighter",
-            "platform": null,
+            "title": "FIFA Football 2004",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "The Ninja",
-            "platform": null,
+            "title": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Strider",
-            "platform": null,
+            "title": "Gran Turismo 4",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Super Tennis",
-            "platform": null,
+            "title": "Pro Evolution Soccer 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -1033,13 +616,96 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 100,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16.67,
+          "bundleUnitPrice": 11.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.06
+          "identifiedValueDensity": 0.0857
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "441f9e9c59a5689b0334e2af9aef33cd14f562c68512b8766d95524940f7ea70"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11280269036",
+      "title": "Jeu SEGA Master System Ghostbusters complet boite",
+      "price": "28.00",
+      "currency": "EUR",
+      "platform": "Master System",
+      "url": "https://www.vinted.pt/items/11280269036-jeu-sega-master-system-ghostbusters-complet-boite",
+      "components": [
+        {
+          "label": "Ghostbusters",
+          "type": "game",
+          "platform": "Master System",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Ghostbusters",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 28,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 28,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0357
         },
         "evidence": {
           "positive": {
@@ -1048,20 +714,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
+            "listingWideAskingPrice": 28,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Master System",
-        "category": "master-system",
-        "label": "Master System",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "13f92e6af07d90d1c0bcfb3570c7dc8dbadfb439a61cfd09115b133951222614"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "83afb17c095e4c0d15ff79d6cdf05fcc08a773640de53a677759620c22a5e580"
     }
   ]
 }

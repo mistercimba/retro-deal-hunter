@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T19:22:36.249Z
+Generated: 2026-12-20T20:22:35.866Z
 Detail provider: direct-browser
-New candidates received: 89
+New candidates received: 81
 Carried from previous queue: 299
-Review queue considered: 388
-Uncached candidates before retention: 388
+Review queue considered: 380
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 88 (0 stale + 88 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR | 86.90 EUR | — | NES confirmed | Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR - 🎮 Zelda II: The Adventure of Link - Mattel Version PAL A GBR per Nintendo Entertainment System NES Edizione originale europea pubblicat… | — | [Open on Vinted](https://www.vinted.pt/items/10675288970-zelda-ii-the-adventure-of-link-mattel-nintendo-nes-pal-a-gbr) |
 
 ## Deferred
 
@@ -29,7 +31,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -220,6 +221,7 @@ No queued candidates have item details available yet.
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +325,3 @@ No queued candidates have item details available yet.
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- 🇪🇸 Caja original The Legend of Zelda NES España — Vinted public item returned HTTP 404; removed from persistent queue
