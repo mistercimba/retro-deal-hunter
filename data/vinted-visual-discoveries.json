@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T20:23:20.655Z",
-    "sourceReviewGeneratedAt": "2026-12-20T20:22:35.866Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T20:21:27.078Z",
+    "generatedAt": "2026-12-20T21:23:14.957Z",
+    "sourceReviewGeneratedAt": "2026-12-20T21:22:19.611Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T21:21:13.982Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 80,
-    "visualInputCount": 81,
+    "freshCandidateInputCount": 72,
+    "visualInputCount": 73,
     "enabled": true,
-    "eligibleCount": 81,
+    "eligibleCount": 73,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 72,
-      "bundle": 1,
+      "gamecube": 1,
+      "ps1-ps2": 65,
+      "bundle": 2,
       "other": 4
     },
     "selectedByBucket": {
@@ -31,21 +31,21 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 69,
-      "bundle": 0,
+      "gamecube": 0,
+      "ps1-ps2": 62,
+      "bundle": 1,
       "other": 4
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 75,
+    "deferredByBudget": 67,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,308 +73,28 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10675288970",
-      "title": "Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR",
-      "price": "86.90",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10675288970-zelda-ii-the-adventure-of-link-mattel-nintendo-nes-pal-a-gbr",
-      "components": [
-        {
-          "label": "Zelda II: The Adventure of Link",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "semicolon",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 86.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 86.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0115
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 86.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b13fe41bdebb3bccf44bdd91e065a24180b2fe7c8a993ff81a0b90c455605447"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11280386826",
-      "title": "Lot de 3 jeux Gamecube",
-      "price": "16.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
-      "components": [
-        {
-          "label": "FIFA Street",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SSX 3",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's American Wasteland",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA Street",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SSX 3",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's American Wasteland",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 16,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1875
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2978143cdd214049bda458fe000a27c89f3d37739799060514b97fe08d38906d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11280555266",
-      "title": "PlayStation 2 Pro Évolution Soccer 5",
-      "price": "2.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11280555266-playstation-2-pro-evolution-soccer-5",
-      "components": [
-        {
-          "label": "Pro Evolution Soccer 5",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pro Evolution Soccer 5",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 2,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "16c25483721cee2fce7ffb21be327a12726d0e8b3fd9c83344702833154f83d2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11280558410",
-      "title": "ps2 arcade USA",
+      "listingId": "11281278050",
+      "title": "SEGA Classic Collection Ps2 Pal ita",
       "price": "15.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11280558410-ps2-arcade-usa",
+      "url": "https://www.vinted.pt/items/11281278050-sega-classic-collection-ps2-pal-ita",
       "components": [
         {
-          "label": "Arcade USA",
+          "label": "SEGA Classics Collection",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -387,14 +107,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Arcade USA",
+            "title": "SEGA Classics Collection",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -435,83 +155,47 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0b69d4a30e649b60dd03afa44497db9c6acad8a0aa3d1c7f13c9ff60f57ce5df"
+      "visualInputFingerprint": "192c62039cc6beadb1442b32d6f3c8fb9bf242e96ec1733394393f196fdf20f4"
     },
     {
       "source": "vinted",
-      "listingId": "11280611520",
-      "title": "Pack PlayStation 2 (PS2 Fat) complète + 2 manettes + carte mémoire + 7 jeux (Testée OK)",
-      "price": "70.00",
+      "listingId": "11281123162",
+      "title": "Pack PS2 Fat argent lot + 2 manettes + carte 8 Mo + câbles testée",
+      "price": "80.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11280611520-pack-playstation-2-ps2-fat-complete-2-manettes-carte-memoire-7-jeux-testee-ok",
+      "url": "https://www.vinted.pt/items/11281123162-pack-ps2-fat-argent-lot-2-manettes-carte-8-mo-cables-testee",
       "components": [
         {
-          "label": "PlayStation 2 Controller",
+          "label": "DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Memory Card 8MB",
           "type": "accessory",
           "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 Fat",
+          "label": "PlayStation 2 Fat Console",
           "type": "console",
           "platform": "PS2",
-          "edition": null,
+          "edition": "Silver",
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Football 2004",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 3: A-Spec",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -525,8 +209,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Controller",
+            "title": "DualShock 2 Controller",
             "platform": "PS2",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -539,64 +224,23 @@
             ]
           },
           {
-            "title": "PlayStation 2 Fat",
+            "title": "Memory Card 8MB",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Football 2004",
+            "title": "PlayStation 2 Fat Console",
             "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 3: A-Spec",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2",
-            "platform": "PS2",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -609,20 +253,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.67,
+          "bundleUnitPrice": 26.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0857
+          "identifiedValueDensity": 0.0375
         },
         "evidence": {
           "positive": {
@@ -631,7 +275,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -644,19 +288,19 @@
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "441f9e9c59a5689b0334e2af9aef33cd14f562c68512b8766d95524940f7ea70"
+      "visualInputFingerprint": "64b98f0f776674bd2f604f7fb6a602578c0b9bd89ab6e1c519c801ff75f696e5"
     },
     {
       "source": "vinted",
-      "listingId": "11280269036",
-      "title": "Jeu SEGA Master System Ghostbusters complet boite",
-      "price": "28.00",
+      "listingId": "9244873406",
+      "title": "Jeu sega master system complet ghost house",
+      "price": "19.00",
       "currency": "EUR",
       "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11280269036-jeu-sega-master-system-ghostbusters-complet-boite",
+      "url": "https://www.vinted.pt/items/9244873406-jeu-sega-master-system-complet-ghost-house",
       "components": [
         {
-          "label": "Ghostbusters",
+          "label": "Ghost House",
           "type": "game",
           "platform": "Master System",
           "edition": null,
@@ -674,7 +318,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Ghostbusters",
+            "title": "Ghost House",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -699,13 +343,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 28,
+        "effectiveListingPrice": 19,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 28,
+          "bundleUnitPrice": 19,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0357
+          "identifiedValueDensity": 0.0526
         },
         "evidence": {
           "positive": {
@@ -714,7 +358,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 28,
+            "listingWideAskingPrice": 19,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -722,7 +366,112 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "83afb17c095e4c0d15ff79d6cdf05fcc08a773640de53a677759620c22a5e580"
+      "visualInputFingerprint": "9d624abb46bdd5b15083cfe8701de5d02fc7f1e94a6583493c3421a398e2f8e5"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11281203717",
+      "title": "Vends game cube + manette sans fil",
+      "price": "150.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11281203717-vends-game-cube-manette-sans-fil",
+      "components": [
+        {
+          "label": "Nintendo GameCube WaveBird Wireless Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube WaveBird Wireless Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 150,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0133
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 150,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c9671e658405c306351ee1be415f064eba23d79cfced076cad5d1d5662597e58"
     }
   ]
 }
