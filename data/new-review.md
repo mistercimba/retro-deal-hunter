@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T08:22:26.279Z
+Generated: 2026-12-20T09:22:40.443Z
 Detail provider: direct-browser
-New candidates received: 25
+New candidates received: 81
 Carried from previous queue: 299
-Review queue considered: 324
-Uncached candidates before retention: 324
+Review queue considered: 380
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 24 (0 stale + 24 over capacity)
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of link jeu NES | 85.00 EUR | — | NES confirmed | Zelda 2 the adventure of link jeu NES - Jeu nes Zelda 2 the adventure of link Avec notice En très belle état | — | [Open on Vinted](https://www.vinted.pt/items/10887789313-zelda-2-the-adventure-of-link-jeu-nes) |
+| Zelda NES | The Legend Of Zelda Nes Classics | 35.00 EUR | — | NES confirmed | The Legend Of Zelda Nes Classics - Je me sépare de certains titres de ma collection malgré moi. Faites vos offres, je vous répondrai si intéressé ! N'hésitez pas à consulter mes autres annonces pour … | — | [Open on Vinted](https://www.vinted.pt/items/11265421284-the-legend-of-zelda-nes-classics) |
 
 ## Deferred
 
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Game Boy Advance sp zelda + 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -315,11 +314,12 @@ Terminal detail failures evicted: 0
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote de 3 juegos de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote de 3 juegos de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro Nintendo 64 + Game Boy Color + Wii + Zelda Majora's Mask + Pokémon — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game cube met 3 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gameboy Advance SP Zelda Pokemon Leaf Green — remains in bounded persistent queue; detail budget exhausted for this run

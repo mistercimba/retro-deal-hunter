@@ -1,35 +1,91 @@
 # New Vinted retro candidates
 
-Generated: 2026-12-20T08:21:28.740Z
-New raw listings: 57
-New plausible candidates: 25
+Generated: 2026-12-20T09:21:26.553Z
+New raw listings: 131
+New plausible candidates: 81
 
 > Daily deal-hunter queue: valuable games, lots and cheap console leads. Sega is collected but deliberately lower-priority unless the price is exceptional.
 
 | Target | Title | Price | Condition | Confidence | Warnings | Link |
 |---|---|---:|---|---|---|---|
-| PS1 cheap console lead | Playstation 1 | 38.00 EUR | Muito bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272694202-playstation-1) |
-| PS1 bundle | Lot jeux ps1 | 30.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272606624-lot-jeux-ps1) |
-| Master System cheap console lead | Enduro Racer Master System - Complet boîte notice - Sega | 16.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections; Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272704310-enduro-racer-master-system-complet-boite-notice-sega) |
-| Master System cheap console lead | Golden Axe Master System - Complet boîte notice - Sega | 33.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272595414-golden-axe-master-system-complet-boite-notice-sega) |
-| Mega Drive cheap console lead | Megadrive | 39.00 EUR | Muito bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272734535-megadrive) |
-| PS1 | X-Men Mutant Academy PS1 PAL FR - Complet en boîte (sans notice) - Activision / Marvel | 4.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272712743-x-men-mutant-academy-ps1-pal-fr-complet-en-boite-sans-notice-activision-marvel) |
-| PS1 | Bust A Move 2 Arcade Edition Playstation 1 Pal Ita Solo Disco Testato | 4.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272668432-bust-a-move-2-arcade-edition-playstation-1-pal-ita-solo-disco-testato) |
-| PS2 | Adattatore HDMI per PlayStation 2 slim e fat – Da PS2 a TV moderna PlayStation retrogaming | 6.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272750906-adattatore-hdmi-per-playstation-2-slim-e-fat-da-ps2-a-tv-moderna-playstation-retrogaming) |
-| PS1 | Duke dukem ps1 | 7.50 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272754967-duke-dukem-ps1) |
-| GBA | support exposition / display stand gameboy advance & color gba gbc | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272729739-support-exposition-display-stand-gameboy-advance-color-gba-gbc) |
-| PS2 | Svc chaos: snk vs. Capcom PlayStation 2 | 15.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272724962-svc-chaos-snk-vs-capcom-playstation-2) |
-| PS1 | Lotto 16 Giochi PS1 gran turismo, crash, need for speed, primce of persia | 18.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272643122-lotto-16-giochi-ps1-gran-turismo-crash-need-for-speed-primce-of-persia) |
-| Switch | Nintendo labo Nintendo switch | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272538455-nintendo-labo-nintendo-switch) |
-| PS1 | Ape Escape PlayStation 1 spel compleet | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272711626-ape-escape-playstation-1-spel-compleet) |
-| PS1 | Bushido Blade PlayStation 1 ps1 | 40.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272652453-bushido-blade-playstation-1-ps1) |
-| PS1 | Spot goes to Hollywood- ps1 | 50.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272607174-spot-goes-to-hollywood-ps1) |
-| PS1 | Dragón Heart fire Steel ps1 | 85.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272583982-dragon-heart-fire-steel-ps1) |
-| PS1 | Título: Looney Tunes Perro & Lobo PS1 PAL España Completo CIB + Folleto Driver 2 (2001) | 109.95 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272557880-titulo-looney-tunes-perro-lobo-ps1-pal-espana-completo-cib-folleto-driver-2-2001) |
-| PS1 | Videogiochi PlayStation 1 PS1 | 145.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272748865-videogiochi-playstation-1-ps1) |
-| PS1 | GTA PlayStation 1 | 220.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272670444-gta-playstation-1) |
-| Mega Drive | Jeu megadrive ecco the tides of time | 15.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272688611-jeu-megadrive-ecco-the-tides-of-time) |
-| Mega Drive | Mighty max megadrive | 27.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272716930-mighty-max-megadrive) |
-| Mega Drive | Jeu megadrive James pond | 28.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272678089-jeu-megadrive-james-pond) |
-| Mega Drive | Jeu quackshot megadrive | 32.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272665929-jeu-quackshot-megadrive) |
-| Mega Drive | Sega Megadrive 16 Bit | 65.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272628192-sega-megadrive-16-bit) |
+| PS1 bundle | Lote Jogo ps1 Conjunto da coleção de Tony hawk's 🇬🇧uk PlayStation 1 | 120.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272776464-lote-jogo-ps1-conjunto-da-colecao-de-tony-hawks-uk-playstation-1) |
+| Zelda Switch | The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister | 38.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11272851144-the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-neuf-sous-blister) |
+| PS1 cheap console lead | Ps1 coupe du monde 98 | 5.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections; Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272992346-ps1-coupe-du-monde-98) |
+| PS1 cheap console lead | Ps1 nba extrem | 10.00 EUR | Muito bom | high | Console lead: ask whether the seller has games, accessories or old card collections; Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273025341-ps1-nba-extrem) |
+| PS1 cheap console lead | Ps1 rayman | 15.00 EUR | Muito bom | high | Console lead: ask whether the seller has games, accessories or old card collections; Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272982292-ps1-rayman) |
+| Wii cheap console lead | Nintendo Wii Party U NIEUW | 20.00 EUR | Novo sem etiquetas | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272852547-nintendo-wii-party-u-nieuw) |
+| PS1 cheap console lead | Console Playstation 1 ps1 psone | 26.00 EUR | Muito bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272908738-console-playstation-1-ps1-psone) |
+| NES bundle | Cartouche 140 jeux NES Nintendo | 40.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272806185-cartouche-140-jeux-nes-nintendo) |
+| NES bundle | Console Nintendo Classic Mini NES complète en boîte - 1 manette - 30 jeux | 90.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272912327-console-nintendo-classic-mini-nes-complete-en-boite-1-manette-30-jeux) |
+| PS1 bundle | PlayStation 1 console, 2 controllers en 4 games | 100.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272763193-playstation-1-console-2-controllers-en-4-games) |
+| Mega Drive bundle | Console Sega Mega Drive Mini complète en boîte - 2 manettes - 40 jeux + 2 bonus | 90.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272809180-console-sega-mega-drive-mini-complete-en-boite-2-manettes-40-jeux-2-bonus) |
+| Mega Drive bundle | Lot méga drive 2 Bien lire l'annonce | 170.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273009977-lot-mega-drive-2-bien-lire-lannonce) |
+| Master System cheap console lead | Master system RGB vendue seule | 25.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11273069115-master-system-rgb-vendue-seule) |
+| Mega Drive cheap console lead | Mega Drive Mini | 30.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272882200-mega-drive-mini) |
+| Mega Drive cheap console lead | Megadrive 2 | 40.00 EUR | Bom | high | Console lead: ask whether the seller has games, accessories or old card collections | [Open on Vinted](https://www.vinted.pt/items/11272978236-megadrive-2) |
+| PS1 | Jeu complet PS1 Nagano Winter Olympics '98🇫🇷 | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272924731-jeu-complet-ps1-nagano-winter-olympics-98) |
+| PS1 | Jeu PlayStation 1 Les Razmokets 🇫🇷 | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272907493-jeu-playstation-1-les-razmokets) |
+| PS1 | Jeu complet PS1 Tennis arena 🇫🇷 | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272859635-jeu-complet-ps1-tennis-arena) |
+| PS1 | Jeu complet PS1 Winnie l'ourson 🇫🇷 | 5.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273063260-jeu-complet-ps1-winnie-lourson) |
+| PS1 | Carnage Heart (Japan) Sur Sony Playstation 1 Ps1 | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11273056527-carnage-heart-japan-sur-sony-playstation-1-ps1) |
+| PS1 | PlayStation PS1 – Euro Demo 46 – Disco 31 Populous (1999) | 7.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273072987-playstation-ps1-euro-demo-46-disco-31-populous-1999) |
+| PS1 | Custodie originali ps1 9 euro a pezzo. | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273060950-custodie-originali-ps1-9-euro-a-pezzo) |
+| PS1 | Cool Boarders 4 Ps1 PlayStation 1 complet version française | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272967752-cool-boarders-4-ps1-playstation-1-complet-version-francaise) |
+| PS1 | Jeu complet PS1 Harry Potter 🇫🇷 | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273043205-jeu-complet-ps1-harry-potter) |
+| PS1 | D Playstation 1 PS1. | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273026172-d-playstation-1-ps1) |
+| PS1 | PlayStation PS1 – Driver – Euro Demo 44 – Disco 29 (1999) | 10.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273128044-playstation-ps1-driver-euro-demo-44-disco-29-1999) |
+| PS1 | PlayStation PS1 – Ridge Racer Type 4 – Euro Demo 45 – Disco 30 (1999) | 10.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273120568-playstation-ps1-ridge-racer-type-4-euro-demo-45-disco-30-1999) |
+| PS1 | PlayStation PS1 – Euro Demo 41 – Disco 26 WLS 99 (1998) | 10.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273087131-playstation-ps1-euro-demo-41-disco-26-wls-99-1998) |
+| PS1 | Jeu complet PS1 Ballerburg 🇫🇷 | 11.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273089232-jeu-complet-ps1-ballerburg) |
+| PS1 | No Fear Downhill Mountain Biking per PlayStation (PS1)PAL | 11.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272961660-no-fear-downhill-mountain-biking-per-playstation-ps1pal) |
+| PS1 | PlayStation PS1 – Euro Demo 40 – Disco 25 TOCA 2 (1998) | 11.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273080512-playstation-ps1-euro-demo-40-disco-25-toca-2-1998) |
+| PS1 | PlayStation PS1 – Soul Reaver – Euro Demo 43 – Disco 28 (1998) | 12.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273111127-playstation-ps1-soul-reaver-euro-demo-43-disco-28-1998) |
+| PS1 | Formula One 2001 PS1 PAL completo Platinum manuale ITA | 13.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272848489-formula-one-2001-ps1-pal-completo-platinum-manuale-ita) |
+| PS1 | PlayStation PS1 – Metal Gear Solid – Euro Demo 42 – Disco 27 (1998) | 14.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273102916-playstation-ps1-metal-gear-solid-euro-demo-42-disco-27-1998) |
+| Switch | Nintendo Switch Dock | 14.95 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273103686-nintendo-switch-dock) |
+| PS1 | Crash Bandicoot 3: Warped PlayStation (PS1) PAL ITA | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272933442-crash-bandicoot-3-warped-playstation-ps1-pal-ita) |
+| PS1 | Tomb Raider II PS1 Psone PSX PlayStation 1 | 18.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11271920751-tomb-raider-ii-ps1-psone-psx-playstation-1) |
+| PS1 | Tekken 2 ps1 | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272889429-tekken-2-ps1) |
+| PS1 | Volant et pédales Ferrari ps1 | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272842136-volant-et-pedales-ferrari-ps1) |
+| PS1 | Cook Boarders 3 PlayStation 1 ps1 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273039436-cook-boarders-3-playstation-1-ps1) |
+| PS1 | Gex 3D ps1 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273038568-gex-3d-ps1) |
+| PS1 | Bugs bunny ps1 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273032643-bugs-bunny-ps1) |
+| PS1 | Crash bandicoot ps1 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273017058-crash-bandicoot-ps1) |
+| PS1 | Destruction derby ps1 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272773766-destruction-derby-ps1) |
+| PS1 | Syphon Filter 2 Videogioco Videogames - PlayStation 1 | 40.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272873919-syphon-filter-2-videogioco-videogames-playstation-1) |
+| PS1 | Ps1 avec jeu | 45.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272958141-ps1-avec-jeu) |
+| PS1 | Spyro 2 - Gateway to Glimmer PS1 - Complet boite | 48.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272797620-spyro-2-gateway-to-glimmer-ps1-complet-boite) |
+| PS1 | Parasite Eve II – PS1 – Platinum – Complet 2 CD + Notice | 49.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272878422-parasite-eve-ii-ps1-platinum-complet-2-cd-notice) |
+| PS1 | Hunter PlayStation 1 ps1 sigillato | 60.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11272913220-hunter-playstation-1-ps1-sigillato) |
+| PS1 | Gioco PS1 Soul Reaver Legacy of Kain | 60.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272772932-gioco-ps1-soul-reaver-legacy-of-kain) |
+| Game Boy | Lotto giochi Nintendo Game boy Originali. | 87.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272903587-lotto-giochi-nintendo-game-boy-originali) |
+| PS1 | Gioco PS1 Final Fantasy Anthology | 95.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272835815-gioco-ps1-final-fantasy-anthology) |
+| PS1 | Gioco PS1 Final Fantasy VI | 95.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272818312-gioco-ps1-final-fantasy-vi) |
+| PS1 | Gioco PS1 Final Fantasy IX | 100.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272801916-gioco-ps1-final-fantasy-ix) |
+| Master System | U.S . Gold Super Kick off sega master system | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273087503-us-gold-super-kick-off-sega-master-system) |
+| Mega Drive | Jeu Mega Drive Nba Jam | 9.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11243385624-jeu-mega-drive-nba-jam) |
+| Dreamcast | Eldorado Gate Vol.1 Sega Dreamcast Japan | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11273067375-eldorado-gate-vol1-sega-dreamcast-japan) |
+| Master System | The ninja sega master system | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272913127-the-ninja-sega-master-system) |
+| Mega Drive | Shaq-Fu / Sega Mega Drive | 12.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272970471-shaq-fu-sega-mega-drive) |
+| Master System | Enduro racer / Sega Master System | 12.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272959734-enduro-racer-sega-master-system) |
+| Mega Drive | George Foreman’s kO Boxing Sega Mega Drive | 13.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272592634-george-foremans-ko-boxing-sega-mega-drive) |
+| Mega Drive | desert strike sega megadrive | 14.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11247599866-desert-strike-sega-megadrive) |
+| Mega Drive | Sega Genesis the revenge of shinobi | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273080155-sega-genesis-the-revenge-of-shinobi) |
+| Mega Drive | Scatola Vuota SEGA Mega Drive Flashback HD (Box Originale) | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272915056-scatola-vuota-sega-mega-drive-flashback-hd-box-originale) |
+| Saturn | Tarjeta memoria sega saturn | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272845651-tarjeta-memoria-sega-saturn) |
+| Mega Drive | World Cup USA 94 sega Mega Drive | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272602802-world-cup-usa-94-sega-mega-drive) |
+| Master System | Alex Kidd : High-Tech World / Sega Master System | 18.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11273046146-alex-kidd-high-tech-world-sega-master-system) |
+| Mega Drive | Sega Mega Drive classic game console | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11272908484-sega-mega-drive-classic-game-console) |
+| Mega Drive | Jeu Mega Drive Mega 6 | 19.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11243392344-jeu-mega-drive-mega-6) |
+| Master System | Alex Kidd High-Tech World Master System | 21.34 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272834936-alex-kidd-high-tech-world-master-system) |
+| Mega Drive | Les Schtroumpfs / Sega Mega Drive | 23.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273008889-les-schtroumpfs-sega-mega-drive) |
+| Master System | Donald duck the lucky dime caper sega master system | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273124943-donald-duck-the-lucky-dime-caper-sega-master-system) |
+| Mega Drive | Eternal champions sega mega drive | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272982730-eternal-champions-sega-mega-drive) |
+| Mega Drive | Zoop sega megadrive scellé | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273112828-zoop-sega-megadrive-scelle) |
+| Master System | Rastan Master System | 39.44 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273038050-rastan-master-system) |
+| Mega Drive | World of Illusion JAP - Sega Mega Drive | 39.99 EUR | Muito bom | high | Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11255703406) |
+| Mega Drive | International Superstar Deluxe / Sega Mega Drive | 42.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273080300-international-superstar-deluxe-sega-mega-drive) |
+| Mega Drive | SEGA Megadrive - Spider-Man - Complet boite notice | 56.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272845065-sega-megadrive-spider-man-complet-boite-notice) |
+| Mega Drive | Blades of vengeance sega mega drive | 70.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11272972507-blades-of-vengeance-sega-mega-drive) |
+| Mega Drive | Révolution x sega megadrive neuf sous blister | 75.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11273096569-revolution-x-sega-megadrive-neuf-sous-blister) |
+| Mega Drive | Game Genie Sega Megadrive Avec Codes Et Boîtier - Interface De Triche | 80.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11273023882-game-genie-sega-megadrive-avec-codes-et-boitier-interface-de-triche) |
