@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T17:23:51.535Z",
-    "sourceReviewGeneratedAt": "2026-12-20T17:23:13.240Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T17:21:26.858Z",
+    "generatedAt": "2026-12-20T18:26:06.581Z",
+    "sourceReviewGeneratedAt": "2026-12-20T18:25:27.202Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T18:24:07.975Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 78,
-    "visualInputCount": 79,
+    "freshCandidateInputCount": 80,
+    "visualInputCount": 81,
     "enabled": true,
-    "eligibleCount": 79,
+    "eligibleCount": 81,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 2,
-      "ps1-ps2": 67,
+      "zelda-nes": 1,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 73,
       "bundle": 2,
-      "other": 5
+      "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-nes": 1,
+      "zelda-other": 1,
       "gamecube": 1,
       "ps1-ps2": 2,
       "bundle": 1,
@@ -30,17 +30,17 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 65,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 71,
       "bundle": 1,
-      "other": 5
+      "other": 3
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 73,
+    "deferredByBudget": 75,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,181 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11266508210",
-      "title": "Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color",
-      "price": "270.00",
+      "listingId": "11267323502",
+      "title": "The Legend Of Zelda Nintendo Nes",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11266508210-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11267323502-the-legend-of-zelda-nintendo-nes",
       "components": [
         {
-          "label": "The Legend of Zelda: Fushigi no Ki no Mi: Daichi no Shō",
+          "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "GBC",
+          "platform": "NES",
           "edition": null,
-          "region": "NTSC-J",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Fushigi no Ki no Mi: Jikū no Shō",
-          "type": "game",
-          "platform": "GBC",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Zelda no Densetsu: Yume o Miru Shima",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Zelda no Densetsu: Yume o Miru Shima DX",
-          "type": "game",
-          "platform": "GBC",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Fushigi no Ki no Mi: Daichi no Shō",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Fushigi no Ki no Mi: Jikū no Shō",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Zelda no Densetsu: Yume o Miru Shima",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Zelda no Densetsu: Yume o Miru Shima DX",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 270,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 67.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0148
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 270,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ecdb8ac79478f25d43db8c22baa79516d4943ac3196e09ece1c601587d3e351b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11278531767",
-      "title": "Collection coins zelda pièces",
-      "price": "135.00",
-      "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11278531767-collection-coins-zelda-pieces",
-      "components": [
-        {
-          "label": "The Legend of Zelda Breath of the Wild Coin Collection",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
           ]
         }
       ],
@@ -259,38 +107,36 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Breath of the Wild Coin Collection",
-            "platform": "Switch",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 135,
+        "effectiveListingPrice": 80,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 135,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0074
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
@@ -299,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 135,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -307,35 +153,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2c40ae5fb1cd0752f130e04ec9f1ca2eee35b6be0a738e0c85a489291d304adf"
+      "visualInputFingerprint": "845eac9ae0e0e041e3695635c9fcfd5e7c2c4747685a0946b7a1ab172a104d00"
     },
     {
       "source": "vinted",
-      "listingId": "11278463718",
-      "title": "Pack Karaoke PS2 – 2 Micrófonos Originales SingStar + ABBA + Disney Pop Hits.",
-      "price": "29.00",
+      "listingId": "11279268653",
+      "title": "Lot de 2 cartes mémoires gamecube",
+      "price": "6.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11278463718-pack-karaoke-ps2-2-microfonos-originales-singstar-abba-disney-pop-hits",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11279268653-lot-de-2-cartes-memoires-gamecube",
       "components": [
         {
-          "label": "SingStar Microphones",
+          "label": "DragonCubes 64 Mega 1019 Block Memory Card",
           "type": "accessory",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar ABBA",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -343,11 +177,11 @@
           ]
         },
         {
-          "label": "SingStar Disney Pop Hits",
-          "type": "game",
-          "platform": "PS2",
+          "label": "GameCube Memory Card Score Game",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -361,22 +195,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "SingStar Microphones",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar ABBA",
-            "platform": "PS2",
+            "title": "DragonCubes 64 Mega 1019 Block Memory Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -389,8 +209,8 @@
             ]
           },
           {
-            "title": "SingStar Disney Pop Hits",
-            "platform": "PS2",
+            "title": "GameCube Memory Card Score Game",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -403,50 +223,55 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 29,
+        "effectiveListingPrice": 6,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.67,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1034
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 29,
+            "listingWideAskingPrice": 6,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4e38ae46c4de08fdc8f4053ced7f8ba10a86cd50c5e39f8289735af00413b2e3"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b55b845d10a26edadd21b8c383dfea816eebf3cdd223fc91b709b22f41bfea1a"
     },
     {
       "source": "vinted",
-      "listingId": "11111223204",
-      "title": "Gros lot 2 consoles PlayStation 2 + 80 jeux",
-      "price": "850.00",
+      "listingId": "11279308143",
+      "title": "Playstation 2 Welcome Pack",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11111223204-gros-lot-2-consoles-playstation-2-80-jeux",
+      "url": "https://www.vinted.pt/items/11279308143-playstation-2-welcome-pack",
       "components": [
         {
-          "label": "PlayStation 2 Console Box",
-          "type": "console",
+          "label": "PlayStation 2 Welcome Pack",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -463,7 +288,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Console Box",
+            "title": "PlayStation 2 Welcome Pack",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -488,13 +313,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 850,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 850,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0012
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -503,7 +328,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 850,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -516,126 +341,36 @@
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "76f17f9b79ab679b966811e5ebfeecc6dfb4dedac6b00e5b346b4ad74e7a6ecd"
+      "visualInputFingerprint": "f01c1a8ecffc19859e1378ccac445ef1ccc6dda48fa28f7d188359020b4478b8"
     },
     {
       "source": "vinted",
-      "listingId": "11268720735",
-      "title": "Bank Panic Sega Master System PAL cartridge",
-      "price": "14.99",
-      "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11268720735-bank-panic-sega-master-system-pal-cartridge",
-      "components": [
-        {
-          "label": "Bank Panic",
-          "type": "game",
-          "platform": "Master System",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bank Panic",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 14.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 14.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "269192b0823b502e0526e8f7b8834ec209ee721aedf566d3ec9267932d6baa5f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11278617333",
-      "title": "Jeux Gamecube EA FIFA",
+      "listingId": "11279235605",
+      "title": "Lote dos juegos super Nintendo",
       "price": "10.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11278617333-jeux-gamecube-ea-fifa",
+      "platform": "SNES",
+      "url": "https://www.vinted.pt/items/11279235605-lote-dos-juegos-super-nintendo",
       "components": [
         {
-          "label": "FIFA 06",
+          "label": "FIFA 96",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "SNES",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA Football 2003",
+          "label": "FIFA International Soccer",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "SNES",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NHL 2003",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -648,49 +383,35 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 06",
-            "platform": "GameCube",
+            "title": "FIFA 96",
+            "platform": "SNES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Football 2003",
-            "platform": "GameCube",
+            "title": "FIFA International Soccer",
+            "platform": "SNES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NHL 2003",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -699,15 +420,15 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.33,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
@@ -720,7 +441,160 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d1d626f722b40946755bcfa3aaf0151a105ecebbcdb98157759dd676ba28aebe"
+      "visualInputFingerprint": "026d38dc0db16f8345e372d385a2b0c7374bad69ffc9d0e7bb80515a602f85eb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11279341457",
+      "title": "Lote 4 juegos motor PS2: WRC 4, F1 05, MotoGP 3 y 4",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11279341457-lote-4-juegos-motor-ps2-wrc-4-f1-05-motogp-3-y-4",
+      "components": [
+        {
+          "label": "F1 05",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MotoGP 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MotoGP 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WRC 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "F1 05",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WRC 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f3c88ee56ecb98af35218313f2c0b75fbd3ba9741c8f771d977f8c42a099b337"
     }
   ]
 }
