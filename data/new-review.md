@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T09:22:40.443Z
+Generated: 2026-12-20T10:22:40.973Z
 Detail provider: direct-browser
-New candidates received: 81
+New candidates received: 127
 Carried from previous queue: 299
-Review queue considered: 380
-Uncached candidates before retention: 380
+Review queue considered: 426
+Uncached candidates before retention: 426
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Evicted by queue retention: 126 (0 stale + 126 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,18 +22,18 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend Of Zelda Nes Classics | 35.00 EUR | — | NES confirmed | The Legend Of Zelda Nes Classics - Je me sépare de certains titres de ma collection malgré moi. Faites vos offres, je vous répondrai si intéressé ! N'hésitez pas à consulter mes autres annonces pour … | — | [Open on Vinted](https://www.vinted.pt/items/11265421284-the-legend-of-zelda-nes-classics) |
+| Zelda GBC | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons | 30.00 EUR | — | GBC confirmed | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons - Reproductions sur PCB moderne des deux Zelda Oracle of Ages et Seasons. Les deux jeux sont en version française; sauvegarde fonc… | — | [Open on Vinted](https://www.vinted.pt/items/11266308053-repros-game-boy-color-lot-zelda-oracle-of-ages-oracle-of-seasons) |
 
 ## Deferred
 
-- Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Game Boy Advance sp zelda + 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold PAL-A Mattel — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -96,6 +96,7 @@ Terminal detail failures evicted: 0
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Vds : NES légende de zelda complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link nes neuf scellé pal fah — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
@@ -165,7 +166,6 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Vds : NES légende de zelda complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run

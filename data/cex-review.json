@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T09:24:37.934Z",
+    "generatedAt": "2026-12-20T10:24:51.329Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,29 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 271,
+    "listingCount": 270,
     "queryCount": 20,
-    "newRequestCount": 19,
-    "cacheHitCount": 1,
+    "newRequestCount": 2,
+    "cacheHitCount": 18,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 7,
-      "selectedCount": 7,
-      "currentRunPriorityEligible": 7,
-      "currentRunPrioritySelected": 7,
+      "eligibleCount": 5,
+      "selectedCount": 5,
+      "currentRunPriorityEligible": 2,
+      "currentRunPrioritySelected": 2,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 7,
+      "neverAttemptedSelected": 2,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 3,
+      "retrySelectedShare": 0.6,
       "byRetryState": {
-        "pending": 7
+        "pending": 2,
+        "partial-bundle-coverage": 3
       },
       "bySource": {
-        "vinted": 7
+        "vinted": 5
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -45,7 +46,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 19
+        "pending": 2
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -58,7 +59,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 8,
+      "candidateCount": 9,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -67,8 +68,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 8,
-      "cacheSkips": 8,
+      "httpAttemptsSaved": 9,
+      "cacheSkips": 9,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -163479,65 +163480,114 @@
     },
     {
       "source": "vinted",
-      "id": "11272908738",
-      "url": "https://www.vinted.pt/items/11272908738-console-playstation-1-ps1-psone",
-      "title": "Console Playstation 1 ps1 psone",
-      "description": "",
+      "id": "11251243476",
+      "url": "https://www.vinted.pt/items/11251243476-lote-3-juegos-ps1-pal-v-rally-trickn-snowboarder-formula-1",
+      "title": "Lote 3 juegos PS1 PAL V-Rally Trick'n Snowboarder Formula 1",
+      "description": "Lote completo confirmado por análise visual\n• Formula 1\n• Trick'n Snowboarder\n• V-Rally",
       "platform": "PS1",
-      "price": 26,
+      "price": 19.98,
       "currency": "EUR",
-      "isBundle": false,
+      "isBundle": true,
       "sourceTriage": {
-        "category": "PS1 cheap console lead",
+        "category": "bundle",
         "confidence": "high",
-        "score": null,
-        "isBundle": false,
-        "isConsoleLead": true,
-        "reasons": [],
-        "warnings": []
+        "score": 140,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Matched bundle/lot search",
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
       },
-      "bundleParse": null,
-      "queueKey": "vinted:11272908738",
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Formula 1",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Trick'n Snowboarder",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "V-Rally",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 19.98,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6.66,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1502
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 19.98,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11251243476",
       "availability": null,
       "lookups": [
         {
-          "query": "Console Playstation 1 ps1 psone",
+          "query": "Formula 1",
           "platform": "PS1",
-          "expectedProductKind": "hardware",
+          "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-20T09:24:30.243Z",
+          "fetchedAt": "2026-12-20T07:23:49.656Z",
           "confidence": "none",
           "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SSONPSACCCON12",
-              "boxName": "Sony Playstation Oficial PSOne Dual Shock Comando, Branco",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 22,
-              "cashPrice": 5,
-              "exchangePrice": 8,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Telheiras",
-                "Madeira Shopping",
-                "Loures Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "La Vie Funchal",
-                "Almada Forum",
-                "Alegro Sintra",
-                "Parque Nascente",
-                "Porto Alameda"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
+              "boxId": "SACCVOLF101A",
+              "boxName": "Oficial Formula 1 Volante",
+              "categoryName": "Wii Acessorios",
+              "sellPrice": 4,
+              "cashPrice": 0.6,
+              "exchangePrice": 1.2,
+              "availability": [],
+              "stores": [],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
               "productKind": "accessory",
               "productKindMatch": false,
-              "hardwareModelMatch": false,
+              "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
@@ -163572,21 +163622,1178 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": "ps1"
+                "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON12"
+              "url": "https://pt.webuy.com/product-detail?id=SACCVOLF101A"
             },
             {
-              "boxId": "SSONPSACCPSOMT01",
-              "boxName": "Sony Playstation Oficial PSone Multitap",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 12,
-              "cashPrice": 5,
+              "boxId": "SSEGMCD034B",
+              "boxName": "Formula 1 World Championship - Beyond the Limit, Sem Manual, Caixa",
+              "categoryName": "Mega-CD Jogos",
+              "sellPrice": 32,
+              "cashPrice": 14,
+              "exchangePrice": 18,
+              "availability": [],
+              "stores": [],
+              "score": 59.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "1"
+              ],
+              "resultNumbering": [
+                "1"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034B"
+            },
+            {
+              "boxId": "SSEGMCD034AB",
+              "boxName": "Formula 1 World Championship - Beyond the Limit, + Manual, Caixa",
+              "categoryName": "Mega-CD Jogos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [],
+              "stores": [],
+              "score": 59.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "1"
+              ],
+              "resultNumbering": [
+                "1"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034AB"
+            },
+            {
+              "boxId": "SSEGMCD034A",
+              "boxName": "Formula 1 World Championship - Beyond the Limit, Perfeito",
+              "categoryName": "Mega-CD Jogos",
+              "sellPrice": 45,
+              "cashPrice": 20,
+              "exchangePrice": 26,
+              "availability": [],
+              "stores": [],
+              "score": 59.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "1"
+              ],
+              "resultNumbering": [
+                "1"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034A"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Trick'n Snowboarder",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-20T07:23:51.330Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SGBCG419C",
+              "boxName": "Trick Boarder, Sem Caixa",
+              "categoryName": "Game Boy Color Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG419C"
+            },
+            {
+              "boxId": "8424365722186",
+              "boxName": "Crown Trick",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 34,
+              "cashPrice": 16,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Coimbra"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8424365722186"
+            },
+            {
+              "boxId": "8424365722179",
+              "boxName": "Crown Trick",
+              "categoryName": "Playstation4 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 12,
+              "exchangePrice": 15,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8424365722179"
+            },
+            {
+              "boxId": "SGBCG419B",
+              "boxName": "Trick Boarder, Sem Manual, Caixa",
+              "categoryName": "Game Boy Color Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [],
+              "stores": [],
+              "score": 40,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG419B"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "V-Rally",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-20T07:23:51.727Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SGBOS435C",
+              "boxName": "V-Rally: Championship Edition, Sem Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Forum Madeira"
+              ],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "v"
+              ],
+              "resultNumbering": [
+                "v"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS435C"
+            },
+            {
+              "boxId": "SGBOS435B",
+              "boxName": "V-Rally: Championship Edition, Sem Manual, Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 18,
+              "cashPrice": 4,
               "exchangePrice": 6,
               "availability": [],
               "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "v"
+              ],
+              "resultNumbering": [
+                "v"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS435B"
+            },
+            {
+              "boxId": "SGBOS435AB",
+              "boxName": "V-Rally: Championship Edition, + Manual, Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 20,
+              "cashPrice": 4,
+              "exchangePrice": 7,
+              "availability": [],
+              "stores": [],
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "v"
+              ],
+              "resultNumbering": [
+                "v"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS435AB"
+            },
+            {
+              "boxId": "SGBOS435A",
+              "boxName": "V-Rally: Championship Edition, Perfeito",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 42,
+              "cashPrice": 18,
+              "exchangePrice": 24,
+              "availability": [],
+              "stores": [],
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "v"
+              ],
+              "resultNumbering": [
+                "v"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS435A"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 3,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 19.98,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 3,
+          "matchedCount": 2,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "PS1",
+              "queryTitle": "Formula 1",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Formula 1",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/formula-1",
+              "looseUsd": 4.28,
+              "cibUsd": 5.38,
+              "newUsd": 14,
+              "looseEur": 4,
+              "cibEur": 5.03,
+              "newEur": 13.08,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "Trick'n Snowboarder",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Trick'n Snowboarder",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/trick'n-snowboarder",
+              "looseUsd": 6.29,
+              "cibUsd": 11.61,
+              "newUsd": 30,
+              "looseEur": 5.88,
+              "cibEur": 10.85,
+              "newEur": 28.03,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "V-Rally",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 3,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Formula 1",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Trick'n Snowboarder",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "V-Rally",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 3,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 2,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "PS1/PS2",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/3",
+          "cexIdentityMatchCoverage": "0/3",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/3",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11273618765",
+      "url": "https://www.vinted.pt/items/11273618765-console-mega-drive-lire-lannonce-merci",
+      "title": "Console Mega drive lire l'annonce merci",
+      "description": "",
+      "platform": "Mega Drive",
+      "price": 25,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Mega Drive cheap console lead",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11273618765",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Console Mega drive lire l'annonce merci",
+          "platform": "Mega Drive",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-20T10:24:50.178Z",
+          "confidence": "low",
+          "match": {
+            "boxId": "SSEGMD003",
+            "boxName": "Sega Mega Drive (Sem Jogo), Descontada",
+            "categoryName": "Mega Drive Consolas",
+            "sellPrice": 85,
+            "cashPrice": 46,
+            "exchangePrice": 57,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Serra Shopping",
+              "Forum Castelo Branco",
+              "Alegro Sintra"
+            ],
+            "score": 70,
+            "titleScore": 0.4,
+            "platformMatch": true,
+            "productKind": "hardware",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": true
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=SSEGMD003"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SSEGMD2002",
+              "boxName": "Sega Mega Drive II (Sem Jogo), Sem Caixa",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 85,
+              "cashPrice": 38,
+              "exchangePrice": 49,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra",
+                "Loures Shopping"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMD2002"
+            },
+            {
+              "boxId": "SSEGMD2003",
+              "boxName": "Sega Mega Drive II (Sem Jogo), Descontada",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 75,
+              "cashPrice": 33,
+              "exchangePrice": 43,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Olhao Algarve Outlet",
+                "Parque Nascente",
+                "Barra Shopping",
+                "Glicínias Plaza",
+                "Torres Vedras Arena Shopping",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Alegro Sintra",
+                "Porto Santa Catarina"
+              ],
+              "score": 66.4,
+              "titleScore": 0.364,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMD2003"
+            },
+            {
+              "boxId": "SSEGMDO3BC01",
+              "boxName": "Oficial Sega Mega Drive 3 Button Controller",
+              "categoryName": "Mega Drive Acessórios",
+              "sellPrice": 18,
+              "cashPrice": 8,
+              "exchangePrice": 10,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Vila Nova de Gaia Republica",
+                "Coimbra",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "Alegro Sintra"
+              ],
+              "score": 60.8,
+              "titleScore": 0.308,
               "platformMatch": true,
               "productKind": "accessory",
               "productKindMatch": false,
@@ -163625,87 +164832,533 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": "ps1"
+                "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCPSOMT01"
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMDO3BC01"
             },
             {
-              "boxId": "SSONPSACCPSOLCD01",
-              "boxName": "Sony Playstation Oficial PSone LCD Screen Com Adaptador Oficial AC",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 185,
-              "cashPrice": 101,
-              "exchangePrice": 125,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "ps1"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCPSOLCD01"
-            },
-            {
-              "boxId": "SSONPSACCCON07",
-              "boxName": "Sony Playstation Oficial Dual Shock Comando (SCPH-1200), Cinzento",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
+              "boxId": "SMEGG301AB",
+              "boxName": "Sonic The Hedgehog, + Manual, Caixa",
+              "categoryName": "Mega Drive Jogos",
+              "sellPrice": 28,
+              "cashPrice": 12,
+              "exchangePrice": 16,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Aveiro",
+                "Vila Real Nosso",
                 "Alegro Sintra",
-                "Oeiras Parque",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
+                "Almada Forum",
+                "Lisboa Chiado",
+                "Avenida Sao Joao Da Madeira",
+                "Madeira Shopping",
+                "Braga Parque",
+                "Aqua Portimao Shopping Centre",
+                "Parque Nascente",
+                "Coimbra"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SMEGG301AB"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 85,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": 70.6,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 25,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Mega Drive",
+              "queryTitle": "Console Mega drive lire l'annonce merci",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "other",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Console Mega drive lire l'annonce merci",
+              "platform": "Mega Drive",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 0,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "other supported target priority contributes 0 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Games-only buyer profile suppresses ordinary console hardware."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "console",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "ordinary-console-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other supported target",
+          "inferredCondition": "Unknown",
+          "mediaType": "other",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "console",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11273429024",
+      "url": "https://www.vinted.pt/items/11273429024-playstation-2-slim-nera-scph-70004-pal-testata-e-funzionante",
+      "title": "PlayStation 2 Slim nera SCPH-70004 PAL – Testata e funzionante",
+      "description": "",
+      "platform": "PS2",
+      "price": 30,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "PS2 cheap console lead",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11273429024",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "PlayStation 2 Slim nera SCPH-70004 PAL – Testata e funzionante",
+          "platform": "PS2",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-20T10:24:50.577Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "01272031513821984PS",
+              "boxName": "PS2 Slim, Descontada",
+              "categoryName": "Playstation2 Consolas",
+              "sellPrice": 85,
+              "cashPrice": 38,
+              "exchangePrice": 49,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Estacao Viana",
+                "La Vie Funchal",
                 "Ubbo",
-                "Forum Coimbra",
-                "Telheiras",
-                "Maia Shopping",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
                 "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Barreiro B Planet",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina",
+                "Centro Vasco Da Gama",
+                "Maia Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Serra Shopping",
+                "Glicínias Plaza",
+                "Telheiras",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Rio Sul Shopping",
                 "Barra Shopping",
-                "Lisboa Almirante"
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2-slim"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=01272031513821984PS"
+            },
+            {
+              "boxId": "SPS2PS2E001",
+              "boxName": "PS2 Slim, Sem Caixa",
+              "categoryName": "Playstation2 Consolas",
+              "sellPrice": 115,
+              "cashPrice": 51,
+              "exchangePrice": 66,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Almada Forum",
+                "Madeira Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Forum Montijo",
+                "Maia Shopping",
+                "Parque Nascente",
+                "Braga Avenida Central",
+                "Aveiro",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Guimaraes Shopping",
+                "Braga Parque",
+                "Serra Shopping",
+                "Glicínias Plaza",
+                "Telheiras",
+                "Forum Coimbra"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2-slim"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS2PS2E001"
+            },
+            {
+              "boxId": "SPS2SAC",
+              "boxName": "PS2 Slim Adaptador de Corrente",
+              "categoryName": "Playstation2 Acessórios",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Ubbo",
+                "La Vie Funchal",
+                "Lisboa Chiado",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Forum Castelo Branco",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Torres Vedras Arena Shopping",
+                "Forum Algarve",
+                "Leiria Shopping",
+                "Forum Montijo",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Lisboa Almirante",
+                "Braga Avenida Central",
+                "Porto Santa Catarina"
               ],
               "score": 110,
               "titleScore": 0.8,
@@ -163747,9 +165400,68 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": "ps1"
+                "hardwareModel": "ps2-slim"
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON07"
+              "url": "https://pt.webuy.com/product-detail?id=SPS2SAC"
+            },
+            {
+              "boxId": "01272031513821984PPS",
+              "boxName": "PS2 Slim, Plateada Sem Caixa",
+              "categoryName": "Playstation2 Consolas",
+              "sellPrice": 160,
+              "cashPrice": 72,
+              "exchangePrice": 92,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama",
+                "Coimbra"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2-slim"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=01272031513821984PPS"
             }
           ],
           "error": null,
@@ -163769,7 +165481,7 @@
       "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 26,
+        "askPrice": 30,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -163799,8 +165511,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "PS1",
-              "queryTitle": "Console Playstation 1 ps1 psone",
+              "platform": "PS2",
+              "queryTitle": "PlayStation 2 Slim nera SCPH-70004 PAL – Testata e funzionante",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -163845,8 +165557,8 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Console Playstation 1 ps1 psone",
-              "platform": "PS1",
+              "query": "PlayStation 2 Slim nera SCPH-70004 PAL – Testata e funzionante",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
@@ -163936,1427 +165648,6 @@
           "conditionCompatible": false,
           "conditionVerificationRequired": true,
           "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "console",
-          "buyerProfileAllowsAlert": false,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11272882200",
-      "url": "https://www.vinted.pt/items/11272882200-mega-drive-mini",
-      "title": "Mega Drive Mini",
-      "description": "",
-      "platform": "Mega Drive",
-      "price": 30,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "category": "Mega Drive cheap console lead",
-        "confidence": "high",
-        "score": null,
-        "isBundle": false,
-        "isConsoleLead": true,
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "vinted:11272882200",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "Mega Drive Mini",
-          "platform": "Mega Drive",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2026-12-20T09:24:30.638Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "505527703MM02",
-              "boxName": "Sega Mega Drive Mini (w/ 2x Controllers), Sem Caixa",
-              "categoryName": "MicroConsolas",
-              "sellPrice": 120,
-              "cashPrice": 54,
-              "exchangePrice": 69,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Barreiro B Planet"
-              ],
-              "score": 81.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=505527703MM02"
-            },
-            {
-              "boxId": "505527703MM01",
-              "boxName": "Sega Mega Drive Mini (w/ 2x Controllers), Caixa",
-              "categoryName": "MicroConsolas",
-              "sellPrice": 140,
-              "cashPrice": 63,
-              "exchangePrice": 81,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Coimbra",
-                "Avenida Sao Joao Da Madeira"
-              ],
-              "score": 81.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=505527703MM01"
-            },
-            {
-              "boxId": "505527704M202",
-              "boxName": "Sega Mega Drive Mini 2 w/ 1x Controller, Sem Caixa",
-              "categoryName": "MicroConsolas",
-              "sellPrice": 150,
-              "cashPrice": 94,
-              "exchangePrice": 109,
-              "availability": [],
-              "stores": [],
-              "score": 75,
-              "titleScore": 0.6,
-              "platformMatch": false,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=505527704M202"
-            },
-            {
-              "boxId": "SMEGG204C",
-              "boxName": "Mickey Mania, Sem Caixa",
-              "categoryName": "Mega Drive Jogos",
-              "sellPrice": 18,
-              "cashPrice": 4,
-              "exchangePrice": 6,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Avenida Sao Joao Da Madeira"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SMEGG204C"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 30,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93423
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Mega Drive",
-              "queryTitle": "Mega Drive Mini",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "other",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Mega Drive Mini",
-              "platform": "Mega Drive",
-              "condition": "Unknown",
-              "mediaType": "other",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 0,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "other supported target priority contributes 0 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Games-only buyer profile suppresses ordinary console hardware."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "console",
-          "specialHardware": false,
-          "allowAlert": false,
-          "reason": "ordinary-console-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "other supported target",
-          "inferredCondition": "Unknown",
-          "mediaType": "other",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "console",
-          "buyerProfileAllowsAlert": false,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11265421284",
-      "url": "https://www.vinted.pt/items/11265421284-the-legend-of-zelda-nes-classics",
-      "title": "The Legend Of Zelda Nes Classics",
-      "description": "The Legend Of Zelda Nes Classics - Je me sépare de certains titres de ma collection malgré moi. Faites vos offres, je vous répondrai si intéressé ! N'hésitez pas à consulter mes autres annonces pour composer un lot et me faire une offre globale.",
-      "platform": "NES",
-      "price": 35,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "category": "zelda-nes",
-        "confidence": "high",
-        "score": 170,
-        "isBundle": false,
-        "isConsoleLead": false,
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "vinted:11265421284",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "The Legend Of Zelda Nes Classics",
-          "platform": "NES",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-19T14:23:57.480Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SNINGBAG053C",
-              "boxName": "Legend Of Zelda - NES Classic, Sem Caixa",
-              "categoryName": "GBA Jogos",
-              "sellPrice": 60,
-              "cashPrice": 33,
-              "exchangePrice": 40,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Almada Forum"
-              ],
-              "score": 16.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [
-                "nesClassics"
-              ],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053C"
-            },
-            {
-              "boxId": "SNINGBAG053B",
-              "boxName": "Legend Of Zelda - NES Classic, Sem Manual, Caixa",
-              "categoryName": "GBA Jogos",
-              "sellPrice": 70,
-              "cashPrice": 38,
-              "exchangePrice": 47,
-              "availability": [],
-              "stores": [],
-              "score": 7.1,
-              "titleScore": 0.571,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [
-                "nesClassics"
-              ],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053B"
-            },
-            {
-              "boxId": "SNINGBAG053AB",
-              "boxName": "Legend Of Zelda - NES Classic, + Manual, Caixa",
-              "categoryName": "GBA Jogos",
-              "sellPrice": 95,
-              "cashPrice": 52,
-              "exchangePrice": 64,
-              "availability": [],
-              "stores": [],
-              "score": 7.1,
-              "titleScore": 0.571,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [
-                "nesClassics"
-              ],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053AB"
-            },
-            {
-              "boxId": "SNINGBAG053A",
-              "boxName": "Legend Of Zelda - NES Classic, Perfeito",
-              "categoryName": "GBA Jogos",
-              "sellPrice": 110,
-              "cashPrice": 60,
-              "exchangePrice": 74,
-              "availability": [],
-              "stores": [],
-              "score": 7.1,
-              "titleScore": 0.571,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [
-                "nesClassics"
-              ],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG053A"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 35,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93423
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "NES",
-              "queryTitle": "The Legend Of Zelda Nes Classics",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "The Legend Of Zelda Nes Classics",
-              "platform": "NES",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 8,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "Zelda NES priority contributes 8 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "Zelda NES",
-          "inferredCondition": "Unknown",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11272978236",
-      "url": "https://www.vinted.pt/items/11272978236-megadrive-2",
-      "title": "Megadrive 2",
-      "description": "",
-      "platform": "Mega Drive",
-      "price": 40,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "category": "Mega Drive cheap console lead",
-        "confidence": "high",
-        "score": null,
-        "isBundle": false,
-        "isConsoleLead": true,
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "vinted:11272978236",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "Megadrive 2",
-          "platform": "Mega Drive",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2026-12-20T09:24:31.443Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SMEGG295C",
-              "boxName": "Sonic 2, Sem Caixa",
-              "categoryName": "Mega Drive Jogos",
-              "sellPrice": 15,
-              "cashPrice": 3,
-              "exchangePrice": 5,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Santa Catarina"
-              ],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SMEGG295C"
-            },
-            {
-              "boxId": "SMEGG295B",
-              "boxName": "Sonic 2, Sem Manual, Caixa",
-              "categoryName": "Mega Drive Jogos",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [],
-              "stores": [],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SMEGG295B"
-            },
-            {
-              "boxId": "SMEGG315C",
-              "boxName": "Streets Of Rage II (2), Sem Caixa",
-              "categoryName": "Mega Drive Jogos",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [],
-              "stores": [],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SMEGG315C"
-            },
-            {
-              "boxId": "SMEGG375C",
-              "boxName": "X-Men 2 (Ecofilmes), Sem Caixa",
-              "categoryName": "Mega Drive Jogos",
-              "sellPrice": 30,
-              "cashPrice": 13,
-              "exchangePrice": 17,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Coimbra"
-              ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SMEGG375C"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 40,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93423
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Mega Drive",
-              "queryTitle": "Megadrive 2",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "other",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Megadrive 2",
-              "platform": "Mega Drive",
-              "condition": "Unknown",
-              "mediaType": "other",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 0,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "other supported target priority contributes 0 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Games-only buyer profile suppresses ordinary console hardware."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "console",
-          "specialHardware": false,
-          "allowAlert": false,
-          "reason": "ordinary-console-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "other supported target",
-          "inferredCondition": "Unknown",
-          "mediaType": "other",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
@@ -166924,9 +167215,9 @@
       "cexBaselineSellTotal": 95,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 5,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 100,
@@ -169931,9 +170222,9 @@
       "cexBaselineSellTotal": 113,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 10,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
         "askPrice": 170,
@@ -170379,5 +170670,5 @@
     }
   ],
   "errors": [],
-  "generationId": "fb7c682d-bb60-4f53-97be-d69171cb59b3"
+  "generationId": "68ab8f93-f225-44c6-bfd4-11c36444bf45"
 }
