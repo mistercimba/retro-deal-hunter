@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T15:22:31.706Z
+Generated: 2026-12-20T16:22:45.371Z
 Detail provider: direct-browser
-New candidates received: 83
+New candidates received: 85
 Carried from previous queue: 299
-Review queue considered: 382
-Uncached candidates before retention: 381
+Review queue considered: 384
+Uncached candidates before retention: 384
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 81 (0 stale + 81 over capacity)
+Evicted by queue retention: 84 (0 stale + 84 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Lot Game Boy Advance sp zelda + 3 jeux | 120.00 EUR | — | GBA SP explicit/inferred in search listing | Lot Game Boy Advance sp zelda + 3 jeux - Nintendo Game Boy Advance SP Édition Limitée The Legend of Zelda (dorée) avec son chargeur secteur officiel et 3 jeux en cartouche (sans boîte ni notice). Dét… | — | [Open on Vinted](https://www.vinted.pt/items/11269618947-lot-game-boy-advance-sp-zelda-3-jeux) |
+| Zelda GBA | 2 jeux Zelda sur Gameboy advance | 190.00 EUR | — | GBA confirmed | 2 jeux Zelda sur Gameboy advance - Le lot comprends 2 jeux ZELDA sortis sur Game boy Advance de Nintendo au Japon : ZELDA FOUR SWORDS + A LINK TO THE PAST ZELDA THE MINISH CAP Langue japonaise mais u… | — | [Open on Vinted](https://www.vinted.pt/items/11264891234-2-jeux-zelda-sur-gameboy-advance) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -164,6 +163,7 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda per Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -212,6 +212,7 @@ Terminal detail failures evicted: 0
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
@@ -219,6 +220,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -256,6 +258,7 @@ Terminal detail failures evicted: 0
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube et carte de garantie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -301,6 +304,7 @@ Terminal detail failures evicted: 0
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube shadow outlaw golf et knockout 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,11 +325,3 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote de 3 juegos de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 4 manettes compatibles Nintendo GameCube — Obvious non-game/accessory/packaging listing

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T15:23:41.243Z",
-    "sourceGeneratedAt": "2026-12-20T15:23:39.905Z",
+    "generatedAt": "2026-12-20T16:23:35.305Z",
+    "sourceGeneratedAt": "2026-12-20T16:23:33.943Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 272,
+    "evaluatedCount": 283,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "50643059871",
+      "runId": "50649508897",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -38,6 +38,54 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11277402824",
+      "url": "https://www.vinted.pt/items/11277402824-the-legend-of-zelda-the-minish-cap-game-boy-advance-gba-multidioma",
+      "title": "The Legend of Zelda The Minish Cap – Game Boy Advance GBA Multidioma",
+      "platform": "GBA",
+      "askPrice": 9.98,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 58,
+        "cashEur": 31,
+        "voucherEur": 39
+      },
+      "conservativeReferenceEur": 58,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1721,
+      "absoluteSpreadEur": 48.02,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 17.2% of the conservative reference (48.02 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11277402824",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-20T16:21:27.055Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11168942522",
@@ -468,56 +516,6 @@
           "reason": "collectible-special-hardware",
           "kind": "mixed-bundle",
           "specialHardware": true
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "10923596984",
-      "url": "https://www.vinted.pt/items/10923596984-pack-zelda-oracle-seasonsages-gbc-funda-expositora",
-      "title": "Pack Zelda Oracle seasons/ages GBC. Funda expositora",
-      "platform": "GBC",
-      "askPrice": 13,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 83,
-        "cashEur": 37,
-        "voucherEur": 48
-      },
-      "conservativeReferenceEur": 83,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1566,
-      "absoluteSpreadEur": 70,
-      "score": 88,
-      "class": "👀 Watch",
-      "reasons": [
-        "Ask is 15.7% of the conservative reference (70.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-        "Listing contents guard: an accessory is named, so confirm what is included before treating it as a deal."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10923596984",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-11-24T07:26:14.344Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
         }
       }
     }
