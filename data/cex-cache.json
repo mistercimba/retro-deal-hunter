@@ -49708,17 +49708,17 @@
       "deferred": false
     },
     "m23|prod_cex_pt|master system|hardware|sega master system 2": {
-      "fetchedAt": "2026-12-13T13:24:48.786Z",
+      "fetchedAt": "2026-12-20T07:23:50.063Z",
       "query": "sega master system 2",
       "platform": "Master System",
       "confidence": "medium",
       "match": {
-        "boxId": "SSEGMSCON002B",
-        "boxName": "Sega Master System, (No Cart.) 2 Cont. W/Phaser, Sem Caixa",
+        "boxId": "SSEGMSCON001B",
+        "boxName": "Sega Master System, (No Cart.) 2 Cont. Unboxed",
         "categoryName": "Master System Consolas",
-        "sellPrice": 170,
-        "cashPrice": 93,
-        "exchangePrice": 115,
+        "sellPrice": 150,
+        "cashPrice": 82,
+        "exchangePrice": 102,
         "availability": [],
         "stores": [],
         "score": 96.7,
@@ -49756,17 +49756,70 @@
             "premium": [],
             "isStandard": true
           },
-          "packaging": "loose",
+          "packaging": "standard",
           "accessory": {
             "camera": "unspecified",
             "withoutGame": false
           },
           "hardwareModel": null
         },
-        "url": "https://pt.webuy.com/product-detail?id=SSEGMSCON002B"
+        "url": "https://pt.webuy.com/product-detail?id=SSEGMSCON001B"
       },
       "baseline": null,
       "alternatives": [
+        {
+          "boxId": "SSEGMSCON002B",
+          "boxName": "Sega Master System, (No Cart.) 2 Cont. W/Phaser, Sem Caixa",
+          "categoryName": "Master System Consolas",
+          "sellPrice": 170,
+          "cashPrice": 93,
+          "exchangePrice": 115,
+          "availability": [],
+          "stores": [],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMSCON002B"
+        },
         {
           "boxId": "SSEGMSCON002A",
           "boxName": "Sega Master System, (No Cart.) 2 Cont. W/Phaser, Caixa",
@@ -49872,59 +49925,6 @@
             "hardwareModel": null
           },
           "url": "https://pt.webuy.com/product-detail?id=SSEGMSCON001C"
-        },
-        {
-          "boxId": "SSEGMSCON001B",
-          "boxName": "Sega Master System, (No Cart.) 2 Cont. Unboxed",
-          "categoryName": "Master System Consolas",
-          "sellPrice": 150,
-          "cashPrice": 82,
-          "exchangePrice": 102,
-          "availability": [],
-          "stores": [],
-          "score": 96.7,
-          "titleScore": 0.667,
-          "platformMatch": true,
-          "productKind": "hardware",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SSEGMSCON001B"
         },
         {
           "boxId": "SSEGMSCON001A",
@@ -178515,13 +178515,82 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps1|hardware|sony playstation console en portefeuille playstation 1 ps1 gris cuir vegan wallet vintage": {
-      "fetchedAt": "2026-12-16T07:23:30.505Z",
+      "fetchedAt": "2026-12-20T07:23:50.925Z",
       "query": "Sony PlayStation console en portefeuille PlayStation 1 PS1 gris cuir Végan wallet vintage",
       "platform": "PS1",
       "confidence": "none",
       "match": null,
       "baseline": null,
       "alternatives": [
+        {
+          "boxId": "SSONPSACCCON07",
+          "boxName": "Sony Playstation Oficial Dual Shock Comando (SCPH-1200), Cinzento",
+          "categoryName": "PS1 Acessórios",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Alegro Sintra",
+            "Oeiras Parque",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Ubbo",
+            "Forum Coimbra",
+            "Telheiras",
+            "Maia Shopping",
+            "LA Vie Guarda",
+            "Barra Shopping",
+            "Lisboa Almirante"
+          ],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps1"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON07"
+        },
         {
           "boxId": "SSONPSCON700003",
           "boxName": "Sony PlayStation Consola, Cinzento, Dualshock Comando, Descontada",
@@ -178587,72 +178656,6 @@
           "url": "https://pt.webuy.com/product-detail?id=SSONPSCON700003"
         },
         {
-          "boxId": "SSONPSACCCON07",
-          "boxName": "Sony Playstation Oficial Dual Shock Comando (SCPH-1200), Cinzento",
-          "categoryName": "PS1 Acessórios",
-          "sellPrice": 22,
-          "cashPrice": 9,
-          "exchangePrice": 12,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Telheiras",
-            "Lisboa Almirante",
-            "Aveiro",
-            "LA Vie Guarda",
-            "Alegro Sintra",
-            "Maia Shopping",
-            "Forum Algarve",
-            "Centro Vasco Da Gama",
-            "Oeiras Parque"
-          ],
-          "score": 110,
-          "titleScore": 0.8,
-          "platformMatch": true,
-          "productKind": "accessory",
-          "productKindMatch": false,
-          "hardwareModelMatch": false,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": "ps1"
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON07"
-        },
-        {
           "boxId": "SSONPSACCCON01",
           "boxName": "Sony Playstation Oficial Comando (SCPH-1080), Cinzento",
           "categoryName": "PS1 Acessórios",
@@ -178664,16 +178667,14 @@
             "Disponível online"
           ],
           "stores": [
-            "Lisboa Chiado",
-            "Estacao Viana",
+            "Centro Vasco Da Gama",
             "Forum Viseu",
             "Ubbo",
-            "Avenida Sao Joao Da Madeira",
+            "Lisboa Chiado",
+            "Forum Madeira",
             "Forum Castelo Branco",
             "Maia Shopping",
-            "Serra Shopping",
-            "Centro Vasco Da Gama",
-            "Forum Madeira"
+            "Serra Shopping"
           ],
           "score": 110,
           "titleScore": 0.8,
@@ -178731,11 +178732,11 @@
             "Disponível online"
           ],
           "stores": [
-            "Madeira Shopping",
             "Parque Nascente",
             "Barra Shopping",
             "Forum Coimbra",
             "Maia Shopping",
+            "Madeira Shopping",
             "Forum Viseu"
           ],
           "score": 110,
@@ -288111,7 +288112,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps1|game|v rally": {
-      "fetchedAt": "2026-12-19T05:32:17.833Z",
+      "fetchedAt": "2026-12-20T07:23:51.727Z",
       "query": "V-Rally",
       "platform": "PS1",
       "confidence": "none",
@@ -333851,7 +333852,1064 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|freekstyle nintendo gamecube pal eur completo ea sports big": {
+      "fetchedAt": "2026-12-20T07:23:49.179Z",
+      "query": "Freekstyle Nintendo GameCube Pal Eur Completo EA Sports BIG",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030949125163",
+          "boxName": "EA Sports WRC",
+          "categoryName": "Playstation5 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 12,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Guimaraes Shopping",
+            "Forum Viseu",
+            "Barreiro B Planet",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Torres Vedras Arena Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Telheiras",
+            "Forum Algarve",
+            "Barra Shopping",
+            "Almada Forum",
+            "Alegro Sintra",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central"
+          ],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030949125163"
+        },
+        {
+          "boxId": "5035223112525",
+          "boxName": "EA Sports UFC",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado",
+            "Ubbo",
+            "Maia Shopping",
+            "Alegro Sintra",
+            "Porto Alameda",
+            "Coimbra",
+            "Aveiro",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Aqua Portimao Shopping Centre",
+            "Serra Shopping",
+            "Forum Algarve",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Barreiro B Planet"
+          ],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5035223112525"
+        },
+        {
+          "boxId": "5035223125167",
+          "boxName": "EA Sports WRC",
+          "categoryName": "Xbox Series Jogos",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Olhao Algarve Outlet",
+            "Rio Sul Shopping"
+          ],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5035223125167"
+        },
+        {
+          "boxId": "5030933112537",
+          "boxName": "EA Sports UFC",
+          "categoryName": "Xbox One Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Nova de Gaia Republica",
+            "Forum Castelo Branco"
+          ],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030933112537"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|formula 1": {
+      "fetchedAt": "2026-12-20T07:23:49.656Z",
+      "query": "Formula 1",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SACCVOLF101A",
+          "boxName": "Oficial Formula 1 Volante",
+          "categoryName": "Wii Acessorios",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [],
+          "stores": [],
+          "score": 81.7,
+          "titleScore": 0.667,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCVOLF101A"
+        },
+        {
+          "boxId": "SSEGMCD034B",
+          "boxName": "Formula 1 World Championship - Beyond the Limit, Sem Manual, Caixa",
+          "categoryName": "Mega-CD Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [],
+          "stores": [],
+          "score": 59.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "1"
+          ],
+          "resultNumbering": [
+            "1"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034B"
+        },
+        {
+          "boxId": "SSEGMCD034AB",
+          "boxName": "Formula 1 World Championship - Beyond the Limit, + Manual, Caixa",
+          "categoryName": "Mega-CD Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 59.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "1"
+          ],
+          "resultNumbering": [
+            "1"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034AB"
+        },
+        {
+          "boxId": "SSEGMCD034A",
+          "boxName": "Formula 1 World Championship - Beyond the Limit, Perfeito",
+          "categoryName": "Mega-CD Jogos",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [],
+          "stores": [],
+          "score": 59.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "1"
+          ],
+          "resultNumbering": [
+            "1"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMCD034A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|mega drive|hardware|sega mega drive pal originale solo console modello 1601 13 ottime condizioni": {
+      "fetchedAt": "2026-12-20T07:23:50.493Z",
+      "query": "Sega Mega Drive Pal Originale Solo Console Modello 1601-13 Ottime Condizioni",
+      "platform": "Mega Drive",
+      "confidence": "low",
+      "match": {
+        "boxId": "SSEGMD003",
+        "boxName": "Sega Mega Drive (Sem Jogo), Descontada",
+        "categoryName": "Mega Drive Consolas",
+        "sellPrice": 85,
+        "cashPrice": 46,
+        "exchangePrice": 57,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Serra Shopping",
+          "Forum Castelo Branco",
+          "Alegro Sintra"
+        ],
+        "score": 70,
+        "titleScore": 0.4,
+        "platformMatch": true,
+        "productKind": "hardware",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": true
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=SSEGMD003"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SSEGMD2002",
+          "boxName": "Sega Mega Drive II (Sem Jogo), Sem Caixa",
+          "categoryName": "Mega Drive Consolas",
+          "sellPrice": 85,
+          "cashPrice": 38,
+          "exchangePrice": 49,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Loures Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMD2002"
+        },
+        {
+          "boxId": "SSEGMD2001",
+          "boxName": "Sega Mega Drive II (Sem Jogo), Caixa",
+          "categoryName": "Mega Drive Consolas",
+          "sellPrice": 120,
+          "cashPrice": 75,
+          "exchangePrice": 87,
+          "availability": [],
+          "stores": [],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMD2001"
+        },
+        {
+          "boxId": "SSEGMD2003",
+          "boxName": "Sega Mega Drive II (Sem Jogo), Descontada",
+          "categoryName": "Mega Drive Consolas",
+          "sellPrice": 75,
+          "cashPrice": 33,
+          "exchangePrice": 43,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Olhao Algarve Outlet",
+            "Parque Nascente",
+            "Barra Shopping",
+            "Glicínias Plaza",
+            "Torres Vedras Arena Shopping",
+            "Rio Sul Shopping",
+            "Barreiro B Planet",
+            "Alegro Sintra",
+            "Porto Santa Catarina"
+          ],
+          "score": 67.5,
+          "titleScore": 0.375,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMD2003"
+        },
+        {
+          "boxId": "SSEGMDOMFC01",
+          "boxName": "Oficial Sega Mega Drive MegaFire Contoller",
+          "categoryName": "Mega Drive Acessórios",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque"
+          ],
+          "score": 65.3,
+          "titleScore": 0.353,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMDOMFC01"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|trick n snowboarder": {
+      "fetchedAt": "2026-12-20T07:23:51.330Z",
+      "query": "Trick'n Snowboarder",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SGBCG419C",
+          "boxName": "Trick Boarder, Sem Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG419C"
+        },
+        {
+          "boxId": "8424365722186",
+          "boxName": "Crown Trick",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 34,
+          "cashPrice": 16,
+          "exchangePrice": 20,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Coimbra"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8424365722186"
+        },
+        {
+          "boxId": "8424365722179",
+          "boxName": "Crown Trick",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 12,
+          "exchangePrice": 15,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8424365722179"
+        },
+        {
+          "boxId": "SGBCG419B",
+          "boxName": "Trick Boarder, Sem Manual, Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG419B"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "2beacb7c-8db2-440b-a71b-a12fd657fdfa"
+  "generationId": "af6fc6a2-7f07-4386-a91a-d089c9e844f7"
 }

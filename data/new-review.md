@@ -1,33 +1,30 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-19T23:22:18.254Z
+Generated: 2026-12-20T07:22:51.111Z
 Detail provider: direct-browser
-New candidates received: 53
+New candidates received: 146
 Carried from previous queue: 299
-Review queue considered: 352
-Uncached candidates before retention: 352
+Review queue considered: 445
+Uncached candidates before retention: 444
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 52 (0 stale + 52 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 144 (0 stale + 144 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda collection GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection GameCube - Jeu Nintendo GameCube compatible Wii The légende of Zelda collector GameCube contient 4jeux complet Zelda 1nes Zelda 2snes Zelda ocarina of Time n64 Des démos et vidéos ex… | — | [Open on Vinted](https://www.vinted.pt/items/11263304770-zelda-collection-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux Nintendo Switch Zelda Tears of the Kingdom, Donkey Kong Country et Luigi Mansion 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nes Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 zelda Super NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,12 @@ Terminal detail failures evicted: 0
 - Lote retro Nintendo 64 + Game Boy Color + Wii + Zelda Majora's Mask + Pokémon — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game cube met 3 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gameboy Advance SP Zelda Pokemon Leaf Green — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Oracle of Seasons Nintendo Gameboy Color — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 3 jeux Nintendo Switch Zelda Tears of the Kingdom, Donkey Kong Country et Luigi Mansion 3 — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Lote 10 juegos pc — Explicit unsupported platform in title
