@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T05:24:15.652Z",
+    "generatedAt": "2026-12-20T08:26:03.727Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,32 +16,39 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83228,
-      "rotationOffset": 12,
+      "rotationSlot": 83229,
+      "rotationOffset": 31,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 270,
+    "feedbackSuppressedCount": 272,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 161,
-      "terminal-card:standalone-accessory": 92,
-      "terminal-card:per-item-catalogue": 13,
-      "terminal-card:wanted-only": 3,
+      "terminal-card:unsupported-platform": 165,
+      "terminal-card:standalone-accessory": 97,
+      "terminal-card:per-item-catalogue": 7,
+      "terminal-card:wanted-only": 2,
       "listing:notInterested": 1
     },
-    "directLinksFound": 1665,
-    "candidates": 2,
-    "eligible": 132,
-    "newCandidates": 2,
+    "directLinksFound": 1559,
+    "candidates": 0,
+    "eligible": 68,
+    "newCandidates": 0,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 20104,
-    "reviewQueueRemaining": 20104,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 20180,
+    "reviewQueueRemaining": 20180,
+    "detailFailureDetails": [
+      {
+        "id": "IDJ8DHN",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/cabo-game-link-game-boy-advance-novo-e-lacrado-IDJ8DHN.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -108,7 +115,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 73,
+          "uniqueIds": 75,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -119,7 +126,7 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -164,7 +171,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 86,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -252,69 +259,25 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 82,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 5,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "gamecube jogo",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -324,52 +287,19 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "lote jogos sega",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 34,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -379,63 +309,107 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
           "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
+          "label": "Console Lead",
+          "query": "consola ps2",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 49,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 49,
+          "pagesFetched": 2,
+          "uniqueIds": 90,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "consola gamecube",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -445,23 +419,56 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 5,
+          "uniqueIds": 42,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,547 +477,54 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 94,
-      "attemptedListings": 7,
-      "completedThisRun": 90,
-      "cacheHitsThisRun": 83,
+      "queuedForVisual": 89,
+      "attemptedListings": 3,
+      "completedThisRun": 86,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 4,
+      "deferredThisRun": 3,
       "noImagesThisRun": 0,
-      "imagesSelected": 31,
+      "imagesSelected": 11,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 63790,
+      "elapsedMs": 135034,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 3,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
+        "activeModel": "gemini-3.7-flash",
+        "primaryApiRequests": 3,
+        "fallbackApiRequests": 0,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
-        "fallbackActive": true,
-        "fallbackActivations": 1,
+        "fallbackActive": false,
+        "fallbackActivations": 0,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 250,
-        "deferred": 4
+        "completed": 156,
+        "deferred": 3,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
     "qualityRefresh": 0,
     "qualityRejected": 0,
-    "priceDropCount": 1,
+    "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 0,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLDTJ",
-      "url": "https://www.olx.pt/d/anuncio/4-jogos-para-ps2-IDJLDTJ.html",
-      "title": "4 Jogos para Ps2",
-      "description": "Conjunto composto por quatro jogos para a consola PlayStation 2. Completos com manuais. Nota: Destroy all humans - Vendido Mercenários - Vendido 16€ preço do conjunto dos 4 jogos rstantes. Entrego em mão em Leiria.",
-      "price": 16,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/onehjbvyw9br-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yh36e2s2wqib-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-20T05:30:26.257Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "4 Jogos para Ps2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 16,
-        "currency": "EUR",
-        "description": "Conjunto composto por quatro jogos para a consola PlayStation 2. Completos com manuais. Nota: Destroy all humans - Vendido Mercenários - Vendido 16€ preço do conjunto dos 4 jogos rstantes. Entrego em mão em Leiria.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/onehjbvyw9br-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yh36e2s2wqib-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uiqxaohxbex23-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 4,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "War Chess",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gun",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mercenaries: Playground of Destruction",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Offroad Extreme! Special Edition",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Destroy All Humans!",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Red Faction",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "4 Jogos para Ps2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 16,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 16,
-        "effectivePrice": 16,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 16,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 16,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 16,
-            "status": "unknown",
-            "evidence": "Conjunto composto por quatro jogos para a consola PlayStation 2. Completos com manuais. Nota: Destroy all humans - Vendido Mercenários - Vendido 16€ preço do conjunto dos 4 jogos rstantes. Entrego em mão em Leiria."
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-19T14:25:41.136Z",
-        "detailSelectedAt": "2026-12-19T17:30:46.080Z",
-        "detailFetchedAt": "2026-12-20T05:30:26.257Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDGHIXU",
-      "url": "https://www.olx.pt/d/anuncio/jogos-ps2-pack-ou-individual-IDGHIXU.html",
-      "title": "Jogos PS2 - Pack ou individual",
-      "description": "Jogos PS2 - Pack ou individual - Pack de jogos 40 €. Valor individual ver abaixo. Para venda em pack ou de forma individual. Jogos usados com sinais de utilização. LISTA : Playstation 2 - Crash twinsanity - 15€ - Crash tag team racing - 15€ - Spyro: A Hero&#039;s Tail - 10€ - Ratchet & clank 3 - 10€ Mais informações por mensagem através do site sff Entrego em Odivelas ou portes para outras zonas a cargo do comprador.",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/b2t9e5hn9lc42-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b2t9e5hn9lc42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/v4cg9fwzbv5h2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mfwmk0esdcgv3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w5ogav13rt762-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b7b9kbpbpmti3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b2t9e5hn9lc42-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-20T05:30:48.479Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos PS2 - Pack ou individual",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Jogos PS2 - Pack ou individual - Pack de jogos 40 €. Valor individual ver abaixo. Para venda em pack ou de forma individual. Jogos usados com sinais de utilização. LISTA : Playstation 2 - Crash twinsanity - 15€ - Crash tag team racing - 15€ - Spyro: A Hero&#039;s Tail - 10€ - Ratchet & clank 3 - 10€ Mais informações por mensagem através do site sff Entrego em Odivelas ou portes para outras zonas a cargo do comprador.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b2t9e5hn9lc42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/v4cg9fwzbv5h2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mfwmk0esdcgv3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w5ogav13rt762-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b7b9kbpbpmti3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b2t9e5hn9lc42-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Crash Twinsanity",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Crash Tag Team Racing",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Spyro: A Hero's Tail",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Ratchet & Clank 3",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "PlayStation 2 Games Pack",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 4,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos PS2 - Pack ou individual",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 40,
-            "status": "unknown",
-            "evidence": "Jogos PS2 - Pack ou individual - Pack de jogos 40 €. Valor individual ver abaixo. Para venda em pack ou de forma individual. Jogos usados com sinais de utilização. LISTA : Playstation 2 - Crash twinsanity - 15€ - Crash t"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos PS2 - Pack ou individual - Pack de jogos 40 €. Valor individual ver abaixo. Para venda em pack ou de forma individual. Jogos usados com sinais de utilização. LISTA : Playstation 2 - Crash twinsanity - 15€ - Crash t"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos PS2 - Pack ou individual - Pack de jogos 40 €. Valor individual ver abaixo. Para venda em pack ou de forma individual. Jogos usados com sinais de utilização. LISTA : Playstation 2 - Crash twinsanity - 15€ - Crash t"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "s Tail - 10€ - Ratchet & clank 3 - 10€ Mais informações por mensagem através do site sff Entrego em Odivelas ou portes para outras zonas a cargo do comprador."
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "s Tail - 10€ - Ratchet & clank 3 - 10€ Mais informações por mensagem através do site sff Entrego em Odivelas ou portes para outras zonas a cargo do comprador."
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-20T02:24:05.149Z",
-        "detailSelectedAt": "2026-12-20T05:29:49.897Z",
-        "detailFetchedAt": "2026-12-20T05:30:48.479Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    }
-  ],
-  "generationId": "b5ebf319-f793-439a-b2a9-761be54acc94"
+  "items": [],
+  "generationId": "43f2af87-d513-43de-9ada-6e99a748951f"
 }
