@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T22:22:28.776Z
+Generated: 2026-12-20T23:22:17.559Z
 Detail provider: direct-browser
-New candidates received: 76
+New candidates received: 55
 Carried from previous queue: 299
-Review queue considered: 375
-Uncached candidates before retention: 373
+Review queue considered: 354
+Uncached candidates before retention: 354
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 73 (0 stale + 73 over capacity)
+Evicted by queue retention: 54 (0 stale + 54 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche hors du commun. Cette compilation Zelda est la plus complète jamais proposée sur GBA — de la NES originale a… | — | [Open on Vinted](https://www.vinted.pt/items/11273157390-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo | 89.00 EUR | — | NES confirmed | zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo - ✨ ZELDA II – THE ADVENTURE OF LINK – GOLD CARTRIDGE ✨ Magnifique cartouche dorée d'époque du deuxième volet de la l… | — | [Open on Vinted](https://www.vinted.pt/items/10953351299-zelda-ii-the-adventure-of-link-nes-cartouche-doree-fra-fah-avec-etui-nintendo) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
-- zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes + notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -218,6 +217,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +325,3 @@ Terminal detail failures evicted: 0
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux de PS2. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 3 juegos PS2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Stand espositore giochi PlayStation 2 PS2 — Obvious non-game/accessory/packaging listing
-- Chargeur Sony 8,5V pour PlayStation 2 fonctionne très bien — Obvious non-game/accessory/packaging listing
