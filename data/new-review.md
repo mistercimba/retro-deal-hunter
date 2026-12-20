@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T21:22:19.611Z
+Generated: 2026-12-20T22:22:28.776Z
 Detail provider: direct-browser
-New candidates received: 73
+New candidates received: 76
 Carried from previous queue: 299
-Review queue considered: 372
-Uncached candidates before retention: 372
+Review queue considered: 375
+Uncached candidates before retention: 373
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 72 (0 stale + 72 over capacity)
+Evicted by queue retention: 73 (0 stale + 73 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo | 89.00 EUR | — | NES confirmed | The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo - Je vends The Legend of Zelda sur NES en cartouche dorée, avec son étui noir Nintendo. Édition française, référence NES-ZL-FR… | — | [Open on Vinted](https://www.vinted.pt/items/11230991446-the-legend-of-zelda-nintendo-nes-cartouche-doree-fra-etui-nintendo) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche hors du commun. Cette compilation Zelda est la plus complète jamais proposée sur GBA — de la NES originale a… | — | [Open on Vinted](https://www.vinted.pt/items/11273157390-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,10 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux de PS2. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 3 juegos PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Stand espositore giochi PlayStation 2 PS2 — Obvious non-game/accessory/packaging listing
+- Chargeur Sony 8,5V pour PlayStation 2 fonctionne très bien — Obvious non-game/accessory/packaging listing
