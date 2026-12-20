@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T13:25:42.132Z
+Generated: 2026-12-20T14:22:42.229Z
 Detail provider: direct-browser
-New candidates received: 113
+New candidates received: 85
 Carried from previous queue: 299
-Review queue considered: 412
-Uncached candidates before retention: 411
+Review queue considered: 384
+Uncached candidates before retention: 384
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Evicted by queue retention: 84 (0 stale + 84 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,15 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES Gold PAL-A Mattel | 69.00 EUR | — | NES confirmed | The Legend of Zelda NES Gold PAL-A Mattel - Le fotografie che corredano l'inserzione illustrano esattamente quello che vi arriverà a casa vostra, l'Amiibo non è compreso. Per altre foto o per qualsia… | — | [Open on Vinted](https://www.vinted.pt/items/11265484405-the-legend-of-zelda-nes-gold-pal-a-mattel) |
+| Zelda NES | Zelda 1 nes | 60.00 EUR | — | NES confirmed | Zelda 1 nes - L’étiquette et l’avant de la cartouche sont abîmé mais elle fonctionne parfaitement ! N’hésitez pas si vous avez la moindre question. | — | [Open on Vinted](https://www.vinted.pt/items/11268922573-zelda-1-nes) |
 
 ## Deferred
 
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Game Boy Advance sp zelda + 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 1 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +325,3 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube DOL-001 – Console de jeux rétro Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 10 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Estuche funda porta cartuchos 24 juegos Nintendo Switch 1 y 2 Pokémon Mario Zelda Kirby — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Link Past Four Swords Nintendo GBA multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Support pour console PS2 — Obvious non-game/accessory/packaging listing
