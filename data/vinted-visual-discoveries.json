@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T16:23:24.930Z",
-    "sourceReviewGeneratedAt": "2026-12-20T16:22:45.371Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T16:21:25.106Z",
+    "generatedAt": "2026-12-20T17:23:51.535Z",
+    "sourceReviewGeneratedAt": "2026-12-20T17:23:13.240Z",
+    "sourceCandidatesGeneratedAt": "2026-12-20T17:21:26.858Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 80,
-    "visualInputCount": 81,
+    "freshCandidateInputCount": 78,
+    "visualInputCount": 79,
     "enabled": true,
-    "eligibleCount": 81,
+    "eligibleCount": 79,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 13,
-      "ps1-ps2": 58,
-      "bundle": 0,
-      "other": 7
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 2,
+      "ps1-ps2": 67,
+      "bundle": 2,
+      "other": 5
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 1,
-      "bundle": 0,
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 10,
-      "ps1-ps2": 57,
-      "bundle": 0,
-      "other": 7
+      "gamecube": 1,
+      "ps1-ps2": 65,
+      "bundle": 1,
+      "other": 5
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 75,
+    "deferredByBudget": 73,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -81,17 +81,17 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11264891234",
-      "title": "2 jeux Zelda sur Gameboy advance",
-      "price": "190.00",
+      "listingId": "11266508210",
+      "title": "Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color",
+      "price": "270.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11264891234-2-jeux-zelda-sur-gameboy-advance",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11266508210-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "label": "The Legend of Zelda: Fushigi no Ki no Mi: Daichi no Shō",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GBC",
           "edition": null,
           "region": "NTSC-J",
           "confidence": 0.99,
@@ -101,9 +101,33 @@
           ]
         },
         {
-          "label": "The Legend of Zelda: The Minish Cap",
+          "label": "The Legend of Zelda: Fushigi no Ki no Mi: Jikū no Shō",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GBC",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Zelda no Densetsu: Yume o Miru Shima",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Zelda no Densetsu: Yume o Miru Shima DX",
+          "type": "game",
+          "platform": "GBC",
           "edition": null,
           "region": "NTSC-J",
           "confidence": 0.99,
@@ -119,8 +143,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-            "platform": "GBA",
+            "title": "The Legend of Zelda: Fushigi no Ki no Mi: Daichi no Shō",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,8 +157,36 @@
             ]
           },
           {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
+            "title": "The Legend of Zelda: Fushigi no Ki no Mi: Jikū no Shō",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Zelda no Densetsu: Yume o Miru Shima",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Zelda no Densetsu: Yume o Miru Shima DX",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +199,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "semicolon",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 190,
+        "effectiveListingPrice": 270,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 95,
+          "bundleUnitPrice": 67.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0105
+          "identifiedValueDensity": 0.0148
         },
         "evidence": {
           "positive": {
@@ -169,7 +221,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 190,
+            "listingWideAskingPrice": 270,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,21 +229,225 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "50f88cce946d140d3102e542f5c796b7ad2f5f069729657fa33493d56ab87bbc"
+      "visualInputFingerprint": "ecdb8ac79478f25d43db8c22baa79516d4943ac3196e09ece1c601587d3e351b"
     },
     {
       "source": "vinted",
-      "listingId": "11277168783",
-      "title": "The Legend of Zelda per Nes",
-      "price": "180.00",
+      "listingId": "11278531767",
+      "title": "Collection coins zelda pièces",
+      "price": "135.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11277168783-the-legend-of-zelda-per-nes",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11278531767-collection-coins-zelda-pieces",
       "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "The Legend of Zelda Breath of the Wild Coin Collection",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda Breath of the Wild Coin Collection",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 135,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 135,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0074
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 135,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2c40ae5fb1cd0752f130e04ec9f1ca2eee35b6be0a738e0c85a489291d304adf"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11278463718",
+      "title": "Pack Karaoke PS2 – 2 Micrófonos Originales SingStar + ABBA + Disney Pop Hits.",
+      "price": "29.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11278463718-pack-karaoke-ps2-2-microfonos-originales-singstar-abba-disney-pop-hits",
+      "components": [
+        {
+          "label": "SingStar Microphones",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar ABBA",
           "type": "game",
-          "platform": "NES",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar Disney Pop Hits",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "SingStar Microphones",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SingStar ABBA",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SingStar Disney Pop Hits",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 29,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1034
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 29,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4e38ae46c4de08fdc8f4053ced7f8ba10a86cd50c5e39f8289735af00413b2e3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11111223204",
+      "title": "Gros lot 2 consoles PlayStation 2 + 80 jeux",
+      "price": "850.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11111223204-gros-lot-2-consoles-playstation-2-80-jeux",
+      "components": [
+        {
+          "label": "PlayStation 2 Console Box",
+          "type": "console",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -207,8 +463,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "PlayStation 2 Console Box",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -232,13 +488,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 180,
+        "effectiveListingPrice": 850,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 180,
+          "bundleUnitPrice": 850,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0056
+          "identifiedValueDensity": 0.0012
         },
         "evidence": {
           "positive": {
@@ -247,7 +503,90 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 180,
+            "listingWideAskingPrice": 850,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "76f17f9b79ab679b966811e5ebfeecc6dfb4dedac6b00e5b346b4ad74e7a6ecd"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11268720735",
+      "title": "Bank Panic Sega Master System PAL cartridge",
+      "price": "14.99",
+      "currency": "EUR",
+      "platform": "Master System",
+      "url": "https://www.vinted.pt/items/11268720735-bank-panic-sega-master-system-pal-cartridge",
+      "components": [
+        {
+          "label": "Bank Panic",
+          "type": "game",
+          "platform": "Master System",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Bank Panic",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 14.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 14.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 14.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -255,250 +594,19 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6c4d6f57fb67c681e8371911d96702c702e439bd80525e879757984eab39b8c2"
+      "visualInputFingerprint": "269192b0823b502e0526e8f7b8834ec209ee721aedf566d3ec9267932d6baa5f"
     },
     {
       "source": "vinted",
-      "listingId": "11277456703",
-      "title": "Lot les sims gamecube",
-      "price": "12.00",
+      "listingId": "11278617333",
+      "title": "Jeux Gamecube EA FIFA",
+      "price": "10.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11277456703-lot-les-sims-gamecube",
+      "url": "https://www.vinted.pt/items/11278617333-jeux-gamecube-ea-fifa",
       "components": [
         {
-          "label": "Les Sims 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims 2 Animaux & Cie",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims Permis de Sortir",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Les Sims 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims 2 Animaux & Cie",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims Permis de Sortir",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 12,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4b0ef03f5acf68ddbee2b2c7a2137fa4a748c70952d143f60520eb98953afafb"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11277294413",
-      "title": "Lot de 2 cartes mémoire Nintendo GameCube",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11277294413-lot-de-2-cartes-memoire-nintendo-gamecube",
-      "components": [
-        {
-          "label": "Bigben Nintendo GameCube Memory Card (Purple)",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Memory Card (Black/Third-party)",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bigben Nintendo GameCube Memory Card (Purple)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Memory Card (Black/Third-party)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e7d942d8599c216f52940e7b2bd0040c8292ce70fdd4a7bd36949b05698879e9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11277561885",
-      "title": "Lot 3 jeux gamecube et carte de garantie",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11277561885-lot-3-jeux-gamecube-et-carte-de-garantie",
-      "components": [
-        {
-          "label": "Largo Winch: Aller simple pour les Balkans",
+          "label": "FIFA 06",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -510,7 +618,7 @@
           ]
         },
         {
-          "label": "World Racing",
+          "label": "FIFA Football 2003",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -522,7 +630,7 @@
           ]
         },
         {
-          "label": "Worms 3D",
+          "label": "NHL 2003",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -540,7 +648,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Largo Winch: Aller simple pour les Balkans",
+            "title": "FIFA 06",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -554,7 +662,7 @@
             ]
           },
           {
-            "title": "World Racing",
+            "title": "FIFA Football 2003",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -568,7 +676,7 @@
             ]
           },
           {
-            "title": "Worms 3D",
+            "title": "NHL 2003",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -589,13 +697,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.33,
+          "bundleUnitPrice": 3.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.12
+          "identifiedValueDensity": 0.3
         },
         "evidence": {
           "positive": {
@@ -604,7 +712,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -612,133 +720,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9cc07379897d19821482ffd735622eaea18244771a832f0da04fae5616c5eefc"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11277688505",
-      "title": "Vend lot jeux ps2",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11277688505-vend-lot-jeux-ps2",
-      "components": [
-        {
-          "label": "Rayman Arena",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman M",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman Revolution",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Rayman Arena",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman M",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman Revolution",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 12,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6615937a34e4c56d0ddccc5248c8af43571af8924a2a0423adcf70f14f046021"
+      "visualInputFingerprint": "d1d626f722b40946755bcfa3aaf0151a105ecebbcdb98157759dd676ba28aebe"
     }
   ]
 }

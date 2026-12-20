@@ -1,6 +1,6 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T16:22:45.371Z
+Generated: 2026-12-20T17:23:13.240Z
 Detail provider: direct-browser
 New candidates received: 85
 Carried from previous queue: 299
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | 2 jeux Zelda sur Gameboy advance | 190.00 EUR | — | GBA confirmed | 2 jeux Zelda sur Gameboy advance - Le lot comprends 2 jeux ZELDA sortis sur Game boy Advance de Nintendo au Japon : ZELDA FOUR SWORDS + A LINK TO THE PAST ZELDA THE MINISH CAP Langue japonaise mais u… | — | [Open on Vinted](https://www.vinted.pt/items/11264891234-2-jeux-zelda-sur-gameboy-advance) |
+| Zelda GBC | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color | 270.00 EUR | — | GBC confirmed | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color - Intégrale des jeux Zelda sur Gameboy et Gameboy color Le lot comprends les 4 jeux ZELDA sortis sur Game boy et Game boy color de Nintendo … | — | [Open on Vinted](https://www.vinted.pt/items/11266508210-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
+- Collection coins zelda pièces — remains in bounded persistent queue; detail budget exhausted for this run
