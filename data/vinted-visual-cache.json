@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "56e6b1e0f709ae6b59815ddb897939d11ead1c7e085b1bcbbb9564b2cff07bc2": {
+      "createdAt": "2026-12-21T18:23:35.993Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "fake-risk",
+          "label": "The Legend of Zelda Collection 7 in 1 bootleg cartridge and custom case",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "ed2faee3aee84ccd847975ca38a9fa8140ff60c49d60845b467dbe47a967bce3": {
       "createdAt": "2026-12-21T17:24:19.169Z",
       "model": "gemini-3.5-flash-lite",
@@ -89328,88 +89364,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "232fb08e629f977f2ba23011bd6c34be31417719c055e005f2be57565291eed4": {
-      "createdAt": "2026-11-16T07:25:08.395Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Perfect Dark",
-          "platform": "Nintendo 64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Dragon Ball Xenoverse 2",
-          "platform": "PS4",
-          "edition": "PlayStation Hits",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "FIFA 17",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "FIFA 16",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "FIFA Football 2005",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-21T17:24:19.169Z"
+  "updatedAt": "2026-12-21T18:23:35.993Z"
 }

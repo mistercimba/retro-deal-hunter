@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T17:23:24.303Z
+Generated: 2026-12-21T18:23:01.736Z
 Detail provider: direct-browser
-New candidates received: 201
+New candidates received: 126
 Carried from previous queue: 299
-Review queue considered: 500
-Uncached candidates before retention: 499
+Review queue considered: 425
+Uncached candidates before retention: 424
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 199 (0 stale + 199 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 124 (0 stale + 124 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) | 90.00 EUR | — | NES confirmed | The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) - Vaste prijs! The Legend of Zelda voor de Nintendo Entertainment System NES met handleiding. In nette staat. Geen verkleur… | — | [Open on Vinted](https://www.vinted.pt/items/10542615509-the-legend-of-zelda-met-handleiding-nintendo-entertainment-system-nes) |
 
 ## Deferred
 
@@ -30,7 +32,7 @@ No queued candidates have item details available yet.
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -202,6 +204,7 @@ No queued candidates have item details available yet.
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -211,7 +214,6 @@ No queued candidates have item details available yet.
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +326,6 @@ No queued candidates have item details available yet.
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- Custodia Porta Giochi Nintendo Switch Capacità 72 — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
