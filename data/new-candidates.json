@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T08:21:27.360Z",
+    "generatedAt": "2026-12-21T09:21:28.107Z",
     "source": "Vinted public catalog via ordinary browser",
     "discoveryProvider": "direct-browser",
     "country": "PT",
@@ -140,9 +140,9 @@
     "retryAttempts": 0,
     "estimatedCreditsUsed": 0,
     "stopAfterSeen": 5,
-    "uniqueListings": 815,
-    "newCount": 74,
-    "seenCount": 145278,
+    "uniqueListings": 748,
+    "newCount": 137,
+    "seenCount": 145415,
     "feedbackSuppressedCount": 0,
     "feedbackSuppressedReasons": {},
     "pagination": [
@@ -156,7 +156,7 @@
         "paginationPriority": 100,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 152
+        "lastSeenCount": 150
       },
       {
         "name": "Zelda GameCube",
@@ -168,7 +168,7 @@
         "paginationPriority": 95,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 153
+        "lastSeenCount": 147
       },
       {
         "name": "GameCube",
@@ -180,7 +180,7 @@
         "paginationPriority": 85,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 149
+        "lastSeenCount": 127
       },
       {
         "name": "PS1",
@@ -191,8 +191,8 @@
         "maxPages": 2,
         "paginationPriority": 78,
         "pagesFetched": 1,
-        "lastItemCount": 156,
-        "lastSeenCount": 97
+        "lastItemCount": 95,
+        "lastSeenCount": 5
       },
       {
         "name": "NES",
@@ -204,7 +204,7 @@
         "paginationPriority": 0,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 151
+        "lastSeenCount": 130
       },
       {
         "name": "Bundle Retro",
@@ -216,25 +216,101 @@
         "paginationPriority": 67,
         "pagesFetched": 1,
         "lastItemCount": 155,
-        "lastSeenCount": 150
+        "lastSeenCount": 145
       }
     ],
     "errors": [],
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 74,
+    "reviewCount": 137,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     },
-    "triagedAt": "2026-12-21T08:21:28.923Z",
-    "candidateCount": 496,
-    "newCandidateCount": 44
+    "triagedAt": "2026-12-21T09:21:29.740Z",
+    "candidateCount": 469,
+    "newCandidateCount": 64
   },
   "items": [
     {
-      "id": "11283917919",
-      "title": "Lot de 6 jeux PS1 PAL – Complets",
+      "id": "11284168524",
+      "title": "Lot 2 jeux Tomb Raider – PS1 / PS2 – PAL FR",
+      "price": "19.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_025e7_xvCpWSmoqntN6ns7Ts4fKJSw/310x430/62eab573.webp?s=a904da33d5c9c64164d76f3abf6c6b681d6dbbdb",
+      "url": "https://www.vinted.pt/items/11284168524-lot-2-jeux-tomb-raider-ps1-ps2-pal-fr",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1",
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "bundle",
+        "label": "Retro bundle",
+        "platform": null,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 140,
+        "confidence": "medium",
+        "reasons": [
+          "Matched bundle/lot search"
+        ],
+        "warnings": [
+          "Platform not explicit in title; inspect item details/photos",
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 83
+      }
+    },
+    {
+      "id": "11284319548",
+      "title": "Jeux Playstation 1 au détail ou en lot PS1",
+      "price": "750.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_025e3_M4PoozRzodCJoSvp35Qardek/310x430/141bff07.webp?s=e85200ee06b66ab2b15df54d668b77b67d128e8f",
+      "url": "https://www.vinted.pt/items/11284319548-jeux-playstation-1-au-detail-ou-en-lot-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1",
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "bundle",
+        "label": "PS1 bundle",
+        "platform": "PS1",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 140,
+        "confidence": "high",
+        "reasons": [
+          "Matched bundle/lot search",
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 38
+      }
+    },
+    {
+      "id": "11284326925",
+      "title": "Jeu zelda wind waker Nintendo game cube japan + crystal box",
       "price": "70.00",
       "currency": "EUR",
       "brand": null,
@@ -242,228 +318,197 @@
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00459_Bup7wnVWgT2AZcnBanmX8mZG/310x430/cb53084c.webp?s=89aea9056ee1edce1763b805e71f2e018dab728d",
-      "url": "https://www.vinted.pt/items/11283917919-lot-de-6-jeux-ps1-pal-complets",
+      "photoUrl": "https://images1.vinted.net/t/01_026b3_NRxnQge68uK32cr5ozW7jBPC/310x430/6badd776.webp?s=33b4b73521b4942e4561625ca0ba85f302a49d70",
+      "url": "https://www.vinted.pt/items/11284326925-jeu-zelda-wind-waker-nintendo-game-cube-japan-crystal-box",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS1",
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "bundle",
-        "label": "PS1 bundle",
-        "platform": "PS1",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 140,
-        "confidence": "high",
-        "reasons": [
-          "Matched bundle/lot search",
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 53
-      }
-    },
-    {
-      "id": "11283983588",
-      "title": "Lot Dino Crisis 1 & 2 Playstation 1",
-      "price": "85.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00459_uGKkawewsVQ8A88Ln1mrvuyz/310x430/40ee5fd9.webp?s=ba6f1f5c74abc238774d6adb797e99e3ca027a7e",
-      "url": "https://www.vinted.pt/items/11283983588-lot-dino-crisis-1-2-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1",
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "bundle",
-        "label": "PS1 bundle",
-        "platform": "PS1",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 140,
-        "confidence": "high",
-        "reasons": [
-          "Matched bundle/lot search",
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 43
-      }
-    },
-    {
-      "id": "11283988413",
-      "title": "Lot jeux PS1",
-      "price": "270.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01353_VkEz5aiZ4af6VNijZa3FxKZB/310x430/35cf2eab.webp?s=e9daa3ab852cbf74a6a5165e84eb2fc6571201e4",
-      "url": "https://www.vinted.pt/items/11283988413-lot-jeux-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1",
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "bundle",
-        "label": "PS1 bundle",
-        "platform": "PS1",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 140,
-        "confidence": "high",
-        "reasons": [
-          "Matched bundle/lot search",
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 41
-      }
-    },
-    {
-      "id": "11284056424",
-      "title": "PlayStation 2 slim.",
-      "price": "30.00",
-      "currency": "EUR",
-      "brand": "PlayStation",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00149_RkLUdVRdjTmQdNoZrS9Fvt28/310x430/c37b57dc.webp?s=019e8345025c808cfd9d84adae5352f0a7636246",
-      "url": "https://www.vinted.pt/items/11284056424-playstation-2-slim",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "console-lead",
-        "label": "PS2 cheap console lead",
-        "platform": "PS2",
-        "isBundle": false,
-        "isConsoleLead": true,
-        "score": 118,
-        "confidence": "high",
-        "reasons": [
-          "Standalone PS2 is below the lead threshold"
-        ],
-        "warnings": [
-          "Console lead: ask whether the seller has games, accessories or old card collections"
-        ],
-        "sourceIndex": 10
-      }
-    },
-    {
-      "id": "11284011453",
-      "title": "Lot n°3 - jeux game cube (complets)",
-      "price": "90.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_0256e_jyFpx6MVCfq3YTdyufq19PhX/310x430/d26cfa10.webp?s=187b560000e283eae3a2b1e196ffcaf36f779726",
-      "url": "https://www.vinted.pt/items/11284011453-lot-ndeg3-jeux-game-cube-complets",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
+        "Zelda GameCube",
         "GameCube"
       ],
       "triage": {
-        "category": "gamecube",
-        "label": "GameCube bundle",
+        "category": "zelda-gamecube",
+        "label": "Zelda GameCube",
         "platform": "GameCube",
-        "isBundle": true,
+        "isBundle": false,
         "isConsoleLead": false,
-        "score": 108,
+        "score": 125,
         "confidence": "high",
         "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title"
+          "GameCube is explicit in title"
         ],
-        "warnings": [],
+        "warnings": [
+          "Possible Japanese/NTSC-J version"
+        ],
+        "sourceIndex": 2
+      }
+    },
+    {
+      "id": "11284088378",
+      "title": "Ocarina of time zelda 40 aniversario Precintada ocarina electronica",
+      "price": "75.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo com etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_018d6_pyaHQrRVrg6WXPBcDA1HVXx2/310x430/3cc7f68a.webp?s=7bbb26145e0dbd50ef3ad6d61441b730db50e9ec",
+      "url": "https://www.vinted.pt/items/11284088378-ocarina-of-time-zelda-40-aniversario-precintada-ocarina-electronica",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda GameCube",
+        "GameCube"
+      ],
+      "triage": {
+        "category": "zelda-unconfirmed",
+        "label": "Zelda platform unconfirmed",
+        "platform": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 122,
+        "confidence": "medium",
+        "reasons": [
+          "Platform-specific Zelda search is discovery provenance only"
+        ],
+        "warnings": [
+          "Platform not explicit in marketplace metadata/title; confirm in item details"
+        ],
         "sourceIndex": 3
       }
     },
     {
-      "id": "11284006949",
-      "title": "Lot n°2 - jeux game cube (complets)",
-      "price": "90.00",
+      "id": "11284077143",
+      "title": "Zelda 40 aniversario mando pro nintendo switch 2 NUEVO zelda 40th anniversary",
+      "price": "139.99",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Bom",
+      "condition": "Novo com etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0037a_7FyVofpn6HcCoZRK5BFjToYy/310x430/02e714a2.webp?s=cbcdb3a11d5afa875224a834537bc4c1fc9d556e",
-      "url": "https://www.vinted.pt/items/11284006949-lot-ndeg2-jeux-game-cube-complets",
+      "photoUrl": "https://images1.vinted.net/t/01_01241_w2RHdnFX9RFL8PRstGQLsC5X/310x430/da8be4a9.webp?s=ced35ed7f59f4ce377d11689a1ab778352926d1e",
+      "url": "https://www.vinted.pt/items/11284077143-zelda-40-aniversario-mando-pro-nintendo-switch-2-nuevo-zelda-40th-anniversary",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
+        "Zelda GameCube",
         "GameCube"
       ],
       "triage": {
-        "category": "gamecube",
-        "label": "GameCube bundle",
-        "platform": "GameCube",
-        "isBundle": true,
+        "category": "zelda-switch",
+        "label": "Zelda Switch",
+        "platform": "Switch",
+        "isBundle": false,
         "isConsoleLead": false,
-        "score": 108,
+        "score": 122,
         "confidence": "high",
         "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title"
+          "Switch is explicit in title",
+          "Explicit Switch title evidence overrides Zelda GameCube search inference"
         ],
         "warnings": [],
         "sourceIndex": 4
       }
     },
     {
-      "id": "11284001224",
-      "title": "Lot n°1 - jeux game cube (sans notices)",
-      "price": "90.00",
+      "id": "11284287615",
+      "title": "Nintendo NES publicité originale Nes-Fra-3",
+      "price": "12.99",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_025ef_Y8ayTP1ypJm3TkPgY1yqTm8S/310x430/2bd632e3.webp?s=193e624abac34426c22d89fb6c367317088a36be",
-      "url": "https://www.vinted.pt/items/11284001224-lot-ndeg1-jeux-game-cube-sans-notices",
+      "photoUrl": "https://images1.vinted.net/t/04_00120_se6835GaJwPmbGEemgCskhEy/310x430/5d81aab1.webp?s=0391390b317229868a771c29c936a8acb6983292",
+      "url": "https://www.vinted.pt/items/11284287615-nintendo-nes-publicite-originale-nes-fra-3",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "NES cheap console lead",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone NES is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections",
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 119
+      }
+    },
+    {
+      "id": "11284268956",
+      "title": "Console Playstation 1 ps1 blanche ps one seul",
+      "price": "28.00",
+      "currency": "EUR",
+      "brand": "PlayStation",
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00055_k5Kjnq7vhP6kJKWi6UDVim1P/310x430/2678c4ab.webp?s=9d2181f7ce41e5a440fc22b6e423755fe391ff74",
+      "url": "https://www.vinted.pt/items/11284268956-console-playstation-1-ps1-blanche-ps-one-seul",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube",
+        "PS1"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "PS1 cheap console lead",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone PS1 is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections"
+        ],
+        "sourceIndex": 16
+      }
+    },
+    {
+      "id": "11284068469",
+      "title": "Lote juegos game cube",
+      "price": "37.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_013c6_xG3ScokTR3JUUQp5ZAPhitGk/310x430/f7c21073.webp?s=c2f98d367660fa169974ecfd30ecada2ffa4d857",
+      "url": "https://www.vinted.pt/items/11284068469-lote-juegos-game-cube",
       "seller": {
         "username": null,
         "rating": null,
@@ -485,57 +530,21 @@
           "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 5
+        "sourceIndex": 34
       }
     },
     {
-      "id": "11282711458",
-      "title": "Pack Console Nintendo Wii Blanche Complète + 2 Manettes + 4 Jeux dont Mario Bros",
-      "price": "95.00",
+      "id": "11284224990",
+      "title": "Ballblazer Champions ps1 Loose",
+      "price": "2.99",
       "currency": "EUR",
-      "brand": "Nintendo",
+      "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_002fc_vnTLvRWAR7BQdLinLoKoLtRs/310x430/c3f07eee.webp?s=0997e87fbb3c6d6235329def09b415e1f06ed842",
-      "url": "https://www.vinted.pt/items/11282711458-pack-console-nintendo-wii-blanche-complete-2-manettes-4-jeux-dont-mario-bros",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii bundle",
-        "platform": "Wii",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 108,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title",
-          "Bundle/lot signal in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 6
-      }
-    },
-    {
-      "id": "11283875469",
-      "title": "Championship motocross sony playStation 1 (PS1)",
-      "price": "3.99",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_019a6_YxjzTRnYPfRL9vJoTSCzxf3V/310x430/e3394a0d.webp?s=d4326fd5116a5c34632a711fc7005c72baf05fac",
-      "url": "https://www.vinted.pt/items/11283875469-championship-motocross-sony-playstation-1-ps1",
+      "photoUrl": "https://images1.vinted.net/t/01_010dc_Aa782VBNvPUTM2pXDref1wSC/310x430/724d3c59.webp?s=94518eb2daf7eb5eb3e5b84a96da167f8de3c000",
+      "url": "https://www.vinted.pt/items/11284224990-ballblazer-champions-ps1-loose",
       "seller": {
         "username": null,
         "rating": null,
@@ -556,14 +565,15 @@
           "PS1 is explicit in title"
         ],
         "warnings": [
-          "Very low price: verify that this is the full game/lot"
+          "Very low price: verify that this is the full game/lot",
+          "May be loose/incomplete"
         ],
-        "sourceIndex": 66
+        "sourceIndex": 64
       }
     },
     {
-      "id": "11284006640",
-      "title": "Jeux ps1",
+      "id": "11284099000",
+      "title": "Notices ps1",
       "price": "4.00",
       "currency": "EUR",
       "brand": null,
@@ -571,8 +581,8 @@
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_01801_9768vWvAo4qAyozN97gareJG/310x430/0a47e225.webp?s=69b907587b33ea2faa73dabd686cf32e8d38ca6e",
-      "url": "https://www.vinted.pt/items/11284006640-jeux-ps1",
+      "photoUrl": "https://images1.vinted.net/t/04_00a46_dtxHt5jScip3gQh2MLApTMFN/310x430/b597bbbd.webp?s=d2ca97106096e7179cff69e009ff107bb13fda43",
+      "url": "https://www.vinted.pt/items/11284099000-notices-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -596,12 +606,12 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 33
+        "sourceIndex": 97
       }
     },
     {
-      "id": "11284046987",
-      "title": "F1 racing PlayStation 1",
+      "id": "11284115507",
+      "title": "Ford racing PlayStation 1",
       "price": "5.00",
       "currency": "EUR",
       "brand": null,
@@ -609,8 +619,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01182_ZAquwZMdkd2yjwu1Yh4ZMqjo/310x430/77acb90d.webp?s=f3ff25e408df9e5c9b32f0654664308bcadcdd10",
-      "url": "https://www.vinted.pt/items/11284046987-f1-racing-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/05_014d7_UqHhqfJ82WF9P6fPndVvevTM/310x430/3b6a5c8c.webp?s=ba2e6164dc2f0d6cd60fd4288b6d9cd8a1bc1acc",
+      "url": "https://www.vinted.pt/items/11284115507-ford-racing-playstation-1",
       "seller": {
         "username": null,
         "rating": null,
@@ -633,12 +643,123 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 17
+        "sourceIndex": 98
       }
     },
     {
-      "id": "11284042537",
-      "title": "Bust-A-Move 2 Arcade Edition PS1 Platinum complet",
+      "id": "11284066213",
+      "title": "5 star racing PlayStation 1",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01350_yiYipY15EeapXqXLPrjoabh7/310x430/2ad7fb96.webp?s=8f5d9840f4a84d440cc3508e52a190032a43269b",
+      "url": "https://www.vinted.pt/items/11284066213-5-star-racing-playstation-1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 112
+      }
+    },
+    {
+      "id": "11284317664",
+      "title": "Jeux de playstation 1 Suzuki Alstar challenge",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01821_Vf3uDVoQLLHT3v5REPJ7LhLV/310x430/a821c7a2.webp?s=df8b0679cdea1bf1be7a97a974885b5890915aa7",
+      "url": "https://www.vinted.pt/items/11284317664-jeux-de-playstation-1-suzuki-alstar-challenge",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 40
+      }
+    },
+    {
+      "id": "11284270568",
+      "title": "Aztec Ps1",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0018c_9QAc6AdZgSAmjcPiPNdhWnRn/310x430/3148f5a0.webp?s=24773e8e960f41abfc87243ebcb402673b6843ac",
+      "url": "https://www.vinted.pt/items/11284270568-aztec-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 50
+      }
+    },
+    {
+      "id": "11284155021",
+      "title": "Harry Potter à l'École des Sorciers PS1 complet",
       "price": "10.00",
       "currency": "EUR",
       "brand": null,
@@ -646,8 +767,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_01682_ViDkXzhoHrc15HGJVkqrToGT/310x430/b4b3bdaf.webp?s=b0056e0094e4bf9ae9932249e00848ac743e109c",
-      "url": "https://www.vinted.pt/items/11284042537-bust-a-move-2-arcade-edition-ps1-platinum-complet",
+      "photoUrl": "https://images1.vinted.net/t/04_0251f_TMyueTQZGE6x4HP4CAUkic6v/310x430/31556925.webp?s=1ad29de160b2f03f8c178d5f4dd80384d7bcf38d",
+      "url": "https://www.vinted.pt/items/11284155021-harry-potter-a-lecole-des-sorciers-ps1-complet",
       "seller": {
         "username": null,
         "rating": null,
@@ -670,21 +791,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 20
+        "sourceIndex": 87
       }
     },
     {
-      "id": "11284014339",
-      "title": "South Park playstation 1",
-      "price": "10.00",
+      "id": "11284203898",
+      "title": "Les Razmoket À la recherche de Reptar PS1 complet",
+      "price": "11.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0014c_zJR1HaP8boJbDJMZbPFFt886/310x430/b69ba5f0.webp?s=bc93f3d5e2c439f0abf840c44ea7a510754db477",
-      "url": "https://www.vinted.pt/items/11284014339-south-park-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/03_00c65_QitiWe6U6AtbRjtfR1hTyPXB/310x430/5cdacda6.webp?s=c4b60282edb6ca901c3911692b6683e5b132ba1f",
+      "url": "https://www.vinted.pt/items/11284203898-les-razmoket-a-la-recherche-de-reptar-ps1-complet",
       "seller": {
         "username": null,
         "rating": null,
@@ -707,160 +828,50 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 31
+        "sourceIndex": 74
       }
     },
     {
-      "id": "11284009715",
-      "title": "Guy Roux Manager ps1",
-      "price": "10.00",
+      "id": "11247729793",
+      "title": "Yu Gi Oh Racconti Oscuri originale Nintendo Game Boy Color GBC vintage ver ITA no porta cartuccia",
+      "price": "11.90",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_003b1_uoRcqTVechYPFm8MMXr6smcC/310x430/003f74d3.webp?s=3b430509cfabff741551b8b797ef602bed177306",
-      "url": "https://www.vinted.pt/items/11284009715-guy-roux-manager-ps1",
+      "photoUrl": "https://images1.vinted.net/t/04_00f08_dSqyomSXgim1sLFsbJFWT7um/310x430/73311242.webp?s=609508cdcbbaa2cc0b6e03ef2241b998a3fa6b1e",
+      "url": "https://www.vinted.pt/items/11247729793-yu-gi-oh-racconti-oscuri-originale-nintendo-game-boy-color-gbc-vintage-ver-ita-no-porta-cartuccia",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS1"
+        "PS1",
+        "NES"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
+        "category": "gbc",
+        "label": "GBC",
+        "platform": "GBC",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title"
+          "GBC is explicit in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 32
+        "sourceIndex": 36
       }
     },
     {
-      "id": "11284005361",
-      "title": "Baby Felix tennis ps1",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02585_PBh1GpjAhzAicmybunBSSR4m/310x430/28905ab3.webp?s=8b9e49dfaf7f91172ff37fa37f5880fbabd1fe58",
-      "url": "https://www.vinted.pt/items/11284005361-baby-felix-tennis-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 35
-      }
-    },
-    {
-      "id": "11284000478",
-      "title": "formula one 99 playstation 1",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_02709_ySKsg6nBCyPZ6H4s5KKoinWn/310x430/9b806f4d.webp?s=e94c52da12e74c01ebc8bbb1635e895b94cc2879",
-      "url": "https://www.vinted.pt/items/11284000478-formula-one-99-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 37
-      }
-    },
-    {
-      "id": "11283995064",
-      "title": "sky air mix playstation 1 usato",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01190_aMtt3obkqnSu1cp8UJxs86PQ/310x430/9b9c7de6.webp?s=b7dd756e47b14ecaf6913822853e641660a08fac",
-      "url": "https://www.vinted.pt/items/11283995064-sky-air-mix-playstation-1-usato",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 39
-      }
-    },
-    {
-      "id": "11284029803",
-      "title": "Spec ops .Playstation one",
+      "id": "11284126652",
+      "title": "Jeu digimon PS1",
       "price": "12.00",
       "currency": "EUR",
       "brand": null,
@@ -868,8 +879,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_026ff_PF5FR6vbQNME6VR6oytjMLUp/310x430/e5de89e5.webp?s=736ec6e7e55dc2f99fda5b7d67771acc0f4400ae",
-      "url": "https://www.vinted.pt/items/11284029803-spec-ops-playstation-one",
+      "photoUrl": "https://images1.vinted.net/t/04_00df4_NELYxGJNszD7phNzw29ynUfD/310x430/8c4e4e6b.webp?s=d18259f024575a1d6d38350b60268b366b3329a9",
+      "url": "https://www.vinted.pt/items/11284126652-jeu-digimon-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -892,12 +903,12 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 26
+        "sourceIndex": 92
       }
     },
     {
-      "id": "11283908688",
-      "title": "rally playstation 1 usato",
+      "id": "11284076437",
+      "title": "Formula Karts playstation one",
       "price": "12.00",
       "currency": "EUR",
       "brand": null,
@@ -905,8 +916,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_01988_LEQhKrxYRk92i7wNEkQ5aJHr/310x430/0d67669d.webp?s=319c6d39a6331a64b102f2726e2814b210f3ae49",
-      "url": "https://www.vinted.pt/items/11283908688-rally-playstation-1-usato",
+      "photoUrl": "https://images1.vinted.net/t/01_00a38_AF5YsFZzDGNUTLedpBEfNXYW/310x430/ac408fd5.webp?s=e0f6f6430ccd3b1af2cdb9f29b7eb583c6624053",
+      "url": "https://www.vinted.pt/items/11284076437-formula-karts-playstation-one",
       "seller": {
         "username": null,
         "rating": null,
@@ -929,132 +940,58 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 57
+        "sourceIndex": 109
       }
     },
     {
-      "id": "11283894573",
-      "title": "Babyuniverse ps1",
-      "price": "12.00",
+      "id": "11284141970",
+      "title": "Topgun for nes usa",
+      "price": "12.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01f53_syvhKMx5iretGcjx4LxTgMvA/310x430/d9526ed0.webp?s=82327960ffd942b70b67697bd07006a94817beae",
-      "url": "https://www.vinted.pt/items/11283894573-babyuniverse-ps1",
+      "photoUrl": "https://images1.vinted.net/t/01_026ad_vufZfXbGQe2kMCYDNUv8RFzG/310x430/c68b9bc8.webp?s=428c450ecb8361f9cbd27316e6dcaa81c5345729",
+      "url": "https://www.vinted.pt/items/11284141970-topgun-for-nes-usa",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS1"
+        "NES"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title"
+          "NES is explicit in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 61
+        "sourceIndex": 130
       }
     },
     {
-      "id": "11283891037",
-      "title": "Premier manager ps1",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00366_Ui5CoCEMY3M3USnfN73634DQ/310x430/9ea2c78f.webp?s=2b4d42d2203a81e3329e9c17e1ae1a69bd7b3d4e",
-      "url": "https://www.vinted.pt/items/11283891037-premier-manager-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 62
-      }
-    },
-    {
-      "id": "11283882493",
-      "title": "Super Drop Zone playstation one",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0011f_4TPoArhXydKbS1xGe9Yvqn4w/310x430/2d0904fb.webp?s=b78a9a0aff98730026cdc012105d0250ef343931",
-      "url": "https://www.vinted.pt/items/11283882493-super-drop-zone-playstation-one",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 65
-      }
-    },
-    {
-      "id": "11284057750",
-      "title": "Tilt! PS1 flipper complet avec notice",
+      "id": "11284289224",
+      "title": "Pinball Power Ps1",
       "price": "13.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_0218d_svmm7zSuYcUFCUgsyYvkwZWN/310x430/138a1dcd.webp?s=bc31298574b4398e2ef8f0d3550ad5b15ed4772c",
-      "url": "https://www.vinted.pt/items/11284057750-tilt-ps1-flipper-complet-avec-notice",
+      "photoUrl": "https://images1.vinted.net/t/03_02351_oT286N3zbruGgG4Dj3HojwW8/310x430/223c915e.webp?s=c020c38c40d95420a54fe138cd062f00a1e559f5",
+      "url": "https://www.vinted.pt/items/11284289224-pinball-power-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1077,21 +1014,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 12
+        "sourceIndex": 43
       }
     },
     {
-      "id": "11284018803",
-      "title": "Trah it playstation one",
-      "price": "14.00",
+      "id": "11284262235",
+      "title": "Elemental pinball Ps1",
+      "price": "13.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_01705_AVmUr22Hrtv9xhWV54g4WgoF/310x430/b823b3ab.webp?s=298b1d30260a5f450e68ca6ae54543d604266cb2",
-      "url": "https://www.vinted.pt/items/11284018803-trah-it-playstation-one",
+      "photoUrl": "https://images1.vinted.net/t/01_0019b_9rwjYrViPC3mzrsHLLU419Tm/310x430/72b8de4d.webp?s=c77716d3067365dafea2dfe7f7947a346827b192",
+      "url": "https://www.vinted.pt/items/11284262235-elemental-pinball-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1114,21 +1051,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 30
+        "sourceIndex": 54
       }
     },
     {
-      "id": "11283886046",
-      "title": "Gauntlet legends ps1",
-      "price": "14.00",
+      "id": "11284274952",
+      "title": "Jet Racer Ps1",
+      "price": "15.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00ee3_QtJVnyqAw5rLwCYMeUMG6HMo/310x430/984a5911.webp?s=5926d4e28b512c5a3707ef955bfcf15aca52e847",
-      "url": "https://www.vinted.pt/items/11283886046-gauntlet-legends-ps1",
+      "photoUrl": "https://images1.vinted.net/t/03_00158_ZphnvH9tAz2gSyMKgJCZxkAv/310x430/dba5c1a6.webp?s=21925b5f79bc162f22e2d4e330a131ad7e6fd94d",
+      "url": "https://www.vinted.pt/items/11284274952-jet-racer-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1151,21 +1088,270 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 63
+        "sourceIndex": 49
       }
     },
     {
-      "id": "11283896273",
-      "title": "Scooby-Doo Le Livre Des ténèbres nintendo gameCube (GC)",
-      "price": "14.99",
+      "id": "11284115811",
+      "title": "spin jam. ps1",
+      "price": "15.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_0245b_AdRZdNMwJACeK9FaN3a7rNAG/310x430/a9d9b0c3.webp?s=7b18cbc80d319bacf3c1e0e754bb2c2202bbaf30",
-      "url": "https://www.vinted.pt/items/11283896273-scooby-doo-le-livre-des-tenebres-nintendo-gamecube-gc",
+      "photoUrl": "https://images1.vinted.net/t/06_00bc5_ex6aFtd39gLNVofGoCpHULiG/310x430/33c9c860.webp?s=29be78924a47b0bc11c8e494b21a7338f4df6383",
+      "url": "https://www.vinted.pt/items/11284115811-spin-jam-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 96
+      }
+    },
+    {
+      "id": "5637529433",
+      "title": "Nintendo Gamecube jeu SSX On Tour PAL A63",
+      "price": "16.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0129b_1yLqEcLG8tSDexRXctGnsgeW/310x430/a6cda816.webp?s=6b27ee4036c72bc5597606c79f57b29cf092d662",
+      "url": "https://www.vinted.pt/items/5637529433",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 9
+      }
+    },
+    {
+      "id": "6323066539",
+      "title": "Resident Evil (Nintendo GameCube, 2002) PAL - A81",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_02560_8jjviipdNDqtNitoTW7PpX5j/310x430/fe513a08.webp?s=4784147f3efd14f2346ec7da8ee41be9f78d1320",
+      "url": "https://www.vinted.pt/items/6323066539",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 5
+      }
+    },
+    {
+      "id": "11284328438",
+      "title": "Point Blank ps1 pal",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_024d0_8X89qEgZjLdmucDaPwcDU1wd/310x430/b3b9b07d.webp?s=ec20319c8cb8b3238b2044ebb2a5536f29fac0b2",
+      "url": "https://www.vinted.pt/items/11284328438-point-blank-ps1-pal",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 37
+      }
+    },
+    {
+      "id": "11284285144",
+      "title": "Rayman Ps1",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0061f_LmQBbfQnkBr5u8n6LvutPRpw/310x430/e5c20d5d.webp?s=0db42ed984b8a3d16d2ee46876d542ac657d50f9",
+      "url": "https://www.vinted.pt/items/11284285144-rayman-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 45
+      }
+    },
+    {
+      "id": "11284256523",
+      "title": "Crash bandicoot 3 ps1",
+      "price": "22.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_019d3_ENVxEdHvUCakEwmiGTfvXeCC/310x430/befea688.webp?s=e94db7b3f4b0ffedbf3e18b4331ba6ee7f8f2abf",
+      "url": "https://www.vinted.pt/items/11284256523-crash-bandicoot-3-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 56
+      }
+    },
+    {
+      "id": "11284329724",
+      "title": "Jeu Mario bros et duck Hunt sur nes",
+      "price": "24.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01323_z2x7RLRXqXVdzsEZAkeuEYjH/310x430/07634a6e.webp?s=6e720742e4d410d50abe7ac172d21a01071253eb",
+      "url": "https://www.vinted.pt/items/11284329724-jeu-mario-bros-et-duck-hunt-sur-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 114
+      }
+    },
+    {
+      "id": "11284069200",
+      "title": "Jeu GameCube Nintendo animaniacs neuf blister",
+      "price": "24.90",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo com etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_0087d_DqUqqUyeyNkF4BP1z9TVcrGe/310x430/246088d8.webp?s=3435be5ba0b41df92e3494e9814ef50dabd40666",
+      "url": "https://www.vinted.pt/items/11284069200-jeu-gamecube-nintendo-animaniacs-neuf-blister",
       "seller": {
         "username": null,
         "rating": null,
@@ -1185,172 +1371,57 @@
         "reasons": [
           "GameCube is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 7
+        "warnings": [],
+        "sourceIndex": 33
       }
     },
     {
-      "id": "11284044789",
-      "title": "Gioco PlayStation 1 deathtrap dungeon",
-      "price": "15.00",
+      "id": "11284179631",
+      "title": "Judge Dredd Gamecube",
+      "price": "25.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00d1b_yoG73VwH4dNNFdhAABMJ61EG/310x430/3f5f1dde.webp?s=51a9733c3c8b72e7e282444dfcbdae7c8c643449",
-      "url": "https://www.vinted.pt/items/11284044789-gioco-playstation-1-deathtrap-dungeon",
+      "photoUrl": "https://images1.vinted.net/t/06_0260f_JuHjode1QovqZjT8AbBbJZDZ/310x430/66d2716c.webp?s=3995b3337efc3155e36f62e4d2df49a886f9afad",
+      "url": "https://www.vinted.pt/items/11284179631-judge-dredd-gamecube",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS1"
+        "GameCube"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title"
+          "GameCube is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 19
+        "warnings": [],
+        "sourceIndex": 12
       }
     },
     {
-      "id": "11283912455",
-      "title": "All star racing usato playstation 1",
-      "price": "15.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0236a_xQqn4SgcAfWeeWKLXdCAjV8F/310x430/fa76d83c.webp?s=f96cd4919abcb7d189f1680c731593f56c8328d3",
-      "url": "https://www.vinted.pt/items/11283912455-all-star-racing-usato-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 56
-      }
-    },
-    {
-      "id": "11283901685",
-      "title": "Firebugs playstation 1",
-      "price": "15.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01dc1_xZUeMfZ9p1GjKYGrfGJkD18c/310x430/85877813.webp?s=1d6035319cc0b6c3b8953fd154314c5bb932d31a",
-      "url": "https://www.vinted.pt/items/11283901685-firebugs-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 59
-      }
-    },
-    {
-      "id": "11283898118",
-      "title": "Formula one 98 official game ps1",
-      "price": "15.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01052_qpvw4cgiaRnKwkRp9hjVT7DT/310x430/972a80bd.webp?s=93e0960be21d41b8fcab76518baa23c216761e8b",
-      "url": "https://www.vinted.pt/items/11283898118-formula-one-98-official-game-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 60
-      }
-    },
-    {
-      "id": "11284036849",
-      "title": "Gioco PlayStation 1 crash 2",
-      "price": "17.00",
+      "id": "11284258154",
+      "title": "Tintin objectif aventure Ps1",
+      "price": "25.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00f64_FREsxE7dspVVHnDoj7QUaSaZ/310x430/f2b9fa4c.webp?s=58ffb462c826e0ad11e5ede0dc784375b2b5ebff",
-      "url": "https://www.vinted.pt/items/11284036849-gioco-playstation-1-crash-2",
+      "photoUrl": "https://images1.vinted.net/t/06_01759_6bfLzuUiGMXRuih5RP8s4tsv/310x430/5ee6d1ba.webp?s=05c9e48301ec26341f92366d480d3df7b536e3f0",
+      "url": "https://www.vinted.pt/items/11284258154-tintin-objectif-aventure-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1370,24 +1441,303 @@
         "reasons": [
           "PS1 is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 23
+        "warnings": [],
+        "sourceIndex": 55
       }
     },
     {
-      "id": "11283871115",
-      "title": "SONY PlayStation 1 PS1 Sacoche de transport officielle - Bon état",
-      "price": "17.50",
+      "id": "11284164172",
+      "title": "071912 - Mando Ps1 Original - Transparente",
+      "price": "25.00",
       "currency": "EUR",
       "brand": "PlayStation",
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0083e_NruHP1z9cvfsbVknfn19ZDto/310x430/edef4d2a.webp?s=e6d7814489078104ea453df37008178e43c59fca",
-      "url": "https://www.vinted.pt/items/11283871115-sony-playstation-1-ps1-sacoche-de-transport-officielle-bon-etat",
+      "photoUrl": "https://images1.vinted.net/t/06_0138e_EarKzyU3qDkEbtz6qcUroUTW/310x430/0fb2f764.webp?s=e30d59b02ea48d3a0506447e9cb90dd3bdaf2b10",
+      "url": "https://www.vinted.pt/items/11284164172-071912-mando-ps1-original-transparente",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1",
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 75
+      }
+    },
+    {
+      "id": "11284332380",
+      "title": "Jeu Pour Nintendo Trojan (nes)",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_001d8_UtbutRc4SyNRJjLTby5tx4vH/310x430/c10366b9.webp?s=0c30b1b9186e518c3f3b64ab87318f89b3a53deb",
+      "url": "https://www.vinted.pt/items/11284332380-jeu-pour-nintendo-trojan-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 113
+      }
+    },
+    {
+      "id": "11284320339",
+      "title": "Jeu Robocop Nintendo (nes)",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0109a_bfu7oMjL8QjoLje3Jb9ZBEN7/310x430/1eca5d3a.webp?s=78cfed4bf4d7dd213c0aa4465449cedbc141c32c",
+      "url": "https://www.vinted.pt/items/11284320339-jeu-robocop-nintendo-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 115
+      }
+    },
+    {
+      "id": "11284193100",
+      "title": "Wf wrestlemania for usa nes",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_01944_9Xmd7wixEWYCyw5jfpehxx22/310x430/0e6c9d8c.webp?s=66c7ae9a2cba6cfb9b15153dbcb30bb3c8a0543a",
+      "url": "https://www.vinted.pt/items/11284193100-wf-wrestlemania-for-usa-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 123
+      }
+    },
+    {
+      "id": "11284182647",
+      "title": "Skate or die for usa nes",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_012d4_YuWeXnJ74RXK8XzW58Y2DcLx/310x430/f460fb76.webp?s=bda6fb31ddd50c68632b975abb34aec578b1a493",
+      "url": "https://www.vinted.pt/items/11284182647-skate-or-die-for-usa-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 125
+      }
+    },
+    {
+      "id": "11284170254",
+      "title": "Rush n attack for usa nes",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_01ebc_FDbCcUt2CUCuwckE6edRw7ZN/310x430/31fba23e.webp?s=57f097ef6e9b9acae344c76b28fb6b4bc84607d8",
+      "url": "https://www.vinted.pt/items/11284170254-rush-n-attack-for-usa-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 126
+      }
+    },
+    {
+      "id": "11284152088",
+      "title": "Ice hockey for NES USA",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_00ca3_zbWPtjre53VJrmtHQPuwuj9T/310x430/f4480a7f.webp?s=6ae5e8e7eeba6c8c005c782c3c5e6617aec94d0f",
+      "url": "https://www.vinted.pt/items/11284152088-ice-hockey-for-nes-usa",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 128
+      }
+    },
+    {
+      "id": "11284252863",
+      "title": "Nintendo GameCube Castleween PAL - Jeu RARE Édition Française",
+      "price": "28.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_02019_msTjsJqBkM7fWv4nGjP7Ck7P/310x430/06d4ad88.webp?s=c0da43f64e842dd9f6e7f0619a4ea867b9397f61",
+      "url": "https://www.vinted.pt/items/11284252863-nintendo-gamecube-castleween-pal-jeu-rare-edition-francaise",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 21
+      }
+    },
+    {
+      "id": "11284266762",
+      "title": "Crash bandicoot 3 warped version platinum Ps1",
+      "price": "30.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01fc4_ds11KwHTqbNLgkK2EpTmGase/310x430/34c3de3b.webp?s=7a2dc986c46e471a8d50ce9c0ec8900ad6c5fd55",
+      "url": "https://www.vinted.pt/items/11284266762-crash-bandicoot-3-warped-version-platinum-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1407,30 +1757,558 @@
         "reasons": [
           "PS1 is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 67
+        "warnings": [],
+        "sourceIndex": 52
       }
     },
     {
-      "id": "11283872419",
-      "title": "Jeu The lion king super nintendo snes",
-      "price": "18.00",
+      "id": "11284134931",
+      "title": "Top gun NES",
+      "price": "30.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00510_e5fnLVGXcJRaf2K3UwSSmzRA/310x430/1a8a4ad2.webp?s=9bf59edc47a70bcabaf4fa55af1c97d22962ec64",
-      "url": "https://www.vinted.pt/items/11283872419-jeu-the-lion-king-super-nintendo-snes",
+      "photoUrl": "https://images1.vinted.net/t/01_00192_hqtj8mrqNmkgYVZJ5VxHBCv8/310x430/63e38c9a.webp?s=db7645ba045ef93c76c71fb8c3ecc274ffca5caf",
+      "url": "https://www.vinted.pt/items/11284134931-top-gun-nes",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 131
+      }
+    },
+    {
+      "id": "11279059811",
+      "title": "Cartouche Nintendo DS avec 23 titres Pokémon FR",
+      "price": "35.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_026df_sZi5hGXmQbzL4VrLNsUyXCVh/310x430/c0f662cc.webp?s=4ee4102638dcac3af71e13d823c212449d9abf82",
+      "url": "https://www.vinted.pt/items/11279059811",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "ds",
+        "label": "DS",
+        "platform": "DS",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "DS is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 1
+      }
+    },
+    {
+      "id": "11284196997",
+      "title": "ART-1596 - Resident Evil Zero - Jeu GameCube",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_00615_ZTJA1qxjoSXy3MFZ9k7icxeE/310x430/558bf2c1.webp?s=816b6f7a40c1e2d4cfc938ee48eed97a47fc2372",
+      "url": "https://www.vinted.pt/items/11284196997-art-1596-resident-evil-zero-jeu-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 24
+      }
+    },
+    {
+      "id": "11284220675",
+      "title": "Syphon Filter 2 Videogioco Videogames - PlayStation 1",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_007b3_fkY7Yt1wzp3LEWx2zTRzxhy1/310x430/9bc39a00.webp?s=7848d4d4eb00e0f0db1b72f62fbf5a4231e4d40c",
+      "url": "https://www.vinted.pt/items/11284220675-syphon-filter-2-videogioco-videogames-playstation-1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 68
+      }
+    },
+    {
+      "id": "11284252565",
+      "title": "Excitebike for usa nes",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01fa5_5WsBw8a4nRLKSvunNqX6LNqm/310x430/ce67577b.webp?s=510fc0c58b7d2bc4d691d45b8bcfa202b01b8a50",
+      "url": "https://www.vinted.pt/items/11284252565-excitebike-for-usa-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 121
+      }
+    },
+    {
+      "id": "11284320343",
+      "title": "Luigi’s mansion Nintendo 3ds",
+      "price": "45.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01edd_Nmqd44VfTsugHPy894qWfSz8/310x430/7bad9971.webp?s=8efac789d4372b3bf1d7c18ecf021901087c5011",
+      "url": "https://www.vinted.pt/items/11284320343-luigis-mansion-nintendo-3ds",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube",
+        "PS1"
+      ],
+      "triage": {
+        "category": "3ds",
+        "label": "3DS",
+        "platform": "3DS",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "3DS is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 14
+      }
+    },
+    {
+      "id": "11284281285",
+      "title": "Une faim de loup Ps1",
+      "price": "45.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0213f_SWn7K21DJtbKgbTFZvE9JuN7/310x430/c3e2061c.webp?s=ffdec704c50c1c4737cf1adfec4d302eaef11a89",
+      "url": "https://www.vinted.pt/items/11284281285-une-faim-de-loup-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 47
+      }
+    },
+    {
+      "id": "11284200055",
+      "title": "Final Fantasy VII 7 PS1 Prima Edizione - 3 dischi",
+      "price": "45.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_005bb_5uyBTWEziwmr9oERoKU18b5F/310x430/0bee21e8.webp?s=69a21016b11e5951c07a2b83f8d9688f0bf1a3a1",
+      "url": "https://www.vinted.pt/items/11284200055-final-fantasy-vii-7-ps1-prima-edizione-3-dischi",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 73
+      }
+    },
+    {
+      "id": "11283919071",
+      "title": "Street fighter 2 Turbo Supernintendo NES",
+      "price": "49.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_014cd_sjdE38BVMAUXY5cVz4LM5fMc/310x430/15384fba.webp?s=c7f200c0ee2568e4f9fc0fc8f148785d0b5173ef",
+      "url": "https://www.vinted.pt/items/11283919071-street-fighter-2-turbo-supernintendo-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 134
+      }
+    },
+    {
+      "id": "11284092291",
+      "title": "Ikaruga – Nintendo GameCube – PAL –",
+      "price": "55.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0045b_qxLQbsvR8m2bajtwVQivqY3L/310x430/6a3e966a.webp?s=9dec2af578c65e74827d8a6f1de2fd991407a396",
+      "url": "https://www.vinted.pt/items/11284092291-ikaruga-nintendo-gamecube-pal",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 32
+      }
+    },
+    {
+      "id": "11284276382",
+      "title": "Gyromite for usa nes - 5 screw!!",
+      "price": "55.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00c14_yhiV2AV9rJYFTeXbdBLVELZm/310x430/0a44796b.webp?s=7b5e7a9ab18dc85daeba71fc677e2d91296b0e03",
+      "url": "https://www.vinted.pt/items/11284276382-gyromite-for-usa-nes-5-screw",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 120
+      }
+    },
+    {
+      "id": "11284310372",
+      "title": "Lethal enforcers ps1 PAL",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00c7a_Xyd48XuAXdXyeHjQUykiYHjE/310x430/d8e8a558.webp?s=7fe4e57acd20d18e7dfc04f4f22c056606d8e1fd",
+      "url": "https://www.vinted.pt/items/11284310372-lethal-enforcers-ps1-pal",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 41
+      }
+    },
+    {
+      "id": "11284319766",
+      "title": "-NO envio- Super Mario Bros 3 Nes PAL 🇪🇦 original",
+      "price": "104.95",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_00b14_fFXwpqP4NFqbDgnDX51cvPff/310x430/15c0d79f.webp?s=644ebeb1e87b399b4ee898ef70c45f3dae1038c6",
+      "url": "https://www.vinted.pt/items/11284319766-no-envio-super-mario-bros-3-nes-pal-original",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 116
+      }
+    },
+    {
+      "id": "11284194395",
+      "title": "-NO envio--Rareza- Fear effect 2 PS1 versión 🇪🇦",
+      "price": "109.95",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0211c_NeeeHfbje6u4VtzXaxjcNybR/310x430/a9b8014b.webp?s=13a13a12b3381f70f66c4e92c36fe0501c77a3f0",
+      "url": "https://www.vinted.pt/items/11284194395-no-envio-rareza-fear-effect-2-ps1-version",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1",
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 77
+      }
+    },
+    {
+      "id": "5722608774",
+      "title": "Jeu Nintendo Gamecube \" Pokémon Colosseum \" sans la memory card A46",
+      "price": "110.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_023b6_yzPt19JqyC2LrAY2cAWRRKvL/310x430/5bbdbbae.webp?s=50516315febbef28c64a4b6997544ede33050002",
+      "url": "https://www.vinted.pt/items/5722608774",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 7
+      }
+    },
+    {
+      "id": "11284089402",
+      "title": "Super Nintendo et jeux",
+      "price": "135.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_021de_aJdhHdbRkE5dx7nzBervrend/310x430/b69c6b8c.webp?s=4f6860633231df8861f0a347b943f5f5a33c8b27",
+      "url": "https://www.vinted.pt/items/11284089402-super-nintendo-et-jeux",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES",
+        "Zelda GameCube",
+        "GameCube",
         "NES"
       ],
       "triage": {
@@ -1444,31 +2322,99 @@
         "reasons": [
           "SNES is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 73
+        "warnings": [],
+        "sourceIndex": 0
       }
     },
     {
-      "id": "10846305400",
-      "title": "Biohazard 0 Nintendo Gamecube GC Resident evil Game cube",
-      "price": "18.20",
+      "id": "11284227646",
+      "title": "Duck hunt for usa nes 5 screw!!",
+      "price": "185.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0237d_4qK5i87wXYH9bn4QHES4g2Wp/310x430/8a21e686.webp?s=af1a8444d87405328e9383aa41001462fb8c3905",
-      "url": "https://www.vinted.pt/items/10846305400",
+      "photoUrl": "https://images1.vinted.net/t/01_01b63_weJ5dTYzrzrmBHdMUXMJw5kX/310x430/8c83af30.webp?s=016931f899cc95ab011b15f4493302d46dde5bbc",
+      "url": "https://www.vinted.pt/items/11284227646-duck-hunt-for-usa-nes-5-screw",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "Zelda GameCube"
+        "NES"
+      ],
+      "triage": {
+        "category": "nes",
+        "label": "NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 122
+      }
+    },
+    {
+      "id": "11284328068",
+      "title": "Nintendo Switch 2",
+      "price": "250.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01482_jaFVQsTXTtLThckbtrUCd8yT/310x430/260dd71f.webp?s=5b97de1c4d8b6d6aec41fba06ca681429603b602",
+      "url": "https://www.vinted.pt/items/11284328068-nintendo-switch-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "switch",
+        "label": "Switch",
+        "platform": "Switch",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Switch is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 35
+      }
+    },
+    {
+      "id": "11284302970",
+      "title": "Manette game cube Resident evil 4 tronçonneuse",
+      "price": "900.00",
+      "currency": "EUR",
+      "brand": "GAMECUBE",
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00964_haeWo68T68DjYuqfGD9FQeLh/310x430/28104eaa.webp?s=33c74aa5dd271e2063bb64d15d6e1d8015930859",
+      "url": "https://www.vinted.pt/items/11284302970-manette-game-cube-resident-evil-4-tronconneuse",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
       ],
       "triage": {
         "category": "gamecube",
@@ -1481,15 +2427,52 @@
         "reasons": [
           "GameCube is explicit in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 1
+        "warnings": [],
+        "sourceIndex": 11
       }
     },
     {
-      "id": "11283905008",
-      "title": "Scooby Doo playstation 1",
+      "id": "11284150584",
+      "title": "071894 - Tenbu Mega CD Especial - Japones",
+      "price": "18.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02502_MNzzqEvBCr2efHqpnRNLSs1d/310x430/71670df5.webp?s=f18ba05d60e663c58f1fd16bba5ae119b9e93194",
+      "url": "https://www.vinted.pt/items/11284150584-071894-tenbu-mega-cd-especial-japones",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1",
+        "Bundle Retro"
+      ],
+      "triage": {
+        "category": "mega-cd",
+        "label": "Mega-CD",
+        "platform": "Mega-CD",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 58,
+        "confidence": "high",
+        "reasons": [
+          "Mega-CD is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot",
+          "Possible Japanese/NTSC-J version"
+        ],
+        "sourceIndex": 89
+      }
+    },
+    {
+      "id": "11284161230",
+      "title": "24H du Mans Dreamcast",
       "price": "20.00",
       "currency": "EUR",
       "brand": null,
@@ -1497,8 +2480,8 @@
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_02113_ZLcodW8Qo8d6WxSycfGiDnhW/310x430/c84ecced.webp?s=d0069361cc14b2564b798da46a39293ee61f913a",
-      "url": "https://www.vinted.pt/items/11283905008-scooby-doo-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/06_015c0_jaZ2yFJLhK3otKeFAJjevgTQ/310x430/3af408e8.webp?s=8a2377d086170c12d5555c68ad6f2d7a4e22caa5",
+      "url": "https://www.vinted.pt/items/11284161230-24h-du-mans-dreamcast",
       "seller": {
         "username": null,
         "rating": null,
@@ -1508,102 +2491,32 @@
         "PS1"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
+        "category": "dreamcast",
+        "label": "Dreamcast",
+        "platform": "Dreamcast",
         "isBundle": false,
         "isConsoleLead": false,
-        "score": 70,
+        "score": 58,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title"
+          "Dreamcast is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 58
+        "sourceIndex": 86
       }
     },
     {
-      "id": "11283997864",
-      "title": "Sony PlayStation 1 Fat PS1 SCPH-7002 PAL testata e funzionante con cavi",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": "PlayStation",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_020f6_TNhRnr6h17KqHH9fkGTXEWXm/310x430/dce2f276.webp?s=d8ecb974315d65aa8ff403bed842498d4aa997c7",
-      "url": "https://www.vinted.pt/items/11283997864-sony-playstation-1-fat-ps1-scph-7002-pal-testata-e-funzionante-con-cavi",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 28
-      }
-    },
-    {
-      "id": "11283924349",
-      "title": "Sony PlayStation 1 (PS1) SCPH-7002 PAL – Da riparare o per ricambi",
-      "price": "30.00",
-      "currency": "EUR",
-      "brand": "PlayStation",
-      "size": null,
-      "condition": "Satisfatório",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_019b8_sJYKCypqKevW8v9DQ94m5N6K/310x430/a7e35a5c.webp?s=6aa2c37bc92857f405b003b9e21e9bccbbc9c835",
-      "url": "https://www.vinted.pt/items/11283924349-sony-playstation-1-ps1-scph-7002-pal-da-riparare-o-per-ricambi",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 48
-      }
-    },
-    {
-      "id": "11284053108",
-      "title": "Crash team racing gioco PlayStation 1",
-      "price": "35.00",
+      "id": "11284320926",
+      "title": "Rayman 2 Dreamcast",
+      "price": "40.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00909_vCztHNMGQHoDYNwVYEXp25Nz/310x430/19f8a444.webp?s=d6eaeb7ae694dbbf929b8923152dd0984f49dd3e",
-      "url": "https://www.vinted.pt/items/11284053108-crash-team-racing-gioco-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/03_012f7_mqJgzysnqPDMbRAw8TTdroWo/310x430/7e6a9847.webp?s=8c18732bd1b5fa29d48da3aa5e099d64340d4908",
+      "url": "https://www.vinted.pt/items/11284320926-rayman-2-dreamcast",
       "seller": {
         "username": null,
         "rating": null,
@@ -1613,230 +2526,18 @@
         "PS1"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
+        "category": "dreamcast",
+        "label": "Dreamcast",
+        "platform": "Dreamcast",
         "isBundle": false,
         "isConsoleLead": false,
-        "score": 70,
+        "score": 58,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title"
+          "Dreamcast is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 14
-      }
-    },
-    {
-      "id": "11283897439",
-      "title": "Manette wavebird game cube",
-      "price": "59.50",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02179_zuAgAXy3bfGuAfd3LHq8CKgj/310x430/7e71e11c.webp?s=61473596ef092d9494fb7314d655b64fda1b5f60",
-      "url": "https://www.vinted.pt/items/11283897439-manette-wavebird-game-cube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 8
-      }
-    },
-    {
-      "id": "11284028538",
-      "title": "PaRappa the Rapper PS1 complet avec notice",
-      "price": "74.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_001d6_LiWR9WeoTqwK3zKtPKSWv2w9/310x430/c00fd35e.webp?s=21763bebd24531d7bdffc11ba761343056863ebf",
-      "url": "https://www.vinted.pt/items/11284028538-parappa-the-rapper-ps1-complet-avec-notice",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 24
-      }
-    },
-    {
-      "id": "10669660169",
-      "title": "Mission: Impossible - Operation Surma Nintendo Gamecube Gc game cube m:i",
-      "price": "79.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00379_tYpydoWCmwsLRxTT1oS2VgYR/310x430/03350958.webp?s=ff2c2238e6393afdaa0ce2b5d1c06a855eb57ec4",
-      "url": "https://www.vinted.pt/items/10669660169",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 0
-      }
-    },
-    {
-      "id": "11283876289",
-      "title": "Mario paper mario la porte du millénaire gamecube",
-      "price": "90.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_0182e_CDwbFYobV4YbYjPz2rvCYx9w/310x430/444e8410.webp?s=c767ff02264f5e472c7a1ed0545b3b0168aeb72f",
-      "url": "https://www.vinted.pt/items/11283876289-mario-paper-mario-la-porte-du-millenaire-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 9
-      }
-    },
-    {
-      "id": "11284047389",
-      "title": "Final Fantasy I & II Premium Package (PS1 / NTSC-J) monochrome versie!!",
-      "price": "165.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo sem etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02224_Ja4drSuLY7nWJzm23DVqJdDa/310x430/a1e8d511.webp?s=a3b45ea482d38b053881e9eb72f51e2be63a9b9a",
-      "url": "https://www.vinted.pt/items/11284047389-final-fantasy-i-ii-premium-package-ps1-ntsc-j-monochrome-versie",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Possible Japanese/NTSC-J version"
-        ],
-        "sourceIndex": 15
-      }
-    },
-    {
-      "id": "10982329407",
-      "title": "Nintendo gamecube en boîte avec jeux",
-      "price": "220.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_014aa_E992zRaqf9GpJC7ynpXbqxPs/310x430/f3355f38.webp?s=3236c361421c200eab2b1c7926eced90cdaeb6ff",
-      "url": "https://www.vinted.pt/items/10982329407-nintendo-gamecube-en-boite-avec-jeux",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 2
+        "sourceIndex": 39
       }
     }
   ]

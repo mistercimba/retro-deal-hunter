@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T08:34:54.300Z",
+    "generatedAt": "2026-12-21T09:23:24.694Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -15,8 +15,8 @@
     "matcherVersion": "m23",
     "listingCount": 273,
     "queryCount": 2,
-    "newRequestCount": 1,
-    "cacheHitCount": 1,
+    "newRequestCount": 2,
+    "cacheHitCount": 0,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
@@ -34,7 +34,7 @@
         "pending": 2
       },
       "bySource": {
-        "olx": 2
+        "vinted": 2
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -45,7 +45,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 1
+        "pending": 2
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -167528,323 +167528,65 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDJLBCm",
-      "url": "https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-ssx-3-IDJLBCm.html",
-      "title": "Jogo para a consola Playstation 2 PS2 SSX 3",
-      "description": "Jogo para a consola Playstation 2 PS2 SSX 3 Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
-      "platform": "PS2",
-      "price": 3,
+      "source": "vinted",
+      "id": "11284268956",
+      "url": "https://www.vinted.pt/items/11284268956-console-playstation-1-ps1-blanche-ps-one-seul",
+      "title": "Console Playstation 1 ps1 blanche ps one seul",
+      "description": "",
+      "platform": "PS1",
+      "price": 28,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
+        "category": "PS1 cheap console lead",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
         "reasons": [],
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "olx:IDJLBCm",
-      "availability": "https://schema.org/InStock",
+      "queueKey": "vinted:11284268956",
+      "availability": null,
       "lookups": [
         {
-          "query": "Jogo para a consola Playstation 2 PS2 SSX 3",
-          "platform": "PS2",
-          "expectedProductKind": "game",
+          "query": "Console Playstation 1 ps1 blanche ps one seul",
+          "platform": "PS1",
+          "expectedProductKind": "hardware",
           "quantity": 1,
-          "fetchedAt": "2026-12-21T08:34:53.631Z",
-          "confidence": "medium",
-          "match": {
-            "boxId": "5030930035297",
-            "boxName": "SSX 3",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 5,
-            "cashPrice": 1.2,
-            "exchangePrice": 1.9,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "La Vie Funchal",
-              "Aveiro",
-              "Estacao Viana",
-              "Guimaraes Shopping",
-              "Forum Montijo",
-              "Avenida Sao Joao Da Madeira",
-              "Forum Madeira",
-              "Madeira Shopping",
-              "Loures Shopping",
-              "Torres Vedras Arena Shopping",
-              "Centro Vasco Da Gama",
-              "Leiria Shopping",
-              "Oeiras Parque"
-            ],
-            "score": 111.7,
-            "titleScore": 0.667,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "3"
-            ],
-            "resultNumbering": [
-              "3"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5030930035297"
-          },
+          "fetchedAt": "2026-12-21T09:23:23.713Z",
+          "confidence": "none",
+          "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SPS2SOUE001",
-              "boxName": "Logic 3 SP302 Soundstation 2",
-              "categoryName": "Playstation2 Acessórios",
-              "sellPrice": 15,
-              "cashPrice": 3,
-              "exchangePrice": 5,
-              "availability": [],
-              "stores": [],
-              "score": 74.4,
-              "titleScore": 0.444,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SPS2SOUE001"
-            },
-            {
-              "boxId": "SACCPS33DIS",
-              "boxName": "Playstation 3 3D Display (CECH-ZED1) +2 Glasses",
-              "categoryName": "Playstation2 Acessórios",
-              "sellPrice": 230,
-              "cashPrice": 103,
-              "exchangePrice": 133,
-              "availability": [],
-              "stores": [],
-              "score": 66.4,
-              "titleScore": 0.364,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SACCPS33DIS"
-            },
-            {
-              "boxId": "3546430109847",
-              "boxName": "Driver 3",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
+              "boxId": "SSONPSACCCON12",
+              "boxName": "Sony Playstation Oficial PSOne Dual Shock Comando, Branco",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 22,
+              "cashPrice": 5,
+              "exchangePrice": 8,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Centro Vasco Da Gama",
-                "Vila Nova de Gaia Republica",
-                "Estacao Viana",
-                "Lisboa Chiado",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
                 "Telheiras",
-                "Forum Algarve",
-                "Barra Shopping"
-              ],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3546430109847"
-            },
-            {
-              "boxId": "711719696049",
-              "boxName": "Jak 3",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Maia Shopping",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Coimbra",
                 "Porto Alameda",
-                "Braga Avenida Central",
-                "Estacao Viana",
-                "LA Vie Guarda",
                 "Alegro Sintra",
-                "Forum Viseu",
-                "Rio Sul Shopping",
+                "Almada Forum",
+                "La Vie Funchal",
                 "Avenida Sao Joao Da Madeira",
                 "Loures Shopping",
-                "Braga Parque",
-                "Serra Shopping",
-                "Oeiras Parque",
-                "Parque Nascente",
-                "La Vie Funchal"
+                "Madeira Shopping"
               ],
-              "score": 63.3,
-              "titleScore": 0.333,
+              "score": 110,
+              "titleScore": 0.8,
               "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
               "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
@@ -167853,12 +167595,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -167883,9 +167621,168 @@
                   "camera": "unspecified",
                   "withoutGame": false
                 },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON12"
+            },
+            {
+              "boxId": "SSONPSACCPSOMT01",
+              "boxName": "Sony Playstation Oficial PSone Multitap",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 12,
+              "cashPrice": 5,
+              "exchangePrice": 6,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCPSOMT01"
+            },
+            {
+              "boxId": "SSONPSACCPSOLCD01",
+              "boxName": "Sony Playstation Oficial PSone LCD Screen Com Adaptador Oficial AC",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 185,
+              "cashPrice": 101,
+              "exchangePrice": 125,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCPSOLCD01"
+            },
+            {
+              "boxId": "SPS1G200B",
+              "boxName": "One Piece Mansion, Sem Manual, Caixa",
+              "categoryName": "PS1 Jogos",
+              "sellPrice": 22,
+              "cashPrice": 9,
+              "exchangePrice": 12,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.2,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=711719696049"
+              "url": "https://pt.webuy.com/product-detail?id=SPS1G200B"
             }
           ],
           "error": null,
@@ -167893,19 +167790,19 @@
         }
       ],
       "cexTargetCount": 1,
-      "cexMatchedCount": 1,
-      "cexSellTotal": 5,
-      "cexCashTotal": 1.2,
-      "cexVoucherTotal": 1.9,
-      "cexBaselineSellTotal": 5,
-      "cexDiscountPct": 40,
-      "cexBaselineDiscountPct": 40,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
       "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 3,
+        "askPrice": 28,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -167935,8 +167832,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "PS2",
-              "queryTitle": "Jogo para a consola Playstation 2 PS2 SSX 3",
+              "platform": "PS1",
+              "queryTitle": "Console Playstation 1 ps1 blanche ps one seul",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -167960,16 +167857,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 5,
-          "identityCashTotal": 1.2,
-          "identityVoucherTotal": 1.9
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
         },
         "coverage": {
           "targetCount": 1,
-          "cexIdentityExactCount": 1,
+          "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 1,
+          "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -167981,23 +167878,15 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Jogo para a consola Playstation 2 PS2 SSX 3",
-              "platform": "PS2",
+              "query": "Console Playstation 1 ps1 blanche ps one seul",
+              "platform": "PS1",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 1,
-          "cexConditionMismatches": [
-            {
-              "query": "Jogo para a consola Playstation 2 PS2 SSX 3",
-              "boxName": "SSX 3",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            }
-          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -168036,7 +167925,7 @@
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 4,
+          "identification": 8,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
@@ -168049,28 +167938,27 @@
         },
         "reasons": [
           "PS1/PS2 priority contributes 2 points.",
-          "Identification confidence: medium.",
+          "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
           "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
-          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+          "Games-only buyer profile suppresses ordinary console hardware."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "mixed-bundle",
+          "kind": "console",
           "specialHardware": false,
           "allowAlert": false,
-          "reason": "mixed-console-bundle-games-insufficient",
-          "gamesOnlyClass": "Pass"
+          "reason": "ordinary-console-hardware",
+          "gamesOnlyClass": null
         },
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "medium",
+          "identificationConfidence": "high",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
@@ -168088,8 +167976,8 @@
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
           "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "1/1",
-          "cexConditionMismatchCount": 1,
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
           "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
@@ -168103,7 +167991,7 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileKind": "console",
           "buyerProfileAllowsAlert": false,
           "listingContents": "unknown"
         }
@@ -168113,144 +168001,236 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDJLH1W",
-      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJLH1W.html",
-      "title": "Zelda breath of the wild",
-      "description": "Jogo para Nintendo Switch 1. Entrego em mãos",
-      "platform": "Zelda",
-      "price": 35,
+      "source": "vinted",
+      "id": "11284088378",
+      "url": "https://www.vinted.pt/items/11284088378-ocarina-of-time-zelda-40-aniversario-precintada-ocarina-electronica",
+      "title": "Ocarina of time zelda 40 aniversario Precintada ocarina electronica",
+      "description": "",
+      "platform": null,
+      "price": 75,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 40,
-        "verdict": "REVIEW",
+        "category": "Zelda platform unconfirmed",
+        "confidence": "medium",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
         "reasons": [],
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "olx:IDJLH1W",
-      "availability": "https://schema.org/InStock",
+      "queueKey": "vinted:11284088378",
+      "availability": null,
       "lookups": [
         {
-          "query": "Zelda breath of the wild",
-          "platform": "Zelda",
-          "expectedProductKind": "game",
+          "query": "Ocarina of time zelda 40 aniversario Precintada ocarina electronica",
+          "platform": null,
+          "expectedProductKind": null,
           "quantity": 1,
-          "fetchedAt": "2026-12-20T17:34:52.711Z",
+          "fetchedAt": "2026-12-21T09:23:24.143Z",
           "confidence": "none",
           "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "045496420079",
-              "boxName": "Legend of Zelda: Breath of the Wild",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 55,
-              "cashPrice": 26,
-              "exchangePrice": 33,
+              "boxId": "045496380366",
+              "boxName": "Nintendo Amiibo Zelda 30th Ocarina Of Time Figure (Green Base)",
+              "categoryName": "Figuras NFC",
+              "sellPrice": 25,
+              "cashPrice": 11,
+              "exchangePrice": 14,
+              "availability": [],
+              "stores": [],
+              "score": 37.5,
+              "titleScore": 0.375,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496380366"
+            },
+            {
+              "boxId": "04549689TLGB",
+              "boxName": "Nintendo Amiibo Zelda 30th Toon Link (Green Base)",
+              "categoryName": "Figuras NFC",
+              "sellPrice": 18,
+              "cashPrice": 8,
+              "exchangePrice": 10,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Ubbo",
-                "Forum Viseu",
-                "Forum Algarve",
-                "Centro Vasco Da Gama",
-                "Barra Shopping",
-                "Leiria Shopping",
-                "Forum Coimbra",
-                "Aqua Portimao Shopping Centre",
-                "Torres Vedras Arena Shopping",
-                "Braga Parque",
-                "Maia Shopping",
-                "Loures Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Barreiro B Planet",
-                "La Vie Funchal",
-                "LA Vie Guarda",
+                "Barra Shopping"
+              ],
+              "score": 13.3,
+              "titleScore": 0.133,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=04549689TLGB"
+            },
+            {
+              "boxId": "0454964NS64V3ZE02",
+              "boxName": "Switch Console, 64GB OLED Legend of Zelda + Dourado Joy-Con, Sem Caixa",
+              "categoryName": "Switch Consolas",
+              "sellPrice": 280,
+              "cashPrice": 126,
+              "exchangePrice": 162,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
                 "Parque Nascente",
+                "La Vie Funchal",
+                "Porto Santa Catarina"
+              ],
+              "score": 12.5,
+              "titleScore": 0.125,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454964NS64V3ZE02"
+            },
+            {
+              "boxId": "045496520793",
+              "boxName": "Legend Of Zelda Ocarina Of Time 3D",
+              "categoryName": "3DS Jogos",
+              "sellPrice": 50,
+              "cashPrice": 17,
+              "exchangePrice": 24,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
                 "Porto Santa Catarina",
                 "Braga Avenida Central",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Aveiro",
-                "Vila Real Nosso",
-                "Porto Alameda",
                 "Alegro Sintra",
-                "Almada Forum",
-                "Forum Montijo",
-                "Oeiras Parque"
-              ],
-              "score": 100.7,
-              "titleScore": 0.857,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496420079"
-            },
-            {
-              "boxId": "045496337087",
-              "boxName": "Legend of Zelda: Breath Of The Wild",
-              "categoryName": "Wii-U Jogos",
-              "sellPrice": 32,
-              "cashPrice": 11,
-              "exchangePrice": 15,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque",
+                "Guimaraes Shopping",
+                "Ubbo",
+                "Barreiro B Planet",
+                "Forum Madeira",
+                "Braga Parque",
                 "Leiria Shopping",
-                "Forum Algarve",
-                "Forum Montijo",
-                "Vila Nova de Gaia Republica",
-                "Coimbra",
-                "Alegro Sintra"
+                "Oeiras Parque",
+                "Parque Nascente",
+                "La Vie Funchal"
               ],
-              "score": 100.7,
-              "titleScore": 0.857,
+              "score": 10,
+              "titleScore": 0.5,
               "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
@@ -168262,8 +168242,10 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
+              "numberingExact": false,
+              "wantedNumbering": [
+                "40"
+              ],
               "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
@@ -168291,117 +168273,7 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496337087"
-            },
-            {
-              "boxId": "5099206081598",
-              "boxName": "Astro A10 - Zelda Breath of the Wild Gaming Headset",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 75,
-              "cashPrice": 33,
-              "exchangePrice": 43,
-              "availability": [],
-              "stores": [],
-              "score": 75,
-              "titleScore": 0.6,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5099206081598"
-            },
-            {
-              "boxId": "045496420147",
-              "boxName": "Legend of Zelda: Breath Of The Wild Limited Edition (Figurine+Audio CD)",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 170,
-              "cashPrice": 93,
-              "exchangePrice": 115,
-              "availability": [],
-              "stores": [],
-              "score": 69.5,
-              "titleScore": 0.545,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [
-                "limited"
-              ],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": true,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [
-                    "limited"
-                  ],
-                  "isStandard": false
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496420147"
+              "url": "https://pt.webuy.com/product-detail?id=045496520793"
             }
           ],
           "error": null,
@@ -168418,10 +168290,10 @@
       "cexBaselineDiscountPct": null,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 0,
+      "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 35,
+        "askPrice": 75,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -168451,8 +168323,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "Zelda",
-              "queryTitle": "Zelda breath of the wild",
+              "platform": null,
+              "queryTitle": "Ocarina of time zelda 40 aniversario Precintada ocarina electronica",
               "identitySource": null,
               "matchFound": false,
               "matchConfidence": null,
@@ -168497,8 +168369,8 @@
           "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "Zelda breath of the wild",
-              "platform": "Zelda",
+              "query": "Ocarina of time zelda 40 aniversario Precintada ocarina electronica",
+              "platform": null,
               "condition": "Unknown",
               "mediaType": "other",
               "pricechartingCondition": "Loose"
@@ -168610,7 +168482,7 @@
           "gameCubeCollectorWatch": false,
           "buyerProfileKind": "game",
           "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
+          "listingContents": "sealed"
         }
       },
       "pricechartingDeferred": false,
@@ -168619,5 +168491,5 @@
     }
   ],
   "errors": [],
-  "generationId": "461da5df-ba2d-46c3-9d41-41a7080d60cc"
+  "generationId": "17198f7d-5f60-4de4-8c17-e775e69ee7cf"
 }

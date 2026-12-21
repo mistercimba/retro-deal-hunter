@@ -1,8 +1,8 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-21T08:34:54.300Z
+Generated: 2026-12-21T09:23:24.694Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
 Queue selection: eligible 2; selected 2; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
@@ -522,25 +522,25 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 2
-- **Current post-deploy instrumented rows:** 2
-- **Persisted snapshot/history rows considered:** 1248
-- **Known timing timelines (historical + rigorous):** 868
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1251
+- **Known timing timelines (historical + rigorous):** 869
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 804
+- **Unique post-deploy instrumented timelines:** 805
 - **Complete T0 → T4 timelines:** 102 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 804 | 102 | 28.5% | 71.959 | 77.04 |
-| High Priority | 721 | 80 | 29.8% | 60.108 | 50.153 |
+| All eligible | 805 | 102 | 28.6% | 71.959 | 77.04 |
+| High Priority | 722 | 80 | 29.9% | 60.108 | 50.153 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 213 | 67 | 58.2% | 6.144 | 12.167 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 238 | 0 | 18.1% | 78.009 | 108.142 |
-| Bundles | 500 | 16 | 20.2% | 66.127 | 144.226 |
+| Bundles | 501 | 16 | 20.4% | 66.127 | 144.226 |
 
 ## Run metrics
 
@@ -574,12 +574,12 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 2 | 0.01 | 0.04 | 0.04 | 0.04 |
+| discovery_to_queue | 2 | 0 | 0 | 0 | 0 |
 | queue_to_first_valuation_attempt | 2 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 102 | 3.13 | 7.85 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 20 | 6.14 | 15.18 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 804 | 6.1 | 18.1 | 71.96 | 1752.08 |
-| t1_to_t2_detail_fetch | 804 | 0.03 | 0.05 | 0.07 | 329.99 |
+| t0_to_t1_detail_selection | 805 | 6.1 | 18.1 | 71.96 | 1752.08 |
+| t1_to_t2_detail_fetch | 805 | 0.03 | 0.05 | 0.07 | 329.99 |
 | t2_to_t3_first_reference | 102 | 0.06 | 0.08 | 0.12 | 99.04 |
 | t3_to_t4_final_decision | 102 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 323 | 6.18 | 40.08 | 77.04 | 1752.13 |
