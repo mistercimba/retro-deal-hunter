@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T15:23:24.465Z",
-    "sourceReviewGeneratedAt": "2026-12-21T15:22:39.560Z",
-    "sourceCandidatesGeneratedAt": "2026-12-21T15:21:25.643Z",
+    "generatedAt": "2026-12-21T16:24:05.574Z",
+    "sourceReviewGeneratedAt": "2026-12-21T16:23:25.377Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T16:21:42.136Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 75,
-    "visualInputCount": 75,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 78,
+    "visualInputCount": 79,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 79,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 61,
-      "bundle": 4,
-      "other": 8
+      "zelda-nes": 2,
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 64,
+      "bundle": 6,
+      "other": 5
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "zelda-nes": 2,
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 58,
-      "bundle": 3,
-      "other": 8
+      "ps1-ps2": 62,
+      "bundle": 5,
+      "other": 5
     },
-    "completedCount": 3,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 73,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 4,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,103 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11287070631",
-      "title": "The Legend of Zelda – Nintendo NES – Complet en boîte – État Exceptionnel Version Pal",
-      "price": "500.00",
+      "listingId": "11287585427",
+      "title": "Lot Nintendo NES originaux Zelda II doré + notice, Ghosts 'n Goblins, DuckTales, Bubble Bobble",
+      "price": "125.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/11287070631-the-legend-of-zelda-nintendo-nes-complet-en-boite-etat-exceptionnel-version-pal",
+      "url": "https://www.vinted.pt/items/11287585427-lot-nintendo-nes-originaux-zelda-ii-dore-notice-ghosts-n-goblins-ducktales-bubble-bobble",
       "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "Bubble Bobble",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 500,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 500,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.002
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 500,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1c3a15c43c514eb01ce6e7dfdb343cc6adf35a6072efe94cef8103d0ef657566"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11286677693",
-      "title": "Harry Potter PS2 – Prisioneiro de Azkaban e Cálice de Fogo – Edições PAL Portuguesas - Lote 2 jogos",
-      "price": "22.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11286677693-harry-potter-ps2-prisioneiro-de-azkaban-e-calice-de-fogo-edicoes-pal-portuguesas-lote-2-jogos",
-      "components": [
-        {
-          "label": "Harry Potter and the Goblet of Fire",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -179,11 +101,35 @@
           ]
         },
         {
-          "label": "Harry Potter and the Prisoner of Azkaban",
+          "label": "DuckTales",
           "type": "game",
-          "platform": "PS2",
+          "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ghosts 'n Goblins",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -197,8 +143,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter and the Goblet of Fire",
-            "platform": "PS2",
+            "title": "Bubble Bobble",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -211,14 +157,142 @@
             ]
           },
           {
-            "title": "Harry Potter and the Prisoner of Azkaban",
-            "platform": "PS2",
+            "title": "DuckTales",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ghosts 'n Goblins",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 125,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 31.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.032
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 125,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d815da6bc30f3ff9b2c06db47a3baa120f38c0a567d4b748aac0f496447c6c91"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11287376940",
+      "title": "Lote 2 juegos PS2 PAL: Time Crisis 3 y La Gran Evasión",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11287376940-lote-2-juegos-ps2-pal-time-crisis-3-y-la-gran-evasion",
+      "components": [
+        {
+          "label": "La Gran Evasión",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Time Crisis 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "La Gran Evasión",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Time Crisis 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -232,22 +306,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22.99,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.49,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.087
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22.99,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -255,23 +329,55 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ac695259b7c7f1224625aa8a0f873432536de437c932d0fab96ae3e8ea896544"
+      "visualInputFingerprint": "99c690f1f98bd3173de494db7782e050c3f4aac5b67e06de8dde558bcbece4b4"
     },
     {
       "source": "vinted",
-      "listingId": "11286992853",
-      "title": "Game cube jeux",
-      "price": "40.00",
+      "listingId": "11287609232",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
+      "price": "34.99",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11286992853-game-cube-jeux",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11287609232-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
+      "components": [],
+      "risks": [
+        {
+          "type": "fake-risk",
+          "label": "The Legend of Zelda Collection GBA bootleg multi-game cartridge and custom case",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "94c253bfbe230ff44b82fdbff6c214911db2187e1f588035297fdc6655fadb16"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11287389618",
+      "title": "Lot Accessoires Nintendo Switch",
+      "price": "35.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11287389618-lot-accessoires-nintendo-switch",
       "components": [
         {
-          "label": "FIFA 06",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "Nintendo Switch Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -279,72 +385,12 @@
           ]
         },
         {
-          "label": "FIFA Football 2005",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "Nintendo Switch Joy-Con Grip",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Street 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "GoldenEye: Rogue Agent",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Madden NFL 2005",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Rally",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "UEFA Champions League 2004-2005",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -357,8 +403,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 06",
-            "platform": "GameCube",
+            "title": "Nintendo Switch Carrying Case",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -371,104 +417,34 @@
             ]
           },
           {
-            "title": "FIFA Football 2005",
-            "platform": "GameCube",
+            "title": "Nintendo Switch Joy-Con Grip",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA Street 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "GoldenEye: Rogue Agent",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Madden NFL 2005",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Rally",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "UEFA Champions League 2004-2005",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 7,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 7,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5.71,
+          "bundleUnitPrice": 17.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.175
+          "identifiedValueDensity": 0.0571
         },
         "evidence": {
           "positive": {
@@ -477,15 +453,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6268b968566f9ae9bae7f6a89669ee1680d0aa3adbd6b8c45d56256c748f9ffa"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3d42823dd5ac7ed7a5cd30afebd4bdb97fa2bdb867224280b86610d36d7f1d81"
     }
   ]
 }

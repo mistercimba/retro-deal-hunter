@@ -1,34 +1,37 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T15:22:39.560Z
+Generated: 2026-12-21T16:23:25.377Z
 Detail provider: direct-browser
-New candidates received: 111
+New candidates received: 136
 Carried from previous queue: 299
-Review queue considered: 410
-Uncached candidates before retention: 409
+Review queue considered: 435
+Uncached candidates before retention: 432
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 109 (0 stale + 109 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 132 (0 stale + 132 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Jeu NES - Zelda II: The Adventure of Link | 90.00 EUR | — | NES confirmed | Jeu NES - Zelda II: The Adventure of Link - Vend jeu rétrogaming original Zelda II: The Adventure of Link sur console Nintendo NES Cartouche dorée originale (Code produit : NES-AL-FRA / Version FAH C… | — | [Open on Vinted](https://www.vinted.pt/items/10599814666-jeu-nes-zelda-ii-the-adventure-of-link) |
 
 ## Deferred
 
+- Lot Nintendo NES originaux Zelda II doré + notice, Ghosts 'n Goblins, DuckTales, Bubble Bobble — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu NES - Zelda II: The Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,12 +325,9 @@ No queued candidates have item details available yet.
 - Lote juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- The Legend of Zelda NES - Cartouche Dorée — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur Nintendo switch 2 — Obvious non-game/accessory/packaging listing
+- Lot Accessoires Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Support Joy-Con officiel Nintendo Switch noir (Grip) — Obvious non-game/accessory/packaging listing
+- Custodia Supermario per Nintendo switch — Obvious non-game/accessory/packaging listing
