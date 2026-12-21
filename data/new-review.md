@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T21:22:49.903Z
+Generated: 2026-12-21T22:23:31.875Z
 Detail provider: direct-browser
-New candidates received: 114
+New candidates received: 133
 Carried from previous queue: 299
-Review queue considered: 413
-Uncached candidates before retention: 403
+Review queue considered: 432
+Uncached candidates before retention: 431
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 131 (0 stale + 131 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 10
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda link Nintendo NES | 95.00 EUR | — | NES confirmed | Zelda link Nintendo NES - Bon état Fonctionne parfaitement Nintendo Sega PlayStation Xbox vintage manga Bisounours popples parker mb mattel Polly pocket snoopy action joe gi joe maître de l'univers n… | — | [Open on Vinted](https://www.vinted.pt/items/10975283384-zelda-link-nintendo-nes) |
+| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format conçue pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11284530174-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
 
 ## Deferred
 
 - Lot Nintendo NES originaux Zelda II doré + notice, Ghosts 'n Goblins, DuckTales, Bubble Bobble — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) — remains in bounded persistent queue; detail budget exhausted for this run
-- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
@@ -311,11 +310,11 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,18 +322,10 @@ Terminal detail failures evicted: 0
 - Lote juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Supporto / Stand pieghevole Nintendo Switch The Legend of Zelda (ufficiale) Descrizione — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Oracle of Season Nintendo Game Boy — remains in bounded persistent queue; detail budget exhausted for this run
+- Bolsa switch 2 legend of zelda 40th anniversary — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Soporte Mando Nintendo Switch Pro 2 - Zelda 40th Aniversario — Obvious non-game/accessory/packaging listing
-- Nunchuk pour la console Wii — Obvious non-game/accessory/packaging listing
-- Lot manettes filaire switch — Obvious non-game/accessory/packaging listing
-- Support joycon noir pour Nintendo switch 1 — Obvious non-game/accessory/packaging listing
-- Supports X2 pour Joycon Switch 2 — Obvious non-game/accessory/packaging listing
-- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
-- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
-- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
-- Soporte switch 1 Mario Nintendo — Obvious non-game/accessory/packaging listing
-- Accessoires switch — Obvious non-game/accessory/packaging listing
+- Accessoires de switch — Obvious non-game/accessory/packaging listing
