@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T20:23:07.293Z
+Generated: 2026-12-21T21:22:49.903Z
 Detail provider: direct-browser
-New candidates received: 142
+New candidates received: 114
 Carried from previous queue: 299
-Review queue considered: 441
-Uncached candidates before retention: 439
+Review queue considered: 413
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 139 (0 stale + 139 over capacity)
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 10
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda - NES | 95.00 EUR | — | NES confirmed | The Legend of Zelda - NES - Gioco per Nintendo NES in buone- ottime condizioni con custodia originale. | — | [Open on Vinted](https://www.vinted.pt/items/11182473646-the-legend-of-zelda-nes) |
+| Zelda NES | Zelda link Nintendo NES | 95.00 EUR | — | NES confirmed | Zelda link Nintendo NES - Bon état Fonctionne parfaitement Nintendo Sega PlayStation Xbox vintage manga Bisounours popples parker mb mattel Polly pocket snoopy action joe gi joe maître de l'univers n… | — | [Open on Vinted](https://www.vinted.pt/items/10975283384-zelda-link-nintendo-nes) |
 
 ## Deferred
 
@@ -34,7 +34,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux neuf dont Zelda +kit Nintendo 3ds sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -153,6 +152,7 @@ Terminal detail failures evicted: 0
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Complet en boîte – État Exceptionnel Version Pal — remains in bounded persistent queue; detail budget exhausted for this run
+- Sealed The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,9 +324,17 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- Lotto 4 giochi Nintendo DS & GBA – Zelda, Animal Crossing, Mario Golf, Mario Power Tennis — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Oracle of Season Nintendo Game Boy — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot Accessoires Nintendo Wii - Officiel - 2 Joueurs — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Soporte Mando Nintendo Switch Pro 2 - Zelda 40th Aniversario — Obvious non-game/accessory/packaging listing
+- Nunchuk pour la console Wii — Obvious non-game/accessory/packaging listing
+- Lot manettes filaire switch — Obvious non-game/accessory/packaging listing
+- Support joycon noir pour Nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Supports X2 pour Joycon Switch 2 — Obvious non-game/accessory/packaging listing
+- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
+- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
+- Chargeur secteur compatible Nintendo Switch – USB-C – Mode TV – Neuf — Obvious non-game/accessory/packaging listing
+- Soporte switch 1 Mario Nintendo — Obvious non-game/accessory/packaging listing
+- Accessoires switch — Obvious non-game/accessory/packaging listing
