@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T13:23:02.582Z
+Generated: 2026-12-21T14:23:14.856Z
 Detail provider: direct-browser
-New candidates received: 124
+New candidates received: 148
 Carried from previous queue: 299
-Review queue considered: 423
-Uncached candidates before retention: 423
+Review queue considered: 447
+Uncached candidates before retention: 445
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 123 (0 stale + 123 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 145 (0 stale + 145 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche mise de côté. Cette compilation Zelda est la plus complète jamais publiée sur GBA — de la NES originale aux excl… | — | [Open on Vinted](https://www.vinted.pt/items/11279300914-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -30,7 +28,6 @@ Terminal detail failures evicted: 0
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES - Cartouche Dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES - Zelda II: The Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -229,6 +226,7 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- lot Blindage bas - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux import japonais Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
@@ -294,6 +292,7 @@ Terminal detail failures evicted: 0
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube shadow outlaw golf et knockout 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -301,7 +300,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,12 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda e punch-out per Nintendo nes — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Chargeur secteur - Nintendo Switch 1 — Obvious non-game/accessory/packaging listing
+- Gamepad de Nintendo Wii U fonctionnelle — Obvious non-game/accessory/packaging listing

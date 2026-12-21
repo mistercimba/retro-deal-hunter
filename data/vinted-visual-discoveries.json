@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T13:23:48.465Z",
-    "sourceReviewGeneratedAt": "2026-12-21T13:23:02.582Z",
-    "sourceCandidatesGeneratedAt": "2026-12-21T13:21:34.148Z",
+    "generatedAt": "2026-12-21T14:24:04.610Z",
+    "sourceReviewGeneratedAt": "2026-12-21T14:23:14.856Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T14:21:34.606Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 75,
-    "visualInputCount": 76,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 99,
+    "visualInputCount": 99,
     "enabled": true,
-    "eligibleCount": 76,
+    "eligibleCount": 99,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 7,
+      "zelda-other": 4,
       "gamecube": 2,
-      "ps1-ps2": 59,
-      "bundle": 3,
-      "other": 5
+      "ps1-ps2": 80,
+      "bundle": 9,
+      "other": 4
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "gamecube": 2,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 6,
-      "gamecube": 1,
-      "ps1-ps2": 56,
-      "bundle": 2,
-      "other": 5
+      "zelda-other": 3,
+      "gamecube": 0,
+      "ps1-ps2": 78,
+      "bundle": 8,
+      "other": 4
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 70,
+    "deferredByBudget": 93,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 3,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,80 +81,56 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11285646880",
-      "title": "Lot Playstation 2",
-      "price": "50.00",
+      "listingId": "11286595644",
+      "title": "Lote Naruto Ps2",
+      "price": "59.99",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11285646880-lot-playstation-2",
+      "url": "https://www.vinted.pt/items/11286595644-lote-naruto-ps2",
       "components": [
         {
-          "label": "Colin McRae Rally 3",
+          "label": "Naruto Shippuden: Ultimate Ninja 4",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "DTM Race Driver 3",
+          "label": "Naruto: Ultimate Ninja",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Enter the Matrix",
+          "label": "Naruto: Ultimate Ninja 2",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Hulk",
+          "label": "Naruto: Ultimate Ninja 3",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Sims 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider: The Angel of Darkness",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -167,113 +143,85 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Colin McRae Rally 3",
+            "title": "Naruto Shippuden: Ultimate Ninja 4",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "DTM Race Driver 3",
+            "title": "Naruto: Ultimate Ninja",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Enter the Matrix",
+            "title": "Naruto: Ultimate Ninja 2",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Hulk",
+            "title": "Naruto: Ultimate Ninja 3",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Sims 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider: The Angel of Darkness",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 59.99,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.33,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.12
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 59.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -281,24 +229,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "798c67d6b273732954ca8d58890a6b2fac578928025e1ffa94e4b2a08ba3bd83"
+      "visualInputFingerprint": "ff9a46acc9945c851ac0f4d1583c969e09886693638ed572e6f19c3c0d59dba2"
     },
     {
       "source": "vinted",
-      "listingId": "11286106070",
-      "title": "Nintendo Switch V2 – Como Nova – Pack Completo + 256 GB + Nintendo Online",
-      "price": "190.00",
+      "listingId": "11286598236",
+      "title": "lot Blindage bas - Nintendo GameCube",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11286106070-nintendo-switch-v2-como-nova-pack-completo-256-gb-nintendo-online",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11286598236-lot-blindage-bas-nintendo-gamecube",
       "components": [
         {
-          "label": "Nintendo Switch V2",
-          "type": "console",
-          "platform": "Switch",
+          "label": "Nintendo GameCube bottom shielding metal plates",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -311,14 +259,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch V2",
-            "platform": "Switch",
+            "title": "Nintendo GameCube bottom shielding metal plates",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -336,13 +284,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 190,
+        "effectiveListingPrice": 3,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 190,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0053
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -351,7 +299,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 190,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -359,12 +307,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "b5687e0a0a2a75b988bbb2b9948aef1959f6978ad0a86af592ab4cf19345c33e"
+      "visualInputFingerprint": "894f230c06be8e914de9aed76440af6923baf288bc098708fcf7154d0eaa6368"
     }
   ]
 }
