@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T09:22:31.480Z
+Generated: 2026-12-21T10:22:53.593Z
 Detail provider: direct-browser
-New candidates received: 64
+New candidates received: 149
 Carried from previous queue: 299
-Review queue considered: 363
-Uncached candidates before retention: 363
+Review queue considered: 448
+Uncached candidates before retention: 447
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 63 (0 stale + 63 over capacity)
+Evicted by queue retention: 147 (0 stale + 147 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche Game Boy Advance (GBA) grand format avec 150 jeux NES classiques adaptés au format cartouche GBA. Format : cartouc… | — | [Open on Vinted](https://www.vinted.pt/items/11276183375-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche peu commune. Cette compilation Zelda est la plus complète jamais proposée sur GBA — de la NES originale aux excl… | — | [Open on Vinted](https://www.vinted.pt/items/11276002250-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes + notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -280,6 +281,7 @@ Terminal detail failures evicted: 0
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -292,12 +294,12 @@ Terminal detail failures evicted: 0
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube shadow outlaw golf et knockout 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +315,7 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +325,7 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot De Jeux Nintendo Gamecube - B40. — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot n°3 - jeux game cube (complets) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot n°2 - jeux game cube (complets) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Manettes NES officielles (lot de 2) - Switch Online - Très bon état — Obvious non-game/accessory/packaging listing

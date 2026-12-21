@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T09:23:22.331Z",
-    "sourceReviewGeneratedAt": "2026-12-21T09:22:31.480Z",
-    "sourceCandidatesGeneratedAt": "2026-12-21T09:21:28.107Z",
+    "generatedAt": "2026-12-21T10:25:03.384Z",
+    "sourceReviewGeneratedAt": "2026-12-21T10:22:53.593Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T10:21:22.410Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 42,
-    "visualInputCount": 43,
+    "freshCandidateInputCount": 92,
+    "visualInputCount": 93,
     "enabled": true,
-    "eligibleCount": 43,
+    "eligibleCount": 93,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 10,
-      "ps1-ps2": 27,
-      "bundle": 1,
-      "other": 1
+      "zelda-other": 5,
+      "gamecube": 33,
+      "ps1-ps2": 43,
+      "bundle": 7,
+      "other": 5
     },
     "selectedByBucket": {
       "zelda-nes": 0,
@@ -30,17 +30,17 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 9,
-      "ps1-ps2": 26,
-      "bundle": 0,
-      "other": 1
+      "zelda-other": 2,
+      "gamecube": 32,
+      "ps1-ps2": 42,
+      "bundle": 6,
+      "other": 5
     },
-    "completedCount": 0,
+    "completedCount": 1,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 5,
     "notConfiguredCount": 0,
-    "deferredByBudget": 37,
+    "deferredByBudget": 87,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 4,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 4,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,10 +73,43 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 5
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11284530174",
+      "title": "Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid",
+      "price": "29.99",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11284530174-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid",
+      "components": [],
+      "risks": [
+        {
+          "type": "counterfeit-risk",
+          "label": "Multicart / Unofficial Reproduction Cartridge",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "071b7756478655d789be3d56f7bafc92ad1fd8f9a73b3fb3ce5a18ab98dda5f6"
+    }
+  ]
 }

@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "bc6825581765b74d562d0b9e05b0776d03e2b9024ba05624b911387b17e95d6d": {
+      "createdAt": "2026-12-21T10:25:03.326Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Nes Classic 150 Games Multicart",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "counterfeit-risk",
+          "label": "Multicart / Unofficial Reproduction Cartridge",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "b7ae7c07bc5aa06f577cd4a92f24e13b7fa8e27d09b2e25c3b39b22d822c6170": {
       "createdAt": "2026-12-21T08:23:44.059Z",
       "model": "gemini-3.5-flash-lite",
@@ -89943,58 +89979,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "00770d71accf02b0e5570c436652db3cd87348d673b7cc116ec8cd182f51c7dd": {
-      "createdAt": "2026-11-10T19:24:43.386Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "PlayStation DualShock Controller",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "GameCube Controller",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "Generic Retro Handheld Console",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.8,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-21T08:23:44.059Z"
+  "updatedAt": "2026-12-21T10:25:03.326Z"
 }
