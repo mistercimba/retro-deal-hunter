@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T22:23:31.875Z
+Generated: 2026-12-21T23:22:39.288Z
 Detail provider: direct-browser
-New candidates received: 133
+New candidates received: 157
 Carried from previous queue: 299
-Review queue considered: 432
-Uncached candidates before retention: 431
+Review queue considered: 456
+Uncached candidates before retention: 453
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 131 (0 stale + 131 over capacity)
+Evicted by queue retention: 153 (0 stale + 153 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format conçue pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11284530174-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES orig… | — | [Open on Vinted](https://www.vinted.pt/items/11284686411-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - Lot Nintendo NES originaux Zelda II doré + notice, Ghosts 'n Goblins, DuckTales, Bubble Bobble — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux neuf dont Zelda +kit Nintendo 3ds sous blister — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,10 +299,10 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 cartes mémoire nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +322,12 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Supporto / Stand pieghevole Nintendo Switch The Legend of Zelda (ufficiale) Descrizione — remains in bounded persistent queue; detail budget exhausted for this run
+- Coque Custom Nintendo Game Boy Color GBC Zelda Wind Waker Link Impression UV — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
 - Bolsa switch 2 legend of zelda 40th anniversary — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accessoires de switch — Obvious non-game/accessory/packaging listing
+- Lot de 2 supports manettes Joy-Con officiels Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes Switch Hori — Obvious non-game/accessory/packaging listing
+- Support de recharge Joy-Con officiel Nintendo Switch – Charging Grip — Obvious non-game/accessory/packaging listing
