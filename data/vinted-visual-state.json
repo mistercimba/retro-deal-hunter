@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:23:56.059Z",
+  "updatedAt": "2026-12-21T12:24:35.143Z",
   "items": {
     "4164907390": {
       "fingerprint": "75c43305bab2f7af2a07b64fd3ccad6e4f133a073d82d80ce739ee775ea7edf6",
@@ -98,6 +98,701 @@
                 "visual": "GBA"
               }
             ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11277174201": {
+      "fingerprint": "93055371540ae9c62b7695d45e5a8788a05915aeb18ea4a0d746d3babc8dce7a",
+      "analyzedAt": "2026-12-21T12:24:35.142Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": "30.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_0206f_zsaJqERLFY4TvnauFuQSsLoL/310x430/2e02f3c4.webp?s=41bec0a21d24b61d0435c3850b74a46667118840"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Oracle of Seasons",
+            "platform": "GBC",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Link's Awakening DX",
+            "platform": "GBC",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Oracle of Ages",
+            "platform": "GBC",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 games",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: Link's Awakening DX",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Oracle of Ages",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Oracle of Seasons",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11273251390": {
+      "fingerprint": "45189c43f776b4ff3eeec78476478e56c386b0af4537e77977b1839acbb1dde8",
+      "analyzedAt": "2026-12-21T12:24:23.583Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "🇪🇸 Lote Juegos Carreras Play Station 2 Retro - Moto GP + Fórmula 1 - Completos",
+        "advertisedPlatform": null,
+        "advertisedPrice": "5.90",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_01252_q6oA3M2G8GuLSH7E9Mi7PkRu/310x430/86f433aa.webp?s=a65890f1eac95e5b704785ad91ecf451464c1954"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "MotoGP 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "MotoGP 4",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Formula One 2003",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 items total",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "🇪🇸 Lote Juegos Carreras Play Station 2 Retro - Moto GP + Fórmula 1 - Completos",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Formula One 2003",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5.9,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.97,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.5085
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11266848853": {
+      "fingerprint": "7fb57fc5d50aa42037bd982137f9a57f03b3dfbd9ddbf4dbf6bfd0db26fcfd88",
+      "analyzedAt": "2026-12-21T12:24:13.668Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": "7.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/02_00d3b_RMpNiUTcGhK8T8nBRmFAN4r6/310x430/2943e5f9.webp?s=baeb2cdb9f105e8bfbfea4df8757ec7fe810debd"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Sims Bustin' Out",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Sims Bustin' Out",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 7,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 7,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11272415450": {
+      "fingerprint": "e2ed91190c3ce3dbf6983977c3d98585c944a8f5cef936fef6964633c50bc6b4",
+      "analyzedAt": "2026-12-21T12:24:10.693Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo gamecube enjoy plus pack – indigo – Game Boy Player",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "290.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_01547_5h5SWWCFaf7M4FniPnhHEhfE/310x430/12c21c2a.webp?s=df2f50c601a9ae4939dee837537d0501d4220eb1"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo GameCube Enjoy Plus Pack",
+            "platform": "GameCube",
+            "edition": "Enjoy Plus Pack",
+            "region": "NTSC-J",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Player",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "NTSC-J",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Nintendo GameCube Enjoy Plus Pack",
+        "visualPlatform": "GameCube",
+        "visualEdition": "Enjoy Plus Pack",
+        "visualRegion": "NTSC-J",
+        "visualConfidence": 0.95,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo gamecube enjoy plus pack – indigo – Game Boy Player",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "Nintendo GameCube Enjoy Plus Pack",
+          "visualPlatform": "GameCube",
+          "visualEdition": "Enjoy Plus Pack",
+          "visualRegion": "NTSC-J",
+          "visualConfidence": 0.95,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Player",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Enjoy Plus Pack",
+            "platform": "GameCube",
+            "edition": "Enjoy Plus Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 290,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 145,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0069
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 290,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11275605616": {
+      "fingerprint": "e1e88055513dc2bd57ea645343a864f7436aeea984cef500ee4ae8a44acd03f1",
+      "analyzedAt": "2026-12-21T12:23:59.301Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode)",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "19.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/04_00ec0_NhGarXGMybiJpMH1g59Qy2yW/310x430/a6eaafcb.webp?s=12baa1ec317ba5f19082b7e27d6353eceb784afa"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda Collection 7-in-1",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda Collection 7-in-1",
+        "visualPlatform": "GBA",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.9,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode)",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "The Legend of Zelda Collection 7-in-1",
+          "visualPlatform": "GBA",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.9,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
@@ -254296,773 +254991,6 @@
             "listingWideAskingPrice": 170,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10653190048": {
-      "fingerprint": "9a04e83157b4c40c775a18c634e3e1fc6dc3553b4b7a01a3ee4e800682331119",
-      "analyzedAt": "2026-11-04T19:25:45.782Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "130.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_0111a_pSubTpcgMCtmfsPL8ZbrguoG/310x430/0ad20a10.webp?s=c36233d18a2b66f390ee35efe267bf5c5033994e"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Controller (White)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Controller (Indigo)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Beyond Good & Evil",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Enter the Matrix",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller (Indigo)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Controller (White)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Beyond Good & Evil",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Enter the Matrix",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 130,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 21.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0462
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 130,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10665414265": {
-      "fingerprint": "4dcbf17deb0d034d2fb6d912e13688a01f0d1a12dec6647fa5807ea39696afff",
-      "analyzedAt": "2026-11-04T19:25:38.052Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Wii - Lot de 2 Volants pour Nintendo Wii neuf",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": "7.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_004d0_8ne1n2so3DhJ7emDPgh9cL1Z/310x430/0b8dfb74.webp?s=2b96e7b17e52d022435137c5192415106a76d4f1"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "Nintendo Wii Wheel",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo Wii Wheel",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lot de 2 Volants pour Nintendo Wii",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Wii - Lot de 2 Volants pour Nintendo Wii neuf",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": false
-    },
-    "10663410011": {
-      "fingerprint": "7d8379c2b49ba23c1d92f86a00a24999dd1a9fa48f65260b7b72305aa06eb8a9",
-      "analyzedAt": "2026-11-04T19:25:30.154Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pinball Hall of Fame Collection PlayStation 2 ( PS2 )",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": "5.90",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/06_00c59_w3oAf7rP8wGDoHpw4L9uRUQF/310x430/fa4bea3e.webp?s=8a7f800b89ab4ed05e2f82e42cfe9716221d5230"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Pinball Hall of Fame: The Gottlieb Collection",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Pinball Hall of Fame: The Gottlieb Collection",
-        "visualPlatform": "PS2",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pinball Hall of Fame Collection PlayStation 2 ( PS2 )",
-          "advertisedPlatform": "PS2",
-          "visualTitle": "Pinball Hall of Fame: The Gottlieb Collection",
-          "visualPlatform": "PS2",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pinball Hall of Fame: The Gottlieb Collection",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1695
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10649332129": {
-      "fingerprint": "1a0edc3a8f9832fed9084d04a2d1af7e35148b9b483ad5da905bd77b15c85cd0",
-      "analyzedAt": "2026-11-04T19:25:28.764Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot 3 jeux GameCube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "29.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_01026_7DSMpREvt5EppYFUnhADuEEm/310x430/d636a46a.webp?s=92df77bd03dd79a2955268e3156841543ee9c0eb"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Bratz Rock Angelz",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tom Clancy's Splinter Cell Pandora Tomorrow",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Street 2",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 jeux GameCube",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot 3 jeux GameCube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bratz Rock Angelz",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA Street 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell Pandora Tomorrow",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 29,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 9.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1034
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 29,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10651703367": {
-      "fingerprint": "3144efd5d727a2ed37f91c21b32a9dbd9e585176cf78c95eae711e676e804760",
-      "analyzedAt": "2026-11-04T19:25:15.137Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda Windwaker + Ocarina Of Time gamecube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "69.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/05_02070_K15qutomJir8EErf7ogjZo8h/310x430/104c2286.webp?s=7d84968592fafa0d4c6e56d4e5c89d0259c79f56"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: The Wind Waker",
-        "visualPlatform": "GameCube",
-        "visualEdition": "Limited Edition",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Windwaker + Ocarina Of Time gamecube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": "The Legend of Zelda: The Wind Waker",
-          "visualPlatform": "GameCube",
-          "visualEdition": "Limited Edition",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 69,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 69,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0145
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 69,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
           "negative": []
         }

@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-21T11:36:03.793Z
-Source valuation: 2026-12-21T11:36:02.481Z
-Opportunities: 10/274 evaluated
+Generated: 2026-12-21T12:25:03.717Z
+Source valuation: 2026-12-21T12:25:02.379Z
+Opportunities: 10/299 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
@@ -17,5 +17,5 @@ Globally notifiable this run: 0
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda Link Past Four Swords Nintendo GBA multiidioma | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX Game Boy Color GBC | 9,99 € | Unknown | Loose 40,70 € | 52,00 € | 28,00 € | 40,70 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 24.6% / 30,71 € | [Open listing](https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda Link's Awakening DX – GBC | 9,99 € | Unknown | Loose 40,70 € | 52,00 € | 28,00 € | 40,70 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 24.6% / 30,71 € | [Open listing](https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc) |
+| 🔥 Strong Deal | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés | 10,99 € | Unknown | Loose 41,14 € | 52,00 € | 28,00 € | 41,14 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 26.7% / 30,15 € | [Open listing](https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles) |
 | 🔥 Strong Deal | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés | 10,99 € | Unknown | Loose 40,57 € | 52,00 € | 28,00 € | 40,57 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 27.1% / 29,58 € | [Open listing](https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles) |
-| 🔥 GRANDA BLAST | 90 | no material delta | olx | Jogos consola nintendo 2ds 3ds ds | 15,00 € | Unknown | Loose 64,65 € | 122,00 € | 42,00 € | 64,65 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 23.2% / 49,65 € | [Open listing](https://www.olx.pt/d/anuncio/jogos-consola-nintendo-2ds-3ds-ds-IDIU0v2.html) |

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T11:22:57.732Z
+Generated: 2026-12-21T12:23:24.759Z
 Detail provider: direct-browser
-New candidates received: 83
+New candidates received: 213
 Carried from previous queue: 299
-Review queue considered: 382
-Uncached candidates before retention: 382
+Review queue considered: 512
+Uncached candidates before retention: 507
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 82 (0 stale + 82 over capacity)
+Evicted by queue retention: 207 (0 stale + 207 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,15 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda nintendo nes + notice | 90.00 EUR | — | NES confirmed | Zelda nintendo nes + notice - Bonjour, Je vends ce jeu Zelda classic series sur nintendo nes Il contient le jeu, la notice et le rangement Le prix est de 90€ Cordialement | — | [Open on Vinted](https://www.vinted.pt/items/11247694005-zelda-nintendo-nes-notice) |
+| Zelda NES | The Legend of Zelda - Nintendo NES | 90.00 EUR | — | NES confirmed | The Legend of Zelda - Nintendo NES - Jeu original Nintendo NES, en bon état et testé. Il fonctionne parfaitement ! ✅ 📸 Les photos montrent le jeu ainsi qu'une preuve de son bon fonctionnement sur co… | — | [Open on Vinted](https://www.vinted.pt/items/11043639061-the-legend-of-zelda-nintendo-nes) |
 
 ## Deferred
 
+- The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES - Cartouche Dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES - Zelda II: The Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,11 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot De Jeux Nintendo Gamecube - B40. — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Custodia per Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia per Switch — Obvious non-game/accessory/packaging listing
+- Accesorios Wii — Obvious non-game/accessory/packaging listing
+- Support mannete switch — Obvious non-game/accessory/packaging listing
+- Accessoires pour wii sport — Obvious non-game/accessory/packaging listing

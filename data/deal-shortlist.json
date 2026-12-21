@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T11:36:03.793Z",
-    "sourceGeneratedAt": "2026-12-21T11:36:02.481Z",
+    "generatedAt": "2026-12-21T12:25:03.717Z",
+    "sourceGeneratedAt": "2026-12-21T12:25:02.379Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 274,
+    "evaluatedCount": 299,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "50789744009",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "50799318015",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -424,6 +424,54 @@
     },
     {
       "source": "vinted",
+      "id": "11277164444",
+      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
+      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
+      "platform": "GBC",
+      "askPrice": 10.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 41.14
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 41.14,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2671,
+      "absoluteSpreadEur": 30.15,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11277164444",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-21T12:21:32.696Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
       "id": "11167634772",
       "url": "https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles",
       "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés",
@@ -467,55 +515,6 @@
           "reason": "games-or-non-hardware",
           "kind": "game",
           "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "olx",
-      "id": "IDIU0v2",
-      "url": "https://www.olx.pt/d/anuncio/jogos-consola-nintendo-2ds-3ds-ds-IDIU0v2.html",
-      "title": "Jogos consola nintendo 2ds 3ds ds",
-      "platform": "3DS",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 64.65
-      },
-      "cex": {
-        "sellEur": 122,
-        "cashEur": 42,
-        "voucherEur": 58
-      },
-      "conservativeReferenceEur": 64.65,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.232,
-      "absoluteSpreadEur": 49.65,
-      "score": 90,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 23.2% of the conservative reference (49.65 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Real bundle has full CeX and PriceCharting coverage."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "olx:IDIU0v2",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-14T17:34:09.923Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "collectible-special-hardware",
-          "kind": "mixed-bundle",
-          "specialHardware": true
         }
       }
     }
