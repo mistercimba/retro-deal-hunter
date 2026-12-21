@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T18:23:01.736Z
+Generated: 2026-12-21T19:23:25.460Z
 Detail provider: direct-browser
-New candidates received: 126
+New candidates received: 129
 Carried from previous queue: 299
-Review queue considered: 425
-Uncached candidates before retention: 424
+Review queue considered: 428
+Uncached candidates before retention: 426
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 124 (0 stale + 124 over capacity)
+Evicted by queue retention: 126 (0 stale + 126 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) | 90.00 EUR | — | NES confirmed | The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) - Vaste prijs! The Legend of Zelda voor de Nintendo Entertainment System NES met handleiding. In nette staat. Geen verkleur… | — | [Open on Vinted](https://www.vinted.pt/items/10542615509-the-legend-of-zelda-met-handleiding-nintendo-entertainment-system-nes) |
+| Zelda NES | The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita | 94.90 EUR | — | NES confirmed | The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita - The Legend of Zelda, gioco iconico per Nintendo NES, cartuccia originale. Edizione PAL A uscita in Italia, lingua esclusiva… | — | [Open on Vinted](https://www.vinted.pt/items/10567347313-the-legend-of-zelda-gioco-per-nes-nintendo-entertainment-system-pal-a-ita) |
 
 ## Deferred
 
@@ -33,7 +33,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux neuf dont Zelda +kit Nintendo 3ds sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,4 +328,5 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- 3 Accessoires Zelda Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia rigida per Nintendo DS / DS Lite / DSi / 3DS — Obvious non-game/accessory/packaging listing
