@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T19:23:25.460Z
+Generated: 2026-12-21T20:23:07.293Z
 Detail provider: direct-browser
-New candidates received: 129
+New candidates received: 142
 Carried from previous queue: 299
-Review queue considered: 428
-Uncached candidates before retention: 426
+Review queue considered: 441
+Uncached candidates before retention: 439
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 126 (0 stale + 126 over capacity)
+Evicted by queue retention: 139 (0 stale + 139 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita | 94.90 EUR | — | NES confirmed | The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita - The Legend of Zelda, gioco iconico per Nintendo NES, cartuccia originale. Edizione PAL A uscita in Italia, lingua esclusiva… | — | [Open on Vinted](https://www.vinted.pt/items/10567347313-the-legend-of-zelda-gioco-per-nes-nintendo-entertainment-system-pal-a-ita) |
+| Zelda NES | The Legend of Zelda - NES | 95.00 EUR | — | NES confirmed | The Legend of Zelda - NES - Gioco per Nintendo NES in buone- ottime condizioni con custodia originale. | — | [Open on Vinted](https://www.vinted.pt/items/11182473646-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -34,7 +34,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux neuf dont Zelda +kit Nintendo 3ds sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,9 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
+- Lotto 4 giochi Nintendo DS & GBA – Zelda, Animal Crossing, Mario Golf, Mario Power Tennis — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- 3 Accessoires Zelda Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Custodia rigida per Nintendo DS / DS Lite / DSi / 3DS — Obvious non-game/accessory/packaging listing
+- Lot Accessoires Nintendo Wii - Officiel - 2 Joueurs — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo switch 1 — Obvious non-game/accessory/packaging listing

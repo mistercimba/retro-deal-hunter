@@ -1,29 +1,29 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T19:24:01.923Z",
-    "sourceReviewGeneratedAt": "2026-12-21T19:23:25.460Z",
-    "sourceCandidatesGeneratedAt": "2026-12-21T19:21:31.983Z",
+    "generatedAt": "2026-12-21T20:23:48.558Z",
+    "sourceReviewGeneratedAt": "2026-12-21T20:23:07.293Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T20:21:32.440Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 77,
-    "visualInputCount": 78,
+    "freshCandidateInputCount": 83,
+    "visualInputCount": 84,
     "enabled": true,
-    "eligibleCount": 78,
+    "eligibleCount": 84,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 59,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 68,
       "bundle": 6,
-      "other": 10
+      "other": 7
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 0,
+      "zelda-other": 1,
+      "gamecube": 1,
       "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 57,
+      "ps1-ps2": 66,
       "bundle": 5,
-      "other": 10
+      "other": 7
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 72,
+    "deferredByBudget": 78,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 5,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,26 +75,26 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10567347313",
-      "title": "The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita",
-      "price": "94.90",
+      "listingId": "11182473646",
+      "title": "The Legend of Zelda - NES",
+      "price": "95.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10567347313-the-legend-of-zelda-gioco-per-nes-nintendo-entertainment-system-pal-a-ita",
+      "url": "https://www.vinted.pt/items/11182473646-the-legend-of-zelda-nes",
       "components": [
         {
-          "label": "Nintendo NES Protective Sleeve",
+          "label": "Nintendo NES Cartridge Sleeve",
           "type": "accessory",
           "platform": "NES",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -119,14 +119,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo NES Protective Sleeve",
+            "title": "Nintendo NES Cartridge Sleeve",
             "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
@@ -151,14 +151,14 @@
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 94.9,
+        "effectiveListingPrice": 95,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 47.45,
+          "bundleUnitPrice": 47.5,
           "boxedUnitPrice": null,
           "identifiedValueDensity": 0.0211
         },
@@ -169,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 94.9,
+            "listingWideAskingPrice": 95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -182,36 +182,84 @@
         "label": "NES",
         "source": "visual"
       },
-      "visualInputFingerprint": "0a638158507b95b2c26645cb509ca6827476a5b70d455a3f1dd28cde86af3b59"
+      "visualInputFingerprint": "860492e2d9b8a4003168908db1fc95e4d0540aa25b8910e20dfd85a5a7375346"
     },
     {
       "source": "vinted",
-      "listingId": "11289514334",
-      "title": "Lote 2 juegos PS2 PAL: Time Crisis 3 y La Gran Evasión",
-      "price": "10.00",
+      "listingId": "11289749040",
+      "title": "Lote 6 Jogos PlayStation 2 (PS2) - 007, King Kong, King Arthur, Narnia, Test Drive",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11289514334-lote-2-juegos-ps2-pal-time-crisis-3-y-la-gran-evasion",
+      "url": "https://www.vinted.pt/items/11289749040-lote-6-jogos-playstation-2-ps2-007-king-kong-king-arthur-narnia-test-drive",
       "components": [
         {
-          "label": "La Gran Evasión",
+          "label": "007: Everything or Nothing",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Time Crisis 3",
+          "label": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "GoldenEye: Rogue Agent",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "King Arthur",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Peter Jackson's King Kong The Official Game of the Movie",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Test Drive",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -224,57 +272,113 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "La Gran Evasión",
+            "title": "007: Everything or Nothing",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Time Crisis 3",
+            "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "GoldenEye: Rogue Agent",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "King Arthur",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Peter Jackson's King Kong The Official Game of the Movie",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Test Drive",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 10,
+        "effectiveListingPrice": 20,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 3.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.3
         },
         "evidence": {
           "positive": {
             "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
+            "explicitQuantityInventory": 6,
+            "titleQuantityInventory": 6,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -282,21 +386,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "99c690f1f98bd3173de494db7782e050c3f4aac5b67e06de8dde558bcbece4b4"
+      "visualInputFingerprint": "ea4f825fbc4082b5e0e2e767786cf03544ff3a097ce78fc658d17b07ccc1e0ba"
     },
     {
       "source": "vinted",
-      "listingId": "11289400081",
-      "title": "3 Accessoires Zelda Nintendo Switch",
-      "price": "38.00",
+      "listingId": "11289828527",
+      "title": "Lotto 4 giochi Nintendo DS & GBA – Zelda, Animal Crossing, Mario Golf, Mario Power Tennis",
+      "price": "100.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11289400081-3-accessoires-zelda-nintendo-switch",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11289828527-lotto-4-giochi-nintendo-ds-gba-zelda-animal-crossing-mario-golf-mario-power-tennis",
       "components": [
         {
-          "label": "Zelda Travel Case",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Animal Crossing: Wild World",
+          "type": "game",
+          "platform": "DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -306,9 +410,33 @@
           ]
         },
         {
-          "label": "Zelda Wired Controller",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "The Legend of Zelda: Phantom Hourglass",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Golf: Advance Tour",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Power Tennis",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -324,8 +452,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Zelda Travel Case",
-            "platform": "Switch",
+            "title": "Animal Crossing: Wild World",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -338,8 +466,36 @@
             ]
           },
           {
-            "title": "Zelda Wired Controller",
-            "platform": "Switch",
+            "title": "The Legend of Zelda: Phantom Hourglass",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Golf: Advance Tour",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Power Tennis",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -352,20 +508,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 38,
+        "effectiveListingPrice": 100,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 19,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0526
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -374,7 +530,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 38,
+            "listingWideAskingPrice": 100,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -382,155 +538,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8b81e906c10e73260cf2e51490246830d7600712139a6b31c14f4a91b6f5c2a6"
+      "visualInputFingerprint": "c1c05307c654c41ada12f355cff506a814adf6c288de238c1621b580e4b7779b"
     },
     {
       "source": "vinted",
-      "listingId": "11289482829",
-      "title": "2 jeux neuf dont Zelda +kit Nintendo 3ds sous blister",
-      "price": "70.00",
+      "listingId": "11290007689",
+      "title": "Nintendo gamecube",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11289482829-2-jeux-neuf-dont-zelda-kit-nintendo-3ds-sous-blister",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11290007689-nintendo-gamecube",
       "components": [
         {
-          "label": "Subsonic iStart 3DS/DSi/DS Lite Accessory Kit",
-          "type": "accessory",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Tri Force Heroes",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ma Vie de Championne d'Équitation",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Subsonic iStart 3DS/DSi/DS Lite Accessory Kit",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Tri Force Heroes",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ma Vie de Championne d'Équitation",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 70,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 23.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0429
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "9d65485d8b10a3d3c17188a3ce43c3ebf172bdd855c4189e2e30491d47cdebf3"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11289412145",
-      "title": "Nintendo Wii U Premium Pack",
-      "price": "75.00",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11289412145-nintendo-wii-u-premium-pack",
-      "components": [
-        {
-          "label": "Nintendo Wii U",
+          "label": "Nintendo GameCube Console",
           "type": "console",
-          "platform": "Wii U",
-          "edition": "Premium Pack",
+          "platform": "GameCube",
+          "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -543,15 +568,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Wii U",
-            "platform": "Wii U",
-            "edition": "Premium Pack",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -569,13 +593,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 35,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 75,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0133
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -584,7 +608,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -592,90 +616,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "606aba4a49528de0c1c919f96795acae805e11a8f5b96513dd72bd2bf9ab1370"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11289486160",
-      "title": "🎮 Pack Collector PlayStation 2 – Crisis Zone + G-Con 2 Namco",
-      "price": "99.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11289486160-pack-collector-playstation-2-crisis-zone-g-con-2-namco",
-      "components": [
-        {
-          "label": "Crisis Zone + G-Con 2 Pack",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Crisis Zone + G-Con 2 Pack",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0101
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a4103eebfded87262f67c08a388221d118abfb753b4878c3a647e2e6537db8a5"
+      "visualInputFingerprint": "97dc90184908da99147be11e5a20782b2f1a0cddceb8cd5843acd56d97157b7b"
     }
   ]
 }
