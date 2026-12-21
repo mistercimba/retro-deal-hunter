@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-21T02:31:54.035Z
+Generated: 2026-12-21T05:32:24.514Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 14; selected 14; deferred 0
+Queue selection: eligible 1; selected 1; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -70,6 +70,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos PC e PS2 & Poster Warcraft](https://www.olx.pt/d/anuncio/jogos-pc-e-ps2-poster-warcraft-IDJAz4e.html) | PS1/PS2, Bundles, High Priority | 2026-09-16T21:35:52.815Z | 2026-09-19T11:36:10.516Z | 62.005 | 19 | — | detail-queue-capacity |
 | [varios jogos game boy s game boy snoopy gremlins battletoads , raw etc](https://www.olx.pt/d/anuncio/varios-jogos-game-boy-s-game-boy-snoopy-gremlins-battletoads-raw-etc-IDIQ2V8.html) | Bundles, High Priority | 2026-09-16T21:35:52.815Z | 2026-09-19T11:36:10.516Z | 62.005 | 19 | — | detail-queue-capacity |
 | [Jogo consola Sony Playstation 2 PS2 Tekken 4 - Edição especial 2 disco](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-tekken-4-edio-especial-2-disco-IDIvUHn.html) | PS1/PS2, High Priority | 2026-12-17T11:26:41.243Z | 2026-12-19T20:32:12.069Z | 57.092 | 19 | Pass | detail-queue-capacity |
+| [Jogo para a consola Playstation 2 PS2 Sonic Gems collection](https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-sonic-gems-collection-IDJLBBG.html) | PS1/PS2, High Priority | 2026-12-18T20:25:12.865Z | 2026-12-21T05:29:21.610Z | 57.069 | 19 | Pass | detail-queue-capacity |
 | [Vendo jogos ps2 .](https://www.olx.pt/d/anuncio/vendo-jogos-ps2-IDJAClE.html) | PS1/PS2, Bundles, High Priority | 2026-09-17T17:33:52.568Z | 2026-09-19T19:37:40.182Z | 50.063 | 19 | — | detail-queue-capacity |
 | [Varios Jogos - PS2](https://www.olx.pt/d/anuncio/varios-jogos-ps2-IDIwyKy.html) | PS1/PS2, Bundles, High Priority | 2026-09-17T17:33:52.568Z | 2026-09-19T19:37:40.182Z | 50.063 | 19 | — | detail-queue-capacity |
 | [Jogos Ps2 Variados](https://www.olx.pt/d/anuncio/jogos-ps2-variados-IDHETBQ.html) | PS1/PS2, High Priority | 2026-09-17T17:33:52.568Z | 2026-09-19T19:37:40.182Z | 50.063 | 19 | Pass | detail-queue-capacity |
@@ -519,33 +520,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 5
-- **Current post-deploy instrumented rows:** 5
-- **Persisted snapshot/history rows considered:** 1241
-- **Known timing timelines (historical + rigorous):** 865
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
+- **Persisted snapshot/history rows considered:** 1246
+- **Known timing timelines (historical + rigorous):** 866
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 801
+- **Unique post-deploy instrumented timelines:** 802
 - **Complete T0 → T4 timelines:** 102 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 801 | 102 | 28.6% | 71.959 | 77.04 |
-| High Priority | 718 | 80 | 29.9% | 60.126 | 50.153 |
+| All eligible | 802 | 102 | 28.5% | 71.959 | 77.04 |
+| High Priority | 719 | 80 | 29.9% | 60.126 | 50.153 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 213 | 67 | 58.2% | 6.144 | 12.167 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
-| PS1/PS2 | 236 | 0 | 18.2% | 78.009 | 108.142 |
+| PS1/PS2 | 237 | 0 | 18.1% | 78.009 | 108.142 |
 | Bundles | 499 | 16 | 20.2% | 66.127 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 14
-- **selected_total:** 14
+- **eligible_total:** 1
+- **selected_total:** 1
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 3
-- **fresh_unattempted_selected:** 3
+- **fresh_unattempted_total:** 1
+- **fresh_unattempted_selected:** 1
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -562,24 +563,24 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 11
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 11
-- **retry_selected_share:** 0.7857
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 12 | 0 | 0.03 | 0.04 | 0.05 |
-| queue_to_first_valuation_attempt | 14 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 1 | 0.01 | 0.01 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 1 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 102 | 3.13 | 7.85 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 20 | 6.14 | 15.18 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 801 | 6.1 | 18.09 | 71.96 | 1752.08 |
-| t1_to_t2_detail_fetch | 801 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 802 | 6.1 | 18.1 | 71.96 | 1752.08 |
+| t1_to_t2_detail_fetch | 802 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 102 | 0.06 | 0.08 | 0.12 | 99.04 |
 | t3_to_t4_final_decision | 102 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 321 | 6.18 | 36.16 | 77.04 | 1752.13 |
+| t0_to_t4_time_to_deal | 322 | 6.18 | 36.17 | 77.04 | 1752.13 |
 
 ## PriceCharting backlog / debt
 
