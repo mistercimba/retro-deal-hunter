@@ -1,35 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T07:23:32.274Z
+Generated: 2026-12-21T08:22:30.148Z
 Detail provider: direct-browser
-New candidates received: 198
+New candidates received: 44
 Carried from previous queue: 299
-Review queue considered: 497
-Uncached candidates before retention: 494
+Review queue considered: 343
+Uncached candidates before retention: 343
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 194 (0 stale + 194 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 43 (0 stale + 43 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Nintendo Zelda Nes – Notice nes-zl-fah originale | 39.00 EUR | — | NES confirmed | Nintendo Zelda Nes – Notice nes-zl-fah originale - Notice originale Nintendo de The Legend of Zelda sur NES – Version française FAH. Authentique documentation d'origine Nintendo / Bandai, référence N… | — | [Open on Vinted](https://www.vinted.pt/items/11274741761-nintendo-zelda-nes-notice-nes-zl-fah-originale) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes + notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +321,9 @@ Terminal detail failures evicted: 0
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot De Jeux Nintendo Gamecube - B40. — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo game cube manette et jeu — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot n°3 - jeux game cube (complets) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot n°2 - jeux game cube (complets) — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Lot de 2 manettes PlayStation aucune négociation — Obvious non-game/accessory/packaging listing
-- PS4 lot Crash Bandicoot Trilogy + The Last Guardian Playstation 4 — Explicit unsupported platform in title
-- Pack PS4 Slim 1To + 3 manettes + casque + clavier souris + 6 jeux — Explicit unsupported platform in title
+- The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — Vinted public item returned HTTP 404; removed from persistent queue

@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T07:24:12.427Z",
-    "sourceReviewGeneratedAt": "2026-12-21T07:23:32.274Z",
-    "sourceCandidatesGeneratedAt": "2026-12-21T07:21:32.141Z",
+    "generatedAt": "2026-12-21T08:23:44.095Z",
+    "sourceReviewGeneratedAt": "2026-12-21T08:22:30.148Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T08:21:27.360Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 157,
-    "visualInputCount": 158,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 43,
+    "visualInputCount": 43,
     "enabled": true,
-    "eligibleCount": 158,
+    "eligibleCount": 43,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 15,
-      "gamecube": 26,
-      "ps1-ps2": 87,
-      "bundle": 18,
-      "other": 11
+      "zelda-nes": 0,
+      "zelda-other": 0,
+      "gamecube": 9,
+      "ps1-ps2": 33,
+      "bundle": 1,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "zelda-nes": 0,
+      "zelda-other": 0,
+      "gamecube": 3,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 14,
-      "gamecube": 24,
-      "ps1-ps2": 86,
-      "bundle": 17,
-      "other": 11
+      "zelda-other": 0,
+      "gamecube": 6,
+      "ps1-ps2": 31,
+      "bundle": 0,
+      "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 152,
+    "deferredByBudget": 37,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,197 +56,42 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 4,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
     "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11274741761",
-      "title": "Nintendo Zelda Nes – Notice nes-zl-fah originale",
-      "price": "39.00",
+      "listingId": "11283917919",
+      "title": "Lot de 6 jeux PS1 PAL – Complets",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11274741761-nintendo-zelda-nes-notice-nes-zl-fah-originale",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11283917919-lot-de-6-jeux-ps1-pal-complets",
       "components": [
         {
-          "label": "The Legend of Zelda manual",
+          "label": "Colony Wars: Vengeance",
           "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda manual",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 39,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0256
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e896df1604903dc62c1d7054ad0a98f5b65b4625748e85ce92e6b0a90ae94ed2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11269132237",
-      "title": "The Legend of Zelda The Wind Waker Limited Edition GameCube",
-      "price": "110.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11269132237-the-legend-of-zelda-the-wind-waker-limited-edition-gamecube",
-      "components": [
-        {
-          "label": "The Legend of Zelda: The Wind Waker Limited Edition",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: The Wind Waker Limited Edition",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 110,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 110,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0091
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f2eb04502f022271e1126ac0d131c27274d6ed2bded46eeb9bf2c975bdc19848"
-    },
-    {
-      "source": "vinted",
-      "listingId": "8367667787",
-      "title": "Lot De Jeux Nintendo Gamecube - B40.",
-      "price": "80.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/8367667787",
-      "components": [
-        {
-          "label": "Le Monde de Narnia",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -256,9 +101,9 @@
           ]
         },
         {
-          "label": "Le Monde de Nemo",
+          "label": "Firebugs",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -268,9 +113,9 @@
           ]
         },
         {
-          "label": "Les Fantastiques",
+          "label": "Grudge Warriors",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -280,9 +125,9 @@
           ]
         },
         {
-          "label": "Les Indestructibles",
+          "label": "L'Amerzone",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -292,9 +137,9 @@
           ]
         },
         {
-          "label": "Les Sims 2",
+          "label": "NHL 99",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -304,21 +149,9 @@
           ]
         },
         {
-          "label": "Peter Jackson's King Kong",
+          "label": "One",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SSX Tricky",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -334,7 +167,371 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Le Monde de Narnia",
+            "title": "Colony Wars: Vengeance",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Firebugs",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Grudge Warriors",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "L'Amerzone",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NHL 99",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "One",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 11.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0857
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b4e8f4f07731ca6f0910f2a9f24476eb0eca1d5f495334fd077a058ad1f96000"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11283983588",
+      "title": "Lot Dino Crisis 1 & 2 Playstation 1",
+      "price": "85.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11283983588-lot-dino-crisis-1-2-playstation-1",
+      "components": [
+        {
+          "label": "Dino Crisis",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dino Crisis 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dino Crisis",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dino Crisis 2",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 85,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0235
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 85,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "80363d174e0949253bcd7f2118973c6f7b60af8eb6b4a9e16d7d3464a55e4aae"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11284011453",
+      "title": "Lot n°3 - jeux game cube (complets)",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11284011453-lot-ndeg3-jeux-game-cube-complets",
+      "components": [
+        {
+          "label": "Disney Pixar Le Monde de Nemo",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 06",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Most Wanted",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Prince of Persia",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pro Rally",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Splinter Cell",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars Rogue Leader",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Bust-A-Move All Stars",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Top Gun Combat Zones",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "XIII",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Disney Pixar Le Monde de Nemo",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -348,7 +545,7 @@
             ]
           },
           {
-            "title": "Le Monde de Nemo",
+            "title": "FIFA 06",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -362,7 +559,7 @@
             ]
           },
           {
-            "title": "Les Fantastiques",
+            "title": "Les Sims Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -376,7 +573,7 @@
             ]
           },
           {
-            "title": "Les Indestructibles",
+            "title": "Need for Speed Most Wanted",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -390,7 +587,7 @@
             ]
           },
           {
-            "title": "Les Sims 2",
+            "title": "Prince of Persia",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -404,7 +601,7 @@
             ]
           },
           {
-            "title": "Peter Jackson's King Kong",
+            "title": "Pro Rally",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -418,8 +615,294 @@
             ]
           },
           {
-            "title": "SSX Tricky",
+            "title": "Splinter Cell",
             "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Rogue Leader",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Bust-A-Move All Stars",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Top Gun Combat Zones",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "XIII",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 11,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 11,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8.18,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "79d021ec1dd6a56d5fd86ba5f57fb76603180332eadf5c17edb68f24592362c2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11282711458",
+      "title": "Pack Console Nintendo Wii Blanche Complète + 2 Manettes + 4 Jeux dont Mario Bros",
+      "price": "95.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11282711458-pack-console-nintendo-wii-blanche-complete-2-manettes-4-jeux-dont-mario-bros",
+      "components": [
+        {
+          "label": "Wii Nunchuk",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Remote Controller",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sensor Bar",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "New Super Mario Bros. Wii",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman Raving Rabbids TV Party",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sports",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Nunchuk",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Remote Controller",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sensor Bar",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros. Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Rayman Raving Rabbids TV Party",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -439,148 +922,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 95,
         "signals": {
           "totalUnits": 7,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.43,
+          "bundleUnitPrice": 13.57,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0875
+          "identifiedValueDensity": 0.0737
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4021df38347b62b27eb30a6c61a55b732231f9852fa269d07b95b9fb5bde353a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11272625951",
-      "title": "Nintendo Game Cube Nero Argentato Console testato Controller originale",
-      "price": "89.90",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11272625951-nintendo-game-cube-nero-argentato-console-testato-controller-originale",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply and AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply and AV Cable",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 89.9,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 29.97,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0334
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 89.9,
+            "listingWideAskingPrice": 95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -588,12 +945,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "790845afd5f5609741c4443a12efc847c6fed6a73ba498d0ec569d9c25a27743"
+      "visualInputFingerprint": "6aab8ed303dd1fabb7ec3779aacf2c91634c5572be5f8ea200001d0522580699"
     }
   ]
 }
