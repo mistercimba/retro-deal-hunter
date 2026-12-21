@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T10:25:03.376Z",
+  "updatedAt": "2026-12-21T11:23:56.059Z",
   "items": {
     "4164907390": {
       "fingerprint": "75c43305bab2f7af2a07b64fd3ccad6e4f133a073d82d80ce739ee775ea7edf6",
@@ -105,6 +105,561 @@
       },
       "visualBundleParse": null,
       "blockingAutomatedValuation": true
+    },
+    "11284074821": {
+      "fingerprint": "30c7a2fd56033a24147fd21531b5cf931bce8cb2a6f4f0dd0ef41fbdbd44e64c",
+      "analyzedAt": "2026-12-21T11:23:45.220Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot pièces détachées blocs optiques Sony PS1 / PlayStation 1 (HS)",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "14.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_00197_Vw4cUBbrgAAGEK3mmA9LpLD7/310x430/8ac8e00e.webp?s=d1105801dc5b466f4084b6da7b041a4c761052f9"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "PlayStation 1 Optical Drive Laser Assembly Parts",
+            "platform": "PS1",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot pièces détachées blocs optiques Sony PS1 / PlayStation 1 (HS)",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 1 Optical Drive Laser Assembly Parts",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 14,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 14,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0714
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 14,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11284764925": {
+      "fingerprint": "d48043dbd941db8b1eaed857d78fed25b620f51561441deae18197489820d5d8",
+      "analyzedAt": "2026-12-21T11:23:40.924Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot jeux nintendo gamecube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "25.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_010eb_UMA83PrB44od1aDknQRCF9c1/310x430/7ce717a6.webp?s=5ab38a998d6eccb3d60a2ece25a97753c800f9d8"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Harry Potter et la Coupe de Feu",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Enter the Matrix",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter et la Chambre des Secrets",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot jeux nintendo gamecube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Enter the Matrix",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter et la Chambre des Secrets",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter et la Coupe de Feu",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.12
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11284978887": {
+      "fingerprint": "93b860a6944d2571438ea4d819a4fcc30a70c5988e7563dfb1c270696e3a255b",
+      "analyzedAt": "2026-12-21T11:23:34.531Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jeu Zelda gamecube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "130.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_00283_PhVDM1YV5PUjJZFmfz41xAXr/310x430/28212567.webp?s=625d2c563a433c1af33c6e17482161f816c3f499"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Four Swords Adventures",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "FR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Four Swords Adventures",
+        "visualPlatform": "GameCube",
+        "visualEdition": null,
+        "visualRegion": "FR",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jeu Zelda gamecube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "The Legend of Zelda: Four Swords Adventures",
+          "visualPlatform": "GameCube",
+          "visualEdition": null,
+          "visualRegion": "FR",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: Four Swords Adventures",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 130,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 130,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0077
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 130,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11247694005": {
+      "fingerprint": "4ab54cc1030c4ef3927d0b3b8eb4ef37bc45f6126174bcf0f73cd9e50869bd71",
+      "analyzedAt": "2026-12-21T11:23:22.228Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda nintendo nes + notice",
+        "advertisedPlatform": "NES",
+        "advertisedPrice": "90.00",
+        "currency": "EUR",
+        "description": "Zelda nintendo nes + notice - Bonjour,\n\nJe vends ce jeu Zelda classic series sur nintendo nes\n\nIl contient le jeu, la notice et le rangement\n\nLe prix est de 90€\n\nCordialement",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/02_00743_Ahi5N85jyqMFsRTxSFheeX6e/f800/6590e2cc.webp?s=5dc19b53c1ae6bb3dc4075a32119c1e1493123f5",
+          "https://images1.vinted.net/t/06_02673_XgFTewT2VZY7d92VtXgHGiUy/f800/5448f8fd.webp?s=a5f7febca410fb90ab75e9270b6fc87c050ec08e",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/02_00f4d_YmPtLN7WzwZ5JuKkwaLLXh7Y/f800/0d724b71.webp?s=74e36969b201525c11cec56afad3dc3fac92d166",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/privacy-options.31zplui0izilm.svg",
+          "https://images1.vinted.net/t/02_00743_Ahi5N85jyqMFsRTxSFheeX6e/310x430/6590e2cc.webp?s=b1b064f51c47bdade2e9f0b0445773bdac7518a0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda",
+            "platform": "NES",
+            "edition": "Classic Series",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo NES Game Dust Cover Sleeve",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda",
+        "visualPlatform": "NES",
+        "visualEdition": "Classic Series",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda nintendo nes + notice",
+          "advertisedPlatform": "NES",
+          "visualTitle": "The Legend of Zelda",
+          "visualPlatform": "NES",
+          "visualEdition": "Classic Series",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo NES Game Dust Cover Sleeve",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "edition": "Classic Series",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "per-item",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [
+          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 45,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": [
+            "component-specific-price"
+          ]
+        }
+      },
+      "blockingAutomatedValuation": false
     },
     "11284530174": {
       "fingerprint": "071b7756478655d789be3d56f7bafc92ad1fd8f9a73b3fb3ce5a18ab98dda5f6",
@@ -44196,146 +44751,6 @@
             "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11247694005": {
-      "fingerprint": "443236b18302dfe0e90006a2f89f431e397ed9b714e7cccc7f72399fbd6d9274",
-      "analyzedAt": "2026-12-17T16:24:12.524Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda nintendo nes + notice",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "90.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_00743_Ahi5N85jyqMFsRTxSFheeX6e/310x430/6590e2cc.webp?s=b1b064f51c47bdade2e9f0b0445773bdac7518a0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda",
-            "platform": "NES",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "NES Dust Sleeve",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda",
-        "visualPlatform": "NES",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.98,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda nintendo nes + notice",
-          "advertisedPlatform": "NES",
-          "visualTitle": "The Legend of Zelda",
-          "visualPlatform": "NES",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.98,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NES Dust Sleeve",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 90,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -254653,396 +255068,6 @@
         }
       },
       "blockingAutomatedValuation": false
-    },
-    "10589651669": {
-      "fingerprint": "9c364efe166885d67efd838326000ed1dab348b3f0bd28e83b8bef7a419c119f",
-      "analyzedAt": "2026-11-04T19:25:08.004Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 2 plaques métallique 30cmx20cm Zelda et link NES",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "13.00",
-        "currency": "EUR",
-        "description": "Lot de 2 plaques métallique 30cmx20cm Zelda et link NES - Lot de 2 plaques 30x20cm\n\nDans l’emballage d’origine - neuve",
-        "images": [
-          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/02_0107d_h9RBsX45ZU6FLKHcspXQgk2L/f800/19137318.webp?s=096aed0d339dbbfef1752ce38fe8babacff8f4cb",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/02_01293_gMCttht6nbfV2wo82Bqe3JWs/f800/d071bb11.webp?s=1f7281000ad1559a415d5665a72a2e858025123a",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/privacy-options.31zplui0izilm.svg",
-          "https://images1.vinted.net/t/02_0107d_h9RBsX45ZU6FLKHcspXQgk2L/310x430/19137318.webp?s=1f74ed7a019def29b37d6f0f51c0e65b0a0b3ef1"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "The Legend of Zelda Metal Sign",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Zelda II: The Adventure of Link Metal Sign",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lot of 2 Zelda metal signs",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 2 plaques métallique 30cmx20cm Zelda et link NES",
-          "advertisedPlatform": "NES",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda Metal Sign",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Zelda II: The Adventure of Link Metal Sign",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 13,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 6.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1538
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 13,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10657330629": {
-      "fingerprint": "65d73b473a58bcde68d0f76f60d24749d3dbed4f08fb8652657c6ba73d1ee5b1",
-      "analyzedAt": "2026-11-04T07:26:09.167Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot memory card PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "20.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/06_01107_8TwSaewDbUxNYWYZ2CFZwj7S/310x430/2a1acdfa.webp?s=4f2ba8170c4596083200a8e59d6c04895762bb49"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "PlayStation 1 Memory Card (Green)",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 1 Memory Card (Red)",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 1 Memory Card (White)",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 1 Memory Card (Dark Grey)",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 1 Memory Card (Red)",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "PS1 Memory Cards Lot",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 5,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot memory card PS1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": false
-    },
-    "10566122366": {
-      "fingerprint": "e3e8fd88286423256e81a081bc013144669250617725a1117e8cd4d9b4a5d17c",
-      "analyzedAt": "2026-11-04T07:26:05.856Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Cartouche pour Nintendo DS avec 11 jeux Zelda",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": "25.00",
-        "currency": "EUR",
-        "description": "Cartouche pour Nintendo DS avec 11 jeux Zelda - 📦 Nouveaux articles publiés régulièrement !\n\n➡️ Abonnez-vous à ma vitrine pour ne rien manquer de mes prochaines annonces !\n\n🛍️ OFFRES SUR LES LOTS Vous souhaitez plusieurs articles ? Je peux vous proposer une offre personnalisée en fonction du nombre d'articles choisis 😉\n\n🎮 Cartouche pour Nintendo DS avec 11 jeux Zelda\n\nRetrouvez 11 jeux de la célèbre saga The Legend of Zelda, issus de plusieurs consoles Nintendo.\n\n📋 LISTE DES JEUX INCLUS\n\n🔹 NES • The Legend of Zelda (EN) • Zelda II : The Adventure of Link (EN)\n\n🔹 SNES • The Legend of Zelda : A Link to the Past (FR)\n⚠️ Ce jeu se trouve et se lance depuis le dossier « snes », à la racine de la microSD.\n\n🔹 GB / GBC • The Legend of Zelda : Link's Awakening (FR) • The Legend of Zelda : Link's Awakening DX (FR) • The Legend of Zelda : Oracle of Ages (EN, FR, DE, ES, IT) • The Legend of Zelda : Oracle of Seasons (EN, FR, DE, ES, IT)\n\n🔹 GBA • The Legend of Zelda : A Link to the Past & Four Swords (EN, FR, DE, ES, IT) • The Legend of Zelda : The Minish Cap (EN, FR, DE, ES, IT)\n\n🔹 NDS • The Legend of Zelda : Phantom Hourglass (FR) • The Legend of Zelda : Spirit Tracks (FR)\n\n📌 ÉTAT ET INFORMATIONS\n\n👌 État : très bon état.\n\n📸 Merci de consulter attentivement les photos : elles font partie intégrante de la description et permettent de voir précisément ce qui est vendu.\n\n🧹 Chaque article est vérifié et nettoyé avant l'envoi, puis soigneusement emballé pour être bien protégé pendant le transport.\n\n🚚 Expédition rapide et soignée.\n\n💬 Une question ? Besoin d'une information complémentaire ? N'hésitez pas à m'envoyer un message, je vous répondrai avec plaisir !\n\n🛒 Découvrez également le reste de ma vitrine ! Mes articles sont généralement classés par thème pour faciliter votre recherche. N'hésitez pas à créer un lot pour profiter d'une offre personnalisée.",
-        "images": [
-          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/06_02233_NZPAAmDh9BJPoDDXzG7CYNJP/f800/b8196a75.webp?s=26b0e0f40a0d23d5ccf8a18e9873e665e7defc40",
-          "https://images1.vinted.net/t/02_007aa_Hd96RGbQqbrUjFm18rZjynaP/f800/aef7ade0.webp?s=1085df0431a0bce3f5ba686079ce85d26cff2a5d",
-          "https://images1.vinted.net/t/05_004b0_xi3AxThGP4PfG1j2FtYPWvPy/f800/beefa2bc.webp?s=d6741bc2d8b4d1de26e299bb130c9902af1054cd",
-          "https://images1.vinted.net/t/02_0043f_VV1EMpTxd2oVinV2v9iadGMi/f800/781ae138.webp?s=c4da0bfd99e90dbbb93791fb65d9258d4afde6ef",
-          "https://images1.vinted.net/t/05_00877_BBWu34BBRfCUnM6KKn1Z39vL/f800/9ef77bbc.webp?s=b44b4de6e7ced6855e42a2a14e14b18048d4c64b",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/02_014d4_uMjHk3igJPQqZ1EZjAN392QU/f800/1a6b04ec.webp?s=07641e80857af9cb8b497f63e58ae221f8933b25",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://images1.vinted.net/t/06_02233_NZPAAmDh9BJPoDDXzG7CYNJP/310x430/b8196a75.webp?s=3d981bd606d8f98d08a6a4d21b6916db00cc6620"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 11,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda 11-in-1 multicart",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 5,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Cartouche pour Nintendo DS avec 11 jeux Zelda",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": true
     }
   }
 }
