@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-21T14:34:23.412Z
+Generated: 2026-12-21T15:23:29.970Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 5; selected 5; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -461,7 +461,7 @@ Reconciled: eligible true; selected true; deferred true
 | [PS2 lote de jogos](https://www.olx.pt/d/anuncio/ps2-lote-de-jogos-IDJLtSj.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
 | [Lote de jogos Ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDJLtTZ.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
 | [The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html) | Zelda, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | Pass | detail-queue-capacity |
-| [Consola Nintendo Wii Preta c/ 200 Jogos + EXTRAS](https://www.olx.pt/d/anuncio/consola-nintendo-wii-preta-c-200-jogos-extras-IDJLJ2H.html) | Bundles, High Priority | 2026-12-21T08:25:33.367Z | 2026-12-21T11:32:12.293Z | 3.111 | 1 | Pass | partial-bundle-coverage |
+| [Consola Nintendo Wii Preta c/ 200 Jogos + EXTRAS](https://www.olx.pt/d/anuncio/consola-nintendo-wii-preta-c-200-jogos-extras-IDJLJ2H.html) | Bundles, High Priority | 2026-12-21T08:25:33.367Z | 2026-12-21T11:32:12.293Z | 3.111 | 1 | — | detail-queue-capacity |
 | [Lote 9 Jogos FIFA PS2 (2003 a 2011) - Coleção Completa PlayStation 2 PAL](https://www.olx.pt/d/anuncio/lote-9-jogos-fifa-ps2-2003-a-2011-coleo-completa-playstation-2-pal-IDJIbsw.html) | PS1/PS2, Bundles, High Priority | 2026-12-20T11:25:33.607Z | 2026-12-20T14:31:48.534Z | 3.104 | 1 | — | detail-queue-capacity |
 | [Excelente coleção jogos PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html) | PS1/PS2, High Priority | 2026-12-13T20:24:35.057Z | 2026-12-13T23:30:43.919Z | 3.102 | 1 | Pass | detail-queue-capacity |
 | [Consola Nintendo Wii Branca c/ 200 Jogos + EXTRAS](https://www.olx.pt/d/anuncio/consola-nintendo-wii-branca-c-200-jogos-extras-IDJLv8D.html) | Bundles, High Priority | 2026-12-17T02:23:53.949Z | 2026-12-17T05:29:44.525Z | 3.097 | 1 | — | detail-queue-capacity |
@@ -525,9 +525,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 3
-- **Current post-deploy instrumented rows:** 3
-- **Persisted snapshot/history rows considered:** 1253
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1255
 - **Known timing timelines (historical + rigorous):** 873
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 809
@@ -547,11 +547,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 3
-- **fresh_unattempted_selected:** 3
+- **fresh_unattempted_total:** 6
+- **fresh_unattempted_selected:** 6
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -565,20 +565,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 2
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 2
-- **retry_selected_share:** 0.4
+- **retry_selected_total:** 1
+- **retry_selected_share:** 0.1429
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 4 | 0.01 | 0.01 | 3.01 | 3.01 |
-| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 6 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 102 | 3.13 | 7.85 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 20 | 6.14 | 15.18 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 809 | 6.1 | 21.59 | 71.96 | 1752.08 |
