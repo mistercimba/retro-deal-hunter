@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T23:23:15.815Z",
-    "sourceReviewGeneratedAt": "2026-12-20T23:22:17.559Z",
-    "sourceCandidatesGeneratedAt": "2026-12-20T23:21:17.764Z",
+    "generatedAt": "2026-12-21T07:24:12.427Z",
+    "sourceReviewGeneratedAt": "2026-12-21T07:23:32.274Z",
+    "sourceCandidatesGeneratedAt": "2026-12-21T07:21:32.141Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 53,
-    "visualInputCount": 54,
+    "freshCandidateInputCount": 157,
+    "visualInputCount": 158,
     "enabled": true,
-    "eligibleCount": 54,
+    "eligibleCount": 158,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 51,
-      "bundle": 1,
-      "other": 0
+      "zelda-other": 15,
+      "gamecube": 26,
+      "ps1-ps2": 87,
+      "bundle": 18,
+      "other": 11
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "zelda-other": 1,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 48,
-      "bundle": 0,
-      "other": 0
+      "zelda-other": 14,
+      "gamecube": 24,
+      "ps1-ps2": 86,
+      "bundle": 17,
+      "other": 11
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 48,
+    "deferredByBudget": 152,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,31 +73,31 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 4,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11279812550",
-      "title": "Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie",
-      "price": "15.00",
+      "listingId": "11274741761",
+      "title": "Nintendo Zelda Nes – Notice nes-zl-fah originale",
+      "price": "39.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11279812550-lot-pieces-coque-nintendo-gamecube-violette-indigo-dol-001-visserie",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11274741761-nintendo-zelda-nes-notice-nes-zl-fah-originale",
       "components": [
         {
-          "label": "Nintendo GameCube Shell and Screws",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "The Legend of Zelda manual",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -107,38 +107,36 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Shell and Screws",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda manual",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 39,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 39,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0256
         },
         "evidence": {
           "positive": {
@@ -147,35 +145,30 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 39,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8291ba0f2634d808e7dd120ea70efd220b36bc775774430da6f606552e5f416a"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e896df1604903dc62c1d7054ad0a98f5b65b4625748e85ce92e6b0a90ae94ed2"
     },
     {
       "source": "vinted",
-      "listingId": "11281993162",
-      "title": "PlayStation 2 (PS2) PAL – Medal of Honor : Soleil Levant",
-      "price": "5.00",
+      "listingId": "11269132237",
+      "title": "The Legend of Zelda The Wind Waker Limited Edition GameCube",
+      "price": "110.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11281993162-playstation-2-ps2-pal-medal-of-honor-soleil-levant",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11269132237-the-legend-of-zelda-the-wind-waker-limited-edition-gamecube",
       "components": [
         {
-          "label": "Medal of Honor: Soleil Levant",
+          "label": "The Legend of Zelda: The Wind Waker Limited Edition",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Limited Edition",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -190,8 +183,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Medal of Honor: Soleil Levant",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: The Wind Waker Limited Edition",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -215,13 +209,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 110,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 110,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0091
         },
         "evidence": {
           "positive": {
@@ -230,7 +224,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -238,23 +232,95 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "760b1c3f2cfe1062f5aa407ce42cd97656b6649a015cc007386e6c230774b203"
+      "visualInputFingerprint": "f2eb04502f022271e1126ac0d131c27274d6ed2bded46eeb9bf2c975bdc19848"
     },
     {
       "source": "vinted",
-      "listingId": "11282280774",
-      "title": "Jeu World Soccer – Sega Master System (The Mega Cartridge) en boîte sans notice",
-      "price": "8.00",
+      "listingId": "8367667787",
+      "title": "Lot De Jeux Nintendo Gamecube - B40.",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11282280774-jeu-world-soccer-sega-master-system-the-mega-cartridge-en-boite-sans-notice",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/8367667787",
       "components": [
         {
-          "label": "World Soccer",
+          "label": "Le Monde de Narnia",
           "type": "game",
-          "platform": "Master System",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Le Monde de Nemo",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Fantastiques",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Indestructibles",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Peter Jackson's King Kong",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SSX Tricky",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -264,12 +330,96 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "World Soccer",
-            "platform": null,
+            "title": "Le Monde de Narnia",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Le Monde de Nemo",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Fantastiques",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Indestructibles",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Peter Jackson's King Kong",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SSX Tricky",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -282,24 +432,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 7,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 7,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 11.43,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.0875
         },
         "evidence": {
           "positive": {
@@ -308,15 +454,146 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "12a38cf59879f576da307082aa13caa45b13b8208851f8cb894cfff46a542a69"
+      "visualInputFingerprint": "4021df38347b62b27eb30a6c61a55b732231f9852fa269d07b95b9fb5bde353a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11272625951",
+      "title": "Nintendo Game Cube Nero Argentato Console testato Controller originale",
+      "price": "89.90",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11272625951-nintendo-game-cube-nero-argentato-console-testato-controller-originale",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 89.9,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 29.97,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0334
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 89.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "790845afd5f5609741c4443a12efc847c6fed6a73ba498d0ec569d9c25a27743"
     }
   ]
 }

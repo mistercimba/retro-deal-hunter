@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-21T05:32:24.514Z
+Generated: 2026-12-21T07:24:30.058Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 1; selected 1; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 19; selected 19; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -466,6 +466,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote de 12 Jogos PS3 Originais (Far Cry 4, SEGA Mega Drive, FIFA Street, etc.)](https://www.olx.pt/d/anuncio/lote-de-12-jogos-ps3-originais-far-cry-4-sega-mega-drive-fifa-street-etc-IDJIbkr.html) | Bundles, High Priority | 2026-12-20T14:25:59.806Z | 2026-12-20T17:31:41.949Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Lote jogos PS2 — GTA San Andreas, GTA III, Dragon Ball Tenkaichi 3, Tartarugas Ninja](https://www.olx.pt/d/anuncio/lote-jogos-ps2-gta-san-andreas-gta-iii-dragon-ball-tenkaichi-3-tartarugas-ninja-IDJLGdo.html) | PS1/PS2, Bundles, High Priority | 2026-12-20T14:25:59.806Z | 2026-12-20T17:31:41.949Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Lote pack jogos guerra ps2](https://www.olx.pt/d/anuncio/lote-pack-jogos-guerra-ps2-IDJ8h6Q.html) | PS1/PS2, Bundles, High Priority | 2026-12-20T14:25:59.806Z | 2026-12-20T17:31:41.949Z | 3.095 | 1 | Pass | detail-queue-capacity |
+| [369 JOGOS Game Boy Advance e SP](https://www.olx.pt/d/anuncio/369-jogos-game-boy-advance-e-sp-IDJzz12.html) | Bundles, High Priority | 2026-12-20T14:25:59.806Z | 2026-12-20T17:31:41.949Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Estufa - Trash pack - Skylanders (GIANTS-WII U)](https://www.olx.pt/d/anuncio/estufa-trash-pack-skylanders-giants-wii-u-IDJLn01.html) | Bundles, High Priority | 2026-12-15T02:23:58.407Z | 2026-12-15T05:29:38.905Z | 3.095 | 1 | Pass | detail-queue-capacity |
 | [Coleção Nintendo Switch Colecionador \| Zelda, Metroid, Amiibos, Edições Especiais](https://www.olx.pt/d/anuncio/coleo-nintendo-switch-colecionador-zelda-metroid-amiibos-edies-especiais-IDJpcXp.html) | Zelda, Bundles, High Priority | 2026-12-14T14:25:22.984Z | 2026-12-14T17:30:55.267Z | 3.092 | 1 | Pass | detail-queue-capacity |
@@ -520,33 +521,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1246
-- **Known timing timelines (historical + rigorous):** 866
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1248
+- **Known timing timelines (historical + rigorous):** 867
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 802
+- **Unique post-deploy instrumented timelines:** 803
 - **Complete T0 → T4 timelines:** 102 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 802 | 102 | 28.5% | 71.959 | 77.04 |
-| High Priority | 719 | 80 | 29.9% | 60.126 | 50.153 |
+| All eligible | 803 | 102 | 28.5% | 71.959 | 77.04 |
+| High Priority | 720 | 80 | 29.9% | 59.986 | 50.153 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 213 | 67 | 58.2% | 6.144 | 12.167 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 237 | 0 | 18.1% | 78.009 | 108.142 |
-| Bundles | 499 | 16 | 20.2% | 66.127 | 144.226 |
+| Bundles | 500 | 16 | 20.2% | 66.127 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 1
-- **selected_total:** 1
+- **eligible_total:** 19
+- **selected_total:** 19
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 1
-- **fresh_unattempted_selected:** 1
+- **fresh_unattempted_total:** 19
+- **fresh_unattempted_selected:** 19
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -572,12 +573,12 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 1 | 0.01 | 0.01 | 0.01 | 0.01 |
-| queue_to_first_valuation_attempt | 1 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 19 | 0 | 0 | 0 | 0.01 |
+| queue_to_first_valuation_attempt | 19 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 102 | 3.13 | 7.85 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 20 | 6.14 | 15.18 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 802 | 6.1 | 18.1 | 71.96 | 1752.08 |
-| t1_to_t2_detail_fetch | 802 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 803 | 6.1 | 18.1 | 71.96 | 1752.08 |
+| t1_to_t2_detail_fetch | 803 | 0.03 | 0.05 | 0.07 | 329.99 |
 | t2_to_t3_first_reference | 102 | 0.06 | 0.08 | 0.12 | 99.04 |
 | t3_to_t4_final_decision | 102 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 322 | 6.18 | 36.17 | 77.04 | 1752.13 |

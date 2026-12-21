@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-20T23:22:17.559Z
+Generated: 2026-12-21T07:23:32.274Z
 Detail provider: direct-browser
-New candidates received: 55
+New candidates received: 198
 Carried from previous queue: 299
-Review queue considered: 354
-Uncached candidates before retention: 354
+Review queue considered: 497
+Uncached candidates before retention: 494
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 54 (0 stale + 54 over capacity)
+Evicted by queue retention: 194 (0 stale + 194 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo | 89.00 EUR | — | NES confirmed | zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo - ✨ ZELDA II – THE ADVENTURE OF LINK – GOLD CARTRIDGE ✨ Magnifique cartouche dorée d'époque du deuxième volet de la l… | — | [Open on Vinted](https://www.vinted.pt/items/10953351299-zelda-ii-the-adventure-of-link-nes-cartouche-doree-fra-fah-avec-etui-nintendo) |
+| Zelda NES | Nintendo Zelda Nes – Notice nes-zl-fah originale | 39.00 EUR | — | NES confirmed | Nintendo Zelda Nes – Notice nes-zl-fah originale - Notice originale Nintendo de The Legend of Zelda sur NES – Version française FAH. Authentique documentation d'origine Nintendo / Bandai, référence N… | — | [Open on Vinted](https://www.vinted.pt/items/11274741761-nintendo-zelda-nes-notice-nes-zl-fah-originale) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Zelda Nes – Notice nes-zl-fah originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes + notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -202,8 +201,8 @@ Terminal detail failures evicted: 0
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -247,6 +246,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette de jeu pour console game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -254,7 +254,6 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube et carte de garantie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
@@ -307,21 +306,28 @@ Terminal detail failures evicted: 0
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 cartes mémoire nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 cartes mémoire nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console game cube avec une manette — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux de PS2. — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote 3 juegos PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot De Jeux Nintendo Gamecube - B40. — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo game cube manette et jeu — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot de 2 manettes PlayStation aucune négociation — Obvious non-game/accessory/packaging listing
+- PS4 lot Crash Bandicoot Trilogy + The Last Guardian Playstation 4 — Explicit unsupported platform in title
+- Pack PS4 Slim 1To + 3 manettes + casque + clavier souris + 6 jeux — Explicit unsupported platform in title
