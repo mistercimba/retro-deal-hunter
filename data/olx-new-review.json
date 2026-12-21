@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T11:26:13.286Z",
+    "generatedAt": "2026-12-21T14:26:18.585Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83233,
-      "rotationOffset": 27,
+      "rotationSlot": 83234,
+      "rotationOffset": 6,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 264,
+    "feedbackSuppressedCount": 237,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 90,
-      "terminal-card:unsupported-platform": 164,
-      "terminal-card:per-item-catalogue": 7,
-      "terminal-card:wanted-only": 3
+      "terminal-card:standalone-accessory": 81,
+      "terminal-card:unsupported-platform": 146,
+      "terminal-card:per-item-catalogue": 8,
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1501,
-    "candidates": 2,
-    "eligible": 78,
-    "newCandidates": 2,
+    "directLinksFound": 1570,
+    "candidates": 3,
+    "eligible": 103,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 20257,
-    "reviewQueueRemaining": 20257,
+    "detailDeferred": 20203,
+    "reviewQueueRemaining": 20203,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,8 +96,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 3,
+          "uniqueIds": 83,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 75,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -162,8 +162,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 88,
-          "seenStreak": 0,
+          "uniqueIds": 87,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,30 +257,52 @@
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -290,19 +312,41 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 16,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -312,8 +356,19 @@
           "truncated": true
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -323,8 +378,19 @@
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 5,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -334,30 +400,19 @@
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Sega",
+          "query": "consola sega",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 46,
-          "seenStreak": 7,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 44,
@@ -367,85 +422,19 @@
           "truncated": true
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Sega",
+          "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 5,
+          "uniqueIds": 35,
+          "seenStreak": 4,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 88,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 97,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 5,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -455,12 +444,23 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
           "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,30 +469,30 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 4,
-      "completedThisRun": 88,
-      "cacheHitsThisRun": 86,
+      "queuedForVisual": 92,
+      "attemptedListings": 5,
+      "completedThisRun": 92,
+      "cacheHitsThisRun": 87,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 21,
+      "imagesSelected": 25,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 99764,
+      "elapsedMs": 38403,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 7,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 4,
-        "fallbackApiRequests": 2,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 0,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 1,
         "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
@@ -500,17 +500,16 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 170,
-        "deferred": 2
+        "completed": 249
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "priceDropCount": 1,
+    "notifiablePriceDropCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -563,7 +562,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Wii Console Black",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Remote Black",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Remote White",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -584,9 +629,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Wii",
       "identifiedTarget": "Wii",
@@ -596,8 +640,8 @@
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "overlapTerms": [
             "wii"
           ],
@@ -605,6 +649,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 90,
       "effectivePrice": 110,
@@ -623,12 +668,8 @@
           "query": "consola nintendo jogos"
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
-        },
-        {
           "label": "Console Lead",
-          "query": "super nintendo consola"
+          "query": "nintendo wii consola"
         }
       ],
       "verdict": "REVIEW",
@@ -666,37 +707,37 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLBD7",
-      "url": "https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-the-sims-IDJLBD7.html",
-      "title": "Jogo para a consola Playstation 2 PS2 The Sims",
-      "description": "Jogo para a consola Playstation 2 PS2 The Sims Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
+      "id": "IDJLBqy",
+      "url": "https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-pro-evolution-soccer-5-IDJLBqy.html",
+      "title": "Jogo para a consola Playstation 2 PS2 Pro Evolution Soccer 5",
+      "description": "Jogo para a consola Playstation 2 PS2 Pro Evolution Soccer 5 Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
       "price": 3,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zyf1q6ro41e1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0gdpv3bh0gq81-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zyf1q6ro41e1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pgjgg3hk31oo1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iv4bw0abs4gt2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/70g093mik1zg-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zyf1q6ro41e1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0gdpv3bh0gq81-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/32icly5493hb1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rwjiqxzsjrnt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r7w1exst6rib1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0gdpv3bh0gq81-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T11:34:17.706Z",
+      "fetchedAt": "2026-12-21T14:33:39.675Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo para a consola Playstation 2 PS2 The Sims",
+        "advertisedTitle": "Jogo para a consola Playstation 2 PS2 Pro Evolution Soccer 5",
         "advertisedPlatform": "PS2",
         "advertisedPrice": 3,
         "currency": "EUR",
-        "description": "Jogo para a consola Playstation 2 PS2 The Sims Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
+        "description": "Jogo para a consola Playstation 2 PS2 Pro Evolution Soccer 5 Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zyf1q6ro41e1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pgjgg3hk31oo1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iv4bw0abs4gt2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/70g093mik1zg-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zyf1q6ro41e1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0gdpv3bh0gq81-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/32icly5493hb1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rwjiqxzsjrnt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r7w1exst6rib1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0gdpv3bh0gq81-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -711,11 +752,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Sims",
+            "label": "Pro Evolution Soccer 5",
             "platform": "PS2",
             "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 1,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -726,11 +767,11 @@
           },
           {
             "type": "game",
-            "label": "The Sims",
+            "label": "Pro Evolution Soccer 5",
             "platform": "PS2",
             "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 1,
             "sourceImageIndex": 3,
             "count": 0,
             "excluded": false,
@@ -740,22 +781,22 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "The Sims",
+        "visualTitle": "Pro Evolution Soccer 5",
         "visualPlatform": "PS2",
         "visualEdition": "Platinum",
         "visualRegion": "PAL",
-        "visualConfidence": 0.99,
+        "visualConfidence": 1,
         "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo para a consola Playstation 2 PS2 The Sims",
+          "advertisedTitle": "Jogo para a consola Playstation 2 PS2 Pro Evolution Soccer 5",
           "advertisedPlatform": "PS2",
-          "visualTitle": "The Sims",
+          "visualTitle": "Pro Evolution Soccer 5",
           "visualPlatform": "PS2",
           "visualEdition": "Platinum",
           "visualRegion": "PAL",
-          "visualConfidence": 0.99,
+          "visualConfidence": 1,
           "status": "confirmed",
           "reasons": []
         },
@@ -845,16 +886,207 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-18T20:25:12.865Z",
-        "detailSelectedAt": "2026-12-21T11:32:12.293Z",
-        "detailFetchedAt": "2026-12-21T11:34:17.706Z",
+        "detailSelectedAt": "2026-12-21T14:31:35.743Z",
+        "detailFetchedAt": "2026-12-21T14:33:39.675Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 21
+        "detailDeferredRunsBeforeSelection": 22
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJITZ4",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJITZ4.html",
+      "title": "Zelda Breath of the Wild",
+      "description": "The Legnde of Zelda: Breath of the Wild para a Nintendo Switch.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5zhoqzq0olf7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fop2xvi6bt2l3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0dy0a2q489i-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:33:36.598Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Breath of the Wild",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "The Legnde of Zelda: Breath of the Wild para a Nintendo Switch.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5zhoqzq0olf7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fop2xvi6bt2l3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0dy0a2q489i-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Breath of the Wild",
+          "advertisedPlatform": null,
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-21T14:26:18.585Z",
+        "detailSelectedAt": "2026-12-21T14:31:35.743Z",
+        "detailFetchedAt": "2026-12-21T14:33:36.598Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 50,
+        "currentPrice": 40,
+        "dropAmount": 10,
+        "dropPercent": 20,
+        "detectedAt": "2026-12-21T14:26:18.585Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJITZ4",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-21T14:26:18.585Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "other",
+          "specialHardware": false
+        }
       }
     }
   ],
-  "generationId": "234106a5-9d62-485b-9cce-4d09a18fbdd8"
+  "generationId": "b067bff4-28a1-4e5e-9fc2-76726c0129ac"
 }

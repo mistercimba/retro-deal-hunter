@@ -1,16 +1,208 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-21T11:26:13.286Z",
+    "generatedAt": "2026-12-21T14:26:18.585Z",
     "marketplace": "OLX",
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "priceDropCount": 1,
+    "notifiablePriceDropCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "234106a5-9d62-485b-9cce-4d09a18fbdd8"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJITZ4",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJITZ4.html",
+      "title": "Zelda Breath of the Wild",
+      "description": "The Legnde of Zelda: Breath of the Wild para a Nintendo Switch.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5zhoqzq0olf7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fop2xvi6bt2l3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0dy0a2q489i-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-21T14:33:36.598Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Breath of the Wild",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "The Legnde of Zelda: Breath of the Wild para a Nintendo Switch.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5zhoqzq0olf7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fop2xvi6bt2l3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0dy0a2q489i-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/krw9iuhwoxup3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Breath of the Wild",
+          "advertisedPlatform": null,
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-21T14:26:18.585Z",
+        "detailSelectedAt": "2026-12-21T14:31:35.743Z",
+        "detailFetchedAt": "2026-12-21T14:33:36.598Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 50,
+        "currentPrice": 40,
+        "dropAmount": 10,
+        "dropPercent": 20,
+        "detectedAt": "2026-12-21T14:26:18.585Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJITZ4",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-21T14:26:18.585Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "other",
+          "specialHardware": false
+        }
+      }
+    }
+  ],
+  "generationId": "b067bff4-28a1-4e5e-9fc2-76726c0129ac"
 }
