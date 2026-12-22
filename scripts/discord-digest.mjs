@@ -6,7 +6,11 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
+import { consoleVerdict, searchedConsoles } from './listing-console.mjs';
 import { isCutListing, isJapanese, isPackagingOnly } from './listing-cut.mjs';
+import { isReproduction } from './listing-text-signals.mjs';
+import { normalize as normalizeListing } from './targets/vinted-text.mjs';
+import { obviousNoise } from './triage.mjs';
 import { loadCexReference } from './wishlist-price-reference.mjs';
 import { reportUrl } from './collection-links.mjs';
 
@@ -61,6 +65,8 @@ const PLATFORM_ALIASES = Object.freeze({
 const STOPWORDS = new Set(['the', 'of', 'and', 'a', 'an', 'de', 'do', 'da', 'e', 'le', 'la', 'les', 'el', 'edition', 'edicao', 'pal', 'version', 'legend']);
 const normalize = (text) => String(text ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 export const platformKey = (value) => PLATFORM_ALIASES[normalize(value)] ?? null;
+/** The Collection may write «Sony PlayStation 2». */
+export const consoleKey = (platform) => platformKey(platform) ?? platformKey(String(platform ?? '').replace(/^\s*sony\s+/i, ''));
 const titleTokens = (title) => normalize(title).split(' ').filter((t) => t && !STOPWORDS.has(t) && (t.length >= 2 || /\d/.test(t)));
 
 // The owner asked for no Magic: The Gathering alerts (02/12). General searches can still
@@ -71,7 +77,7 @@ export function isMagicCards(item) {
 }
 
 export function compileWishlist(targets = []) {
-  return targets.map((t) => ({ title: t.title, platform: platformKey(t.platform), tokens: titleTokens(t.title), priority: t.priority, ceilingEur: t.ceilingEur }))
+  return targets.map((t) => ({ title: t.title, platform: consoleKey(t.platform), platformName: t.platform, tokens: titleTokens(t.title), priority: t.priority, ceilingEur: t.ceilingEur }))
     .filter((t) => t.tokens.length > 0);
 }
 
@@ -81,6 +87,71 @@ export function wishlistMatch(wishlist, title, platform) {
   const words = new Set(normalize(title).split(' '));
   const listingPlatform = platformKey(platform);
   return wishlist.find((t) => t.tokens.every((token) => words.has(token)) && !(t.platform && listingPlatform && t.platform !== listingPlatform)) ?? null;
+}
+
+/** 'hit' | 'confirm' (title does not name the console) | null */
+export function judgeListing(target, item) {
+  const title = String(item?.title ?? '');
+  const price = Number(item?.price);
+  if (!item?.id || !title || !Number.isFinite(price) || price <= 0 || (item.currency && item.currency !== 'EUR')) return null;
+  if (target.ceilingEur != null && price > Number(target.ceilingEur)) return null;
+  if (!wishlistMatch([target], title, null)) return null;
+  if (isCutListing(title) || isMagicCards(item) || obviousNoise(normalizeListing(title))) return null;
+  if (/^\s*(?:compro|procuro|troco)\b/i.test(title)) return null;
+  const verdict = consoleVerdict(target, title);
+  return verdict === 'confirmed' ? 'hit' : verdict === 'unknown' ? 'confirm' : null;
+}
+
+// --- Wishlist games whose title does not name the console (#61) ---------------------------
+// The triage drops these listings, because the console cannot be proved. For a Wishlist game they are
+// kept when the listing text names its console, or when a search for that console found them; in the
+// second case the line says «por confirmar». A title or description naming only another console never passes.
+// Stricter than the usual match, because less is known: «Max Payne 2» is not the wanted «Max Payne».
+const NOT_THE_GAME = /\bporta[- ]?chaves\b|^\s*(?:manettes?|comandos?|controllers?|amiibos?)\b/i;
+const sequelNumbers = (text) => normalize(String(text ?? '').replace(/\b\d+\s*\/\s*10\b/g, ' ')).split(' ').filter((word) => /^(?:[2-9]|ii|iii|iv|vi|vii|viii|ix)$/.test(word));
+const otherSequel = (target, title) => { const own = new Set(sequelNumbers(target.title)); return sequelNumbers(title).some((number) => !own.has(number)); };
+const UNCONFIRMED_ONLY = 'Supported platform not confirmed from listing content';
+
+/** `items`: { id, title, price, currency, url, description?, searches }. */
+export function wishlistWithoutConsole(wishlist, items) {
+  const found = [];
+  for (const item of items) {
+    if (NOT_THE_GAME.test(item.title) || isReproduction(item.title, item.description)) continue;
+    const searched = searchedConsoles(item.searches);
+    let best = null;
+    for (const match of wishlist ?? []) {
+      if (!match.platform || judgeListing(match, item) !== 'confirm' || otherSequel(match, item.title)) continue;
+      const verdict = consoleVerdict(match, `${item.title}\n${item.description ?? ''}`);
+      if (verdict === 'confirmed') { best = { item, match, confirmed: true }; break; }
+      if (verdict === 'unknown' && !best && searched.has(match.platform)) best = { item, match, confirmed: false };
+    }
+    if (best) found.push(best);
+  }
+  return found;
+}
+
+/** New Vinted listings of the run that the triage left out of the fresh delta. */
+export function vintedLeftOut(raw, delta, runStartedAt) {
+  if (!isFresh(raw?.meta?.generatedAt, runStartedAt)) return [];
+  const published = new Set((delta?.items ?? []).map((item) => String(item.listingId)));
+  return (raw.items ?? []).filter((item) => item?.id && !published.has(String(item.id)))
+    .map((item) => ({ source: 'vinted', id: item.id, title: item.title, price: item.price, currency: item.currency, url: item.url, searches: item.searchMatches }));
+}
+
+/** OLX listings first met in this run: opened ones without a proved console, and cards still waiting to be opened. */
+export function olxLeftOut(candidates, queue, seen, runStartedAt) {
+  const started = Date.parse(runStartedAt);
+  const metBefore = (id) => [queue?.timings?.[id]?.firstDirectObservedAt, seen?.ids?.[id]?.firstSeenAt].some((at) => Date.parse(at ?? '') < started);
+  const row = (item, at) => (Date.parse(at ?? '') >= started && !metBefore(item.id)
+    ? [{ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', price: item.effectivePrice ?? item.price, currency: item.currency, url: item.url, searches: (item.searchMatches ?? []).map((match) => match.query) }]
+    : []);
+  const opened = (candidates?.items ?? []).filter((item) => item?.platform === 'Unconfirmed' && !item.detailError
+    && (item.rejectReasons ?? []).every((reason) => reason === UNCONFIRMED_ONLY));
+  const handled = new Set((candidates?.items ?? []).filter((item) => !item.detailError).map((item) => String(item.id)));
+  return [
+    ...opened.flatMap((item) => row(item, item.dealTiming?.firstDirectObservedAt)),
+    ...Object.values(queue?.entries ?? {}).filter((entry) => !handled.has(String(entry.id))).flatMap((entry) => row(entry, entry.firstDiscoveredAt)),
+  ];
 }
 
 const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '🎯 ' : '');
@@ -119,6 +190,7 @@ export async function readFeedbackDecisions({ token, url = 'https://retro-collec
 // alert (discord-natural-alerts.mjs) and are not repeated here.
 // A run with nothing on that list sends no message at all (QUIET_WHEN_EMPTY).
 export const QUIET_WHEN_EMPTY = true;
+const UNCONFIRMED_NOTE = ' por confirmar';
 const MAX_WISHLIST = 8;
 const MAX_WATCHED = 5;
 const MAX_CEX_DEALS = 3;
@@ -158,7 +230,7 @@ const finish = (label, at, counts, lines) => {
 };
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
-function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference }) {
+function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [] }) {
   const shown = new Set();
   const lines = [];
   const counts = { wishlist: 0, watched: 0, deals: 0 };
@@ -184,6 +256,18 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
     lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${check.note}${report(source, item.id)}`);
   }
   counts.wishlist = wished.length;
+
+  // After the certain ones, so they never take their place. Not in the Ofertas page: no «reportar» link.
+  const withoutConsole = wishlistWithoutConsole(wishlist, leftOut.filter((item) => !shown.has(String(item.id)) && !isHidden(feedback, keyOf(source, item.id))))
+    .map((w) => ({ ...w, check: priceCheck(w.match, w.item, w.item.price, reference) }))
+    .filter((w) => w.check.ok)
+    .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || Number(a.item.price) - Number(b.item.price))
+    .slice(0, MAX_WISHLIST - counts.wishlist);
+  for (const { item, match, confirmed, check } of withoutConsole) {
+    shown.add(String(item.id));
+    lines.push(`🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`);
+  }
+  counts.wishlist += withoutConsole.length;
 
   // Price drops only for a Wishlist game under the ceiling or a listing the owner follows.
   if (isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) {
@@ -214,20 +298,22 @@ export function vintedDeltaItems(delta) {
 }
 
 // --- Digests per source ------------------------------------------------------------------------
-export function buildVintedDigest({ delta, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
+export function buildVintedDigest({ delta, raw = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
   const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id)));
-  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reference });
+  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reference,
+    leftOut: vintedLeftOut(raw, delta, runStartedAt) });
 }
 
-export function buildOlxDigest({ candidates, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
+export function buildOlxDigest({ candidates, queue = null, seen = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
   const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
     && !String(item?.verdict ?? '').startsWith('REJECT') && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
     .map((item) => ({ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url }));
-  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reference });
+  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reference,
+    leftOut: olxLeftOut(candidates, queue, seen, runStartedAt) });
 }
 
 const CEX_LABELS = Object.freeze({
@@ -298,11 +384,12 @@ async function readJson(root, file) {
 export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
   const reference = source !== 'cex' && wishlist.length ? await loadCexReference(path.join(root, 'data/reference/cex-pt-catalog.json')) : null;
   if (source === 'vinted') {
-    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'),
+    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), raw: await readJson(root, 'data/new.json'),
       priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reference });
   }
   if (source === 'olx') {
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'),
+      queue: await readJson(root, 'data/olx-review-queue.json'), seen: await readJson(root, 'data/olx-seen.json'),
       priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback, reference });
   }
   if (source === 'cex') {
@@ -382,7 +469,7 @@ async function main([command, ...args]) {
   if (!content) { console.log(`Nothing from the Wishlist, followed or very cheap in this ${source} run; nothing sent.`); return; }
   if (process.env.DIGEST_DRY_RUN === 'true') { console.log(splitDiscord(content).join('\n───\n')); return; }
   const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content });
-  console.log(`Discord digest for ${source}: HTTP ${status}, ${splitDiscord(content).length} message(s), ${content.length} characters.`);
+  console.log(`Discord digest for ${source}: HTTP ${status}, ${splitDiscord(content).length} message(s), ${content.length} characters, ${content.split(UNCONFIRMED_NOTE).length - 1} with the console to confirm.`);
   if (status < 200 || status >= 300) process.exitCode = 1;
 }
 

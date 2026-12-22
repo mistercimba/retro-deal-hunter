@@ -181,6 +181,61 @@ assert.equal(cli2.status, 0, cli2.stderr);
 assert.match(cli2.stdout, /nothing sent/);
 console.log('Discord digest CLI tests passed.');
 
+// #61: Wishlist games whose title does not name the console.
+{
+  const { compileWishlist: compile, consoleKey } = await import('./discord-digest.mjs');
+  assert.equal(consoleKey('Sony PlayStation 2'), 'ps2');
+  const games = compile([
+    { title: 'The Legend of Zelda: Oracle of Ages', platform: 'Game Boy Color', priority: 'Alta', ceilingEur: null },
+    { title: 'Max Payne', platform: 'PS2', priority: 'Alta', ceilingEur: null },
+    { title: 'Max Payne', platform: 'GBA', priority: 'Alta', ceilingEur: null },
+    { title: 'Def Jam: Fight for NY', platform: 'GameCube', priority: 'Alta', ceilingEur: 40 },
+  ]);
+  const cex = (target) => ({ gbc: 60, ps2: 10, gba: 12 })[target.platform] ?? null;
+  const vinted = (rows, extra = {}) => buildVintedDigest({
+    delta: { meta: { generatedAt: after }, items: extra.delta ?? [] },
+    raw: { meta: { generatedAt: extra.rawAt ?? after }, items: rows.map((row, i) => ({ id: `r${i}`, currency: 'EUR', url: `https://www.vinted.pt/items/r${i}`, ...row })) },
+    priceDrops: null, runStartedAt: started, wishlist: games, reference: cex, feedback: extra.feedback });
+  const one = (title, searchMatches, price = '9.00', extra) => vinted([{ title, price, searchMatches }], extra);
+
+  const oracle = one('Zelda Oracle of Ages', ['Game Boy'], '50.00');
+  assert.equal(oracle.split('\n')[1], '🎯 [Zelda Oracle of Ages](<https://www.vinted.pt/items/r0>) — **50 €** (CeX 60 €) · Game Boy Color por confirmar');
+  assert.match(oracle, /— 1 da wishlist$/m);
+  assert.equal(one('Zelda Oracle of Ages', ['Game Boy'], '61.00'), '', 'above the CeX price');
+  assert.equal(one('Def Jam Fight For NY', ['GameCube'], '45.00'), '', "above the owner's ceiling");
+  assert.equal(one('Zelda Oracle of Ages', ['PS1', 'Switch']), '', 'only searches for other consoles found it');
+  assert.equal(one('Max Payne PS4', ['PS2']), '', 'the title names another console');
+  assert.equal(one('Max Payne 2', ['PS2']), '', 'a sequel is another game');
+  assert.equal(one('Max Payne II', ['PS2']), '');
+  assert.match(one('Max Payne estado 9/10', ['PS2']), /PS2 por confirmar/);
+  assert.match(one('Max Payne', ['GBA']), /CeX 12 €\) · GBA por confirmar/, 'the same title on two consoles: the searched one');
+  for (const title of ['Zelda Oracle of Ages japonês', 'Zelda Oracle of Ages repro', 'Guide Zelda Oracle of Ages', 'Procuro Zelda Oracle of Ages', 'Porta-chaves Zelda Oracle of Ages', 'Manette Zelda Oracle of Ages']) {
+    assert.equal(one(title, ['Game Boy']), '', title);
+  }
+  assert.equal(one('Max Payne', ['PS2'], '9.00', { rawAt: before }), '', 'an older run is never repeated');
+  assert.equal(one('Max Payne', ['PS2'], '9.00', { feedback: compileFeedback({ 'vinted:r0': 'ignored' }) }), '');
+  const both = vinted([{ title: 'Max Payne', price: '5.00', searchMatches: ['PS2'] }, { title: 'Max Payne PS2', price: '9.00', searchMatches: ['PS2'] }],
+    { delta: [{ changeType: 'new', listingId: 'r1', title: 'Max Payne PS2', platform: 'PS2', price: 9, url: 'https://www.vinted.pt/items/r1' }] }).split('\n');
+  assert.equal(both.length, 3, 'a published listing is not repeated');
+  assert.match(both[1], /\[PS2\]/, 'certain ones first');
+
+  const olx = ({ items = [], entries = [], timings = {}, seenIds = {} }) => buildOlxDigest({
+    candidates: { meta: { generatedAt: after }, items }, queue: { entries: Object.fromEntries(entries.map((entry) => [entry.id, entry])), timings }, seen: { ids: seenIds },
+    priceDrops: null, runStartedAt: started, wishlist: games, reference: cex });
+  const card = { id: 'IDa', url: 'https://www.olx.pt/d/anuncio/a-IDa.html', title: 'Zelda Oracle of Ages', price: 50, currency: 'EUR', firstDiscoveredAt: after, searchMatches: [{ label: 'GBC', query: 'jogos game boy color' }] };
+  const line = '🎯 [Zelda Oracle of Ages](<https://www.olx.pt/d/anuncio/a-IDa.html>) — **50 €** (CeX 60 €) · Game Boy Color por confirmar';
+  assert.equal(olx({ entries: [card] }).split('\n')[1], line);
+  assert.equal(olx({ entries: [{ ...card, firstDiscoveredAt: before }] }), '', 'already waiting in an earlier run');
+  assert.equal(olx({ entries: [card], timings: { IDa: { firstDirectObservedAt: before } } }), '', 'met before, back in the queue');
+  assert.equal(olx({ entries: [card], seenIds: { IDa: { firstSeenAt: before } } }), '');
+  const opened = { ...card, platform: 'Unconfirmed', fetchedAt: after, dealTiming: { firstDirectObservedAt: after }, rejectReasons: ['Supported platform not confirmed from listing content'], verdict: 'REJECT: Supported platform not confirmed from listing content' };
+  assert.match(olx({ items: [{ ...opened, description: 'Cartucho para Game Boy Color' }] }), /\[Game Boy Color\] — \*\*50 €\*\* \(CeX 60 €\)$/m, 'the description names the console');
+  assert.equal(olx({ items: [{ ...opened, description: 'Para Nintendo Switch' }] }), '', 'the description names another console');
+  assert.equal(olx({ items: [{ ...opened, dealTiming: { firstDirectObservedAt: before } }] }), '', 'opened again every few hours, shown once');
+  assert.equal(olx({ items: [{ ...opened, rejectReasons: [...opened.rejectReasons, 'Possible reproduction/bootleg'] }], entries: [card] }), '', 'rejected for another reason');
+}
+console.log('Discord digest Wishlist without console tests passed.');
+
 // Magic: The Gathering lots never reach the digest (owner request 02/12).
 assert.equal(isMagicCards({ title: 'Lote 200 cartas Magic' }), true);
 assert.equal(isMagicCards({ title: 'MTG bulk commons' }), true);
