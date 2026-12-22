@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T14:36:28.302Z",
-    "sourceGeneratedAt": "2026-12-22T14:36:27.147Z",
+    "generatedAt": "2026-12-22T15:25:45.954Z",
+    "sourceGeneratedAt": "2026-12-22T15:25:44.532Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 334,
+    "evaluatedCount": 320,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51081239365",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51094176254",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,6 +38,59 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11295952298",
+      "url": "https://www.vinted.pt/items/11295952298-super-mario-3d-all-stars-nintendo-switch",
+      "title": "Super Mario 3D All-Stars – Nintendo Switch",
+      "platform": "Switch",
+      "askPrice": 25.99,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "original",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 49.5
+      },
+      "cex": {
+        "sellEur": 68,
+        "cashEur": 37,
+        "voucherEur": 46
+      },
+      "conservativeReferenceEur": 49.5,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.5251,
+      "absoluteSpreadEur": 23.51,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 52.5% of the conservative reference (23.51 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11295952298",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-22T15:25:44.532Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -507,59 +560,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-21T12:21:32.696Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11167634772",
-      "url": "https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.57
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.57,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2709,
-      "absoluteSpreadEur": 29.58,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27.1% of the conservative reference (29.58 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11167634772",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T12:21:36.755Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
