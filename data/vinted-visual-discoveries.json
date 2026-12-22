@@ -1,66 +1,66 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T17:24:36.738Z",
-    "sourceReviewGeneratedAt": "2026-12-22T17:23:51.994Z",
-    "sourceCandidatesGeneratedAt": "2026-12-22T17:21:38.051Z",
+    "generatedAt": "2026-12-22T18:30:11.834Z",
+    "sourceReviewGeneratedAt": "2026-12-22T18:29:41.179Z",
+    "sourceCandidatesGeneratedAt": "2026-12-22T18:21:42.594Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 135,
-    "visualInputCount": 135,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 164,
+    "visualInputCount": 165,
     "enabled": true,
-    "eligibleCount": 135,
+    "eligibleCount": 165,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 7,
-      "ps1-ps2": 115,
-      "bundle": 13,
+      "gamecube": 11,
+      "ps1-ps2": 149,
+      "bundle": 5,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 2,
+      "gamecube": 1,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 113,
-      "bundle": 12,
+      "gamecube": 10,
+      "ps1-ps2": 145,
+      "bundle": 4,
       "other": 0
     },
-    "completedCount": 5,
-    "failedCount": 0,
-    "deferredCount": 1,
+    "completedCount": 1,
+    "failedCount": 5,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 129,
+    "deferredByBudget": 159,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 2,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 3,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -68,156 +68,85 @@
       "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 0
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11296883130",
-      "title": "Lot de 5 boîtes de jeux vides ps2",
-      "price": "5.00",
+      "listingId": "10414958338",
+      "title": "Lot jeux Sims PC et GameCube",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11296883130-lot-de-5-boites-de-jeux-vides-ps2",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "PS2 empty game cases",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "16a6ac22905ad6e67636fbf2d02d6ccdec42baaf5ae23a9353363d8ac5f36740"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11288852870",
-      "title": "Switch Jeu Fantasy Friends Collection",
-      "price": "8.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11288852870",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10414958338-lot-jeux-sims-pc-et-gamecube",
       "components": [
         {
-          "label": "Fantasy Friends Collection",
+          "label": "Les Sims & les Sims et plus si affinités... Édition Saint Valentin",
           "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
+          "platform": "PC",
+          "edition": "Édition Saint Valentin",
+          "region": "FR",
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Sims Triple Deluxe",
+          "type": "game",
+          "platform": "PC",
+          "edition": "Triple Deluxe",
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Fantasy Friends Collection",
-            "platform": "Switch",
+            "title": "Les Sims & les Sims et plus si affinités... Édition Saint Valentin",
+            "platform": null,
+            "edition": "Édition Saint Valentin",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 8,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 8,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "59288cd80758acd317c5d62ab722059a4371d7ae27f8d73b44dc1c3d78a086f2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11269152463",
-      "title": "Mega Man Anniversary Collection GameCube NTSC complete",
-      "price": "57.99",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11269152463-mega-man-anniversary-collection-gamecube-ntsc-complete",
-      "components": [
-        {
-          "label": "Mega Man Anniversary Collection",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "Mega Man Anniversary Collection",
+            "title": "Les Sims Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -225,30 +154,41 @@
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
+            ]
+          },
+          {
+            "title": "Les Sims Triple Deluxe",
+            "platform": null,
+            "edition": "Triple Deluxe",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 57.99,
+        "effectiveListingPrice": 3,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 57.99,
+          "bundleUnitPrice": 1,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0172
+          "identifiedValueDensity": 1
         },
         "evidence": {
           "positive": {
@@ -257,15 +197,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 57.99,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c465d15d1b912e4867f7bef0ff94c3f37da61cfc712342d64e7172edb0446661"
+      "visualInputFingerprint": "d05cc5ef860ac82f93d0b024d44684684bff3eeb64b3d2aab59a8e5085331101"
     }
   ]
 }

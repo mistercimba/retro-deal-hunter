@@ -1,6 +1,57 @@
 {
   "version": 1,
   "entries": {
+    "7b7565a0d17129259b9b3f3e3a3c2c5b2fc83aa00a1bc162135116e665780322": {
+      "createdAt": "2026-12-22T18:29:51.619Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Les Sims & les Sims et plus si affinités... Édition Saint Valentin",
+          "platform": "PC",
+          "edition": "Édition Saint Valentin",
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Les Sims Triple Deluxe",
+          "platform": "PC",
+          "edition": "Triple Deluxe",
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Les Sims Permis de Sortir",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "821080c592bc0a2f881353f0b793400d95b7139df30af9ab255c12a7e6b946b3": {
       "createdAt": "2026-12-22T17:24:36.689Z",
       "model": "gemini-3.5-flash-lite",
@@ -88653,43 +88704,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "23f46ea3d7910434ced5592782a2444317790df8173f180deed5ce5c92a73b1e": {
-      "createdAt": "2026-11-28T19:25:48.976Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Syphon Filter 2",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        },
-        {
-          "type": "game",
-          "label": "Syphon Filter 3",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-22T17:24:36.689Z"
+  "updatedAt": "2026-12-22T18:29:51.619Z"
 }
