@@ -11,6 +11,7 @@ import { isCutListing, isJapanese, isPackagingOnly } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
 import { normalize as normalizeListing } from './targets/vinted-text.mjs';
 import { obviousNoise } from './triage.mjs';
+import { qualityRejectReason } from './olx-quality-filter.mjs';
 import { loadCexReference } from './wishlist-price-reference.mjs';
 import { reportUrl } from './collection-links.mjs';
 
@@ -102,7 +103,7 @@ export function judgeListing(target, item) {
   return verdict === 'confirmed' ? 'hit' : verdict === 'unknown' ? 'confirm' : null;
 }
 
-// --- Wishlist games whose title does not name the console (#61) ---------------------------
+// --- Wishlist games the usual path does not show (#61, #63) -------------------------------
 // The triage drops these listings, because the console cannot be proved. For a Wishlist game they are
 // kept when the listing text names its console, or when a search for that console found them; in the
 // second case the line says «por confirmar». A title or description naming only another console never passes.
@@ -112,7 +113,7 @@ const sequelNumbers = (text) => normalize(String(text ?? '').replace(/\b\d+\s*\/
 const otherSequel = (target, title) => { const own = new Set(sequelNumbers(target.title)); return sequelNumbers(title).some((number) => !own.has(number)); };
 const UNCONFIRMED_ONLY = 'Supported platform not confirmed from listing content';
 
-/** `items`: { id, title, price, currency, url, description?, searches }. */
+/** `items`: { id, title, price, currency, url, description?, searches, unopened? }. `unopened` (#63): no other path reads it, so a title that names the console counts too. */
 export function wishlistWithoutConsole(wishlist, items) {
   const found = [];
   for (const item of items) {
@@ -120,7 +121,10 @@ export function wishlistWithoutConsole(wishlist, items) {
     const searched = searchedConsoles(item.searches);
     let best = null;
     for (const match of wishlist ?? []) {
-      if (!match.platform || judgeListing(match, item) !== 'confirm' || otherSequel(match, item.title)) continue;
+      if (!match.platform) continue;
+      const judged = judgeListing(match, item);
+      if (judged === 'hit' && item.unopened) { best = { item, match, confirmed: true }; break; }
+      if (judged !== 'confirm' || otherSequel(match, item.title)) continue;
       const verdict = consoleVerdict(match, `${item.title}\n${item.description ?? ''}`);
       if (verdict === 'confirmed') { best = { item, match, confirmed: true }; break; }
       if (verdict === 'unknown' && !best && searched.has(match.platform)) best = { item, match, confirmed: false };
@@ -138,20 +142,34 @@ export function vintedLeftOut(raw, delta, runStartedAt) {
     .map((item) => ({ source: 'vinted', id: item.id, title: item.title, price: item.price, currency: item.currency, url: item.url, searches: item.searchMatches }));
 }
 
-/** OLX listings first met in this run: opened ones without a proved console, and cards still waiting to be opened. */
+// Since #63 an OLX card is compared with the Wishlist in the run that finds it, so opening it later is not news.
+// Cards found before this were never compared: those count as new the first time they are opened.
+export const OLX_CARDS_SINCE = '2026-12-22T20:00:00.000Z';
+
+/** OLX opens a listing again every few hours. True only the first time the digest can know about it. */
+export function isFirstOlxSight(id, queue, seen, runStartedAt) {
+  const started = Date.parse(runStartedAt);
+  const eligible = Date.parse(seen?.ids?.[id]?.firstSeenAt ?? '');
+  if (eligible < started) return false;
+  const met = Date.parse(queue?.timings?.[id]?.firstDirectObservedAt ?? '');
+  if (!Number.isFinite(met) || met >= started) return true;
+  return met < Date.parse(OLX_CARDS_SINCE) && Date.parse(queue.timings[id].detailSelectedAt ?? '') >= started;
+}
+
+/** Listings the usual path does not show: opened ones without a proved console, and cards still waiting to be opened. */
 export function olxLeftOut(candidates, queue, seen, runStartedAt) {
   const started = Date.parse(runStartedAt);
-  const metBefore = (id) => [queue?.timings?.[id]?.firstDirectObservedAt, seen?.ids?.[id]?.firstSeenAt].some((at) => Date.parse(at ?? '') < started);
-  const row = (item, at) => (Date.parse(at ?? '') >= started && !metBefore(item.id)
-    ? [{ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', price: item.effectivePrice ?? item.price, currency: item.currency, url: item.url, searches: (item.searchMatches ?? []).map((match) => match.query) }]
-    : []);
-  const opened = (candidates?.items ?? []).filter((item) => item?.platform === 'Unconfirmed' && !item.detailError
-    && (item.rejectReasons ?? []).every((reason) => reason === UNCONFIRMED_ONLY));
-  const handled = new Set((candidates?.items ?? []).filter((item) => !item.detailError).map((item) => String(item.id)));
-  return [
-    ...opened.flatMap((item) => row(item, item.dealTiming?.firstDirectObservedAt)),
-    ...Object.values(queue?.entries ?? {}).filter((entry) => !handled.has(String(entry.id))).flatMap((entry) => row(entry, entry.firstDiscoveredAt)),
-  ];
+  const row = (item, unopened) => ({ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', price: item.effectivePrice ?? item.price, currency: item.currency, url: item.url, searches: (item.searchMatches ?? []).map((match) => match.query), unopened });
+  const read = (candidates?.items ?? []).filter((item) => !item.detailError);
+  const handled = new Set(read.map((item) => String(item.id)));
+  const first = (item) => isFirstOlxSight(item.id, queue, seen, runStartedAt);
+  const opened = read.filter((item) => item.platform === 'Unconfirmed' && Date.parse(item.fetchedAt ?? '') >= started
+    && (item.rejectReasons ?? []).every((reason) => reason === UNCONFIRMED_ONLY)
+    // Never in olx-seen.json, so without a first date it cannot be called new.
+    && queue?.timings?.[item.id]?.firstDirectObservedAt && first(item));
+  const waiting = Object.values(queue?.entries ?? {}).filter((entry) => Date.parse(entry.firstDiscoveredAt ?? '') >= started
+    && !handled.has(String(entry.id)) && first(entry) && !qualityRejectReason(entry));
+  return [...opened.map((item) => row(item, false)), ...waiting.map((entry) => row(entry, true))];
 }
 
 const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '🎯 ' : '');
@@ -244,7 +262,7 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
   counts.watched = watched.length;
 
   // Above the owner's ceiling the listing is not wanted at that price, so it is not shown.
-  const wished = open.filter((item) => !shown.has(String(item.id)))
+  const wished = open.filter((item) => !shown.has(String(item.id)) && !item.repeated)
     .map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) }))
     .filter((w) => w.match)
     .map((w) => ({ ...w, check: priceCheck(w.match, w.item, w.item.price, reference) }))
@@ -307,11 +325,12 @@ export function buildVintedDigest({ delta, raw = null, priceDrops, runStartedAt,
 
 export function buildOlxDigest({ candidates, queue = null, seen = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
-  // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
+  // A listing opened in this run and not rejected. Most were opened before: `repeated` keeps them out of 🎯, not of 👀.
   const started = Date.parse(runStartedAt);
   const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
     && !String(item?.verdict ?? '').startsWith('REJECT') && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
-    .map((item) => ({ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url }));
+    .map((item) => ({ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
+      repeated: Boolean(seen) && !isFirstOlxSight(item.id, queue, seen, runStartedAt) }));
   return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reference,
     leftOut: olxLeftOut(candidates, queue, seen, runStartedAt) });
 }

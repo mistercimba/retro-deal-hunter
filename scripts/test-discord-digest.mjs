@@ -228,11 +228,30 @@ console.log('Discord digest CLI tests passed.');
   assert.equal(olx({ entries: [{ ...card, firstDiscoveredAt: before }] }), '', 'already waiting in an earlier run');
   assert.equal(olx({ entries: [card], timings: { IDa: { firstDirectObservedAt: before } } }), '', 'met before, back in the queue');
   assert.equal(olx({ entries: [card], seenIds: { IDa: { firstSeenAt: before } } }), '');
-  const opened = { ...card, platform: 'Unconfirmed', fetchedAt: after, dealTiming: { firstDirectObservedAt: after }, rejectReasons: ['Supported platform not confirmed from listing content'], verdict: 'REJECT: Supported platform not confirmed from listing content' };
-  assert.match(olx({ items: [{ ...opened, description: 'Cartucho para Game Boy Color' }] }), /\[Game Boy Color\] — \*\*50 €\*\* \(CeX 60 €\)$/m, 'the description names the console');
-  assert.equal(olx({ items: [{ ...opened, description: 'Para Nintendo Switch' }] }), '', 'the description names another console');
-  assert.equal(olx({ items: [{ ...opened, dealTiming: { firstDirectObservedAt: before } }] }), '', 'opened again every few hours, shown once');
-  assert.equal(olx({ items: [{ ...opened, rejectReasons: [...opened.rejectReasons, 'Possible reproduction/bootleg'] }], entries: [card] }), '', 'rejected for another reason');
+  const opened = { ...card, platform: 'Unconfirmed', fetchedAt: after, rejectReasons: ['Supported platform not confirmed from listing content'], verdict: 'REJECT: Supported platform not confirmed from listing content' };
+  // #63: a card still waiting to be opened, with the console in the title.
+  const titled = { ...card, title: 'Zelda Oracle of Ages Game Boy Color' };
+  assert.match(olx({ entries: [titled] }), /\[Game Boy Color\] — \*\*50 €\*\* \(CeX 60 €\)$/m);
+  assert.equal(olx({ entries: [{ ...titled, title: 'Zelda Oracle of Ages Switch' }] }), '');
+  assert.equal(olx({ entries: [{ ...titled, title: 'Zelda Oracle of Ages Game Boy Color apenas caixa' }] }), '');
+  assert.equal(olx({ entries: [{ ...titled, price: 61 }] }), '');
+  assert.equal(olx({ entries: [{ ...titled, firstDiscoveredAt: before }] }), '', 'shown once');
+  // Opened again every few hours: one 🎯 only, and 👀 as before.
+  const known = { id: 'IDb', url: 'https://www.olx.pt/d/anuncio/b-IDb.html', title: 'Max Payne PS2', platform: 'PS2', price: 9, fetchedAt: after, verdict: 'REVIEW' };
+  assert.match(olx({ items: [known], seenIds: { IDb: { firstSeenAt: after } } }), /Max Payne PS2/);
+  assert.equal(olx({ items: [known], seenIds: { IDb: { firstSeenAt: before } } }), '', 'opened again');
+  assert.match(olx({ items: [known], seenIds: { IDb: { firstSeenAt: after } }, timings: { IDb: { firstDirectObservedAt: before, detailSelectedAt: after } } }), /Max Payne PS2/, 'found before cards were compared');
+  {
+    const { isFirstOlxSight } = await import('./discord-digest.mjs');
+    const later = '2027-01-05T10:00:00.000Z';
+    assert.equal(isFirstOlxSight('x', { timings: { x: { firstDirectObservedAt: '2027-01-04T10:00:00.000Z', detailSelectedAt: later } } }, { ids: { x: { firstSeenAt: later } } }, later), false, 'its card was already compared');
+  }
+  assert.match(buildOlxDigest({ candidates: { meta: { generatedAt: after }, items: [known] }, queue: { entries: {} }, seen: { ids: { IDb: { firstSeenAt: before } } }, priceDrops: null, runStartedAt: started, wishlist: games, reference: cex, feedback: compileFeedback({ 'olx:IDb': 'watch' }) }), /👀 \[Max Payne PS2\]/);
+  assert.match(olx({ items: [{ ...opened, description: 'Cartucho para Game Boy Color' }], timings: { IDa: { firstDirectObservedAt: after } } }), /\[Game Boy Color\] — \*\*50 €\*\* \(CeX 60 €\)$/m, 'the description names the console');
+  assert.equal(olx({ items: [{ ...opened, description: 'Para Nintendo Switch' }], timings: { IDa: { firstDirectObservedAt: after } } }), '', 'the description names another console');
+  assert.equal(olx({ items: [opened], timings: { IDa: { firstDirectObservedAt: before } } }), '', 'opened again every few hours, shown once');
+  assert.equal(olx({ items: [opened] }), '', 'no first date: not called new');
+  assert.equal(olx({ items: [{ ...opened, rejectReasons: [...opened.rejectReasons, 'Possible reproduction/bootleg'] }], entries: [card], timings: { IDa: { firstDirectObservedAt: after } } }), '', 'rejected for another reason');
 }
 console.log('Discord digest Wishlist without console tests passed.');
 
