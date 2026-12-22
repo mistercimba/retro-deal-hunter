@@ -485,7 +485,27 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Não perder os 🔥 do Vinted quando o OLX publica a seguir (#59)
+### Jogos da Wishlist sem a consola no título (#61)
+
+**Priority:** P1 — pedido do owner (22/12)
+**State:** PR em revisão; depois do merge, confirmar `with the console to confirm` no registo do «Discord Digest»
+
+**Facto:** a triagem do Vinted e a do OLX largavam estes anúncios antes de o resumo os comparar com a Wishlist.
+
+**Mudança:** só no resumo do Discord, que é onde a Wishlist é lida. Triagem, avaliação e 🔥 não mudam.
+- Vinted: anúncios novos da run (`new.json`) que não entraram no `fresh-delta`. OLX: anúncios vistos pela primeira vez na run, abertos ou ainda na fila.
+- A consola fica certa se a descrição a disser; fica «por confirmar» se só a pesquisa dessa consola encontrou o anúncio. Outra consola no texto, ou outro número na série, exclui.
+- O limite de preço é o mesmo dos outros 🎯. Os certos saem primeiro.
+
+**Limite:** estes anúncios não estão nas Ofertas, por isso não têm «reportar».
+
+**Teste da pesquisa por nome (#46):** continua a contar estes anúncios como «escapou», para a semana ser comparável; o resumo passa a dar também os preços só dos nunca vistos.
+
+**Observado, fora deste trabalho:** um anúncio OLX é reaberto a cada 6 h e o resumo trata-o como novo, por isso um 🎯 com a consola no título pode repetir-se. Os anúncios OLX com consola no título que ficam na fila por abrir também não chegam ao resumo.
+
+---
+
+**Não perder os 🔥 do Vinted quando o OLX publica a seguir (#59, PR #60).**
 
 **Priority:** P1
 **State:** PR em revisão; depois do merge, confirmar `snapshot=recovered` na entrega de uma hora em que correm os dois (08, 11, 14, 17, 20 ou 23h UTC)

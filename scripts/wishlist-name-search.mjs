@@ -9,12 +9,13 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
-import { compileFeedback, compileWishlist, isMagicCards, platformKey, readFeedbackDecisions, sourceForWorkflow, wishlistMatch } from './discord-digest.mjs';
-import { isCutListing, isJapanese } from './listing-cut.mjs';
+import { compileFeedback, compileWishlist, consoleKey, judgeListing, readFeedbackDecisions, sourceForWorkflow } from './discord-digest.mjs';
+import { consoleVerdict, consolesIn } from './listing-console.mjs';
+import { isJapanese } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
 import { loadCexReference } from './wishlist-price-reference.mjs';
-import { obviousNoise } from './triage.mjs';
-import { normalize } from './targets/vinted-text.mjs';
+
+export { consolesIn, judgeListing };
 
 export const TRIAL_DAYS = 7;
 export const LIMITS = Object.freeze({
@@ -53,8 +54,6 @@ export function ranRecently(state, source, now) {
 }
 
 // --- Choosing names ------------------------------------------------------------------------
-const consoleKey = (platform) => platformKey(platform) ?? platformKey(String(platform ?? '').replace(/^\s*sony\s+/i, ''));
-
 /** A console is required to tell a game apart; a ceiling is not (on 22/12 no Wishlist game had one). */
 export function searchableTargets(targets, fingerprint) {
   const usable = [];
@@ -90,43 +89,6 @@ export function selectTargets(targets, searched, limit, now) {
 }
 
 // --- Judging a listing ---------------------------------------------------------------------
-const CONSOLES = [
-  ['gba', /\bgba\b|\bgame ?boy ?advance\b/], ['gbc', /\bgbc\b|\bgame ?boy ?colou?r\b/], ['gb', /\bgb\b|\bgame ?boy\b(?! ?(?:advance|colou?r))/],
-  ['3ds', /\b(?:new )?[23]ds\b/], ['ds', /\bn?ds\b/], ['wiiu', /\bwii ?u\b/], ['wii', /\bwii\b(?! ?u\b)/], ['switch', /\bswitch\b/],
-  ['gc', /\bgame ?cube\b|\bngc\b/], ['n64', /\bn64\b|\bnintendo 64\b/], ['snes', /\bsnes\b|\bsuper nintendo\b|\bsuper nes\b/],
-  ['nes', /(?<!super )\bnes\b|\bnintendo entertainment system\b/],
-  ['ps2', /\bps ?2\b|\bplay ?station ?2\b/], ['ps3', /\bps ?3\b|\bplay ?station ?3\b/], ['ps4', /\bps ?4\b|\bplay ?station ?4\b/], ['ps5', /\bps ?5\b|\bplay ?station ?5\b/],
-  ['ps1', /\bps ?1\b|\bpsx\b|\bps ?one\b|\bplay ?station\b(?! ?(?:[2-5]|portable|vita))/], ['psp', /\bpsp\b|\bplay ?station portable\b/], ['vita', /\bvita\b/],
-  ['md', /\bmega ?drive\b|\bgenesis\b/], ['sms', /\bmaster ?system\b/], ['gg', /\bgame ?gear\b/], ['dc', /\bdreamcast\b/], ['saturn', /\bsaturn\b/],
-  ['megacd', /\bmega ?cd\b|\bsega cd\b/], ['xbox', /\bxbox\b/], ['pc', /\bpc\b|\bcd ?rom\b/],
-];
-
-export function consolesIn(text) {
-  const clean = normalize(text).replace(/[^a-z0-9]+/g, ' ');
-  return new Set(CONSOLES.filter(([, pattern]) => pattern.test(clean)).map(([key]) => key));
-}
-
-/** The console words that belong to the game's own title («Wii Sports») prove nothing. */
-function consoleVerdict(target, text) {
-  const own = consolesIn(target.title);
-  const named = consolesIn(text);
-  if (named.has(target.platform)) return 'confirmed';
-  return [...named].some((key) => !own.has(key)) ? 'other' : 'unknown';
-}
-
-/** 'hit' | 'confirm' (title does not name the console) | null */
-export function judgeListing(target, item) {
-  const title = String(item?.title ?? '');
-  const price = Number(item?.price);
-  if (!item?.id || !title || !Number.isFinite(price) || price <= 0 || (item.currency && item.currency !== 'EUR')) return null;
-  if (target.ceilingEur != null && price > Number(target.ceilingEur)) return null;
-  if (!wishlistMatch([target], title, null)) return null;
-  if (isCutListing(title) || isMagicCards(item) || obviousNoise(normalize(title))) return null;
-  if (/^\s*(?:compro|procuro|troco)\b/i.test(title)) return null;
-  const verdict = consoleVerdict(target, title);
-  return verdict === 'confirmed' ? 'hit' : verdict === 'unknown' ? 'confirm' : null;
-}
-
 export const confirmedByDetail = (target, detail) => {
   const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
   return !isJapanese(text) && !isReproduction(detail?.title, detail?.description) && consoleVerdict(target, text) === 'confirmed';
@@ -191,7 +153,8 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
       }
       run.fresh += 1;
       const unseen = !consoleSeen(String(item.id));
-      // A listing the console searches met but whose title hides the console never reached the digest.
+      // Until #61 (22/12) a listing the console searches met, but whose title hides the console, never reached the digest.
+      // Still counted, so the week stays comparable; the summary also gives the never-met ones alone.
       const escaped = unseen || verdict === 'confirm';
       const band = priceBand(target, item.price, target.ceilingEur == null ? referenceFor(target, item.title, description) : null);
       if (escaped) {
@@ -230,6 +193,8 @@ export function summaryLines(state, targetCount, now) {
     const band = (name) => escaped.filter((row) => row.band === name).length;
     lines.push(`${source} total: ${found.length} listings match the Wishlist; ${escaped.length} missed by the console searches (${escaped.filter((row) => row.unseen).length} never met, ${escaped.filter((row) => row.noConsole).length} without the console in the title), ${games} games.`);
     lines.push(`${source} missed by price: ${band('ceiling')} within the owner's ceiling, ${band('below')} at or below the CeX price, ${band('above')} above it, ${band('unknown')} without a CeX price.`);
+    const never = (name) => escaped.filter((row) => row.unseen && row.band === name).length;
+    lines.push(`${source} never met by price: ${never('ceiling')} within the owner's ceiling, ${never('below')} at or below the CeX price, ${never('above')} above it, ${never('unknown')} without a CeX price.`);
     lines.push(`${source} Discord lines: ${total.lines} at any price, ${total.linesGood} within the ceiling or the CeX price.`);
     const days = [...new Set(escaped.map((row) => row.day))].sort();
     if (days.length) lines.push(`${source} missed per day: ${days.map((day) => `${day}=${escaped.filter((row) => row.day === day).length}`).join(' ')}`);
