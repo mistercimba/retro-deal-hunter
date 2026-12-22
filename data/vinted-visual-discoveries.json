@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T22:23:44.103Z",
-    "sourceReviewGeneratedAt": "2026-12-22T22:23:06.426Z",
-    "sourceCandidatesGeneratedAt": "2026-12-22T22:21:28.331Z",
+    "generatedAt": "2026-12-22T23:23:46.441Z",
+    "sourceReviewGeneratedAt": "2026-12-22T23:22:53.458Z",
+    "sourceCandidatesGeneratedAt": "2026-12-22T23:21:23.618Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 116,
-    "visualInputCount": 117,
+    "freshCandidateInputCount": 74,
+    "visualInputCount": 75,
     "enabled": true,
-    "eligibleCount": 117,
+    "eligibleCount": 75,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 107,
-      "bundle": 5,
+      "gamecube": 9,
+      "ps1-ps2": 55,
+      "bundle": 11,
       "other": 0
     },
     "selectedByBucket": {
@@ -31,21 +31,21 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 104,
-      "bundle": 4,
+      "gamecube": 7,
+      "ps1-ps2": 52,
+      "bundle": 10,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 111,
+    "deferredByBudget": 69,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -76,105 +76,48 @@
       "listingTimeouts": 0
     },
     "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11151319940",
-      "title": "vis et pièces internes en métal en lot dol-001 nintendo gamecube",
-      "price": "5.00",
+      "listingId": "11299434567",
+      "title": "Pack ps1 (LEER)",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11151319940-vis-et-pieces-internes-en-metal-en-lot-dol-001-nintendo-gamecube",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11299434567-pack-ps1-leer",
       "components": [
         {
-          "label": "Nintendo GameCube console internal screws and metal parts lot",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "2Xtreme",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube console internal screws and metal parts lot",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "20965ec294e4806b9f6e75793b39738839d03b4e5873c4618b8c48a5d3058687"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11299225685",
-      "title": "Lot de 2 manettes sans fil Diswoe compatibles N-SL / Switch + câble",
-      "price": "18.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11299225685-lot-de-2-manettes-sans-fil-diswoe-compatibles-n-sl-switch-cable",
-      "components": [
         {
-          "label": "Diswoe Wireless Controller for Nintendo Switch",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "G-Police",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Porsche Challenge",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -184,12 +127,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Diswoe Wireless Controller for Nintendo Switch",
-            "platform": "Switch",
+            "title": "2Xtreme",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -200,78 +143,23 @@
             "sourceImageIndexes": [
               0
             ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 18,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 18,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "b1a37059640234d4eb6585d5f3c88b70b492f6b8b1d186cf958a132226de505d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11299185065",
-      "title": "Ps1 final fantasy collection Playstation psx japones",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11299185065-ps1-final-fantasy-collection-playstation-psx-japones",
-      "components": [
-        {
-          "label": "Final Fantasy Collection",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "Final Fantasy Collection",
+            "title": "G-Police",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Porsche Challenge",
             "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -285,55 +173,51 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2a9089d4ff4fea3fc93b63dd6ee853792d32354dd5a55558e0c5647b87e8fa59"
+      "visualInputFingerprint": "c60819a102cd151b53d23a0f26624402c159a8849af28321c060c56d26b1e7df"
     },
     {
       "source": "vinted",
-      "listingId": "11299080110",
-      "title": "Lot 7 jeux PS2 complets Beyond Good & Evil Hitman 2 Enter The Matrix etc.",
+      "listingId": "11299600399",
+      "title": "lot de 5 jeux Nintendo Switch neufs sous blister",
       "price": "30.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11299080110-lot-7-jeux-ps2-complets-beyond-good-evil-hitman-2-enter-the-matrix-etc",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11299600399-lot-de-5-jeux-nintendo-switch-neufs-sous-blister",
       "components": [
         {
-          "label": "Beyond Good & Evil",
+          "label": "Barbie Project Friendship",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -343,9 +227,9 @@
           ]
         },
         {
-          "label": "Enter the Matrix",
+          "label": "L.O.L. Surprise! B.B.s Born to Travel",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -355,9 +239,9 @@
           ]
         },
         {
-          "label": "Gungriffon Blaze",
+          "label": "My Little Pony: A Zephyr Heights Adventure",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -367,45 +251,9 @@
           ]
         },
         {
-          "label": "Hitman 2: Silent Assassin",
+          "label": "Nicktoons & The Dice of Destiny",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Magazine Special Noel 2004",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Space Warlords",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SWAT: Global Strike Team",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -415,9 +263,9 @@
           ]
         },
         {
-          "label": "Tom Clancy's Ghost Recon",
+          "label": "Snoopy: The Great Mystery Club",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -433,8 +281,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Beyond Good & Evil",
-            "platform": "PS2",
+            "title": "Barbie Project Friendship",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -447,8 +295,8 @@
             ]
           },
           {
-            "title": "Enter the Matrix",
-            "platform": "PS2",
+            "title": "L.O.L. Surprise! B.B.s Born to Travel",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -461,8 +309,8 @@
             ]
           },
           {
-            "title": "Gungriffon Blaze",
-            "platform": "PS2",
+            "title": "My Little Pony: A Zephyr Heights Adventure",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -475,9 +323,8 @@
             ]
           },
           {
-            "title": "Hitman 2: Silent Assassin",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Nicktoons & The Dice of Destiny",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -490,50 +337,8 @@
             ]
           },
           {
-            "title": "PlayStation 2 Magazine Special Noel 2004",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Space Warlords",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SWAT: Global Strike Team",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Ghost Recon",
-            "platform": "PS2",
+            "title": "Snoopy: The Great Mystery Club",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -546,7 +351,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 8,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -555,11 +360,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 8,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.75,
+          "bundleUnitPrice": 6,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2667
+          "identifiedValueDensity": 0.1667
         },
         "evidence": {
           "positive": {
@@ -575,28 +380,255 @@
           "negative": []
         }
       },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1074d7bcc20593cb79e0c0e8a5b00fdca82a8643cd04a932786bf645e13c0ccb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11299511025",
+      "title": "Lote Consolas Retro: PS2, PSP y Xbox 360",
+      "price": "290.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11299511025-lote-consolas-retro-ps2-psp-y-xbox-360",
+      "components": [
+        {
+          "label": "PlayStation Portable",
+          "type": "console",
+          "platform": "PSP",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Xbox 360",
+          "type": "console",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Minecraft Xbox 360 Edition",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation Portable",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Xbox 360",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Minecraft Xbox 360 Edition",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 290,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 96.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0103
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 290,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "798af545fdc44827e32f0cbb426e2da4fedb0214dbc9c6714cceb6fc6fd9c360"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11299451645",
+      "title": "🎮 PlayStation 2 Slim – édition Final Fantasy XII – superbe pack complet en boîte",
+      "price": "420.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11299451645-playstation-2-slim-edition-final-fantasy-xii-superbe-pack-complet-en-boite",
+      "components": [
+        {
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim Final Fantasy XII Limited Edition",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim Final Fantasy XII Limited Edition",
+            "platform": "PS2",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 420,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 210,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0048
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 420,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": {
         "platform": "PS2",
         "category": "ps2",
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "9fe68c1517babc21a9e89e18433721b52ae0d7787d016b31d532736f6cc49d9c"
+      "visualInputFingerprint": "eaf408604460629c75adc58e50b7af8b076306da9ed512700a024dac4f6b8831"
     },
     {
       "source": "vinted",
-      "listingId": "11279763192",
-      "title": "juego Metroid Prime GameCube",
-      "price": "28.50",
+      "listingId": "11286023758",
+      "title": "Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL)",
+      "price": "11.99",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11279763192-juego-metroid-prime-gamecube",
+      "url": "https://www.vinted.pt/items/11286023758",
       "components": [
         {
-          "label": "Metroid Prime",
+          "label": "Need for Speed: Hot Pursuit 2",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Player's Choice",
+          "edition": null,
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -611,9 +643,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Metroid Prime",
+            "title": "Need for Speed: Hot Pursuit 2",
             "platform": "GameCube",
-            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -637,13 +668,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 28.5,
+        "effectiveListingPrice": 11.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 28.5,
+          "bundleUnitPrice": 11.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0351
+          "identifiedValueDensity": 0.0834
         },
         "evidence": {
           "positive": {
@@ -652,7 +683,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 28.5,
+            "listingWideAskingPrice": 11.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -660,7 +691,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "36a0a0544c666f5400a591ab77b2a93977b9602c0433fa69b110dd89d1725e6a"
+      "visualInputFingerprint": "5ce3a49822317a6f591263f28dbcec5584c9b6f8b7d4921df06899bc6ec921b7"
     }
   ]
 }

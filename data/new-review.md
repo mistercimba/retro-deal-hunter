@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-22T22:23:06.426Z
+Generated: 2026-12-22T23:22:53.458Z
 Detail provider: direct-browser
-New candidates received: 186
+New candidates received: 135
 Carried from previous queue: 299
-Review queue considered: 485
-Uncached candidates before retention: 482
+Review queue considered: 434
+Uncached candidates before retention: 434
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 182 (0 stale + 182 over capacity)
+Evicted by queue retention: 134 (0 stale + 134 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | vis et pièces internes en métal en lot dol-001 nintendo gamecube | 5.00 EUR | — | GameCube explicit/inferred in search listing | vis et pièces internes en métal en lot dol-001 nintendo gamecube - VIS ET PIÈCES INTERNES EN MÉTAL EN LOT DOL-001 NINTENDO GAMECUBE ✔️ Fonctionnel et prêt à l'emploi ✔️ Utilisation: pièce détachée es… | — | [Open on Vinted](https://www.vinted.pt/items/11151319940-vis-et-pieces-internes-en-metal-en-lot-dol-001-nintendo-gamecube) |
+| GameCube | Lot 6 capuchons de joystick pour manette gamecube neuf | 5.00 EUR | — | GameCube explicit/inferred in search listing | Lot 6 capuchons de joystick pour manette gamecube neuf - Vend un lot de 8 capuchons de joystick pour manette gamecube neuf, de marque générique, identique à l'origine idéal pour remettre une manette … | — | [Open on Vinted](https://www.vinted.pt/items/10995788679-lot-6-capuchons-de-joystick-pour-manette-gamecube-neuf) |
 
 ## Deferred
 
-- Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de vis et pièces métalliques internes dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube – FIFA 2003, FIFA 2004 et NBA 2004 🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -212,6 +211,7 @@ Terminal detail failures evicted: 0
 - Manette game cube eaxus — remains in bounded persistent queue; detail budget exhausted for this run
 - Jogo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Boîtes vide 5 gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -224,8 +224,11 @@ Terminal detail failures evicted: 0
 - Sims Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP F-Zero GX Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -234,6 +237,7 @@ Terminal detail failures evicted: 0
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Juegos Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -266,6 +270,8 @@ Terminal detail failures evicted: 0
 - Donald couak attak Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Puzzle Collection GameCube NTSC-J import — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu gamecube starfox adventure #6058 — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Party 6 – Nintendo GameCube – Boîte et notice – NTSC-J Japon — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart Double Dash – Nintendo GameCube – Complet – NTSC-J Japon — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Lord of the Rings: The Third Age – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Heroes - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,15 +325,3 @@ Terminal detail failures evicted: 0
 - Battalion Wars - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code Veronica X Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu phantasy star online episode 1 & 2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Warioworld gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- teenage mutant ninja turtles gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube Wario Ware inc. Mega Party Game — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube Mario Kart Double Dash — remains in bounded persistent queue; detail budget exhausted for this run
-- Pokémon Colosseum Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo game cube The legend of Zelda the wind waker — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 2 manettes sans fil Diswoe compatibles N-SL / Switch + câble — Obvious non-game/accessory/packaging listing
-- Suporte para Joy-Con da Nintendo Switch (modelo HAC-011) — Obvious non-game/accessory/packaging listing
-- Accessoires PlayStation 2 virtual light — Obvious non-game/accessory/packaging listing
