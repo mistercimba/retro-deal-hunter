@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T02:24:07.720Z",
+    "generatedAt": "2026-12-22T05:24:05.875Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 237,
+    "feedbackSuppressedCount": 232,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 91,
-      "terminal-card:unsupported-platform": 135,
+      "terminal-card:standalone-accessory": 88,
+      "terminal-card:unsupported-platform": 133,
       "terminal-card:per-item-catalogue": 10,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1530,
-    "candidates": 2,
-    "eligible": 94,
-    "newCandidates": 2,
+    "directLinksFound": 1527,
+    "candidates": 3,
+    "eligible": 118,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 20274,
-    "reviewQueueRemaining": 20274,
+    "detailDeferred": 20259,
+    "reviewQueueRemaining": 20259,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -96,8 +96,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
-          "seenStreak": 1,
+          "uniqueIds": 82,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 88,
-          "seenStreak": 0,
+          "uniqueIds": 85,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -194,12 +194,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -304,11 +304,11 @@
           "label": "Console Lead",
           "query": "game boy color consola",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 6,
-      "completedThisRun": 85,
-      "cacheHitsThisRun": 79,
+      "queuedForVisual": 95,
+      "attemptedListings": 5,
+      "completedThisRun": 91,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 6,
+      "deferredThisRun": 4,
       "noImagesThisRun": 0,
-      "imagesSelected": 23,
+      "imagesSelected": 16,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 54622,
+      "elapsedMs": 60774,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -492,25 +492,25 @@
         "primaryApiRequests": 1,
         "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 238,
-        "deferred": 6
+        "completed": 255,
+        "deferred": 4
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
-    "qualityRejected": 0,
+    "qualityRefresh": 0,
+    "qualityRejected": 1,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,37 +519,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJAMgF",
-      "url": "https://www.olx.pt/d/anuncio/lote-5-jogos-nintendo-switch-zelda-mario-pokmon-fifa-19-IDJAMgF.html",
-      "title": "Lote 5 Jogos Nintendo Switch (Zelda, Mario, Pokémon, FIFA 19)",
-      "description": "Vendo conjunto de 5 jogos originais para a Nintendo Switch em excelente estado de funcionamento e conservação. [Preço especial para quem levar todos]",
-      "price": 120,
+      "id": "IDJ57UG",
+      "url": "https://www.olx.pt/d/anuncio/suporte-nintendo-64-jogos-IDJ57UG.html",
+      "title": "Suporte nintendo 64 jogos",
+      "description": "Compatível com jogos do nintendo 64. Não perca a oportunidade de reviver os clássicos. Aproveite já este acessório! Tyvans visite o nosso Instagram e o nosso site peças personalizadas troféus suportes caixas...",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h1aq1wefq9332-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/khw04wia8qcy2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h1aq1wefq9332-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h1aq1wefq9332-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/khw04wia8qcy2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/khw04wia8qcy2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-22T02:29:21.935Z",
+      "fetchedAt": "2026-12-22T05:32:58.943Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote 5 Jogos Nintendo Switch (Zelda, Mario, Pokémon, FIFA 19)",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 120,
+        "advertisedTitle": "Suporte nintendo 64 jogos",
+        "advertisedPlatform": "N64",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "Vendo conjunto de 5 jogos originais para a Nintendo Switch em excelente estado de funcionamento e conservação. [Preço especial para quem levar todos]",
+        "description": "Compatível com jogos do nintendo 64. Não perca a oportunidade de reviver os clássicos. Aproveite já este acessório! Tyvans visite o nosso Instagram e o nosso site peças personalizadas troféus suportes caixas...",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h1aq1wefq9332-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h1aq1wefq9332-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/khw04wia8qcy2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/khw04wia8qcy2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 5,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -557,72 +557,12 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "FIFA 19",
-            "platform": "Switch",
+            "type": "accessory",
+            "label": "Nintendo 64 game stand",
+            "platform": "N64",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Sword",
-            "platform": "Switch",
-            "edition": null,
-            "region": "USA",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario Odyssey",
-            "platform": "Switch",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon: Let's Go, Pikachu!",
-            "platform": "Switch",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -641,8 +581,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 5 Jogos Nintendo Switch (Zelda, Mario, Pokémon, FIFA 19)",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "Suporte nintendo 64 jogos",
+          "advertisedPlatform": "N64",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -655,8 +595,8 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "N64",
+      "identifiedTarget": "N64",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
@@ -664,22 +604,21 @@
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "query": "lote nintendo 64",
           "overlapTerms": [
-            "lote"
+            "64"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 120,
+      "dealScore": 105,
+      "effectivePrice": 30,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 120,
-        "effectivePrice": 120,
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
         "saleMode": "advertised",
         "note": null
       },
@@ -688,7 +627,7 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "query": "lote nintendo 64"
         }
       ],
       "verdict": "REVIEW",
@@ -701,9 +640,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 120,
+        "headlinePriceEur": 30,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 120,
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -713,9 +652,180 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-18T23:25:24.050Z",
-        "detailSelectedAt": "2026-12-18T23:30:51.741Z",
-        "detailFetchedAt": "2026-12-22T02:29:21.935Z",
+        "firstDirectObservedAt": "2026-12-15T05:23:51.458Z",
+        "detailSelectedAt": "2026-12-15T08:31:13.403Z",
+        "detailFetchedAt": "2026-12-22T05:32:58.943Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLLdc",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-IDJLLdc.html",
+      "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
+      "description": "Vendo o jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch. Jogo em excelente estado, praticamente novo, muito bem conservado e sem marcas de uso. Funciona perfeitamente. Ideal para fãs de Zelda e jogos de aventura! Apenas entrega em mão. Não faço envios por correio ou transportadora, pois não tenho viatura para me deslocar aos pontos de envio.",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/y4tzq2ujxua7-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y4tzq2ujxua7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m1ggdz94z48d3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y4tzq2ujxua7-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-22T02:29:24.388Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Vendo o jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch. Jogo em excelente estado, praticamente novo, muito bem conservado e sem marcas de uso. Funciona perfeitamente. Ideal para fãs de Zelda e jogos de aventura! Apenas entrega em mão. Não faço envios por correio ou transportadora, pois não tenho viatura para me deslocar aos pontos de envio.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y4tzq2ujxua7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m1ggdz94z48d3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y4tzq2ujxua7-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "marcas de uso"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch",
+          "advertisedPlatform": "Switch",
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 45,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-21T17:26:47.406Z",
+        "detailSelectedAt": "2026-12-21T17:31:55.043Z",
+        "detailFetchedAt": "2026-12-22T02:29:24.388Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -726,37 +836,33 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLBZ3",
-      "url": "https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-os-sims-2-IDJLBZ3.html",
-      "title": "Jogo para a consola Playstation 2 PS2 Os Sims 2",
-      "description": "Jogo para a consola Playstation 2 PS2 Os Sims 2 Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
-      "price": 3,
+      "id": "IDJLLgf",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-IDJLLgf.html",
+      "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch",
+      "description": "Vendo o jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch. Jogo em excelente estado, praticamente novo, muito bem conservado e sem marcas de uso. Funciona perfeitamente. Ideal para fãs de Zelda e jogos de aventura! Apenas entrega em mão. Não faço envios por correio ou transportadora, pois não tenho viatura para me deslocar aos pontos de envio.",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/9536t43wpkb22-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/y2r0kopleyz22-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9536t43wpkb22-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9fcted6r5gco1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/v2qef8h24vp11-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pm1ls9wzrzdj3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9536t43wpkb22-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y2r0kopleyz22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/239zy4rbm2x72-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y2r0kopleyz22-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-22T02:31:27.496Z",
+      "fetchedAt": "2026-12-22T02:29:26.364Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo para a consola Playstation 2 PS2 Os Sims 2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 3,
+        "advertisedTitle": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "Jogo para a consola Playstation 2 PS2 Os Sims 2 Não faço entregas em mão e não tenho MBWay. Agradeço a compreensão. vit",
+        "description": "Vendo o jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch. Jogo em excelente estado, praticamente novo, muito bem conservado e sem marcas de uso. Funciona perfeitamente. Ideal para fãs de Zelda e jogos de aventura! Apenas entrega em mão. Não faço envios por correio ou transportadora, pois não tenho viatura para me deslocar aos pontos de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9536t43wpkb22-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9fcted6r5gco1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/v2qef8h24vp11-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pm1ls9wzrzdj3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9536t43wpkb22-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y2r0kopleyz22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/239zy4rbm2x72-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/y2r0kopleyz22-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -764,75 +870,97 @@
           "materialFromPhotos": false,
           "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "marcas de uso"
+          ]
         },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Tears of the Kingdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Tears of the Kingdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Tears of the Kingdom",
+        "visualPlatform": "Switch",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "EUR",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo para a consola Playstation 2 PS2 Os Sims 2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "advertisedTitle": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch",
+          "advertisedPlatform": "Switch",
+          "visualTitle": "The Legend of Zelda: Tears of the Kingdom",
+          "visualPlatform": "Switch",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "EUR",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 75,
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Console Lead",
-          "query": "consola ps2",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
-          "overlapTerms": [
-            "ps2"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 75,
+      "priority": 105,
       "dealScore": 45,
-      "effectivePrice": 3,
+      "effectivePrice": 30,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 3,
-        "effectivePrice": 3,
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
         "saleMode": "advertised",
         "note": null
       },
@@ -840,16 +968,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Console Lead",
-          "query": "consola ps2"
-        },
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -861,10 +981,10 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 3,
+        "functionalStatus": "functional",
+        "headlinePriceEur": 30,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 3,
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -874,17 +994,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-18T20:25:12.865Z",
-        "detailSelectedAt": "2026-12-22T02:29:14.537Z",
-        "detailFetchedAt": "2026-12-22T02:31:27.496Z",
+        "firstDirectObservedAt": "2026-12-21T17:26:47.406Z",
+        "detailSelectedAt": "2026-12-21T17:31:55.043Z",
+        "detailFetchedAt": "2026-12-22T02:29:26.364Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 26
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "59c9ae4d-e993-4863-a152-abd632cb210c"
+  "generationId": "30bf219e-7484-41c2-a1fe-585ea5463d85"
 }
