@@ -1,16 +1,410 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-22T14:27:30.129Z",
+    "generatedAt": "2026-12-22T17:27:34.412Z",
     "marketplace": "OLX",
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 59,
+    "priceDropCount": 2,
+    "notifiablePriceDropCount": 2,
+    "reviewCount": 18,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "eb713be4-30b4-41ad-893c-91f85650d8d2"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJw3QC",
+      "url": "https://www.olx.pt/d/anuncio/jogos-game-boy-game-boy-advance-IDJw3QC.html",
+      "title": "Jogos Game Boy / Game Boy Advance",
+      "description": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtroumpfs (cartucho ligeiramente partido) [5€] *Power Rangers (cartucho ligeiramente partido) [7,5€] Cartuchos GBA: *An American Tail: Fievel's Gold Rush [5€] *Garfield And His Nine Lives [5€] *Madagascar [Vendido] *Smashing Drive [Vendido]",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/smk1zi0mhp1n3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/smk1zi0mhp1n3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wbr7353rlnqz-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/smk1zi0mhp1n3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-22T17:33:37.307Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Game Boy / Game Boy Advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtroumpfs (cartucho ligeiramente partido) [5€] *Power Rangers (cartucho ligeiramente partido) [7,5€] Cartuchos GBA: *An American Tail: Fievel's Gold Rush [5€] *Garfield And His Nine Lives [5€] *Madagascar [Vendido] *Smashing Drive [Vendido]",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/smk1zi0mhp1n3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wbr7353rlnqz-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/smk1zi0mhp1n3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Game Boy / Game Boy Advance",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 60,
+      "matchedQueryEvidence": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "overlapTerms": [
+            "advance"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote game boy color",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 60,
+      "dealScore": 45,
+      "effectivePrice": 25,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 25,
+        "effectivePrice": 25,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy"
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color"
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote game boy color"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 25,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 25,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtrou"
+          },
+          {
+            "priceEur": 7.5,
+            "status": "unknown",
+            "evidence": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtrou"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtrou"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Entrega em mão ou envio por CTT (acresce valor dos portes). Não envio à cobrança. Cartuchos para Nintendo Game Boy/Game Boy Color: *Aladdin [Vendido] *Donkey Kong Land [Vendido] *Kirby's Dream Land [Vendido] *Les Schtrou"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-15T11:34:14.910Z",
+        "detailSelectedAt": "2026-12-22T17:31:33.324Z",
+        "detailFetchedAt": "2026-12-22T17:33:37.307Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 458
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 60,
+        "currentPrice": 25,
+        "dropAmount": 35,
+        "dropPercent": 58.3,
+        "detectedAt": "2026-12-22T17:27:34.412Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJw3QC",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-22T17:27:34.412Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJwCwn",
+      "url": "https://www.olx.pt/d/anuncio/lot-de-21-video-jogos-para-ps2-e-pc-cds-riscados-IDJwCwn.html",
+      "title": "Lot de 21 video jogos para PS2 e PC (CDs riscados)",
+      "description": "CDs estão em média um bom bocado riscados, como na imagem exemplo. Sem certezas de funcionam ainda ou não! Se interessados, por favor deixar mensagem no WhatsApp ou SMS, e evitar telefonemas! Para vir buscar na zona do Pinhal Novo, sem entregas por correio!",
+      "price": 49,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gymch9p2u0yp2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gymch9p2u0yp2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x0mvgd4mc0i03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j2f2j40xus9e-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ni5p2n508t2v-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gymch9p2u0yp2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-22T17:32:48.442Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 21 video jogos para PS2 e PC (CDs riscados)",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 49,
+        "currency": "EUR",
+        "description": "CDs estão em média um bom bocado riscados, como na imagem exemplo. Sem certezas de funcionam ainda ou não! Se interessados, por favor deixar mensagem no WhatsApp ou SMS, e evitar telefonemas! Para vir buscar na zona do Pinhal Novo, sem entregas por correio!",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gymch9p2u0yp2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x0mvgd4mc0i03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j2f2j40xus9e-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ni5p2n508t2v-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gymch9p2u0yp2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "certezas de funcionam ainda ou nao",
+            "entregas por correio"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 21 video jogos para PS2 e PC (CDs riscados)",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 75,
+      "dealScore": 40,
+      "effectivePrice": 49,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 49,
+        "effectivePrice": 49,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 49,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 49,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-22T17:27:34.412Z",
+        "detailSelectedAt": "2026-12-22T17:31:33.324Z",
+        "detailFetchedAt": "2026-12-22T17:32:48.442Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 68,
+        "currentPrice": 49,
+        "dropAmount": 19,
+        "dropPercent": 27.9,
+        "detectedAt": "2026-12-22T17:27:34.412Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJwCwn",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-22T17:27:34.412Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    }
+  ],
+  "generationId": "b23c59ea-9b89-4697-b728-0e771c598025"
 }
