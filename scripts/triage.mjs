@@ -64,7 +64,7 @@ function hasBundleSignal(text) {
   return BUNDLE_PATTERN.test(text) || (hasAny(text, CONSOLE_TERMS) && GAME_PATTERN.test(text));
 }
 
-function obviousNoise(text) {
+export function obviousNoise(text) {
   if (startsAsManualOnly(text) || startsAsPackagingOnly(text) || looksLikeLabelOnly(text) || hasAny(text, STRONG_NOISE)) return true;
   if (hasAny(text, ACCESSORY_TERMS) && !GAME_PATTERN.test(text) && !BUNDLE_PATTERN.test(text)) return true;
   return false;

@@ -1,0 +1,82 @@
+name: Wishlist Name Search
+
+# Seven-day counting trial (#46): searches Wishlist games by name after each Vinted/OLX run,
+# on its own runner, and logs counts only. It sends nothing and commits nothing.
+on:
+  workflow_run:
+    workflows:
+      - Vinted Retro Search
+      - OLX Retro Search
+    types:
+      - completed
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wishlist-name-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+    # Vinted uses the same Windows Edge as its console searches; OLX the same Ubuntu Edge under Xvfb.
+    runs-on: ${{ github.event.workflow.name == 'Vinted Retro Search' && 'windows-latest' || 'ubuntu-24.04' }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out published data
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            config
+            scripts
+            vendor
+            data/seen.json
+            data/olx-seen.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      # The state holds keyed fingerprints, flags and dates only, never a title or listing id.
+      - name: Restore trial state
+        uses: actions/cache/restore@v4
+        with:
+          path: .wishlist-name-search
+          key: wishlist-name-search-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wishlist-name-search-v1-
+          enableCrossOsArchive: true
+
+      - name: Search by name and count
+        env:
+          WORKFLOW_NAME: ${{ github.event.workflow.name }}
+          # Live Wishlist from the private Collection; held in memory only, never written or logged.
+          RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
+          OLX_FETCH_TRANSPORT: 'edge-playwright-headful'
+          OLX_BROWSER_TIMEOUT_MS: '30000'
+          OLX_BROWSER_SETTLE_MS: '1500'
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then
+            xvfb-run -a node scripts/wishlist-name-search.mjs "$WORKFLOW_NAME" .wishlist-name-search/state.json
+          else
+            node scripts/wishlist-name-search.mjs "$WORKFLOW_NAME" .wishlist-name-search/state.json
+          fi
+
+      - name: Save trial state
+        if: always() && hashFiles('.wishlist-name-search/state.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .wishlist-name-search
+          key: wishlist-name-search-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          enableCrossOsArchive: true
