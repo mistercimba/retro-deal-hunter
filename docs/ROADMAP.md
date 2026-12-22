@@ -459,7 +459,8 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 - `wishlist-name-search.yml` corre à parte, depois de cada run Vinted (10 nomes) e OLX (12 nomes). Prioritários duas vezes mais depressa.
 - **Correção (22/12):** nas primeiras runs, 0 dos 285 jogos tinha teto na app, por isso nada foi pesquisado. Agora os jogos sem teto também são pesquisados e cada anúncio é comparado com o preço de venda da CeX. A semana recomeça.
-- Consequência já existente: sem tetos, o resumo do Discord mostra os jogos da Wishlist a qualquer preço.
+- **Limite da CeX nos avisos 🎯 (pedido do owner, 22/12):** sem tetos, o resumo do Discord mostrava os jogos da Wishlist a qualquer preço. No Vinted e no OLX passam a sair só até ao preço de venda da CeX PT para o estado que o anúncio diz (`wishlist-price-reference.mjs`); sem estado dito, conta o mais baixo. O teto do owner continua a mandar. Um jogo sem preço CeX aparece marcado. O teste pela pesquisa por nome usa o mesmo limite e recomeça.
+- Dependência: o catálogo CeX é de 16/12 (`refresh-incomplete-kept-previous`); os limites são os desse dia.
 - Privacidade: Wishlist só em memória, registos só com contagens, erros nunca impressos, estado em cache do Actions só com HMAC, marcas e datas. Sem commits.
 - «Escapou» = nunca visto pelas pesquisas por consola, ou sem a consola no título (o triage deixa-o cair).
 - Para sozinho ao fim de 7 dias e passa a mostrar só os totais.
