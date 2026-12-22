@@ -1,24 +1,24 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-15T13:36:10.089Z",
+    "generatedAt": "2026-12-22T17:45:56.417Z",
     "matcherVersion": "pc-local-7",
     "cleanupVersion": "cex-cleanup-2",
-    "cexCatalogGeneratedAt": "2026-12-15T13:35:17.434Z",
+    "cexCatalogGeneratedAt": "2026-12-22T17:45:01.203Z",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
-    "inputFingerprint": "b3af6546e6a2646bbd47257361415056207859f6df931eb95a29a9cd78f634b2",
-    "totalGameCount": 16535,
+    "inputFingerprint": "d25cebf28c616f8f0298316db3da810945ae1b6ce785c6ed97bdbc4c609b8c8d",
+    "totalGameCount": 16537,
     "matchedCount": 10628,
-    "missCount": 5907,
+    "missCount": 5909,
     "reasonCounts": {
-      "LOCAL_MATCH_FAILED": 5235,
+      "LOCAL_MATCH_FAILED": 5237,
       "NOT_IN_LOCAL_CATALOG": 623,
       "PRICE_DATA_MISSING": 47,
       "AMBIGUOUS_LOCAL_MATCH": 2
     },
     "patternCounts": {
-      "NUMBER_OR_VERSION_MISMATCH": 698,
+      "NUMBER_OR_VERSION_MISMATCH": 700,
       "SINGLE_TOKEN_TYPO_LIKE": 120,
       "NO_NEARBY_CANDIDATE": 623,
       "OTHER_NEAR_MATCH": 713,
@@ -28,11 +28,11 @@
       "CONDITION_OR_COMPLETENESS_QUALIFIER": 729
     },
     "scoreBandCounts": {
-      "0.60-0.69": 1238,
+      "0.60-0.69": 1239,
       "0.80-0.89": 2225,
       "NONE": 623,
       "0.90-1.00": 384,
-      "0.70-0.79": 467,
+      "0.70-0.79": 468,
       "0.45-0.59": 921
     },
     "perPlatform": {
@@ -180,10 +180,10 @@
         }
       },
       "PS2": {
-        "missCount": 625,
+        "missCount": 626,
         "reasons": {
           "NOT_IN_LOCAL_CATALOG": 58,
-          "LOCAL_MATCH_FAILED": 555,
+          "LOCAL_MATCH_FAILED": 556,
           "PRICE_DATA_MISSING": 11,
           "AMBIGUOUS_LOCAL_MATCH": 1
         },
@@ -193,7 +193,7 @@
           "QUERY_IS_SUBSET_OF_CANDIDATE": 93,
           "QUERY_IS_SUPERSET_OF_CANDIDATE": 186,
           "SINGLE_TOKEN_TYPO_LIKE": 29,
-          "NUMBER_OR_VERSION_MISMATCH": 126,
+          "NUMBER_OR_VERSION_MISMATCH": 127,
           "CONDITION_OR_COMPLETENESS_QUALIFIER": 14,
           "EDITION_SIGNAL_MISMATCH": 8
         }
@@ -216,11 +216,11 @@
         }
       },
       "Switch": {
-        "missCount": 413,
+        "missCount": 414,
         "reasons": {
           "PRICE_DATA_MISSING": 12,
           "NOT_IN_LOCAL_CATALOG": 38,
-          "LOCAL_MATCH_FAILED": 363
+          "LOCAL_MATCH_FAILED": 364
         },
         "patterns": {
           "NO_NEARBY_CANDIDATE": 38,
@@ -229,7 +229,7 @@
           "QUERY_IS_SUPERSET_OF_CANDIDATE": 72,
           "QUERY_IS_SUBSET_OF_CANDIDATE": 96,
           "EDITION_SIGNAL_MISMATCH": 49,
-          "NUMBER_OR_VERSION_MISMATCH": 42,
+          "NUMBER_OR_VERSION_MISMATCH": 43,
           "SINGLE_TOKEN_TYPO_LIKE": 13
         }
       },
@@ -34137,6 +34137,38 @@
       ]
     },
     {
+      "boxId": "711719674887",
+      "boxName": "SingStar Pop Hits 40 Principales",
+      "platform": "PS2",
+      "reason": "LOCAL_MATCH_FAILED",
+      "lookupTitle": "SingStar Pop Hits 40 Principales",
+      "matchedTitle": null,
+      "pattern": "NUMBER_OR_VERSION_MISMATCH",
+      "bestSuggestionTitle": "SingStar Pop Hits",
+      "bestSuggestionScore": 0.75,
+      "bestSuggestionScoreBand": "0.70-0.79",
+      "suggestions": [
+        {
+          "title": "SingStar Pop Hits",
+          "platform": "PS2",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-playstation-2/singstar-pop-hits",
+          "score": 0.75
+        },
+        {
+          "title": "SingStar Pop Hits 2",
+          "platform": "PS2",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-playstation-2/singstar-pop-hits-2",
+          "score": 0.75
+        },
+        {
+          "title": "SingStar Pop Hits 3",
+          "platform": "PS2",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-playstation-2/singstar-pop-hits-3",
+          "score": 0.75
+        }
+      ]
+    },
+    {
       "boxId": "711719499558",
       "boxName": "Singstar: Pop Hits 3 (Sem Microfones)",
       "platform": "PS2",
@@ -36409,6 +36441,38 @@
           "platform": "Switch",
           "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/family-trainer",
           "score": 0.667
+        }
+      ]
+    },
+    {
+      "boxId": "3512899118973",
+      "boxName": "Farming Simulator **Use 3512899118935**",
+      "platform": "Switch",
+      "reason": "LOCAL_MATCH_FAILED",
+      "lookupTitle": "Farming Simulator **Use 3512899118935**",
+      "matchedTitle": null,
+      "pattern": "NUMBER_OR_VERSION_MISMATCH",
+      "bestSuggestionTitle": "Farming Simulator",
+      "bestSuggestionScore": 0.667,
+      "bestSuggestionScoreBand": "0.60-0.69",
+      "suggestions": [
+        {
+          "title": "Farming Simulator",
+          "platform": "Switch",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator",
+          "score": 0.667
+        },
+        {
+          "title": "Farming Simulator 20",
+          "platform": "Switch",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator-20",
+          "score": 0.571
+        },
+        {
+          "title": "Farming Simulator 23",
+          "platform": "Switch",
+          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator-23",
+          "score": 0.571
         }
       ]
     },

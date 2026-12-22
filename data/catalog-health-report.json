@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T13:41:16.414Z",
+  "generatedAt": "2026-12-22T17:45:57.087Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
-      "generatedAt": "2026-12-16T06:54:12.401Z",
-      "lastSuccessfulRefresh": "2026-12-16T06:54:12.401Z",
-      "ageHours": 150.784448,
-      "freshnessState": "stale",
+      "generatedAt": "2026-12-22T17:45:01.203Z",
+      "lastSuccessfulRefresh": "2026-12-22T17:45:01.203Z",
+      "ageHours": 0.015523,
+      "freshnessState": "fresh",
       "freshnessLimitHours": 4,
-      "productCount": 16535,
+      "productCount": 16537,
       "perPlatformCount": {
         "3DS": 446,
         "DS": 1476,
@@ -20,44 +20,51 @@
         "N64": 936,
         "NES": 940,
         "PS1": 1596,
-        "PS2": 2362,
+        "PS2": 2363,
         "SNES": 1690,
-        "Switch": 1661,
+        "Switch": 1662,
         "Wii": 1251,
         "Wii U": 170
       },
       "changeCounts": {
-        "addedOnline": 0,
-        "removedOnline": 0,
+        "addedOnline": 93,
+        "removedOnline": 164,
         "sellPriceChanged": 0,
-        "cashPriceChanged": 0,
-        "voucherPriceChanged": 0,
-        "availabilityChanged": 0,
-        "changedProducts": 0
+        "cashPriceChanged": 1,
+        "voucherPriceChanged": 1,
+        "availabilityChanged": 1945,
+        "changedProducts": 1947
       },
       "latestEventScan": {
-        "generatedAt": "2026-12-22T13:41:15.968Z",
-        "freshnessState": "unavailable",
+        "generatedAt": "2026-12-22T17:45:56.651Z",
+        "freshnessState": "live-confirmed",
         "bootstrap": false,
-        "eventCount": 0,
+        "eventCount": 257,
         "dealAlertCount": 0,
-        "countsByType": {}
+        "countsByType": {
+          "NEW_ONLINE": 2,
+          "RESTOCK": 91,
+          "OUT_OF_STOCK": 164,
+          "SELL_PRICE_DROP": 0,
+          "CASH_PRICE_INCREASE": 0,
+          "VOUCHER_PRICE_INCREASE": 0
+        }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-22T13:25:10.776Z",
-        "queryCount": 26,
-        "liveApiRequests": 4,
-        "liveApiRequestRate": 0.1538,
-        "cacheHits": 22,
-        "cacheHitRate": 0.8462,
+        "generatedAt": "2026-12-22T17:35:22.001Z",
+        "queryCount": 18,
+        "liveApiRequests": 9,
+        "liveApiRequestRate": 0.5,
+        "cacheHits": 9,
+        "cacheHitRate": 0.5,
         "localReplay": {
           "scope": "current-catalog-vs-latest-review-queries",
-          "targetCount": 342,
-          "localHits": 0,
-          "localMisses": 0,
-          "staleTargets": 342,
+          "targetCount": 338,
+          "localHits": 267,
+          "localMisses": 71,
+          "staleTargets": 0,
           "unavailableTargets": 0,
-          "localHitRate": 0
+          "localHitRate": 0.7899
         }
       }
     },
@@ -65,7 +72,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 472.354004,
+      "ageHours": 476.431969,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
@@ -105,14 +112,14 @@
         "productCount": 0
       },
       "localCoverageAgainstCexCatalog": {
-        "reportGeneratedAt": "2026-12-15T13:36:10.089Z",
-        "totalGameCount": 16535,
+        "reportGeneratedAt": "2026-12-22T17:45:56.417Z",
+        "totalGameCount": 16537,
         "matchedCount": 10628,
-        "missCount": 5907,
-        "localHitRate": 0.6428,
-        "missRate": 0.3572,
+        "missCount": 5909,
+        "localHitRate": 0.6427,
+        "missRate": 0.3573,
         "missReasonDistribution": {
-          "LOCAL_MATCH_FAILED": 5235,
+          "LOCAL_MATCH_FAILED": 5237,
           "NOT_IN_LOCAL_CATALOG": 623,
           "PRICE_DATA_MISSING": 47,
           "AMBIGUOUS_LOCAL_MATCH": 2
@@ -262,10 +269,10 @@
             }
           },
           "PS2": {
-            "missCount": 625,
+            "missCount": 626,
             "reasons": {
               "NOT_IN_LOCAL_CATALOG": 58,
-              "LOCAL_MATCH_FAILED": 555,
+              "LOCAL_MATCH_FAILED": 556,
               "PRICE_DATA_MISSING": 11,
               "AMBIGUOUS_LOCAL_MATCH": 1
             },
@@ -275,7 +282,7 @@
               "QUERY_IS_SUBSET_OF_CANDIDATE": 93,
               "QUERY_IS_SUPERSET_OF_CANDIDATE": 186,
               "SINGLE_TOKEN_TYPO_LIKE": 29,
-              "NUMBER_OR_VERSION_MISMATCH": 126,
+              "NUMBER_OR_VERSION_MISMATCH": 127,
               "CONDITION_OR_COMPLETENESS_QUALIFIER": 14,
               "EDITION_SIGNAL_MISMATCH": 8
             }
@@ -298,11 +305,11 @@
             }
           },
           "Switch": {
-            "missCount": 413,
+            "missCount": 414,
             "reasons": {
               "PRICE_DATA_MISSING": 12,
               "NOT_IN_LOCAL_CATALOG": 38,
-              "LOCAL_MATCH_FAILED": 363
+              "LOCAL_MATCH_FAILED": 364
             },
             "patterns": {
               "NO_NEARBY_CANDIDATE": 38,
@@ -311,7 +318,7 @@
               "QUERY_IS_SUPERSET_OF_CANDIDATE": 72,
               "QUERY_IS_SUBSET_OF_CANDIDATE": 96,
               "EDITION_SIGNAL_MISMATCH": 49,
-              "NUMBER_OR_VERSION_MISMATCH": 42,
+              "NUMBER_OR_VERSION_MISMATCH": 43,
               "SINGLE_TOKEN_TYPO_LIKE": 13
             }
           },
@@ -354,10 +361,10 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-22T13:25:10.776Z",
-        "candidateCount": 25,
+        "generatedAt": "2026-12-22T17:35:22.001Z",
+        "candidateCount": 18,
         "httpAttempts": 0,
-        "httpAttemptsSaved": 25,
+        "httpAttemptsSaved": 18,
         "cacheHits": 0,
         "successfulFills": 0,
         "completedNegatives": 0,
@@ -368,46 +375,46 @@
     }
   },
   "timeToDeal": {
-    "latestMarketplaceRunGeneratedAt": "2026-12-22T13:25:10.776Z",
+    "latestMarketplaceRunGeneratedAt": "2026-12-22T17:35:22.001Z",
     "freshListingToFirstValuationAttemptHours": {
-      "count": 3,
-      "p50": 0.006531,
-      "p75": 0.006531,
-      "p90": 0.006531,
-      "max": 0.006531
+      "count": 5,
+      "p50": 0.008576,
+      "p75": 0.030533,
+      "p90": 0.038165,
+      "max": 0.038165
     },
     "valuationQueueWaitHours": {
-      "count": 6,
-      "p50": 0.002366,
-      "p75": 0.006531,
-      "p90": 0.006531,
-      "max": 0.006531
+      "count": 5,
+      "p50": 0.008576,
+      "p75": 0.008576,
+      "p90": 0.008576,
+      "max": 0.008576
     },
     "discoveryToQueueHours": {
-      "count": 3,
+      "count": 5,
       "p50": 0,
-      "p75": 0,
-      "p90": 0,
-      "max": 0
+      "p75": 0.025167,
+      "p90": 0.032799,
+      "max": 0.032799
     },
     "historicalTimeline": {
       "trackedListings": 30000,
       "firstObservationToReferenceHours": {
-        "count": 309,
+        "count": 316,
         "p50": 1.045031,
         "p75": 2.049422,
         "p90": 12.020819,
         "max": 986.032261
       },
       "firstObservationToWatchOrBetterHours": {
-        "count": 143,
-        "p50": 1.053583,
+        "count": 148,
+        "p50": 1.055071,
         "p75": 2.068816,
         "p90": 138.01783,
         "max": 1628.513281
       },
       "firstObservationToNotificationHours": {
-        "count": 29537,
+        "count": 29543,
         "p50": 0,
         "p75": 0,
         "p90": 0,
