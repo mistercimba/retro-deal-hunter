@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T18:30:41.869Z",
-    "sourceGeneratedAt": "2026-12-22T18:30:40.341Z",
+    "generatedAt": "2026-12-22T19:25:01.162Z",
+    "sourceGeneratedAt": "2026-12-22T19:24:59.979Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 329,
+    "evaluatedCount": 332,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51134573680",
-      "runAttempt": 2,
+      "runId": "51147525504",
+      "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 3,
+    "notificationCount": 2,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,70 +40,15 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11296160459",
-      "url": "https://www.vinted.pt/items/11296160459-super-mario-maker-2-switch",
-      "title": "Super mario maker 2 | switch",
-      "platform": "Switch",
-      "askPrice": 15,
-      "condition": "CIB",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "CIB",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 38,
-        "cashEur": 18,
-        "voucherEur": 22
-      },
-      "conservativeReferenceEur": 38,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3947,
-      "absoluteSpreadEur": 23,
-      "score": 79,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 39.5% of the conservative reference (23.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11296160459",
-        "deltas": [
-          "condition-resolved",
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-22T18:30:40.341Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11297255893",
-      "url": "https://www.vinted.pt/items/11297255893-gran-turismo-ps1-playstation-1-complet-real-driving-simulator",
-      "title": "Gran Turismo Ps1 PlayStation 1 Complet Real Driving Simulator",
+      "id": "11297906217",
+      "url": "https://www.vinted.pt/items/11297906217-crash-bandicoot-3-warped-ps1-pal-espana-completo-con-manual",
+      "title": "Crash Bandicoot 3: Warped PS1 PAL España (Completo con manual)",
       "platform": "PS1",
-      "askPrice": 20,
+      "askPrice": 40,
       "condition": "CIB",
       "listingText": {
         "completeness": "CIB",
-        "authenticity": "unstated",
+        "authenticity": "original",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -111,49 +56,49 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 42,
-        "cashEur": 18,
-        "voucherEur": 24
+        "sellEur": 80,
+        "cashEur": 44,
+        "voucherEur": 54
       },
-      "conservativeReferenceEur": 42,
+      "conservativeReferenceEur": 80,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4762,
-      "absoluteSpreadEur": 22,
-      "score": 66,
+      "askReferenceRatio": 0.5,
+      "absoluteSpreadEur": 40,
+      "score": 71,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 47.6% of the conservative reference (22.00 EUR spread).",
+        "Ask is 50% of the conservative reference (40.00 EUR spread).",
         "PS1/PS2 priority contributes 2 points.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
       "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11297255893",
+        "key": "vinted:11297906217",
         "deltas": [
           "condition-resolved",
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-22T18:30:40.341Z",
+        "notifiedAt": "2026-12-22T19:24:59.979Z",
         "buyerProfile": {
           "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
+          "reason": "games-or-non-hardware",
+          "kind": "game",
           "specialHardware": false
         }
       }
     },
     {
       "source": "vinted",
-      "id": "11297480705",
-      "url": "https://www.vinted.pt/items/11297480705-nintendo-switch-one-piece-unlimited-world",
-      "title": "nintendo switch one piece unlimited world",
+      "id": "11298007510",
+      "url": "https://www.vinted.pt/items/11298007510-fc25-switch",
+      "title": "fc25 switch",
       "platform": "Switch",
-      "askPrice": 20,
+      "askPrice": 10,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -165,35 +110,34 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 42,
-        "cashEur": 20,
-        "voucherEur": 25
+        "sellEur": 30,
+        "cashEur": 7,
+        "voucherEur": 11
       },
-      "conservativeReferenceEur": 42,
+      "conservativeReferenceEur": 30,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4762,
-      "absoluteSpreadEur": 22,
-      "score": 65,
+      "askReferenceRatio": 0.3333,
+      "absoluteSpreadEur": 20,
+      "score": 69,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 47.6% of the conservative reference (22.00 EUR spread).",
+        "Ask is 33.3% of the conservative reference (20.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "Identity confirmation: confirmed via triage+high-cex."
       ],
       "warnings": [
         "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11297480705",
+        "key": "vinted:11298007510",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-22T18:30:40.341Z",
+        "notifiedAt": "2026-12-22T19:24:59.979Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -565,6 +509,59 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
