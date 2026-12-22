@@ -1,24 +1,24 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-22T17:45:56.417Z",
+    "generatedAt": "2026-12-22T20:05:06.019Z",
     "matcherVersion": "pc-local-7",
     "cleanupVersion": "cex-cleanup-2",
-    "cexCatalogGeneratedAt": "2026-12-22T17:45:01.203Z",
+    "cexCatalogGeneratedAt": "2026-12-22T20:04:12.265Z",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
-    "inputFingerprint": "d25cebf28c616f8f0298316db3da810945ae1b6ce785c6ed97bdbc4c609b8c8d",
-    "totalGameCount": 16537,
+    "inputFingerprint": "63a668964916d7b0aee00c715fcef0166820b60e8994e6e9919e11e6bc5116e7",
+    "totalGameCount": 16536,
     "matchedCount": 10628,
-    "missCount": 5909,
+    "missCount": 5908,
     "reasonCounts": {
-      "LOCAL_MATCH_FAILED": 5237,
+      "LOCAL_MATCH_FAILED": 5236,
       "NOT_IN_LOCAL_CATALOG": 623,
       "PRICE_DATA_MISSING": 47,
       "AMBIGUOUS_LOCAL_MATCH": 2
     },
     "patternCounts": {
-      "NUMBER_OR_VERSION_MISMATCH": 700,
+      "NUMBER_OR_VERSION_MISMATCH": 699,
       "SINGLE_TOKEN_TYPO_LIKE": 120,
       "NO_NEARBY_CANDIDATE": 623,
       "OTHER_NEAR_MATCH": 713,
@@ -28,7 +28,7 @@
       "CONDITION_OR_COMPLETENESS_QUALIFIER": 729
     },
     "scoreBandCounts": {
-      "0.60-0.69": 1239,
+      "0.60-0.69": 1238,
       "0.80-0.89": 2225,
       "NONE": 623,
       "0.90-1.00": 384,
@@ -216,11 +216,11 @@
         }
       },
       "Switch": {
-        "missCount": 414,
+        "missCount": 413,
         "reasons": {
           "PRICE_DATA_MISSING": 12,
           "NOT_IN_LOCAL_CATALOG": 38,
-          "LOCAL_MATCH_FAILED": 364
+          "LOCAL_MATCH_FAILED": 363
         },
         "patterns": {
           "NO_NEARBY_CANDIDATE": 38,
@@ -229,7 +229,7 @@
           "QUERY_IS_SUPERSET_OF_CANDIDATE": 72,
           "QUERY_IS_SUBSET_OF_CANDIDATE": 96,
           "EDITION_SIGNAL_MISMATCH": 49,
-          "NUMBER_OR_VERSION_MISMATCH": 43,
+          "NUMBER_OR_VERSION_MISMATCH": 42,
           "SINGLE_TOKEN_TYPO_LIKE": 13
         }
       },
@@ -36441,38 +36441,6 @@
           "platform": "Switch",
           "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/family-trainer",
           "score": 0.667
-        }
-      ]
-    },
-    {
-      "boxId": "3512899118973",
-      "boxName": "Farming Simulator **Use 3512899118935**",
-      "platform": "Switch",
-      "reason": "LOCAL_MATCH_FAILED",
-      "lookupTitle": "Farming Simulator **Use 3512899118935**",
-      "matchedTitle": null,
-      "pattern": "NUMBER_OR_VERSION_MISMATCH",
-      "bestSuggestionTitle": "Farming Simulator",
-      "bestSuggestionScore": 0.667,
-      "bestSuggestionScoreBand": "0.60-0.69",
-      "suggestions": [
-        {
-          "title": "Farming Simulator",
-          "platform": "Switch",
-          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator",
-          "score": 0.667
-        },
-        {
-          "title": "Farming Simulator 20",
-          "platform": "Switch",
-          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator-20",
-          "score": 0.571
-        },
-        {
-          "title": "Farming Simulator 23",
-          "platform": "Switch",
-          "pricechartingUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/farming-simulator-23",
-          "score": 0.571
         }
       ]
     },
