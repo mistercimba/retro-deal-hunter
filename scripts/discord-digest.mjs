@@ -143,17 +143,14 @@ export function vintedLeftOut(raw, delta, runStartedAt) {
 }
 
 // Since #63 an OLX card is compared with the Wishlist in the run that finds it, so opening it later is not news.
-// Cards found before this were never compared: those count as new the first time they are opened.
-export const OLX_CARDS_SINCE = '2026-12-22T20:00:00.000Z';
-
+// The cards found before that had a pass of their own (#65).
 /** OLX opens a listing again every few hours. True only the first time the digest can know about it. */
 export function isFirstOlxSight(id, queue, seen, runStartedAt) {
   const started = Date.parse(runStartedAt);
   const eligible = Date.parse(seen?.ids?.[id]?.firstSeenAt ?? '');
   if (eligible < started) return false;
   const met = Date.parse(queue?.timings?.[id]?.firstDirectObservedAt ?? '');
-  if (!Number.isFinite(met) || met >= started) return true;
-  return met < Date.parse(OLX_CARDS_SINCE) && Date.parse(queue.timings[id].detailSelectedAt ?? '') >= started;
+  return !Number.isFinite(met) || met >= started;
 }
 
 /** Listings the usual path does not show: opened ones without a proved console, and cards still waiting to be opened. */
@@ -248,14 +245,14 @@ const finish = (label, at, counts, lines) => {
 };
 
 /** Matches within the price limit, certain ones first, then the cheapest. */
-export function affordableRows(wishlist, items, reference) {
+function affordableRows(wishlist, items, reference) {
   return wishlistWithoutConsole(wishlist, items)
     .map((row) => ({ ...row, check: priceCheck(row.match, row.item, row.item.price, reference) }))
     .filter((row) => row.check.ok)
     .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || Number(a.item.price) - Number(b.item.price));
 }
 
-export const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
+const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
 function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [] }) {
