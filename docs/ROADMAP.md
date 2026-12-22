@@ -453,6 +453,27 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
+### Filtrar reproduções e ler o estado no texto do anúncio (#48)
+
+**Priority:** P1 — pedido do owner (22/12)
+**State:** PR em revisão, assente no de #44; depois do merge, confirmar `dealDescriptions` em `data/cex-review.json` na run Vinted seguinte (:20)
+
+**Factos (22/12):** 29 dos 38 anúncios Vinted com 🔥 em `cex-review.json` foram avaliados sem descrição. Nas descrições guardadas, vendedores de packs Zelda GBA escrevem «fabricados actualmente» ou «cartuchos de reproducción», que a regra antiga não apanhava.
+
+**Mudança:**
+- `listing-text-signals.mjs` lê título e descrição (PT, ES, FR, EN e algum IT, DE, NL), sem IA: reprodução, «diz ser original» ou não diz; completo, com caixa sem manual, só o jogo, ou selado. Negações («pas de reproduction») e caixas refeitas não contam como jogo falso.
+- Reprodução assumida, ou admitida como possível, é `Pass`; se estiver no título, também sai do resumo do Discord.
+- `vinted-deal-description.mjs` abre até 4 páginas por run, só de candidatos a 🔥 sem descrição, e volta a avaliar. Se a página não abrir, o alerta sai e diz que só o título foi lido.
+- O alerta 🔥 ganha uma linha com o estado e a origem que o anúncio declara.
+
+**Medido em 4 590 anúncios já avaliados:** 1 🔥 passa a `Pass` («cartmod»), 2 passam a 🔥 por a descrição dizer que é só o cartucho, 46 mantêm-se. O efeito de abrir as descrições só se mede em produção.
+
+**Limites:** um vendedor que não diga nada, ou minta, não é apanhado; as fotos não são analisadas aqui. Jogos em disco do Vinted sem estado no título continuam sem 🔥: em 17 runs houve 29 com preço de negócio, que só a descrição pode confirmar.
+
+**Hipótese:** os Zelda de GBA/GBC soltos a cerca de 10 € são reproduções (não confirmado).
+
+---
+
 ### Todos os jogos do Vinted, com Switch, podem dar 🔥 (#44)
 
 **Priority:** P1 — decisão do owner (22/12)

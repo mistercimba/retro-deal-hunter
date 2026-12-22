@@ -4,6 +4,7 @@ import { atomicWriteJson, atomicWriteText, readConsistentGeneration } from './at
 import { pathToFileURL } from 'node:url';
 import { publisherRunMetadata } from './discord-natural-alerts.mjs';
 import { compareDeals } from './deal-score.mjs';
+import { listingAuthenticity, listingCompleteness } from './listing-text-signals.mjs';
 import {
   isCurrentValuationReport,
   VALUATION_REPORT_POLICY_COMPONENTS,
@@ -33,6 +34,17 @@ const finiteMoney = (value) => value !== null && value !== undefined && value !=
 const money = (value) => finiteMoney(value) === null ? '—' : `${finiteMoney(value).toFixed(2).replace('.', ',')} €`;
 const escapeMd = (value) => String(value ?? '—').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
 
+/** What the seller's text says, for the alert line. Not for lots: the text is about several games. */
+function listingTextSignals(item) {
+  if (item?.isBundle) return null;
+  const description = String(item?.description ?? '').trim();
+  return {
+    completeness: listingCompleteness(item?.title, description),
+    authenticity: listingAuthenticity(item?.title, description).status,
+    descriptionRead: Boolean(description)
+  };
+}
+
 function summarize(item) {
   const valuation = item?.valuation ?? {};
   const pc = valuation.pricecharting ?? {};
@@ -46,6 +58,7 @@ function summarize(item) {
     platform: item?.platform ?? null,
     askPrice: finiteMoney(valuation.askPrice ?? item?.price),
     condition: valuation.inferredCondition ?? 'Unknown',
+    listingText: listingTextSignals(item),
     pricecharting: {
       selectedCondition: pc.selectedCondition ?? null,
       selectedReferenceEur: finiteMoney(pc.selectedReferenceEur)
