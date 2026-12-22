@@ -473,10 +473,21 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Vários 🔥 da mesma run numa só mensagem (#52)
+### Não perder os 🔥 do Vinted quando o OLX publica a seguir (#59)
+
+**Priority:** P1
+**State:** PR em revisão; depois do merge, confirmar `snapshot=recovered` na entrega de uma hora em que correm os dois (08, 11, 14, 17, 20 ou 23h UTC)
+
+**Facto:** o envio do Vinted espera pelo OLX, que substitui a lista, e era recusado. Perda confirmada: Mario Party Advance, run das 11:20 de 22/12.
+
+**Mudança:** o envio lê a lista que a sua própria run publicou, até 60 minutos depois de ela acabar. As validações e o registo que impede repetidos mantêm-se.
+
+---
+
+**Vários 🔥 da mesma run numa só mensagem (#52, PR #53).**
 
 **Priority:** P1 — continuação de #44
-**State:** PR em revisão; depois do merge, confirmar o próximo envio e `listings=` no registo de «Discord Natural Alert Delivery»
+**State:** integrado (`9b5fa62`); falta confirmar o próximo envio e `listings=` no registo de «Discord Natural Alert Delivery»
 
 **Facto:** saía 1 anúncio por run e os outros 🔥 dessa run perdiam-se (7 de 18 na amostra de 18 a 22/12).
 
