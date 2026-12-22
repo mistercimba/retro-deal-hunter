@@ -472,7 +472,18 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Filtrar reproduções e ler o estado no texto do anúncio (#48)
+### Vários 🔥 da mesma run numa só mensagem (#52)
+
+**Priority:** P1 — continuação de #44
+**State:** PR em revisão; depois do merge, confirmar o próximo envio e `listings=` no registo de «Discord Natural Alert Delivery»
+
+**Facto:** saía 1 anúncio por run e os outros 🔥 dessa run perdiam-se (7 de 18 na amostra de 18 a 22/12).
+
+**Mudança:** continua a sair no máximo 1 mensagem por run. Com 1 🔥 fica igual; com vários, uma linha por jogo. Se não couber, saem primeiro os links «reportar» e depois os últimos anúncios. Todos os anúncios da mensagem são reservados antes do envio.
+
+---
+
+**Filtrar reproduções e ler o estado no texto do anúncio (#48, PR #49).**
 
 **Priority:** P1 — pedido do owner (22/12)
 **State:** integrado a 22/12 (PR #49, `ca6a7cd`); correção dos plurais em revisão (#50)
@@ -498,7 +509,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 **Todos os jogos do Vinted, com Switch, podem dar 🔥 (#44, PR #45).**
 
 **Priority:** P1 — decisão do owner (22/12)
-**State:** PR em revisão; depois do merge, confirmar `freshVintedSelected` e o shortlist na run Vinted seguinte (:20)
+**State:** integrado (`4930123`); confirmado na run Vinted das 09:20 de 22/12: 3 anúncios comparados, 0 erros CeX, primeiro 🔥 `first-deal` entregue (HTTP 204)
 
 **Factos (22/12):** uma run traz até 272 anúncios novos no Vinted e o limite é de 40 pedidos à CeX. O shortlist tem 10 lugares e estava cheio com 10 anúncios Zelda já alertados entre 10/12 e 21/12, por isso um 🔥 novo com pontuação mais baixa não chegava ao Discord.
 
@@ -516,10 +527,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
-**Integrado a 22/12 — Retirar as pesquisas de Zelda, lotes e consolas (#42, PR #43, `ccd77d3`).** Confirmação nas runs seguintes pendente. Histórico abaixo.
+**Integrado a 22/12 — Retirar as pesquisas de Zelda, lotes e consolas (#42, PR #43, `ccd77d3`).** Confirmado nas runs das 08:20 (Vinted) e 08:23 (OLX). Histórico abaixo.
 
 **Priority:** P1 — pedido do owner (15/12, confirmado a 22/12)
-**State:** integrado; confirmar as próximas runs Vinted (:20) e OLX (:23)
+**State:** integrado e confirmado a 22/12
 
 **Factos (22/12):** 13 das 29 pesquisas Vinted e 38 das 59 OLX eram de Zelda, lotes ou consolas. Dos 15 anúncios Vinted com 🔥 no shortlist desde 08/12 e pesquisa de origem conhecida, 13 só apareceram nas pesquisas Zelda, 12 deles entre 9,98 € e 10,99 €.
 

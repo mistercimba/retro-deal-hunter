@@ -10,7 +10,8 @@ import {
   qualifyNaturalSnapshot,
   renderNaturalAlert,
   reserveIntent,
-  selectOneNewIntent,
+  reserveIntents,
+  selectNewIntents,
   sendOneDiscordAlert,
 } from './discord-natural-alerts.mjs';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
@@ -174,12 +175,12 @@ assert.equal(await attestFailedProducerAttempts({ ...attestedRun, run_attempt: 3
   },
 }), true);
 assert.deepEqual(examined, [1, 2], 'every previous attempt must be checked');
-assert.equal(selectOneNewIntent(
+assert.deepEqual(selectNewIntents(
   qualifyNaturalSnapshot({ ...retryInputs, retryAttested: true }),
   reserveIntent({ version: 1, deliveries: {} },
     qualifyNaturalSnapshot({ ...retryInputs, retryAttested: true }).candidates[0],
     { runId: retryRun.id, runAttempt: 2, claimedAt: '2026-09-30T05:41:40Z' }).state,
-).candidate, null, 'delivery claims prevent sending the same retry intent twice');
+).candidates, [], 'delivery claims prevent sending the same retry intent twice');
 
 // Native schedules are accepted only with the same-run publication marker.
 const nativeRun = {
@@ -211,7 +212,7 @@ const staleQualification = qualifyNaturalSnapshot({
 });
 assert.equal(staleQualification.accepted, false);
 assert.equal(staleQualification.reason, 'published-shortlist-does-not-match-producer-run');
-assert.equal(selectOneNewIntent(staleQualification, { version: 1, deliveries: {} }).candidate, null,
+assert.deepEqual(selectNewIntents(staleQualification, { version: 1, deliveries: {} }).candidates, [],
   'a replaced shortlist cannot select or send an intent from the older producer run');
 
 // One message per producer run and stable intent identity across workflow re-executions.
@@ -219,9 +220,10 @@ const qualified = qualifyNaturalSnapshot({ event: externalEvent(), productionSta
 assert.equal(qualified.eligibleCount, 2);
 assert.equal(qualified.sourceCounts.olx, 2);
 assert.equal(MAX_MESSAGES_PER_RUN, 1);
-const selected = selectOneNewIntent(qualified, { version: 1, deliveries: {} });
-assert.equal(selected.candidate.intentKey, qualified.candidates[0].intentKey);
-assert.equal(selected.suppressedCount, 1);
+const batch = selectNewIntents(qualified, { version: 1, deliveries: {} });
+assert.deepEqual(batch.candidates.map((c) => c.intentKey), qualified.candidates.map((c) => c.intentKey), 'every 🔥 of the run goes in its one message (#52)');
+assert.equal(batch.suppressedCount, 0);
+const selected = { candidate: batch.candidates[0] };
 const duplicateQualified = qualifyNaturalSnapshot({
   event: externalEvent(), productionState: productionState(), shortlist: shortlist([baseItem(), baseItem()]),
 });
@@ -236,7 +238,7 @@ const reserved = reserveIntent({ version: 1, deliveries: {} }, selected.candidat
   runId: '36673158729', runAttempt: 1, claimedAt: '2026-09-30T05:36:40Z',
 });
 assert.equal(reserved.reserved, true);
-assert.deepEqual(selectOneNewIntent(qualified, reserved.state).candidate.intentKey, qualified.candidates[1].intentKey);
+assert.deepEqual(selectNewIntents(qualified, reserved.state).candidates.map((c) => c.intentKey), [qualified.candidates[1].intentKey]);
 const repeat = reserveIntent(reserved.state, selected.candidate, { runId: 'again', runAttempt: 1, claimedAt: 'later' });
 assert.equal(repeat.reserved, false);
 assert.equal(JSON.stringify(reserved.state).includes('fixture-listing-id'), false, 'persistent delivery state must not contain raw listing IDs');
@@ -270,6 +272,17 @@ assert.equal(measuredFailure.deliveries[selected.candidate.intentKey].status, 'f
   'timing never acknowledges a failed request');
 assert.throws(() => normalizeDeliveryState({ version: 2, deliveries: {} }), /invalid/);
 
+// #52: a grouped message claims all of its listings, or none.
+const claim = { runId: '1', runAttempt: 1, claimedAt: '2026-09-30T05:36:40Z' };
+const claimedAll = reserveIntents({ version: 1, deliveries: {} }, batch.candidates, claim);
+assert.equal(claimedAll.reserved, true);
+assert.equal(Object.keys(claimedAll.state.deliveries).length, 2);
+assert.deepEqual(selectNewIntents(qualified, claimedAll.state).candidates, []);
+const partial = reserveIntents(reserved.state, batch.candidates, claim);
+assert.equal(partial.reserved, false);
+assert.equal(Object.keys(partial.state.deliveries).length, 1, 'a refused group claims nothing new');
+assert.throws(() => reserveIntents({ version: 1, deliveries: {} }, [], claim), /absent/);
+
 // Allowlisted rendering, no mention pings, one request, no redirect following and no retry.
 const body = renderNaturalAlert(selected.candidate);
 assert.match(body.content, /Strong Deal · OLX/);
@@ -283,6 +296,41 @@ assert.match(renderNaturalAlert({ ...selected.candidate, listingText: { complete
   /12\.50 €\nSó o jogo, sem caixa · diz ser original\nhttps:/);
 assert.match(body.content, /12\.50 €\nhttps:/);
 assert.throws(() => renderNaturalAlert({ ...selected.candidate, url: 'https://evil.example/item' }), /URL rejected/);
+assert.deepEqual(renderNaturalAlert([selected.candidate]), body, 'one listing keeps its own layout');
+
+// #52: several listings, one line each.
+const vintedIntent = (n, overrides = {}) => ({
+  ...selected.candidate, source: 'vinted', intentKey: String(n).padStart(64, '0'), listingId: String(n),
+  title: `Game ${n}`, url: `https://www.vinted.pt/items/${n}`, askPrice: 9.9,
+  listingText: { completeness: 'Loose', authenticity: 'unstated', descriptionRead: true }, ...overrides,
+});
+const grouped = renderNaturalAlert([
+  vintedIntent(1, { finalClassification: '🔥 GRANDA BLAST', title: 'Zelda [PAL] (GBA) @everyone' }),
+  vintedIntent(2, { url: 'https://www.vinted.pt/items/2-a_(b)', askPrice: null, listingText: null }),
+]);
+assert.deepEqual(grouped.allowed_mentions, { parse: [] });
+assert.deepEqual(grouped.content.split('\n'), [
+  '🔥 2 muito baratos · VINTED',
+  '🔥 **GRANDA BLAST** [Zelda PAL GBA @\u200beveryone](<https://www.vinted.pt/items/1>) — **9.90 €** · Só o jogo, sem caixa · ⚠️ não diz se é original · [reportar](<https://retro-collection-psi.vercel.app/opportunities?reportar=vinted%3A1>)',
+  '🔥 [Game 2](<https://www.vinted.pt/items/2-a_%28b%29>) · [reportar](<https://retro-collection-psi.vercel.app/opportunities?reportar=vinted%3A2>)',
+]);
+assert.throws(() => renderNaturalAlert([vintedIntent(1), vintedIntent(2, { url: 'https://evil.example/2' })]), /URL rejected/);
+assert.throws(() => renderNaturalAlert([]), /rejected/);
+
+const pick = (candidates) => selectNewIntents({ accepted: true, eligibleCount: candidates.length, candidates }, { version: 1, deliveries: {} });
+const longTitle = 'Um título bastante comprido para um jogo de Nintendo Switch em bom estado';
+const ten = Array.from({ length: 10 }, (_, n) => vintedIntent(11265908300 + n, { title: longTitle }));
+const tenPicked = pick(ten);
+const tenBody = renderNaturalAlert(tenPicked.candidates).content;
+assert.ok(tenBody.length <= 1900);
+assert.doesNotMatch(tenBody, /reportar/, 'the «reportar» links go before any listing does');
+assert.equal(tenPicked.candidates.length + tenPicked.suppressedCount, 10);
+assert.ok(tenPicked.candidates.length >= 8);
+const huge = pick(ten.map((c) => ({ ...c, url: `${c.url}-${'x'.repeat(700)}` })));
+assert.equal(huge.candidates.length, 2, 'only the listings shown are claimed');
+assert.equal(huge.suppressedCount, 8);
+const withBad = pick([vintedIntent(1, { url: 'https://evil.example/1' }), vintedIntent(2)]);
+assert.deepEqual(withBad.candidates.map((c) => c.listingId), ['2'], 'an unsafe listing does not block the others');
 const sendEnv = {
   GITHUB_EVENT_NAME: 'workflow_run', GITHUB_REF: 'refs/heads/main', GITHUB_RUN_ATTEMPT: '1',
   DISCORD_NATURAL_ALERT_ENVIRONMENT: DELIVERY_ENVIRONMENT,
@@ -349,19 +397,20 @@ try {
   const resultPath = path.join(temp, 'result.json');
   const statePath = path.join(temp, 'state.json');
   const summaryPath = path.join(temp, 'summary.md');
-  await writeFile(payloadPath, JSON.stringify({ accepted: true, eligibleCount: 1, sourceCounts: { olx: 1, vinted: 0 }, upstreamRunAttempt: 1, candidate: selected.candidate }));
+  await writeFile(payloadPath, JSON.stringify({ accepted: true, eligibleCount: 1, sourceCounts: { olx: 1, vinted: 0 }, upstreamRunAttempt: 1, candidates: batch.candidates }));
   await writeFile(resultPath, JSON.stringify(sent));
-  await writeFile(statePath, JSON.stringify(reserved.state));
+  await writeFile(statePath, JSON.stringify(claimedAll.state));
   const cli = fileURLToPath(new URL('./discord-natural-alerts.mjs', import.meta.url));
   const cliEnv = { ...process.env, GITHUB_OUTPUT: path.join(temp, 'outputs'), GITHUB_STEP_SUMMARY: summaryPath };
   const finishLog = execFileSync(process.execPath, [cli, 'finish', payloadPath, resultPath, statePath], { env: cliEnv, encoding: 'utf8' });
-  assert.match(finishLog, /acknowledged; http=204 elapsed_ms=143/);
+  assert.match(finishLog, /acknowledged; listings=2 http=204 elapsed_ms=143/);
   const persisted = JSON.parse(await readFile(statePath, 'utf8'));
-  assert.equal(persisted.deliveries[selected.candidate.intentKey].elapsedMs, 143);
+  assert.deepEqual(batch.candidates.map((c) => [persisted.deliveries[c.intentKey].status, persisted.deliveries[c.intentKey].elapsedMs]),
+    [['acknowledged', 143], ['acknowledged', 143]], 'the one HTTP result settles every listing of the message');
   const summaryLog = execFileSync(process.execPath, [cli, 'summary', payloadPath, resultPath], { env: cliEnv, encoding: 'utf8' });
   assert.match(summaryLog, /elapsed_ms=143/);
   assert.match(await readFile(summaryPath, 'utf8'), /HTTP elapsed \(ms\): 143/);
-  await writeFile(payloadPath, JSON.stringify({ accepted: true, reason: 'no-current-final-intent', eligibleCount: 0, sourceCounts: { olx: 0, vinted: 0 }, candidate: null }));
+  await writeFile(payloadPath, JSON.stringify({ accepted: true, reason: 'no-current-final-intent', eligibleCount: 0, sourceCounts: { olx: 0, vinted: 0 }, candidates: [] }));
   const noSendLog = execFileSync(process.execPath, [cli, 'summary', payloadPath, path.join(temp, 'absent-result.json')], { env: cliEnv, encoding: 'utf8' });
   assert.match(noSendLog, /attempted=0 http=not attempted elapsed_ms=unmeasured/,
     'zero-intent runs neither read a result nor invent a zero-ms delivery');
