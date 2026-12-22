@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-22T11:34:09.300Z
+Generated: 2026-12-22T12:25:47.462Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 21; selected 21; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -538,9 +538,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 8
-- **Current post-deploy instrumented rows:** 7
-- **Persisted snapshot/history rows considered:** 1270
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1278
 - **Known timing timelines (historical + rigorous):** 892
 - **Excluded pre-deploy timing timelines:** 65
 - **Unique post-deploy instrumented timelines:** 827
@@ -560,11 +560,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 21
-- **selected_total:** 21
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 21
-- **fresh_unattempted_selected:** 21
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -590,8 +590,8 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 21 | 0.04 | 0.05 | 0.05 | 0.06 |
-| queue_to_first_valuation_attempt | 21 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 5 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 5 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 104 | 3.13 | 6.24 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 22 | 6.12 | 15.18 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 827 | 6.1 | 23.8 | 75.04 | 1752.08 |

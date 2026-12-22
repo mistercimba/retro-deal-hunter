@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T11:24:41.112Z",
-    "sourceReviewGeneratedAt": "2026-12-22T11:23:35.332Z",
-    "sourceCandidatesGeneratedAt": "2026-12-22T11:21:28.163Z",
+    "generatedAt": "2026-12-22T12:25:11.477Z",
+    "sourceReviewGeneratedAt": "2026-12-22T12:23:22.170Z",
+    "sourceCandidatesGeneratedAt": "2026-12-22T12:21:20.028Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 14,
-    "visualInputCount": 15,
+    "freshCandidateInputCount": 177,
+    "visualInputCount": 178,
     "enabled": true,
-    "eligibleCount": 15,
+    "eligibleCount": 178,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 14,
+      "gamecube": 46,
+      "ps1-ps2": 119,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 3,
+      "ps1-ps2": 2,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 9,
+      "gamecube": 43,
+      "ps1-ps2": 117,
+      "bundle": 12,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 9,
+    "deferredByBudget": 172,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 4,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 3
     },
     "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
@@ -81,44 +81,20 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11282833455",
-      "title": "Lot de 3 jeux Nintendo 3DS – Lego & Disney Pixar",
-      "price": "8.50",
+      "listingId": "11294159973",
+      "title": "Manuali psone scph-102C originali inserti PlayStation 1 one ps1 starter pack sealed",
+      "price": "19.90",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11282833455-lot-de-3-jeux-nintendo-3ds-lego-disney-pixar",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11294159973-manuali-psone-scph-102c-originali-inserti-playstation-1-one-ps1-starter-pack-sealed",
       "components": [
         {
-          "label": "Cars 2",
-          "type": "game",
-          "platform": "3DS",
+          "label": "PlayStation One Manual and Inserts Set",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego City Undercover: The Chase Begins",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego Ninjago: Shadow of Ronin",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -127,66 +103,42 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Cars 2",
-            "platform": "3DS",
+            "title": "PlayStation One Manual and Inserts Set",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego City Undercover: The Chase Begins",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego Ninjago: Shadow of Ronin",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8.5,
+        "effectiveListingPrice": 19.9,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.83,
+          "bundleUnitPrice": 19.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3529
+          "identifiedValueDensity": 0.0503
         },
         "evidence": {
           "positive": {
@@ -195,29 +147,34 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8.5,
+            "listingWideAskingPrice": 19.9,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "144e97265872aae0f4b2f3e8574add152ff1a05f424625f7b5c873b2b8c158ce"
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "64399ce8bd775309a65313b3b950a844f53a6dae26114625204cd9599fcb3f50"
     },
     {
       "source": "vinted",
-      "listingId": "11293878559",
-      "title": "rock Band: song pack 2 (neuf) - nintendo wii",
-      "price": "9.99",
+      "listingId": "11293682475",
+      "title": "Sonic Mega Collection - Nintendo GameCube",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11293878559-rock-band-song-pack-2-neuf-nintendo-wii",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11293682475-sonic-mega-collection-nintendo-gamecube",
       "components": [
         {
-          "label": "Rock Band: Song Pack 2",
+          "label": "Sonic Mega Collection",
           "type": "game",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -233,8 +190,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Rock Band: Song Pack 2",
-            "platform": "Wii",
+            "title": "Sonic Mega Collection",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -258,13 +215,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.99,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.99,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1001
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -273,7 +230,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.99,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -281,7 +238,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "16b146ffed153dae53cd1f195466366849e9844e03db9cc395c2cade01c4738f"
+      "visualInputFingerprint": "2116401c1eca315b7f4cdc3b6873757eccd95ae633d888f7be3c67003d3a2e71"
     }
   ]
 }
