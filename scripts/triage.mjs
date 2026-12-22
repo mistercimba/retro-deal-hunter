@@ -5,6 +5,7 @@ import { atomicWriteJson, atomicWriteText } from './atomic-write.mjs';
 import { normalizeFeedbackState } from './feedback-state.mjs';
 import { partitionByFeedback } from './feedback-integration.mjs';
 import { isNintendoVintedPlatform, resolveVintedPlatformEvidence } from './vinted-platform-evidence.mjs';
+import { hasHardwareSignal } from './vinted-review-queue.mjs';
 import { VINTED_REPORT_SECTIONS, VINTED_TRIAGE_RULES } from './targets/index.mjs';
 import { PLATFORM_DEFS } from './targets/platforms.mjs';
 import { hasAny, normalize, numericPrice } from './targets/vinted-text.mjs';
@@ -100,9 +101,10 @@ function matchedPlatform(item, title) {
 function looksLikeConsole(title, explicit) {
   if (!explicit) return false;
   if (hasAny(title, ACCESSORY_TERMS) || GAME_PATTERN.test(title)) return false;
-  if (hasAny(title, CONSOLE_TERMS)) return true;
-  if (explicit.platform === 'GBA SP') return true;
-  return /^(?:nintendo\s+)?(?:game\s*cube|gamecube|n64|nintendo\s*64|nes|snes|super\s+nintendo|wii(?:\s*u)?|3ds|ds|game\s*boy(?:\s*(?:color|advance(?:\s*sp)?))?|playstation\s*(?:1|2)|ps[12]|mega\s*drive|master\s*system|mega[\s-]*cd|sega\s*saturn|dreamcast)\b/.test(title);
+  // A title that merely starts with the console name ("PS2 GTA San Andreas") or contains
+  // "Master System" is a game; standalone consoles are dropped, so this must be precise (#42).
+  if (explicit.platform === 'GBA SP' && /^(?:nintendo\s+)?(?:game\s*boy|gba)\b/.test(title)) return true;
+  return hasHardwareSignal({ title, triage: { platform: explicit.platform } });
 }
 
 export function classify(item, index) {
@@ -206,7 +208,7 @@ function buildReport(meta, candidates) {
     `Plausible candidates: ${candidates.length}`,
     `New plausible candidates: ${meta.newCandidateCount}`,
     '',
-    '> Candidate means worth reviewing. It does not mean the listing is a deal or authentic. Cheap standalone consoles are leads. PSP is excluded.',
+    '> Candidate means worth reviewing. It does not mean the listing is a deal or authentic. Standalone consoles and PSP are excluded.',
     ''
   ];
 
@@ -241,7 +243,7 @@ function buildNewReport(meta, newCandidates) {
     `New raw listings: ${meta.newCount}`,
     `New plausible candidates: ${newCandidates.length}`,
     '',
-    '> Daily deal-hunter queue: valuable games, lots and cheap console leads. Sega is collected but deliberately lower-priority unless the price is exceptional.',
+    '> Daily deal-hunter queue: games from every supported console. Sega is collected but deliberately lower-priority unless the price is exceptional.',
     ''
   ];
 

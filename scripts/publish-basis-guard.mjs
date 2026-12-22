@@ -108,6 +108,7 @@ const VINTED_FRESH_RUNTIME_PATHS = new Set([
   'scripts/search-vinted.mjs',
   'scripts/search-with-retry.mjs',
   'scripts/triage.mjs',
+  'scripts/vinted-review-queue.mjs',
   'scripts/vinted-platform-evidence.mjs',
   'scripts/vinted-search-policy.mjs'
 ]);

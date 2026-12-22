@@ -189,33 +189,17 @@ assert.equal(isMagicCards({ title: 'qualquer', platform: 'Magic Bulk' }), true);
 assert.equal(isMagicCards({ title: 'Disney Magical Quest SNES' }), false);
 assert.equal(isMagicCards({ title: 'Magic Pengel PS2' }), false);
 {
-  const { isJapanese, isPackagingOnly, looksLikeConsole } = await import('./discord-digest.mjs');
+  const { isJapanese, isPackagingOnly } = await import('./discord-digest.mjs');
   assert.equal(isJapanese('JP pack 2 zelda ocarina majora - Nintendo 64'), true);
   assert.equal(isJapanese('Pokemon Jaune PAL'), false);
   assert.equal(isPackagingOnly('NES The Legend of Zelda handleiding'), true);
   assert.equal(isPackagingOnly('Pokemon Red met handleiding'), false);
-  assert.equal(looksLikeConsole('Ps2 Disney Sing It'), false, 'a game tagged as a console lead');
-  assert.equal(looksLikeConsole('Nintendo wii noir'), true);
 }
 console.log('Discord digest cut tests passed.');
 
-// Highlights handed to the valuation step (#30) are unchanged; they no longer reach Discord (#40).
-{
-  const { vintedHighlightsToValue } = await import('./discord-digest.mjs');
-  const delta = { meta: { generatedAt: after }, items: [
-    { changeType: 'new', listingId: 'z1', title: 'Zelda Minish Cap GBA', platform: 'GBA', price: 20, url: 'https://www.vinted.pt/items/z1' },
-    { changeType: 'new', listingId: 'z2', title: 'Zelda Majora JAP', platform: 'N64', price: 20, url: 'https://www.vinted.pt/items/z2' },
-    { changeType: 'new', listingId: 'z3', title: 'Zelda Ocarina handleiding', platform: 'N64', price: 5, url: 'https://www.vinted.pt/items/z3' },
-    { changeType: 'new', listingId: 'l1', title: 'Lote 10 jogos PS2', platform: 'PS2', price: 30, isBundle: true, url: 'https://www.vinted.pt/items/l1' },
-    { changeType: 'new', listingId: 's1', title: 'Sonic Colours', platform: 'Wii', price: 5, url: 'https://www.vinted.pt/items/s1' },
-    { changeType: 'price_drop', listingId: 'z4', title: 'Zelda Four Swords', platform: 'GBA', price: 30, url: 'https://www.vinted.pt/items/z4' },
-  ] };
-  assert.deepEqual(vintedHighlightsToValue(delta).map((item) => item.id), ['z1', 'l1']);
-  assert.deepEqual(vintedHighlightsToValue(null), []);
-}
 {
   const { reportUrl } = await import('./discord-digest.mjs');
   assert.equal(reportUrl('vinted', '123'), 'https://retro-collection-psi.vercel.app/opportunities?reportar=vinted%3A123');
   assert.equal(reportUrl('cex', 'PS1|X 1'), null, 'no link for a malformed key');
 }
-console.log('Discord digest valuation-handoff and report-link tests passed.');
+console.log('Discord digest report-link tests passed.');

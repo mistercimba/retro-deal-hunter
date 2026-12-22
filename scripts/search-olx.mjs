@@ -18,8 +18,7 @@ import {
   OLX_REJECT_RULES,
   OLX_SCORE_BONUSES
 } from './targets/index.mjs';
-import { hasOlxBundleSignal as hasBundleSignal } from './targets/bundle.mjs';
-import { CHEAP_CONSOLE_MAX } from './targets/console-lead.mjs';
+import { hasOlxBundleSignal as hasBundleSignal } from './targets/listing-kinds.mjs';
 import { analyzeOlxListingPhotos, createOlxListingEvidence, olxEvidenceFingerprint, OLX_EVIDENCE_SCHEMA_VERSION, stableOlxImageUrl, visualEvidenceImpliesBundle } from './olx-listing-evidence.mjs';
 import { applyPrioritizedOlxVisualEvidence } from './olx-visual-budget-policy.mjs';
 import {
@@ -621,18 +620,12 @@ export function looksLikeConsoleTitle(title, platform) {
   }
 
   if (/\b(comando|controller|gamepad|joystick|cabo|cable|adaptador|adapter|transformador|power supply|memory card|cart[aã]o de mem[oó]ria)\b/i.test(title)) return false;
-  if (/\b(consola|console|system|sistema|slim|fat)\b/i.test(title)) return true;
+  if (/\b(consola|console|system|sistema|slim|fat)\b/i.test(title.replace(/master\s*system/gi, ' '))) return true;
   return platform === 'GBA SP';
 }
 
-function isCheapConsoleLead(item, platform) {
-  const threshold = CHEAP_CONSOLE_MAX.get(platform);
-  if (threshold == null || item.price == null) return false;
-  return looksLikeConsoleTitle(String(item.title || ''), platform) && item.price <= threshold;
-}
-
 function targetContext(item, platform) {
-  return { item, platform, text: contentText(item), cheapConsoleLead: isCheapConsoleLead(item, platform) };
+  return { item, platform, text: contentText(item), consoleTitle: looksLikeConsoleTitle(String(item.title || ''), platform) };
 }
 
 export function dealType(item, platform) {
@@ -676,10 +669,9 @@ export function shouldReject(item, platform, { visualBundle = false } = {}) {
   const titleBundleSignal = hasBundleSignal(title);
   const descriptionBundleSignal = hasBundleSignal(description);
   const likelyConsoleOnly = consolePattern.test(title) || (platformHardwarePattern.test(title) && hardwareQualifier.test(title));
-  const cheapLead = isCheapConsoleLead(item, platform);
 
   if (accessoryPattern.test(title) && !titleGameSignal && !titleBundleSignal && !visualBundle) reasons.push('Accessory/non-game listing');
-  if (likelyConsoleOnly && !titleGameSignal && !titleBundleSignal && !descriptionBundleSignal && !cheapLead && !visualBundle) reasons.push('Console/hardware listing above lead threshold');
+  if (likelyConsoleOnly && !titleGameSignal && !titleBundleSignal && !descriptionBundleSignal && !visualBundle) reasons.push('Console/hardware listing, not a game');
 
   return [...new Set(reasons)];
 }

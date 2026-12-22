@@ -4,7 +4,7 @@
 
 Deal-hunting utility for retro games in Portugal. It collects Vinted and OLX listings, filters obvious noise, spends detail/valuation requests on the most useful candidates, compares asking prices with CeX Portugal and PriceCharting, ranks deals, resurfaces meaningful price drops, and persists human feedback between runs.
 
-The project deliberately prioritizes **Zelda NES → other Zelda → GameCube → PS1/PS2 → other supported Nintendo**, while still allowing unusually strong deals outside the top priority groups to rank highly. PSP is excluded.
+Searches cover every supported console equally: there are no dedicated Zelda, lot or console searches (#42). PSP is excluded.
 
 ## Final architecture
 
@@ -58,7 +58,7 @@ Listing statuses:
 - `acquired`, `ignored`, `rejected`, `sold`, `notInterested` — suppress the exact listing;
 - `watch` — keep the listing visible/reviewable.
 
-Seller feedback is independent and can mark a canonical source/seller as `ignoredSeller`. Wanted targets use explicit stable IDs/mappings; acquiring one target must not disable broad Zelda/GameCube searches by fuzzy matching.
+Seller feedback is independent and can mark a canonical source/seller as `ignoredSeller`. Wanted targets use explicit stable IDs/mappings; acquiring one target must not disable broad platform searches by fuzzy matching.
 
 Suppressed listings are filtered early enough to avoid unnecessary detail/CeX/PriceCharting work, are removed from the persistent Vinted review queue, and are not resurrected by price drops. If suppression is later removed or changed to `watch`, the listing can become reviewable again.
 

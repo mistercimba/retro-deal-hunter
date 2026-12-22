@@ -48,12 +48,6 @@ const freshCore = candidate('fresh-core', {
   category: 'ps2',
   deferredRuns: VINTED_REVIEW_CORE_MAX_DEFERRED_RUNS
 });
-const ancientZelda = candidate('ancient-zelda', {
-  title: 'The Legend of Zelda NES',
-  platform: 'NES',
-  category: 'zelda-nes',
-  deferredRuns: 999
-});
 const ancientGameCube = candidate('ancient-gamecube', {
   title: 'Paper Mario GameCube',
   platform: 'GameCube',
@@ -74,13 +68,12 @@ const aged = pruneVintedReviewQueue([
   freshLow,
   staleCore,
   freshCore,
-  ancientZelda,
   ancientGameCube,
   ancientBundle
 ]);
 assert.deepEqual(
   new Set(aged.items.map((item) => item.id)),
-  new Set(['fresh-low', 'fresh-core', 'ancient-zelda', 'ancient-gamecube', 'ancient-bundle'])
+  new Set(['fresh-low', 'fresh-core', 'ancient-gamecube', 'ancient-bundle'])
 );
 assert.equal(aged.stats.staleEvictedCount, 2);
 assert.deepEqual(
@@ -97,12 +90,12 @@ for (let index = 0; index < DEFAULT_VINTED_REVIEW_QUEUE_MAX_ITEMS + 40; index +=
     deferredRuns: index % 3
   }));
 }
-crowded.push(ancientZelda, ancientGameCube, ancientBundle);
+crowded.push(ancientGameCube, ancientBundle);
 
 const capped = pruneVintedReviewQueue(crowded);
 assert.equal(capped.items.length, DEFAULT_VINTED_REVIEW_QUEUE_MAX_ITEMS);
-assert.equal(capped.stats.capEvictedCount, 43);
-for (const protectedId of ['ancient-zelda', 'ancient-gamecube', 'ancient-bundle']) {
+assert.equal(capped.stats.capEvictedCount, 42);
+for (const protectedId of ['ancient-gamecube', 'ancient-bundle']) {
   assert.ok(capped.items.some((item) => item.id === protectedId), `${protectedId} must survive capacity pruning`);
 }
 
@@ -110,20 +103,20 @@ const tiny = pruneVintedReviewQueue(
   [
     candidate('plain-ps2', { platform: 'PS2', category: 'ps2', deferredRuns: 0 }),
     candidate('ps2-bundle', { platform: 'PS2', category: 'bundle', score: 140, isBundle: true, deferredRuns: 50 }),
-    candidate('zelda-gba', { platform: 'GBA', category: 'zelda-gba', deferredRuns: 50 })
+    candidate('gamecube-game', { platform: 'GameCube', category: 'gamecube', deferredRuns: 50 })
   ],
   { maxItems: 25 }
 );
-assert.deepEqual(tiny.items.slice(0, 2).map((item) => item.id).sort(), ['ps2-bundle', 'zelda-gba']);
+assert.deepEqual(tiny.items.slice(0, 2).map((item) => item.id).sort(), ['gamecube-game', 'ps2-bundle']);
 
 const saturatedProtected = Array.from({ length: 300 }, (_, index) => candidate(`aged-gc-${index}`, {
   title: 'Paper Mario GameCube', platform: 'GameCube', category: 'gamecube', deferredRuns: 999
 }));
-const freshZelda = candidate('fresh-priority-zelda', {
-  title: 'The Legend of Zelda NES', platform: 'NES', category: 'zelda-nes'
+const freshCheap = candidate('fresh-priority-cheap', {
+  title: 'Metroid Prime GameCube', platform: 'GameCube', category: 'gamecube', price: '1'
 });
-const freshPriority = pruneVintedReviewQueue([...saturatedProtected, freshZelda]);
-assert.ok(freshPriority.items.some((item) => item.id === freshZelda.id),
+const freshPriority = pruneVintedReviewQueue([...saturatedProtected, freshCheap]);
+assert.ok(freshPriority.items.some((item) => item.id === freshCheap.id),
   'an aged protected backlog cannot evict a fresh candidate with higher objective priority');
 assert.equal(freshPriority.items.length, 300);
 assert.equal(freshPriority.stats.staleEvictedCount, 0, 'protected candidates still have no age expiry');
@@ -144,8 +137,8 @@ const correctedQueue = pruneVintedReviewQueue([
   })
 ], { maxItems: 25 });
 assert.equal(correctedQueue.items[0].triage.platform, 'GBA');
-assert.equal(correctedQueue.items[0].triage.category, 'zelda-gba');
-assert.equal(correctedQueue.items[0].triage.label, 'Zelda GBA');
+assert.equal(correctedQueue.items[0].triage.category, 'gba');
+assert.equal(correctedQueue.items[0].triage.label, 'GBA');
 assert.match(correctedQueue.items[0].triage.reasons.join(' '), /corrected from NES to GBA/i);
 
 const mixedPlatforms = resolveVintedPlatformEvidence('Lot jeux PS1 + PS2');
@@ -206,8 +199,8 @@ assert.equal(visual.discoveries[0].platform, '3DS', 'high-confidence single-plat
 assert.equal(visual.rows[0].visualPlatformCorrection?.platform, '3DS');
 const projected = projectVintedVisualRowsToReview(visual.rows, [visualOriginal]);
 assert.equal(projected[0].candidate.triage.platform, '3DS');
-assert.equal(projected[0].candidate.triage.category, 'zelda-3ds');
-assert.equal(projected[0].candidate.triage.label, 'Zelda 3DS');
+assert.equal(projected[0].candidate.triage.category, '3ds');
+assert.equal(projected[0].candidate.triage.label, '3DS');
 assert.ok(!projected[0].candidate.triage.warnings.some((warning) => /inferred from .*search/i.test(warning)));
 
 console.log('Vinted bounded review retention and platform-evidence regression tests passed.');

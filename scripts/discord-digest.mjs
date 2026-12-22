@@ -193,64 +193,12 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
   return finish(label, at, counts, lines);
 }
 
-// --- Valuation hand-off (#30) ---------------------------------------------------------------
-// enrich-cex still values these Vinted listings before the digest runs. They no longer reach
-// Discord (#40); retiring the Zelda/lot/console search targets themselves is a separate step.
-const MAX_PRIORITY_LOTS = 4;
-const MAX_CONSOLES = 3;
-const ZELDA_MAX_EUR = 150;
-const LOT_MAX_EUR = 200;
-const ACCESSORY = /\b(?:remote|wiimote|nunchuk|nunchuck|manettes?|controllers?|comandos?|mandos?|joy\s?cons?|volantes?|volants?|memory|memoire|memoria|cables?|cabos?|chargeurs?|chargers?|carregador|custodia|cover|capa|housse|etuis?|cases?|boitiers?|estojo|bolsa|sacoche|amiibo|figuras?|figurines?|posters?|stand|suportes?|supports?|skins?|stickers?|eyetoy|camera|camara|guitarra|guitar|microphones?|microfones?|tapete|balance board|sensor|adaptateur|adapter|alimentation)\b/;
-const CONSOLE_NOUN = /\b(?:console|consola|consolle|konsole|consoles|consolas|handheld)\b/;
-const ACCESSORY_FOR_CONSOLE = /\b(?:para|pour|for|per|de|da|do|of|fur)\s+(?:a\s+|la\s+)?(?:console|consola|consolle|konsole)\b/g;
-// Words a bare console title can carry ("Nintendo Wii blanc", "PS2 Slim fonctionne", "Gameboy color roja").
-const BARE_CONSOLE_WORDS = new Set(('nintendo sony sega playstation ps ps1 ps2 psx one wii u ds dsi lite xl ll 3ds 2ds new game boy gameboy gb color colour '
-  + 'advance sp gba gbc gamecube cube ngc nes snes super famicom n64 64 mega drive megadrive master system saturn dreamcast slim fat mini classic '
-  + 'noir noire blanc blanche black white roja rojo azul blue red rouge bleu silver argent pink rose rosa preta preto branca branco nera nero bianca bianco '
-  + 'viola purple indigo orange laranja verde green vert jaune yellow grise gris gray grey cinzenta cinzento transparente atomic platinum '
-  + 'funzionante funzionanti fonctionne fonctionnelle fonctionnel testata testato testada testado tested working funciona funcional perfect perfeito perfeita '
-  + 'retro compatible original originale pal bon etat tbe good condition used usada usado occasion seule seul only sola solo avec with com con e et and de la le '
-  + 'en em in the a o boite box caixa caja scatola cables cabos chargeur manette manettes comando comandos mando controller alimentation fonte edition limited '
-  + 'modele model version versao vintage rare raro rara top scph dol rvl ntr usg twl ctr agb cgb dmg nus hvc snsp').split(' '));
-const LOT_PLATFORM_ORDER = ['GameCube', 'PS1', 'PS2'];
-const plain = (text) => normalize(text);
-
-/** A "cheap console lead" only counts when the title really names hardware, not a game or an accessory. */
-export function looksLikeConsole(title) {
-  const t = plain(title).replace(ACCESSORY_FOR_CONSOLE, ' accessory ');
-  if (CONSOLE_NOUN.test(t)) return true;
-  if (ACCESSORY.test(t) || /\baccessory\b/.test(t)) return false;
-  const rest = t.split(' ').filter((w) => w && !BARE_CONSOLE_WORDS.has(w) && !/^[a-z]*\d[\da-z-]*$/.test(w) && w.length > 1);
-  return rest.length === 0;
-}
-const isZelda = (item) => /\bzelda\b/.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && Number(item.price) <= ZELDA_MAX_EUR;
-// A real lot names it (lot, pack, 5 jogos, + jeux…); "Jeu console Nintendo GameCube X" is a single game.
-const LOT_WORD = /\b(?:lot|lote|lotes|lotto|pack|bundle|conjunto|set|colecao|collection|jogos|jeux|games|giochi|juegos|spellen|spiele)\b|\+\s*\d/;
-const isPriorityLot = (item) => item.isBundle && item.platform && Number(item.price) <= LOT_MAX_EUR && LOT_WORD.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && !/\b2\s+(?:jogos|jeux|games|giochi|juegos|spellen|spiele)\b/.test(plain(item.title));
-const lotRank = (item) => { const i = LOT_PLATFORM_ORDER.indexOf(item.platform); return i < 0 ? LOT_PLATFORM_ORDER.length : i; };
-
-/** Priority targets the valuation step values (Zelda, priority lots, cheap consoles). Not sent to Discord (#40). */
-export function priorityHighlights(items) {
-  const zelda = items.filter(isZelda);
-  const lots = items.filter((item) => !zelda.includes(item) && isPriorityLot(item))
-    .sort((a, b) => lotRank(a) - lotRank(b) || Number(a.price) - Number(b.price)).slice(0, MAX_PRIORITY_LOTS);
-  const consoles = items.filter((item) => item.cheapConsole && !zelda.includes(item) && !lots.includes(item) && looksLikeConsole(item.title))
-    .sort((a, b) => Number(a.price) - Number(b.price)).slice(0, MAX_CONSOLES);
-  return { zelda, lots, consoles };
-}
-
 /** The new Vinted listings of a fresh delta, as the digest sees them (before owner decisions). */
 export function vintedDeltaItems(delta) {
   return (delta?.items ?? []).filter((item) => item?.changeType === 'new' && !isMagicCards(item))
     .map((item) => ({ source: 'vinted', id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url, currency: item.currency ?? 'EUR',
       category: item.category ?? null, confidence: item.confidence ?? null,
-      isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
-}
-
-/** Highlighted Vinted listings worth valuing this run: priority targets that are not cut (#30). */
-export function vintedHighlightsToValue(delta) {
-  const { zelda, lots, consoles } = priorityHighlights(vintedDeltaItems(delta).filter((item) => !isCut(item)));
-  return [...zelda, ...lots, ...consoles];
+      isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? '') }));
 }
 
 // --- Digests per source ------------------------------------------------------------------------

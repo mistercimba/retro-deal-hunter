@@ -411,7 +411,7 @@ export function qualityRejectReason(item) {
   if (serviceOrPackagingOnly(item)) return 'Packaging/service listing, not a game or console lot';
   if (merchandiseOnlyTitle(title)) return 'Merchandise/non-game listing';
 
-  // Target-owned rules (#19): e.g. false Zelda NES matches.
+  // Target-owned rules (#19): declared in scripts/targets/.
   const targetContext = { item, title, text: contentText(item), description: normalizeOlxText(item?.description) };
   for (const rule of OLX_QUALITY_REJECT_RULES) {
     const reason = rule.apply(targetContext);
@@ -454,7 +454,6 @@ export function refineOlxItem(item) {
     return {
       ...item,
       dealType: 'Single',
-      dealScore: Math.max(0, Number(item?.dealScore ?? 0) - 60),
       qualityFilterVersion: QUALITY_FILTER_VERSION
     };
   }

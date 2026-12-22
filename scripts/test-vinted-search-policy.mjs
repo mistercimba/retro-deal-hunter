@@ -68,13 +68,8 @@ assert.equal(depthSelection.mode, 'depth');
 assert.equal(depthSelection.pageOneBudget, 5);
 assert.equal(depthSelection.paginationReserveRequests, 1, 'Depth runs must reserve only one of the six Search attempts for page 2+.');
 assert.equal(depthSelection.selected.length, 5);
-assert.equal(breadthSelection.selectionIndex, 84);
-assert.equal(nextBreadthSelection.selectionIndex, 85, 'Main query rotation must advance on every run.');
-assert.equal(depthSelection.selectionIndex, 87, 'Depth runs must not freeze the main rotation cursor.');
-assert.ok(breadthSelection.selected.some((entry) => entry.query === 'zelda nes'), 'Zelda NES must always be selected.');
-assert.ok(depthSelection.selected.some((entry) => entry.query === 'zelda nes'), 'Zelda NES must always be selected on depth runs.');
 assert.ok(
-  depthSelection.selected.filter((entry) => Number(entry.maxPages) > 1).length >= 2,
+  depthSelection.selected.filter((entry) => Number(entry.maxPages ?? config.defaultMaxPages) > 1).length >= 2,
   'Depth runs must retain multiple targets that can actually consume page 2+ requests.'
 );
 
@@ -87,13 +82,12 @@ assert.equal(smallBudgetSelection.selected.length, 4);
 
 const seenAcrossCycle = new Set();
 const completeCycle = queryRotationCycleLength(configuredSearches);
-assert.ok(completeCycle >= 14 && completeCycle % 4 === 0, 'Production cycle must cover collection rotation and the four-run depth cadence.');
+assert.equal(completeCycle % 4, 0, 'Production cycle must respect the four-run depth cadence.');
 let depthRuns = 0;
 let breadthRuns = 0;
 const runsByQuery = new Map(configuredSearches.map((entry) => [entry.query, []]));
 for (let rotationIndex = 0; rotationIndex < completeCycle; rotationIndex += 1) {
   const selection = selectRotatingQueries(configuredSearches, 6, rotationIndex);
-  assert.ok(selection.selected.some((entry) => entry.query === 'zelda nes'));
   if (selection.mode === 'depth') {
     depthRuns += 1;
     assert.equal(selection.paginationReserveRequests, 1);
@@ -118,40 +112,17 @@ function maxCyclicGap(query) {
   return Math.max(...gaps);
 }
 
-// These are user-facing freshness guarantees. At the ~12-hour production cadence,
-// a gap of 2 runs is ~24h, 4 is ~48h, 7 is ~3.5 days, and 14 is ~7 days.
-assert.equal(maxCyclicGap('zelda nes'), 1, 'Zelda NES must be searched every production run.');
-for (const query of ['ps1', 'ps2']) {
-  assert.ok(maxCyclicGap(query) <= 2, `${query} base search must recur within two runs.`);
+// Owner decision (#42): no favourite console or franchise, so every search gets the same turn.
+for (const { query } of configuredSearches) {
+  assert.ok(maxCyclicGap(query) <= 3, `${query} must recur within three runs.`);
 }
-for (const query of ['zelda gamecube', 'zelda game boy', 'zelda gbc', 'zelda gba']) {
-  assert.ok(maxCyclicGap(query) <= 4, `${query} must recur within four runs.`);
-}
-for (const query of ['gamecube', 'console gamecube', 'lote gamecube', 'lot gamecube']) {
-  assert.ok(maxCyclicGap(query) <= 4, `${query} must recur within four runs.`);
-}
-for (const query of ['console ps2', 'lote ps1', 'lot ps1', 'lote ps2', 'lot ps2']) {
-  assert.ok(maxCyclicGap(query) <= 7, `${query} must recur within seven runs.`);
+const turns = [...runsByQuery.values()].map((runs) => runs.length);
+assert.equal(Math.min(...turns), Math.max(...turns), 'Every search must get the same number of turns in a full cycle.');
+for (const { name, query } of config.queries) {
+  assert.ok(!/zelda|\b(?:lot|lote|consola|console)\b/i.test(`${name} ${query}`), `Retired Vinted search is back: ${query}`);
 }
 
-const boundedPriorityQueries = new Set([
-  'zelda nes', 'ps1', 'ps2',
-  'zelda gamecube', 'zelda game boy', 'zelda gbc', 'zelda gba',
-  'gamecube', 'console gamecube', 'lote gamecube', 'lot gamecube',
-  'console ps2', 'lote ps1', 'lot ps1', 'lote ps2', 'lot ps2'
-]);
-for (const entry of configuredSearches.filter((entry) => !boundedPriorityQueries.has(entry.query))) {
-  assert.ok(maxCyclicGap(entry.query) <= 14, `${entry.query} collection search must recur within fourteen runs.`);
-}
-
-const configuredQueries = config.queries.map((entry) => entry.query);
-for (const requiredQuery of ['ps1', 'ps2', 'lote gamecube', 'lot gamecube', 'lote ps1', 'lot ps1', 'lote ps2', 'lot ps2']) {
-  assert.ok(configuredQueries.includes(requiredQuery), `Missing targeted Vinted query: ${requiredQuery}`);
-}
-assert.ok(!configuredQueries.includes('lot jeux retro'));
-assert.ok(!configuredQueries.includes('lote jogos'));
-
-for (const entry of config.queries.filter((entry) => entry.name !== 'Magic Collection')) {
+for (const entry of config.queries) {
   assert.ok(
     Array.isArray(entry.catalogIds) && entry.catalogIds.length > 0,
     `Retro query must carry a Vinted catalog filter: ${entry.name} (${entry.query})`

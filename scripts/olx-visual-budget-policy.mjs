@@ -59,7 +59,7 @@ export function olxVisualEvidencePriority(entry, detail) {
 
   if (/\b(lote|lot|bundle|conjunto|cole[cç][aã]o|v[aá]rios jogos|\d+\s*(?:jogos|games|itens))\b/i.test(text)) score += 180;
   if (/\b(consola|console)\b/i.test(text) && /\b(jogos|games)\b/i.test(text)) score += 140;
-  // Target bonuses (scripts/targets/): Zelda NES, lots, console leads, GameCube, PS1/PS2.
+  // Target bonuses (scripts/targets/): GameCube, PS1/PS2.
   const targetContext = { text, labels };
   for (const bonus of OLX_VISUAL_BUDGET_BONUSES) score += bonus(targetContext);
 

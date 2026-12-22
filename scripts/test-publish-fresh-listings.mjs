@@ -72,13 +72,14 @@ assert.deepEqual(
   }),
   { accepted: true, type: 'structured-card-platform', platform: 'PS2', confidence: 'structured-card' }
 );
-const zeldaEvidence = olxFreshCardEvidence({
-  id: 'ZELDA', title: 'Zelda Ocarina of Time', price: 25,
-  matches: [{ label: 'Zelda', query: 'zelda jogo nintendo', priority: 100 }]
-});
-assert.equal(zeldaEvidence.accepted, true);
-assert.equal(zeldaEvidence.type, 'title-platform');
-assert.equal(zeldaEvidence.platform, 'Zelda');
+assert.equal(
+  olxFreshCardEvidence({
+    id: 'ZELDA', title: 'Zelda Ocarina of Time', price: 25,
+    matches: [{ label: 'N64', query: 'jogos nintendo 64', priority: 60 }]
+  }).accepted,
+  false,
+  'Zelda is not a platform: a title without a console needs its own evidence (#42)'
+);
 const queryEvidence = olxFreshCardEvidence({
   id: 'QUERYTITLE', title: 'Chrono Trigger', price: 40,
   matches: [{ label: 'SNES', query: 'chrono trigger', priority: 60 }]

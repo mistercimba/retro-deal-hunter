@@ -2,7 +2,7 @@
 // stages (Vinted triage and review queue, OLX target identification, deal type, quality
 // filter) and the result must stay exactly the same while target rules are refactored.
 //
-// When a change is MEANT to alter results (e.g. retiring the Magic target), refresh with:
+// When a change is MEANT to alter results (e.g. retiring a search target), refresh with:
 //   UPDATE_TARGET_GOLDEN=1 node scripts/test-target-golden.mjs
 // and review the diff of test/fixtures/target-golden-expected.json in the PR.
 import assert from 'node:assert/strict';
@@ -136,10 +136,10 @@ const olxCategories = new Set(Object.values(actual.olx).map((r) => r.vintedTriag
 const olxTargets = new Set(Object.values(actual.olx).map((r) => r.platform).filter((p) => typeof p === 'string'));
 const olxDealTypes = new Set(Object.values(actual.olx).map((r) => r.dealType).filter((p) => typeof p === 'string'));
 const allCategories = new Set([...vintedCategories, ...olxCategories]);
-for (const category of ['bundle', 'console-lead', 'zelda-nes']) {
+for (const category of ['nes', 'gamecube', 'mega-drive']) {
   assert.ok(allCategories.has(category), `golden fixture must cover triage category ${category}`);
 }
-for (const target of ['Zelda NES', 'GameCube', 'Mega Drive']) {
+for (const target of ['NES', 'GameCube', 'Mega Drive']) {
   assert.ok(olxTargets.has(target), `golden fixture must cover OLX target ${target}`);
 }
 for (const type of ['Single', 'Bundle', 'Console lead']) {
@@ -147,20 +147,13 @@ for (const type of ['Single', 'Bundle', 'Console lead']) {
 }
 
 const olxResults = Object.values(actual.olx);
-for (const reason of [
-  'False Zelda NES match: Zelda appears only in description/boilerplate'
-]) {
-  assert.ok(olxResults.some((r) => r.qualityReject === reason), `golden fixture must cover OLX quality reason: ${reason}`);
-}
-for (const target of ['Zelda NES', 'GameCube']) {
+for (const target of ['NES', 'GameCube']) {
   assert.ok(olxResults.some((r) => r.strategicDiscovery?.target === target), `golden fixture must cover OLX strategic discovery for ${target}`);
 }
 
 const vintedResults = Object.values(actual.vinted);
-assert.ok(vintedResults.some((r) => r.preDetailReject === 'Title explicitly negates Zelda'), 'golden fixture must cover the Vinted Zelda negation reject');
-for (const category of ['zelda-gba', 'bundle', 'console-lead']) {
-  assert.ok(vintedResults.some((r) => r.forcedCorrection?.[0]?.[0] === category), `golden fixture must cover the platform correction of ${category}`);
-}
+assert.ok(vintedResults.some((r) => r.forcedCorrection?.[0]?.[0] === 'gba'), 'golden fixture must cover the platform correction');
+assert.ok(![...allCategories].some((category) => /^(?:zelda|bundle|console-lead)/.test(category)), 'retired target categories must not come back (#42)');
 
 
 // One listing per line keeps the file small and makes PR diffs show exactly which listing changed.

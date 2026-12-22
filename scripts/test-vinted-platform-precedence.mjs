@@ -17,11 +17,11 @@ const sourceBacked = normalizeVintedSearchItem({
   condition_title: 'Bom',
   platform: { title: 'Super Nintendo' },
   url: 'https://www.vinted.pt/items/9934044138-zelda'
-}, 'Zelda NES', 0);
+}, 'NES', 0);
 
 assert.ok(sourceBacked);
 assert.equal(sourceBacked.sourcePlatform, 'Super Nintendo', 'search normalization must preserve source platform metadata without a detail request');
-assert.deepEqual(sourceBacked.searchMatches, ['Zelda NES']);
+assert.deepEqual(sourceBacked.searchMatches, ['NES']);
 
 const genericSearchOnly = normalizeVintedSearchItem({
   id: 'generic-search-only',
@@ -29,7 +29,7 @@ const genericSearchOnly = normalizeVintedSearchItem({
   price: { amount: '45.0', currency: 'EUR' },
   condition_title: 'Muito bom',
   url: 'https://www.vinted.pt/items/generic-search-only-zelda'
-}, 'Zelda NES', 1);
+}, 'NES', 1);
 
 const trueNes = normalizeVintedSearchItem({
   id: 'true-nes',
@@ -37,7 +37,7 @@ const trueNes = normalizeVintedSearchItem({
   price: { amount: '60.0', currency: 'EUR' },
   condition_title: 'Bom',
   url: 'https://www.vinted.pt/items/true-nes-zelda-ii'
-}, 'Zelda NES', 2);
+}, 'NES', 2);
 
 const root = await fs.mkdtemp(path.join(os.tmpdir(), 'vinted-platform-precedence-'));
 try {
@@ -68,28 +68,21 @@ try {
   const productionCase = byId.get('9934044138');
   assert.ok(productionCase, 'the production-shaped Zelda listing remains discoverable');
   assert.equal(productionCase.triage.platform, 'SNES');
-  assert.equal(productionCase.triage.category, 'zelda-snes');
-  assert.equal(productionCase.triage.label, 'Zelda SNES');
-  assert.equal(productionCase.triage.score, 122, 'SNES must not inherit the NES-only maximum priority');
+  assert.equal(productionCase.triage.category, 'snes');
+  assert.equal(productionCase.triage.label, 'SNES');
+  assert.equal(productionCase.triage.score, 70, 'a Zelda title gets the ordinary single-game score (#42)');
   assert.equal(productionCase.triage.confidence, 'high');
   assert.match(productionCase.triage.reasons.join(' '), /marketplace metadata/i);
-  assert.doesNotMatch(productionCase.triage.warnings.join(' '), /NES inferred from Zelda NES search/i);
 
-  const uncertain = byId.get('generic-search-only');
-  assert.ok(uncertain, 'generic search-only Zelda remains visible in the fast lane');
-  assert.equal(uncertain.triage.platform, null);
-  assert.equal(uncertain.triage.category, 'zelda-unconfirmed');
-  assert.equal(uncertain.triage.label, 'Zelda platform unconfirmed');
-  assert.equal(uncertain.triage.score, 122);
-  assert.equal(uncertain.triage.confidence, 'medium');
-  assert.match(uncertain.triage.warnings.join(' '), /platform not explicit/i);
+  assert.equal(byId.has('generic-search-only'), false,
+    'a title without a console is dropped for Zelda like for any other game (#42)');
 
   const positiveNes = byId.get('true-nes');
   assert.ok(positiveNes);
   assert.equal(positiveNes.triage.platform, 'NES');
-  assert.equal(positiveNes.triage.category, 'zelda-nes');
-  assert.equal(positiveNes.triage.label, 'Zelda NES');
-  assert.equal(positiveNes.triage.score, 170);
+  assert.equal(positiveNes.triage.category, 'nes');
+  assert.equal(positiveNes.triage.label, 'NES');
+  assert.equal(positiveNes.triage.score, 70);
   assert.equal(positiveNes.triage.confidence, 'high');
 } finally {
   await fs.rm(root, { recursive: true, force: true });

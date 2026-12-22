@@ -79,36 +79,12 @@ const pendingAfterFailures = pendingReviewCandidates(
 );
 assert.deepEqual(pendingAfterFailures.map((item) => item.id), ['transient', 'payment', 'auth']);
 
-const falseConsole = candidate('wiiu', 'Wii U Party', 'Wii U', 'console-lead', { isConsoleLead: true, score: 118, price: '15' });
-const realConsole = candidate('ps2-console', 'Consola PS2 Slim com cabos', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '25' });
-const gbaModelOnly = candidate('gba-console', 'Gameboy Advance SP Tribal', 'GBA SP', 'console-lead', { isConsoleLead: true, score: 118, price: '85' });
-const n64ModelOnly = candidate('n64-console', 'Nintendo 64', 'N64', 'console-lead', { isConsoleLead: true, score: 118, price: '60' });
-const n64Descriptive = candidate('n64-description', 'Nintendo 64 en excellent état', 'N64', 'console-lead', { isConsoleLead: true, score: 118, price: '60' });
-const ps2ModelOnly = candidate('ps2-model', 'Playstation 2', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '30' });
-const masterSystemConsole = candidate('master-system-console', 'Sega Master System', 'Master System', 'console-lead', { isConsoleLead: true, score: 118, price: '40' });
-const masterSystemGame = candidate('master-system-game', 'Sega Master System Sonic 2 the hedgehog', 'Master System', 'console-lead', { isConsoleLead: true, score: 118, price: '20' });
-const nesConsole = candidate('nes-console', 'Nintendo Entertainment System', 'NES', 'console-lead', { isConsoleLead: true, score: 118, price: '60' });
-const nesGame = candidate('nes-game', 'Dr. Mario NES Nintendo Entertainment System', 'NES', 'console-lead', { isConsoleLead: true, score: 118, price: '20' });
-const n64GameAfterPreposition = candidate('n64-game-after-preposition', 'Nintendo 64 con Mario Kart', 'N64', 'console-lead', { isConsoleLead: true, score: 118, price: '20' });
-const ps2WithHardware = candidate('ps2-with-hardware', 'PS2 avec cables', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '50' });
-const ps2GameAfterPreposition = candidate('ps2-game-after-preposition', 'PS2 avec GTA San Andreas', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '20' });
-const ps2SlimConsole = candidate('ps2-slim-console', 'PS2 Slim', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '50' });
-const berserkCompatibilityGame = candidate('berserk-compatibility-game', 'PlayStation 2 ps2 berserk millennium falcon arc solo ps2 slim no fat ita eng port', 'PS2', 'console-lead', { isConsoleLead: true, score: 118, price: '20' });
-const wiiModelOnly = candidate('wii-console', 'Nintendo Wii', 'Wii', 'console-lead', { isConsoleLead: true, score: 118, price: '30' });
-const wiiAccessoryConsole = candidate('wii-accessory-console', 'Lote accesorios consola Nintendo wii.', 'Wii', 'console-lead', { isConsoleLead: true, score: 118, price: '15' });
-const wiiSupportConsole = candidate('wii-support-console', '2 soportes para consola Wii', 'Wii', 'console-lead', { isConsoleLead: true, score: 118, price: '15' });
-assert.ok(reviewPriority(realConsole) > reviewPriority(falseConsole));
-assert.ok(reviewPriority(gbaModelOnly) > reviewPriority(falseConsole));
-assert.ok(reviewPriority(n64ModelOnly) > reviewPriority(falseConsole));
-assert.ok(reviewPriority(n64Descriptive) > reviewPriority(falseConsole));
-assert.ok(reviewPriority(ps2ModelOnly) > reviewPriority(falseConsole));
-assert.ok(reviewPriority(masterSystemConsole) > reviewPriority(masterSystemGame));
-assert.ok(reviewPriority(nesConsole) > reviewPriority(nesGame));
-assert.ok(reviewPriority(n64Descriptive) > reviewPriority(n64GameAfterPreposition));
-assert.ok(reviewPriority(ps2WithHardware) > reviewPriority(ps2GameAfterPreposition));
-assert.ok(reviewPriority(ps2SlimConsole) > reviewPriority(berserkCompatibilityGame));
-assert.ok(reviewPriority(wiiModelOnly) > reviewPriority(wiiAccessoryConsole));
-assert.ok(reviewPriority(wiiModelOnly) > reviewPriority(wiiSupportConsole));
+const falseConsole = candidate('wiiu', 'Wii U Party', 'Wii U', 'wii-u', { price: '15' });
+const sameGame = (id, title, extras) => candidate(id, title, 'GBA', 'gba', { price: '20', ...extras });
+assert.equal(reviewPriority(sameGame('z', 'The Legend of Zelda Minish Cap GBA')), reviewPriority(sameGame('m', 'Metroid Fusion GBA')),
+  'Zelda has no review preference (#42)');
+assert.equal(reviewPriority(sameGame('l', 'Lote 5 jogos GBA', { isBundle: true })), reviewPriority(sameGame('m', 'Metroid Fusion GBA')),
+  'lots have no review preference (#42)');
 
 const pool = [
   falseConsole,
@@ -116,12 +92,12 @@ const pool = [
   candidate('dino', 'Dino Crisis (PS1)', 'PS1', 'ps1', { price: '25' }),
   candidate('burnout', 'Burnout GameCube', 'GameCube', 'gamecube', { price: '20' }),
   candidate('starwars', 'Star Wars GameCube', 'GameCube', 'gamecube', { price: '25' }),
-  candidate('zelda', 'The Legend of Zelda Twilight Princess GameCube', 'GameCube', 'zelda-gamecube', { price: '85' }),
+  candidate('zelda', 'The Legend of Zelda Twilight Princess GameCube', 'GameCube', 'gamecube', { price: '85' }),
   candidate('ps2lot', 'Lote 12 juegos PS2', 'PS2', 'bundle', { isBundle: true, score: 140, price: '25' })
 ];
 
 const selected = selectForDetails(pool, 4).map((item) => item.id);
-assert.deepEqual(selected, ['zelda', 'ps2lot', 'burnout', 'starwars']);
+assert.deepEqual(selected, ['burnout', 'starwars', 'zelda', 'ps2lot']);
 assert.ok(!selected.includes('pokemon'));
 assert.ok(!selected.includes('wiiu'));
 
