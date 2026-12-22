@@ -1,0 +1,56 @@
+name: OLX Backlog Pass
+
+# One-off (#65): run by hand, commits nothing. Remove once it has run.
+on:
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'Send the list to Discord (off: log counts only)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: olx-backlog-pass
+  cancel-in-progress: false
+
+jobs:
+  pass:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out published data
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            config
+            scripts
+            vendor
+            data/olx-seen.json
+            data/olx-review-queue.json
+            data/reference/cex-pt-catalog.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Open the matches and list those still for sale
+        env:
+          SEND: ${{ inputs.send }}
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
+          # Live Wishlist from the private Collection; held in memory only, never written or logged.
+          RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
+          OLX_FETCH_TRANSPORT: 'edge-playwright-headful'
+          OLX_BROWSER_TIMEOUT_MS: '30000'
+          OLX_BROWSER_SETTLE_MS: '1500'
+        run: xvfb-run -a node scripts/olx-backlog-pass.mjs

@@ -247,6 +247,16 @@ const finish = (label, at, counts, lines) => {
   return [header(label, at, counts), ...lines].join('\n');
 };
 
+/** Matches within the price limit, certain ones first, then the cheapest. */
+export function affordableRows(wishlist, items, reference) {
+  return wishlistWithoutConsole(wishlist, items)
+    .map((row) => ({ ...row, check: priceCheck(row.match, row.item, row.item.price, reference) }))
+    .filter((row) => row.check.ok)
+    .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || Number(a.item.price) - Number(b.item.price));
+}
+
+export const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
+
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
 function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [] }) {
   const shown = new Set();
@@ -276,14 +286,11 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
   counts.wishlist = wished.length;
 
   // After the certain ones, so they never take their place. Not in the Ofertas page: no «reportar» link.
-  const withoutConsole = wishlistWithoutConsole(wishlist, leftOut.filter((item) => !shown.has(String(item.id)) && !isHidden(feedback, keyOf(source, item.id))))
-    .map((w) => ({ ...w, check: priceCheck(w.match, w.item, w.item.price, reference) }))
-    .filter((w) => w.check.ok)
-    .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || Number(a.item.price) - Number(b.item.price))
+  const withoutConsole = affordableRows(wishlist, leftOut.filter((item) => !shown.has(String(item.id)) && !isHidden(feedback, keyOf(source, item.id))), reference)
     .slice(0, MAX_WISHLIST - counts.wishlist);
-  for (const { item, match, confirmed, check } of withoutConsole) {
-    shown.add(String(item.id));
-    lines.push(`🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`);
+  for (const row of withoutConsole) {
+    shown.add(String(row.item.id));
+    lines.push(leftOutLine(row));
   }
   counts.wishlist += withoutConsole.length;
 
