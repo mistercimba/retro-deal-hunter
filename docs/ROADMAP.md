@@ -475,7 +475,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 ### Filtrar reproduções e ler o estado no texto do anúncio (#48)
 
 **Priority:** P1 — pedido do owner (22/12)
-**State:** PR em revisão, assente no de #44; depois do merge, confirmar `dealDescriptions` em `data/cex-review.json` na run Vinted seguinte (:20)
+**State:** integrado a 22/12 (PR #49, `ca6a7cd`); correção dos plurais em revisão (#50)
 
 **Factos (22/12):** 29 dos 38 anúncios Vinted com 🔥 em `cex-review.json` foram avaliados sem descrição. Nas descrições guardadas, vendedores de packs Zelda GBA escrevem «fabricados actualmente» ou «cartuchos de reproducción», que a regra antiga não apanhava.
 
@@ -486,6 +486,8 @@ This repair adds no marketplace queries or source-side budget and does not alter
 - O alerta 🔥 ganha uma linha com o estado e a origem que o anúncio declara.
 
 **Medido em 4 590 anúncios já avaliados:** 1 🔥 passa a `Pass` («cartmod»), 2 passam a 🔥 por a descrição dizer que é só o cartucho, 46 mantêm-se. O efeito de abrir as descrições só se mede em produção.
+
+**Primeira run (22/12, 09:20):** 1 candidato a 🔥, 1 descrição lida, 0 falhas. O alerta (Yo-kai Watch 2, 9,90 €) dizia «Não diz se está completo», mas a descrição tinha «scatola originale e manuali»: faltavam os plurais de caixa e manual.
 
 **Limites:** um vendedor que não diga nada, ou minta, não é apanhado; as fotos não são analisadas aqui. Jogos em disco do Vinted sem estado no título continuam sem 🔥: em 17 runs houve 29 com preço de negócio, que só a descrição pode confirmar.
 
