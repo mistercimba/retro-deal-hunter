@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-22T21:22:58.249Z
+Generated: 2026-12-22T22:23:06.426Z
 Detail provider: direct-browser
-New candidates received: 235
+New candidates received: 186
 Carried from previous queue: 299
-Review queue considered: 534
-Uncached candidates before retention: 531
+Review queue considered: 485
+Uncached candidates before retention: 482
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 231 (0 stale + 231 over capacity)
+Evicted by queue retention: 182 (0 stale + 182 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeu game cube | 5.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeu game cube - Je vend ce lot de jeu game cube la plus part sont complet prix sur demande envoi rapide et soigner . | — | [Open on Vinted](https://www.vinted.pt/items/11211994655-lot-jeu-game-cube) |
+| GameCube | vis et pièces internes en métal en lot dol-001 nintendo gamecube | 5.00 EUR | — | GameCube explicit/inferred in search listing | vis et pièces internes en métal en lot dol-001 nintendo gamecube - VIS ET PIÈCES INTERNES EN MÉTAL EN LOT DOL-001 NINTENDO GAMECUBE ✔️ Fonctionnel et prêt à l'emploi ✔️ Utilisation: pièce détachée es… | — | [Open on Vinted](https://www.vinted.pt/items/11151319940-vis-et-pieces-internes-en-metal-en-lot-dol-001-nintendo-gamecube) |
 
 ## Deferred
 
-- vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de vis et pièces métalliques internes dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
@@ -277,6 +276,7 @@ Terminal detail failures evicted: 0
 - Jeux resident evil gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 sur Gamecube complet - FR / ES — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash disco + Custodia e manuale Super Mario Sunshine GameCube gioco vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- juego Metroid Prime GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine – Nintendo GameCube – PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of symphonia Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +304,7 @@ Terminal detail failures evicted: 0
 - GameCube Mario party 6 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,6 +317,7 @@ Terminal detail failures evicted: 0
 - NUEVO Godzilla Destroy All Monsters Melee Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Luigi’s Mansion GameCube Completo Italiano Nintendo GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Battalion Wars - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Resident Evil Code Veronica X Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu phantasy star online episode 1 & 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Warioworld gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - teenage mutant ninja turtles gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +325,9 @@ Terminal detail failures evicted: 0
 - Nintendo Gamecube Mario Kart Double Dash — remains in bounded persistent queue; detail budget exhausted for this run
 - Pokémon Colosseum Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo game cube The legend of Zelda the wind waker — remains in bounded persistent queue; detail budget exhausted for this run
-- Metal Gear Solid: The Twin Snakes – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Windwaker Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 2 manettes PDP Fight Pad Métal Chrome Mario edition collector Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
-- Accessoire Switch — Obvious non-game/accessory/packaging listing
-- Custodia playstation 1 — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes sans fil Diswoe compatibles N-SL / Switch + câble — Obvious non-game/accessory/packaging listing
+- Suporte para Joy-Con da Nintendo Switch (modelo HAC-011) — Obvious non-game/accessory/packaging listing
+- Accessoires PlayStation 2 virtual light — Obvious non-game/accessory/packaging listing
