@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-22T07:24:15.516Z
+Generated: 2026-12-22T08:37:19.611Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 11; selected 11; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 1; selected 1; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -28,6 +28,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Vendo lote jogos playstation 2](https://www.olx.pt/d/anuncio/vendo-lote-jogos-playstation-2-IDJBKDK.html) | PS1/PS2, Bundles, High Priority | 2026-09-29T23:23:56.620Z | 2026-10-13T18:38:46.906Z | 331.247 | 31 | — | detail-queue-capacity |
 | [Lote 11 jogos Playstation 1 (PS1) - Em atualização](https://www.olx.pt/d/anuncio/lote-11-jogos-playstation-1-ps1-em-atualizao-IDJDC0v.html) | PS1/PS2, Bundles, High Priority | 2026-10-11T02:15:13.655Z | 2026-10-23T17:30:21.956Z | 303.252 | 31 | — | detail-queue-capacity |
 | [Caixa de transporte para jogos/cartões Nintendo 3DS (23 slots)](https://www.olx.pt/d/anuncio/caixa-de-transporte-para-jogos-cartes-nintendo-3ds-23-slots-IDIoeM7.html) | Bundles, High Priority | 2026-09-14T17:35:31.932Z | 2026-09-18T11:36:42.663Z | 90.02 | 27 | — | detail-queue-capacity |
+| [Jogo para a consola Playstation 2 PS2 Bionicle](https://www.olx.pt/d/anuncio/jogo-para-a-consola-playstation-2-ps2-bionicle-IDJLBZK.html) | PS1/PS2, High Priority | 2026-12-18T23:25:24.050Z | 2026-12-22T08:32:02.025Z | 81.111 | 27 | Pass | detail-queue-capacity |
 | [Gameboy vários jogos.](https://www.olx.pt/d/anuncio/gameboy-vrios-jogos-IDJnyHM.html) | Bundles, High Priority | 2026-10-04T16:00:25.690Z | 2026-10-16T17:31:02.545Z | 289.51 | 26 | — | detail-queue-capacity |
 | [Gameboy advance com 2 jogos](https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html) | Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T11:31:22.188Z | 90.114 | 26 | Pass | detail-queue-capacity |
 | [jogos ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps2-usados-IDIKFPZ.html) | PS1/PS2, High Priority | 2026-09-14T19:35:40.607Z | 2026-09-18T11:36:42.663Z | 88.017 | 26 | Pass | detail-queue-capacity |
@@ -530,33 +531,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1267
-- **Known timing timelines (historical + rigorous):** 882
+- **Known timing timelines (historical + rigorous):** 883
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 818
+- **Unique post-deploy instrumented timelines:** 819
 - **Complete T0 → T4 timelines:** 104 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 818 | 104 | 28.7% | 71.997 | 77.04 |
-| High Priority | 735 | 82 | 30.1% | 63.048 | 57.163 |
+| All eligible | 819 | 104 | 28.7% | 72.085 | 77.04 |
+| High Priority | 736 | 82 | 30.0% | 63.117 | 57.163 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 216 | 69 | 58.8% | 6.144 | 12.167 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
-| PS1/PS2 | 247 | 0 | 18.2% | 78.009 | 88.133 |
+| PS1/PS2 | 248 | 0 | 18.1% | 78.009 | 88.133 |
 | Bundles | 505 | 16 | 20.6% | 66.127 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 11
-- **selected_total:** 11
+- **eligible_total:** 1
+- **selected_total:** 1
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 11
-- **fresh_unattempted_selected:** 11
+- **fresh_unattempted_total:** 1
+- **fresh_unattempted_selected:** 1
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -570,7 +571,7 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
 - **eligible_retry_state_partial_bundle:** 0
@@ -582,15 +583,15 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 11 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 1 | 0.04 | 0.04 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 1 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 104 | 3.13 | 6.24 | 42.22 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 22 | 6.12 | 15.18 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 818 | 6.1 | 21.59 | 72 | 1752.08 |
-| t1_to_t2_detail_fetch | 818 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 819 | 6.1 | 21.59 | 72.08 | 1752.08 |
+| t1_to_t2_detail_fetch | 819 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 104 | 0.06 | 0.08 | 0.12 | 99.04 |
 | t3_to_t4_final_decision | 104 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 332 | 6.18 | 42.2 | 77.04 | 1752.13 |
+| t0_to_t4_time_to_deal | 333 | 6.19 | 42.22 | 77.04 | 1752.13 |
 
 ## PriceCharting backlog / debt
 
