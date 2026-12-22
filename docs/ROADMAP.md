@@ -451,6 +451,23 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — pesquisar a Wishlist pelo nome (#46, 22/12)
+
+**State:** `TESTE DE 7 DIAS — PR em revisão; só contagens, nada vai para o Discord`
+
+**Decisão do owner (22/12):** pesquisar também pelo nome no Vinted e no OLX, com uma semana de teste sem avisos. Substitui, para este workflow, a reserva anterior de só o Discord Digest ler a Wishlist.
+
+- `wishlist-name-search.yml` corre à parte, depois de cada run Vinted (10 nomes) e OLX (12 nomes). Só jogos com teto; prioritários duas vezes mais depressa.
+- Privacidade: Wishlist só em memória, registos só com contagens, erros nunca impressos, estado em cache do Actions só com HMAC, marcas e datas. Sem commits.
+- «Escapou» = nunca visto pelas pesquisas por consola, ou sem a consola no título (o triage deixa-o cair).
+- Para sozinho ao fim de 7 dias e passa a mostrar só os totais.
+
+**Hipóteses a medir:** quantos anúncios escapam, quantas linhas dariam por dia, e se o Vinted aceita mais 10 pesquisas por hora.
+
+**Depois:** com os números, o owner decide se ligamos os avisos.
+
+---
+
 ## NEXT ACTION
 
 ### Filtrar reproduções e ler o estado no texto do anúncio (#48)
