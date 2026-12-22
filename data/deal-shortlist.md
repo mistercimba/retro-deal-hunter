@@ -1,16 +1,14 @@
 # Retro deal shortlist
 
-Generated: 2026-12-22T19:25:01.162Z
-Source valuation: 2026-12-22T19:24:59.979Z
-Opportunities: 10/332 evaluated
-Globally notifiable this run: 2
+Generated: 2026-12-22T20:25:05.979Z
+Source valuation: 2026-12-22T20:25:04.615Z
+Opportunities: 10/340 evaluated
+Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
 
 | Deal | Score | Notify | Source | Listing | Ask | Condition | PriceCharting | CeX sell | CeX cash | Conservative ref | Ratio / spread | Link |
 |---|---:|---|---|---|---:|---|---:|---:|---:|---:|---|---|
-| 🔥 Strong Deal | 71 | YES: condition-resolved, first-deal | vinted | Crash Bandicoot 3: Warped PS1 PAL España (Completo con manual) | 40,00 € | CIB | CIB — | 80,00 € | 44,00 € | 80,00 € (CeX sell) | 50.0% / 40,00 € | [Open listing](https://www.vinted.pt/items/11297906217-crash-bandicoot-3-warped-ps1-pal-espana-completo-con-manual) |
-| 🔥 Strong Deal | 69 | YES: first-deal | vinted | fc25 switch | 10,00 € | Unknown | Loose — | 30,00 € | 7,00 € | 30,00 € (CeX sell) | 33.3% / 20,00 € | [Open listing](https://www.vinted.pt/items/11298007510-fc25-switch) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | The Legend of Zelda The Minish Cap – Game Boy Advance GBA Multidioma | 9,98 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 17.2% / 48,02 € | [Open listing](https://www.vinted.pt/items/11277402824-the-legend-of-zelda-the-minish-cap-game-boy-advance-gba-multidioma) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda A Link to the Past Four Swords GBA | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11168942522-zelda-a-link-to-the-past-four-swords-gba) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda A Link to the Past Four Swords Game Boy Advance | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance) |
@@ -19,3 +17,5 @@ Globally notifiable this run: 2
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda Link Past Four Swords Nintendo GBA multiidioma | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX Game Boy Color GBC | 9,99 € | Unknown | Loose 40,70 € | 52,00 € | 28,00 € | 40,70 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 24.6% / 30,71 € | [Open listing](https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda Link's Awakening DX – GBC | 9,99 € | Unknown | Loose 40,70 € | 52,00 € | 28,00 € | 40,70 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 24.6% / 30,71 € | [Open listing](https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc) |
+| 🔥 Strong Deal | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés | 10,99 € | Unknown | Loose 41,14 € | 52,00 € | 28,00 € | 41,14 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 26.7% / 30,15 € | [Open listing](https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles) |
+| 🔥 Strong Deal | 93 | no material delta | vinted | The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés | 10,99 € | Unknown | Loose 40,57 € | 52,00 € | 28,00 € | 40,57 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 27.1% / 29,58 € | [Open listing](https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles) |
