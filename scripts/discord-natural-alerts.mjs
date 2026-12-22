@@ -4,6 +4,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isCutListing } from './listing-cut.mjs';
 import { reportUrl } from './collection-links.mjs';
+import { listingTextLine } from './listing-text-signals.mjs';
 
 export const MAX_MESSAGES_PER_RUN = 1;
 export const MAX_DELIVERIES = 30_000;
@@ -195,6 +196,7 @@ export function qualifyNaturalSnapshot({ event, productionState, shortlist, retr
       url: typeof item.url === 'string' ? item.url : '',
       askPrice: item.askPrice !== null && item.askPrice !== undefined && item.askPrice !== '' &&
         Number.isFinite(Number(item.askPrice)) ? Number(item.askPrice) : null,
+      listingText: item.listingText && typeof item.listingText === 'object' ? item.listingText : null,
     };
     const previous = byIdentity.get(identity);
     if (!previous) byIdentity.set(identity, candidate);
@@ -314,9 +316,10 @@ export function renderNaturalAlert(intent) {
   if (!title) throw new Error('Discord alert title missing');
   const label = intent.finalClassification === '🔥 GRANDA BLAST' ? 'GRANDA BLAST' : 'Strong Deal';
   const price = Number.isFinite(intent.askPrice) ? `\n${intent.askPrice.toFixed(2)} €` : '';
+  const state = intent.listingText ? `\n${listingTextLine(intent.listingText)}` : '';
   // «reportar» opens the listing in the Collection's Ofertas with the report reasons showing (#574, part 2).
   const report = reportUrl(intent.source, intent.listingId);
-  const content = `🔥 ${label} · ${intent.source.toUpperCase()}\n${title}${price}\n${listingUrl.toString()}${report ? `\n[reportar](<${report}>)` : ''}`;
+  const content = `🔥 ${label} · ${intent.source.toUpperCase()}\n${title}${price}${state}\n${listingUrl.toString()}${report ? `\n[reportar](<${report}>)` : ''}`;
   if (content.length > 1_900) throw new Error('Discord alert payload exceeds safe size');
   return { content, allowed_mentions: { parse: [] } };
 }

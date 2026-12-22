@@ -135,6 +135,7 @@ const VINTED_ENRICH_RUNTIME_PATHS = new Set([
   'scripts/cex-variant-signals.mjs',
   'scripts/completed-review.mjs',
   'scripts/listing-cut.mjs',
+  'scripts/listing-text-signals.mjs',
   'scripts/feedback-integration.mjs',
   'scripts/feedback-state.mjs',
   'scripts/olx-listing-evidence.mjs',

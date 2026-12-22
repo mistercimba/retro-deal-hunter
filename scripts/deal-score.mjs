@@ -1,5 +1,6 @@
 import { MARKETPLACE_MEDIA_TYPES, marketplaceMediaType } from './valuation-safety.mjs';
 import { listingContents } from './listing-evaluation.mjs';
+import { isReproduction } from './listing-text-signals.mjs';
 import {
   BUYER_PROFILE_POLICY_VERSION,
   buyerProfileListingKind,
@@ -63,7 +64,6 @@ function economicsPoints(ratio) {
   return Math.max(-20, round((1 - ratio) * 20));
 }
 
-const EXPLICIT_FAKE_PATTERN = /\b(?:repro|reproduction|reprodu[cç][aã]o|replica|fake|bootleg|counterfeit|contraf(?:a[cç][aã]o|eito))\b/i;
 const CLONE_CONTEXT_PATTERN = /\b(?:(?:nes|snes|n64|megadrive|mega\s+drive|game\s*boy|playstation|ps[12]|xbox|console|consola|system|hardware|cartridge|cartucho|cart|controller|comando)\s+clone|clone\s+(?:console|consola|system|hardware|cartridge|cartucho|cart|controller|comando))\b/i;
 const DISC_ONLY_PATTERN = /\b(?:disc|disk)\s+only\b|\b(?:so|só|apenas)\s+(?:o\s+)?(?:disco|cd|dvd)\b|\bsem\s+(?:caixa|box|estojo)\b/i;
 const FOREIGN_EDITION_PATTERN = /\b(?:pal\s*(?:fr|de|it)|(?:vers[aã]o|edi[cç][aã]o|capa|manual)\s+(?:francesa?|franc[eê]s|alem[aã]|alem[aã]o|italiana?|italiano)|(?:french|german|italian)\s+(?:version|edition|cover)|version\s+fran[cç]aise)\b/i;
@@ -160,7 +160,7 @@ export function scoreDeal({ listing = {}, valuation = {}, buyerProfileEnforced =
   const realBundle = Boolean(listing.isBundle) && targetCount > 1;
   const fullyValuedBundle = realBundle && fullCex && fullPc;
   const authenticityText = `${listing.title ?? ''} ${listing.description ?? ''}`;
-  const fakeRisk = EXPLICIT_FAKE_PATTERN.test(authenticityText) || CLONE_CONTEXT_PATTERN.test(authenticityText);
+  const fakeRisk = isReproduction(listing.title, listing.description) || CLONE_CONTEXT_PATTERN.test(authenticityText);
   const foreignEdition = FOREIGN_EDITION_PATTERN.test(authenticityText);
   const cexCash = finite(valuation.cex?.cashTotal);
   const liquiditySupported = ask !== null && ask > 0 && cexCash !== null && cexCash >= ask;

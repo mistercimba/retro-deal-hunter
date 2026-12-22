@@ -25,6 +25,8 @@ import {
 import { buildMarketplaceValuationReportView } from './marketplace-valuation-report-view.mjs';
 import { buildDealRecallAudit, buildDealRecallAuditMarkdown } from './deal-recall-audit.mjs';
 import { loadCexPtLocalCatalog } from './cex-local-catalog.mjs';
+import { createVintedDetailProvider } from './vinted-detail-provider.mjs';
+import { readDealDescriptions } from './vinted-deal-description.mjs';
 import { DEFAULT_MAX_FRESH_VALUATIONS, freshVintedToValue } from './vinted-fresh-valuation.mjs';
 
 const DATA_DIR = path.resolve('data');
@@ -53,6 +55,8 @@ const MATCHER_VERSION = CEX_MATCHER_POLICY_VERSION;
 const PC_MARKETPLACE_REQUEST_BUDGET = Math.max(Number(process.env.PC_MARKETPLACE_REQUEST_BUDGET || 0), 0);
 const PC_MARKETPLACE_REQUEST_DELAY_MS = Math.max(Number(process.env.PC_MARKETPLACE_REQUEST_DELAY_MS || 1400), 0);
 const MAX_FRESH_VALUATIONS = Math.max(Number(process.env.VINTED_MAX_FRESH_VALUATIONS ?? DEFAULT_MAX_FRESH_VALUATIONS) || 0, 0);
+// Vinted pages opened to read the description of a would-be 🔥 (#48). 0 where there is no browser.
+const DEAL_DESCRIPTION_BUDGET = Math.max(Number(process.env.VINTED_DEAL_DESCRIPTION_BUDGET ?? 0) || 0, 0);
 const MAX_QUEUE_ITEMS = Math.max(Number(process.env.CEX_MAX_QUEUE_ITEMS || Math.max(1, MAX_NEW_QUERIES + PC_MARKETPLACE_REQUEST_BUDGET)), 0);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -423,7 +427,7 @@ const marketplacePricecharting = await fillMarketplacePricechartingCache({
 const pricechartingDeferredKeys = new Set(marketplacePricecharting.deferredKeys);
 const pricechartingAttemptedKeys = new Set(marketplacePricecharting.attemptedKeys);
 
-for (const listing of listings) {
+const evaluate = (listing) => {
   listing.valuation = buildMarketplaceValuation({
     listing,
     lookups: listing.lookups,
@@ -431,6 +435,18 @@ for (const listing of listings) {
     fxRate: cachedFxRate
   });
   listing.dealScore = scoreDeal({ listing, valuation: listing.valuation });
+};
+for (const listing of listings) evaluate(listing);
+const dealDescriptions = await readDealDescriptions(listings, {
+  budget: DEAL_DESCRIPTION_BUDGET, createProvider: createVintedDetailProvider
+});
+for (const listing of dealDescriptions.read) {
+  // Kept in the queue too, so a retry does not go back to judging the title alone.
+  valuationQueue.items[listing.queueKey].offeredDescription = listing.description;
+  evaluate(listing);
+}
+
+for (const listing of listings) {
   listing.pricechartingDeferred = listing.lookups.some((lookup) => {
     const candidate = marketplacePricechartingCandidateForLookup(listing, lookup);
     return candidate && pricechartingDeferredKeys.has(marketplacePricechartingCacheKey(candidate));
@@ -469,6 +485,7 @@ const meta = {
   cacheHitCount,
   errorCount: errors.length,
   freshVintedSelected: freshVintedRaws.length,
+  dealDescriptions: dealDescriptions.meta,
   maxNewQueries: MAX_NEW_QUERIES,
   cacheTtlHours: CACHE_TTL_MS / (60 * 60 * 1000),
   queueSelection: {
