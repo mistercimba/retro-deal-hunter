@@ -453,11 +453,13 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## EM CURSO — pesquisar a Wishlist pelo nome (#46, 22/12)
 
-**State:** `TESTE DE 7 DIAS — PR em revisão; só contagens, nada vai para o Discord`
+**State:** `TESTE DE 7 DIAS — em produção desde 22/12; só contagens, nada vai para o Discord`
 
 **Decisão do owner (22/12):** pesquisar também pelo nome no Vinted e no OLX, com uma semana de teste sem avisos. Substitui, para este workflow, a reserva anterior de só o Discord Digest ler a Wishlist.
 
-- `wishlist-name-search.yml` corre à parte, depois de cada run Vinted (10 nomes) e OLX (12 nomes). Só jogos com teto; prioritários duas vezes mais depressa.
+- `wishlist-name-search.yml` corre à parte, depois de cada run Vinted (10 nomes) e OLX (12 nomes). Prioritários duas vezes mais depressa.
+- **Correção (22/12):** nas primeiras runs, 0 dos 285 jogos tinha teto na app, por isso nada foi pesquisado. Agora os jogos sem teto também são pesquisados e cada anúncio é comparado com o preço de venda da CeX. A semana recomeça.
+- Consequência já existente: sem tetos, o resumo do Discord mostra os jogos da Wishlist a qualquer preço.
 - Privacidade: Wishlist só em memória, registos só com contagens, erros nunca impressos, estado em cache do Actions só com HMAC, marcas e datas. Sem commits.
 - «Escapou» = nunca visto pelas pesquisas por consola, ou sem a consola no título (o triage deixa-o cair).
 - Para sozinho ao fim de 7 dias e passa a mostrar só os totais.
