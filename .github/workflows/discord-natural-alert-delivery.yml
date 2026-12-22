@@ -46,7 +46,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Qualify exact natural producer output and select one new intent
+      - name: Qualify exact natural producer output and select its new intents
         id: qualify
         env:
           EVENT_PATH: ${{ github.event_path }}

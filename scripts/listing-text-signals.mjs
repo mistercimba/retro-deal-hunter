@@ -92,8 +92,8 @@ export const isReproduction = (title, description = '') =>
   ['repro', 'uncertain'].includes(listingAuthenticity(title, description).status);
 
 const SEALED = /\b(?:selad[oa]|lacrad[oa]|sealed|precintad[oa]|sigillat[oa]|scellee?|sous blister|por abrir|nunca abert[oa]|unopened)\b/g;
-const BOX = '(?:caixa|caixinha|estojo|caja|estuche|box|case|boite|boitier|scatola|custodia|doos|doosje|ovp)';
-const MANUAL = '(?:manua(?:l|is|le|les)|manuel|livro de instrucoes|instrucoes|instrucciones|notice|livret|booklet|libretto|istruzioni|anleitung|handleiding|boekje)';
+const BOX = '(?:caixas?|caixinha|estojos?|cajas?|estuches?|box|boxes|case|boites?|boitiers?|scatol[ae]|custodi[ae]|doos|doosje|ovp)';
+const MANUAL = '(?:manua(?:l|ls|is|le|les|li)|manuels?|livro de instrucoes|instrucoes|instrucciones|notices?|livrets?|booklets?|librett[oi]|istruzioni|anleitung|handleiding|boekje)';
 const ARTICLE = "(?:(?:a|o|os|la|le|el|su|sua|the|its|any|de|qualquer|nem|ni)\\s+)?";
 const WITHOUT = '(?:sem|sin|sans|senza|ohne|zonder|without|no|falta(?:m)?|missing|manque|nao (?:tem|inclui|traz|vem com)|no (?:tiene|incluye))';
 const NO_BOX = new RegExp(`\\b${WITHOUT}\\s+${ARTICLE}(?:${MANUAL}\\s+(?:nem|ni|e|y|et|o|ou|or|and)\\s+${ARTICLE})?${BOX}\\b|\\b${BOX}\\s+(?:nao|no|not|non)\\s+(?:esta\\s+)?(?:inclu\\w+|fornecid\\w+)`);

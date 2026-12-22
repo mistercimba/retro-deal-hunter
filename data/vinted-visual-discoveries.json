@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T12:25:11.477Z",
-    "sourceReviewGeneratedAt": "2026-12-22T12:23:22.170Z",
-    "sourceCandidatesGeneratedAt": "2026-12-22T12:21:20.028Z",
+    "generatedAt": "2026-12-22T13:24:44.471Z",
+    "sourceReviewGeneratedAt": "2026-12-22T13:23:52.332Z",
+    "sourceCandidatesGeneratedAt": "2026-12-22T13:21:37.869Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 177,
-    "visualInputCount": 178,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 159,
+    "visualInputCount": 159,
     "enabled": true,
-    "eligibleCount": 178,
+    "eligibleCount": 159,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 46,
-      "ps1-ps2": 119,
-      "bundle": 13,
+      "gamecube": 14,
+      "ps1-ps2": 135,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 2,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 43,
-      "ps1-ps2": 117,
-      "bundle": 12,
+      "gamecube": 12,
+      "ps1-ps2": 132,
+      "bundle": 9,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 172,
+    "deferredByBudget": 153,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 4,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,110 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11294159973",
-      "title": "Manuali psone scph-102C originali inserti PlayStation 1 one ps1 starter pack sealed",
-      "price": "19.90",
+      "listingId": "11294583475",
+      "title": "Lot One Piece Grand Battle 3– PS2 japonaise NTSC-J",
+      "price": "7.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11294159973-manuali-psone-scph-102c-originali-inserti-playstation-1-one-ps1-starter-pack-sealed",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11294583475-lot-one-piece-grand-battle-3-ps2-japonaise-ntsc-j",
       "components": [
         {
-          "label": "PlayStation One Manual and Inserts Set",
-          "type": "accessory",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation One Manual and Inserts Set",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 19.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0503
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "PS1",
-        "category": "ps1",
-        "label": "PS1",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "64399ce8bd775309a65313b3b950a844f53a6dae26114625204cd9599fcb3f50"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11293682475",
-      "title": "Sonic Mega Collection - Nintendo GameCube",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11293682475-sonic-mega-collection-nintendo-gamecube",
-      "components": [
-        {
-          "label": "Sonic Mega Collection",
+          "label": "One Piece Grand Battle! 3",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": "NTSC-J",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -190,8 +107,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sonic Mega Collection",
-            "platform": "GameCube",
+            "title": "One Piece Grand Battle! 3",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -215,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 7,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 7,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.1429
         },
         "evidence": {
           "positive": {
@@ -230,7 +147,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 7,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -238,7 +155,195 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2116401c1eca315b7f4cdc3b6873757eccd95ae633d888f7be3c67003d3a2e71"
+      "visualInputFingerprint": "7f87010308f21c216edd6630ab0a94872f14a13a9283093d5b2fd94b2c3a3e91"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11294765486",
+      "title": "Lot Micro Nintendo Game Cube",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11294765486-lot-micro-nintendo-game-cube",
+      "components": [
+        {
+          "label": "Nintendo GameCube Microphone",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Microphone",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b67ff6784a2429c151430bb8e16733433e774014948e826ca5af167eae118276"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11294586318",
+      "title": "Lot de 2 manettes GameCube (1 officielle Nintendo + 1 compatible)",
+      "price": "35.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11294586318-lot-de-2-manettes-gamecube-1-officielle-nintendo-1-compatible",
+      "components": [
+        {
+          "label": "GameCube Compatible Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "GameCube Compatible Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 17.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0571
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a653a4b56254dcb155ac947cc91d3e8c7e605cdc83679d11d0bbb2a7833c8060"
     }
   ]
 }
