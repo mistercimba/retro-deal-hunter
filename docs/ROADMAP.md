@@ -474,7 +474,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
-### Todos os jogos do Vinted, com Switch, podem dar 🔥 (#44)
+**Todos os jogos do Vinted, com Switch, podem dar 🔥 (#44, PR #45).**
 
 **Priority:** P1 — decisão do owner (22/12)
 **State:** PR em revisão; depois do merge, confirmar `freshVintedSelected` e o shortlist na run Vinted seguinte (:20)
