@@ -3,7 +3,7 @@ import { execFile } from 'node:child_process';
 import fs from 'node:fs/promises';
 import { promisify } from 'node:util';
 import {
-  LIMITS, TRIAL_DAYS, cexReference, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, judgeListing,
+  LIMITS, TRIAL_DAYS, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, judgeListing,
   normalizeState, priceBand, ranRecently, runNameSearch, searchText, searchableTargets, selectTargets, summaryLines, trialEnded,
 } from './wishlist-name-search.mjs';
 
@@ -57,12 +57,7 @@ assert.equal(judgeListing(metroid, item('Metroid Fusion GBA repro')), null);
 // Without a ceiling any price is read, and compared with what CeX charges.
 const free = target('Sem');
 assert.equal(judgeListing(free, item('Sem Teto NES', 900)), 'hit');
-const box = (boxName, platform, sellPrice) => ({ boxId: boxName, boxName, platform, sellPrice, productKind: 'game', categoryName: `${platform} Jogos` });
-const catalog = { byPlatform: new Map([['NES', [box('Battletoads, Sem Caixa', 'NES', 42)]]]) };
 const [toads] = searchableTargets([row('Battletoads', 'NES', null)], fingerprint).usable;
-assert.equal(cexReference(toads, catalog), 42);
-assert.equal(cexReference(free, catalog), null);
-assert.equal(cexReference({ ...toads, platform: 'ps3' }, catalog), null);
 assert.deepEqual([priceBand(toads, 42, 42), priceBand(toads, 43, 42), priceBand(toads, 5, null), priceBand(metroid, 5, 42)], ['below', 'above', 'unknown', 'ceiling']);
 
 // An empty results page is not a failure; a block is.

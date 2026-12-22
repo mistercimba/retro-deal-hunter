@@ -7,6 +7,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { isCutListing, isJapanese, isPackagingOnly } from './listing-cut.mjs';
+import { loadCexReference } from './wishlist-price-reference.mjs';
 import { reportUrl } from './collection-links.mjs';
 
 export { reportUrl };
@@ -112,7 +113,7 @@ export async function readFeedbackDecisions({ token, url = 'https://retro-collec
 // Owner decision 15/12: no fixed preferences (Zelda, lots, consoles) in Discord any more.
 // A digest only lists, one line per game:
 //   👀 listings the owner marked «Acompanhar» in the Collection's Ofertas page;
-//   🎯 Wishlist games at or below the owner's ceiling (and their price drops);
+//   🎯 Wishlist games at or below the owner's ceiling, or the CeX price without one (and their price drops);
 //   🔥 CeX catalog alerts with a BUY verdict (very cheap against the reference).
 // Very cheap Vinted/OLX listings (🔥 Strong Deal / GRANDA BLAST) keep arriving as the instant
 // alert (discord-natural-alerts.mjs) and are not repeated here.
@@ -124,6 +125,14 @@ const MAX_CEX_DEALS = 3;
 
 const isCut = (item) => isMagicCards(item) || isCutListing(item?.title ?? item?.boxName);
 const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
+// Vinted/OLX: the owner's ceiling rules; without one, what CeX charges for the game (22/12). A game CeX
+// does not list is still shown, and says so. Without the catalog (`reference` null) nothing is hidden.
+function priceCheck(match, item, price, reference) {
+  if (match.ceilingEur != null || !reference) return { ok: underCeiling(match, price), note: ceilingNote(match) };
+  const cex = reference(match, item.title, item.description);
+  if (cex == null) return { ok: true, note: ' (sem preço CeX)' };
+  return { ok: Number.isFinite(Number(price)) && Number(price) <= cex, note: ` (CeX ${euro(cex)})` };
+}
 // The title itself is the link (masked link, preview suppressed): no long URL on screen.
 const titleLink = (title, url, max = 60) => {
   const text = clip(title, max).replace(/[[\]()<>*_`~|]/g, ' ').replace(/\s+/g, ' ').trim() || 'anúncio';
@@ -149,7 +158,7 @@ const finish = (label, at, counts, lines) => {
 };
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
-function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback }) {
+function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference }) {
   const shown = new Set();
   const lines = [];
   const counts = { wishlist: 0, watched: 0, deals: 0 };
@@ -165,12 +174,14 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
   // Above the owner's ceiling the listing is not wanted at that price, so it is not shown.
   const wished = open.filter((item) => !shown.has(String(item.id)))
     .map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) }))
-    .filter((w) => w.match && underCeiling(w.match, w.item.price))
+    .filter((w) => w.match)
+    .map((w) => ({ ...w, check: priceCheck(w.match, w.item, w.item.price, reference) }))
+    .filter((w) => w.check.ok)
     .sort((a, b) => Number(a.item.price) - Number(b.item.price))
     .slice(0, MAX_WISHLIST);
-  for (const { item, match } of wished) {
+  for (const { item, check } of wished) {
     shown.add(String(item.id));
-    lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${ceilingNote(match)}${report(source, item.id)}`);
+    lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${check.note}${report(source, item.id)}`);
   }
   counts.wishlist = wished.length;
 
@@ -183,10 +194,11 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
       const price = d.price ?? d.currentPrice;
       const match = wishlistMatch(wishlist, d.title, d.platform);
       const follow = isWatched(feedback, key);
-      if (!follow && !(match && underCeiling(match, price))) continue;
+      const check = match && !follow ? priceCheck(match, d, price, reference) : null;
+      if (!follow && !check?.ok) continue;
       if (counts.wishlist + counts.watched >= MAX_WISHLIST + MAX_WATCHED) break;
       shown.add(id);
-      lines.push(`${follow ? '👀' : '🎯'} 📉 ${titleLink(d.title, d.url)}${platformTag(d.platform)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(price)}**${follow ? '' : ceilingNote(match)}${report(source, id)}`);
+      lines.push(`${follow ? '👀' : '🎯'} 📉 ${titleLink(d.title, d.url)}${platformTag(d.platform)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(price)}**${follow ? '' : check.note}${report(source, id)}`);
       if (follow) counts.watched += 1; else counts.wishlist += 1;
     }
   }
@@ -202,20 +214,20 @@ export function vintedDeltaItems(delta) {
 }
 
 // --- Digests per source ------------------------------------------------------------------------
-export function buildVintedDigest({ delta, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
+export function buildVintedDigest({ delta, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
   const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id)));
-  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback });
+  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reference });
 }
 
-export function buildOlxDigest({ candidates, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
+export function buildOlxDigest({ candidates, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
   const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
     && !String(item?.verdict ?? '').startsWith('REJECT') && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
-    .map((item) => ({ source: 'olx', id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url }));
-  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback });
+    .map((item) => ({ source: 'olx', id: item.id, title: item.title, description: item.description ?? '', platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url }));
+  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reference });
 }
 
 const CEX_LABELS = Object.freeze({
@@ -284,13 +296,14 @@ async function readJson(root, file) {
 }
 
 export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
+  const reference = source !== 'cex' && wishlist.length ? await loadCexReference(path.join(root, 'data/reference/cex-pt-catalog.json')) : null;
   if (source === 'vinted') {
     return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'),
-      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback });
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reference });
   }
   if (source === 'olx') {
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'),
-      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback });
+      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback, reference });
   }
   if (source === 'cex') {
     return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), catalog: await readJson(root, 'data/reference/cex-pt-catalog.json'),

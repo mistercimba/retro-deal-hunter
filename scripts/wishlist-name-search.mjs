@@ -10,10 +10,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { compileFeedback, compileWishlist, isMagicCards, platformKey, readFeedbackDecisions, sourceForWorkflow, wishlistMatch } from './discord-digest.mjs';
-import { loadCexPtLocalCatalog } from './cex-local-catalog.mjs';
-import { pickMatch, PRODUCT_KINDS } from './cex-match.mjs';
 import { isCutListing, isJapanese } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
+import { loadCexReference } from './wishlist-price-reference.mjs';
 import { obviousNoise } from './triage.mjs';
 import { normalize } from './targets/vinted-text.mjs';
 
@@ -28,7 +27,8 @@ const VINTED_GAMES_CATALOG = ['3002'];
 const PAUSE_MS = 1_500;
 const MAX_CONSECUTIVE_FAILURES = 3;
 // 2: games without a ceiling are searched too; version 1 searched nothing, so the week starts again.
-const STATE_VERSION = 2;
+// 3: the CeX price depends on the state the listing claims, as in the Discord digest.
+const STATE_VERSION = 3;
 const HIDDEN = new Set(['ignored', 'notInterested', 'rejected', 'sold', 'acquired']);
 
 // --- Fingerprints and state ----------------------------------------------------------------
@@ -133,20 +133,6 @@ export const confirmedByDetail = (target, detail) => {
 };
 
 // --- Price reference -----------------------------------------------------------------------
-const CEX_PLATFORMS = Object.freeze({
-  '3ds': '3DS', ds: 'DS', gb: 'Game Boy', gbc: 'GBC', gba: 'GBA', gc: 'GameCube', n64: 'N64', nes: 'NES', snes: 'SNES',
-  ps1: 'PS1', ps2: 'PS2', switch: 'Switch', wii: 'Wii', wiiu: 'Wii U',
-});
-
-/** What CeX Portugal charges for the game, or null when the catalog has no credible match. */
-export function cexReference(target, catalogIndex) {
-  const boxes = (catalogIndex?.byPlatform?.get(CEX_PLATFORMS[target.platform]) ?? []).filter((box) => box.productKind === PRODUCT_KINDS.GAME);
-  if (!boxes.length) return null;
-  const result = pickMatch(target.query, CEX_PLATFORMS[target.platform], boxes, PRODUCT_KINDS.GAME);
-  const price = Number(result?.match?.sellPrice);
-  return ['high', 'medium'].includes(result?.confidence) && price > 0 ? price : null;
-}
-
 /** 'ceiling' (the owner's own), else against CeX: 'below' | 'above' | 'unknown'. */
 export function priceBand(target, price, reference) {
   if (target.ceilingEur != null) return 'ceiling';
@@ -186,13 +172,13 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
     if (items.length === 0) run.empty += 1;
     state.searched[source][target.id] = new Date(now).toISOString();
 
-    const reference = items.length && target.ceilingEur == null ? referenceFor(target) : null;
     // Cheapest first, so the pages opened to confirm the console go to the best prices.
     for (const item of [...items].sort((a, b) => Number(a.price) - Number(b.price))) {
       const verdict = judgeListing(target, item);
       if (!verdict || HIDDEN.has(feedback.get(`${source}:${item.id}`))) continue;
       const id = fingerprint(`listing:${source}`, item.id);
       if (state.found[id]) continue;
+      let description = '';
       if (verdict === 'confirm') {
         // Not remembered when the console stays unknown or the budget ends: a later round may confirm it.
         if (run.details >= limits.details) { run.unconfirmed += 1; continue; }
@@ -201,12 +187,13 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
         let detail = null;
         try { detail = await provider.detail(item); } catch { run.detailFailed += 1; }
         if (!detail || !confirmedByDetail(target, detail)) { run.unconfirmed += 1; continue; }
+        description = detail.description ?? '';
       }
       run.fresh += 1;
       const unseen = !consoleSeen(String(item.id));
       // A listing the console searches met but whose title hides the console never reached the digest.
       const escaped = unseen || verdict === 'confirm';
-      const band = priceBand(target, item.price, reference);
+      const band = priceBand(target, item.price, target.ceilingEur == null ? referenceFor(target, item.title, description) : null);
       if (escaped) {
         run.escaped += 1;
         linesFor.add(target.id);
@@ -326,8 +313,8 @@ async function main([workflowName, statePath]) {
   const feedback = decisions.status === 'ok' ? decisions.feedback : compileFeedback();
   const consoleSeen = await consoleSeenReader(source);
 
-  const catalog = await loadCexPtLocalCatalog();
-  const referenceFor = (target) => cexReference(target, catalog);
+  const referenceFor = await loadCexReference();
+  if (!referenceFor) throw new Error('no CeX catalog');
 
   const provider = source === 'vinted' ? await vintedProvider() : await olxProvider();
   let run;
