@@ -4,7 +4,7 @@
 
 Deal-hunting utility for retro games in Portugal. It collects Vinted and OLX listings, filters obvious noise, spends detail/valuation requests on the most useful candidates, compares asking prices with CeX Portugal and PriceCharting, ranks deals, resurfaces meaningful price drops, and persists human feedback between runs.
 
-Searches cover every supported console equally: there are no dedicated Zelda, lot or console searches (#42). PSP is excluded.
+Searches cover every supported console equally: there are no dedicated Zelda, lot or console searches (#42). PSP is excluded. Any new Vinted game that looks cheap against the local CeX catalog is valued against live CeX data and can raise a 🔥 alert (#44).
 
 ## Final architecture
 

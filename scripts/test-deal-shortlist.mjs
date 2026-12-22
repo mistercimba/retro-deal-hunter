@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { buildDealShortlist, buildDealShortlistMarkdown } from './deal-shortlist.mjs';
+import os from 'node:os';
+import path from 'node:path';
+import { applyDealNotificationLedger, buildDealShortlist, buildDealShortlistMarkdown } from './deal-shortlist.mjs';
 import { VALUATION_REPORT_POLICY_VERSION } from './valuation-report-policy.mjs';
 
 const item = (id, classification, score, ratio = 0.5, spread = 10) => ({
@@ -67,5 +69,24 @@ assert.equal(buildDealShortlist({
   meta: { generatedAt: '2026-09-06T00:00:00.000Z', valuationReportPolicyVersion: previousDealScorePolicy },
   items: [item('unsafe-old-score', '🔥 GRANDA BLAST', 90)]
 }).items.length, 0, 'pre-safety Deal Score output is stale');
+
+// #44: deals that already alerted cannot keep a new 🔥 out of the shortlist.
+const ledgerDir = await fs.mkdtemp(path.join(os.tmpdir(), 'deal-shortlist-'));
+try {
+  const notificationStatePath = path.join(ledgerDir, 'notification-state.json');
+  const report = (items) => ({ meta: { valuationReportPolicyVersion: VALUATION_REPORT_POLICY_VERSION }, items });
+  const old = report([item('old-1', '🔥 GRANDA BLAST', 95), item('old-2', '🔥 GRANDA BLAST', 94)]);
+  const first = await applyDealNotificationLedger(old, buildDealShortlist(old, 2), { notificationStatePath, now: '2026-12-20T10:00:00.000Z' });
+  assert.deepEqual(first.items.map((row) => row.notification.shouldNotify), [true, true]);
+  const next = report([...old.items, item('new-strong', '🔥 Strong Deal', 60), item('new-watch', '👀 Watch', 50)]);
+  const second = await applyDealNotificationLedger(next, buildDealShortlist(next, 2), { notificationStatePath, now: '2026-12-20T11:00:00.000Z' });
+  assert.deepEqual(second.items.map((row) => row.id), ['new-strong', 'old-1'], 'a new 🔥 goes first; a new Watch gets no priority');
+  assert.deepEqual(second.items.map((row) => row.notification.shouldNotify), [true, false]);
+  assert.equal(second.meta.opportunityCount, 2);
+  const third = await applyDealNotificationLedger(next, buildDealShortlist(next, 2), { notificationStatePath, now: '2026-12-20T12:00:00.000Z' });
+  assert.deepEqual(third.items.map((row) => row.id), ['old-1', 'old-2'], 'once alerted, normal ranking returns');
+} finally {
+  await fs.rm(ledgerDir, { recursive: true, force: true });
+}
 
 console.log('Deal shortlist regression tests passed.');
