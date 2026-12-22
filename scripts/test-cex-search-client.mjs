@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { queryCexSearch } from './cex-search-client.mjs';
+import { CEX_RATE_LIMITED, queryCexSearch } from './cex-search-client.mjs';
 
 const success = { results: [{ nbHits: 1, hits: [{ boxId: 'A1' }] }] };
 const response = (status, content, retryAfter = null) => ({
@@ -47,18 +47,23 @@ function scenario(replies, { delayMs = 0 } = {}) {
 }
 {
   const s = scenario([response(429, 'WAF'), response(429, 'WAF'), response(429, 'WAF')]);
-  await assert.rejects(s.run(), /CeX HTTP 429/);
+  await assert.rejects(s.run(), (error) => error.code === CEX_RATE_LIMITED && /CeX HTTP 429/.test(error.message));
   assert.equal(s.calls, 3);
   assert.deepEqual(s.waits, [5000, 10000]);
 }
 {
-  const s = scenario([response(429, 'Wait', '120'), response(200, success)]);
-  await assert.rejects(s.run(), /Retry-After exceeds bounded retry window/);
+  const s = scenario([response(429, 'Wait', '60'), response(200, success)]);
+  assert.deepEqual(await s.run(), success.results[0]);
+  assert.deepEqual(s.waits, [60000]);
+}
+{
+  const s = scenario([response(429, 'Wait', '600'), response(200, success)]);
+  await assert.rejects(s.run(), (error) => error.code === CEX_RATE_LIMITED && /Retry-After 600s exceeds bounded retry window/.test(error.message));
   assert.equal(s.calls, 1);
 }
 {
   const s = scenario([response(400, 'Bad request'), response(200, success)]);
-  await assert.rejects(s.run(), /CeX HTTP 400/);
+  await assert.rejects(s.run(), (error) => error.code === undefined && /CeX HTTP 400/.test(error.message));
   assert.equal(s.calls, 1);
 }
 {

@@ -471,6 +471,17 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — limite de pedidos da CeX (#57, 22/12)
+
+**State:** `IMPLEMENTED — falta confirmar uma atualização completa em produção`
+
+- **Facto:** a última atualização completa do catálogo CeX foi a 16/12 às 06:54 UTC (376 pedidos, 16 616 jogos). Desde a run das 09:41 desse dia, todas param com HTTP 429 (Cloudflare 1015) ao fim de cerca de 20 pedidos seguidos. O código não tinha mudado.
+- **Correção:** 1000 resultados por pedido em vez de 100 (55 pedidos na simulação), 4 s entre pedidos, espera até 120 s quando a CeX o pede em `Retry-After`, e a run para no primeiro 429 que persista em vez de insistir em cada consola.
+- Sem proxies, troca de IP ou de identidade: o limite é respeitado. Um catálogo incompleto continua a não substituir o anterior.
+- **Hipóteses a confirmar:** a janela exata do limite não é conhecida, e falta ver a CeX aceitar 1000 resultados por pedido a partir do Actions.
+
+---
+
 ## NEXT ACTION
 
 ### Vários 🔥 da mesma run numa só mensagem (#52)

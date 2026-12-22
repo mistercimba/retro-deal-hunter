@@ -26,7 +26,7 @@ function inPartition(item, partition) {
   return true;
 }
 
-function cappedAlgolia(items, { mutate, injectOverlap } = {}) {
+function cappedAlgolia(items, { mutate, injectOverlap, size = pageSize } = {}) {
   let requests = 0;
   return {
     get requests() { return requests; },
@@ -36,13 +36,13 @@ function cappedAlgolia(items, { mutate, injectOverlap } = {}) {
       if (typeof mutate === 'function') filtered = mutate({ filtered, page, partition, requests }) ?? filtered;
       const nbHits = filtered.length;
       const accessible = filtered.slice(0, PAGE_LIMIT);
-      const start = page * pageSize;
-      let hits = accessible.slice(start, start + pageSize);
+      const start = page * size;
+      let hits = accessible.slice(start, start + size);
       if (typeof injectOverlap === 'function') hits = injectOverlap({ hits, page, partition, filtered, requests }) ?? hits;
       return {
         hits,
         nbHits,
-        nbPages: Math.min(Math.ceil(nbHits / pageSize), Math.ceil(PAGE_LIMIT / pageSize))
+        nbPages: Math.min(Math.ceil(nbHits / size), Math.ceil(PAGE_LIMIT / size))
       };
     }
   };
@@ -168,6 +168,28 @@ for (const count of [500, 1000]) {
   });
   assert.equal(result.complete, false);
   assert.equal(result.incompleteReason, 'index-mutated-during-scan');
+}
+
+{
+  // Production page size since the 16/12 rate limit: a full scan must stay at a few requests per category.
+  const api = cappedAlgolia(makeItems(2158, { price: (index) => Math.floor(index / 20) + 1 }), { size: 1000 });
+  const result = await fetchAllCexCategoryPages({
+    categoryFriendlyName: 'Playstation2 Jogos', hitsPerPage: 1000, queryPage: api.queryPage
+  });
+  assert.equal(result.complete, true);
+  assert.equal(result.uniqueHits, 2158);
+  assert.ok(api.requests <= 7, `expected at most 7 requests, got ${api.requests}`);
+}
+
+{
+  let calls = 0;
+  const result = await fetchAllCexCategoryPages({
+    categoryFriendlyName: 'Playstation2 Jogos', hitsPerPage: 1000,
+    queryPage: async () => { calls += 1; throw Object.assign(new Error('CeX HTTP 429'), { code: 'rate-limited' }); }
+  });
+  assert.equal(result.complete, false);
+  assert.equal(result.incompleteReason, 'rate-limited');
+  assert.equal(calls, 1);
 }
 
 const goodApi = cappedAlgolia(makeItems(30));

@@ -57,8 +57,9 @@ jobs:
 
       - name: Scan CeX Portugal against local PAL catalog
         env:
-          CEX_SCOUT_HITS_PER_PAGE: '100'
-          CEX_SCOUT_DELAY_MS: '100'
+          # Since 16/12 CeX answers 429 after about 20 quick requests: ask for full pages, slowly.
+          CEX_SCOUT_HITS_PER_PAGE: '1000'
+          CEX_SCOUT_DELAY_MS: '4000'
           CEX_SCOUT_MIN_PRICE: '1'
         run: |
           npm run scout:cex

@@ -2,7 +2,8 @@
 // The caller must keep the previous catalog whenever a category scan is incomplete.
 const RETRYABLE_HTTP = new Set([429, 500, 502, 503, 504]);
 const MAX_ATTEMPTS = 3;
-const MAX_RETRY_AFTER_MS = 30_000;
+const MAX_RETRY_AFTER_MS = 120_000;
+export const CEX_RATE_LIMITED = 'rate-limited';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 function params(values) {
@@ -17,6 +18,14 @@ function retryAfterMs(header, now) {
   if (/^\d+(?:\.\d+)?$/.test(value)) return Math.ceil(Number(value) * 1000);
   const timestamp = Date.parse(value);
   return Number.isFinite(timestamp) ? Math.max(0, timestamp - now()) : null;
+}
+
+// A 429 that outlasts the retries carries a code, so the caller stops asking instead of
+// repeating the refused request for every remaining category.
+function httpError(message, status) {
+  const error = new Error(message);
+  if (status === 429) error.code = CEX_RATE_LIMITED;
+  return error;
 }
 
 export async function queryCexSearch(values, {
@@ -53,11 +62,11 @@ export async function queryCexSearch(values, {
     if (!response.ok) {
       const message = `CeX HTTP ${response.status}: ${raw.slice(0, 180)}`;
       if (!RETRYABLE_HTTP.has(response.status) || attempt === MAX_ATTEMPTS) {
-        throw new Error(message);
+        throw httpError(message, response.status);
       }
       const serverWait = retryAfterMs(response.headers?.get?.('retry-after'), now);
       if (serverWait !== null && serverWait > MAX_RETRY_AFTER_MS) {
-        throw new Error(`${message} (Retry-After exceeds bounded retry window; keeping previous catalog)`);
+        throw httpError(`${message} (Retry-After ${Math.ceil(serverWait / 1000)}s exceeds bounded retry window; keeping previous catalog)`, response.status);
       }
       const baseWait = (response.status === 429 ? 5000 : 1000) * 2 ** (attempt - 1);
       await sleepImpl(Math.max(baseWait, serverWait ?? 0));
