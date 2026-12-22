@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-21T23:22:39.288Z
+Generated: 2026-12-22T07:23:16.163Z
 Detail provider: direct-browser
-New candidates received: 157
+New candidates received: 170
 Carried from previous queue: 299
-Review queue considered: 456
-Uncached candidates before retention: 453
+Review queue considered: 469
+Uncached candidates before retention: 469
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 153 (0 stale + 153 over capacity)
+Evicted by queue retention: 169 (0 stale + 169 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES orig… | — | [Open on Vinted](https://www.vinted.pt/items/11284686411-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda GBA | The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) | 19.00 EUR | — | GBA confirmed | The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) - ⚠️cartemod⚠️ vous savez ce que vous achetez🫵 Description voir 2e photo😉 | — | [Open on Vinted](https://www.vinted.pt/items/11275605616-the-legend-of-zelda-collection-7-en-1-nintendo-game-boy-advance-carte-mode) |
 
 ## Deferred
 
 - Lot Nintendo NES originaux Zelda II doré + notice, Ghosts 'n Goblins, DuckTales, Bubble Bobble — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda collection 7 en 1 Nintendo Game Boy advance (carte mode) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -241,6 +240,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 2 Memory Cards GameCube (Oficial + 4Gamers) - Sin testear — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette de jeu pour console game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube et carte de garantie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -309,6 +309,7 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux Nintendo GameCube PAL FR – Ratatouille, Gang de Requins & Catwoman (CIB) — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,17 +318,10 @@ Terminal detail failures evicted: 0
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 2 Juegos Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Supporto / Stand pieghevole Nintendo Switch The Legend of Zelda (ufficiale) Descrizione — remains in bounded persistent queue; detail budget exhausted for this run
-- Coque Custom Nintendo Game Boy Color GBC Zelda Wind Waker Link Impression UV — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Game Boy Color : The Legend of Zelda - Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- Bolsa switch 2 legend of zelda 40th anniversary — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 2 supports manettes Joy-Con officiels Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes Switch Hori — Obvious non-game/accessory/packaging listing
-- Support de recharge Joy-Con officiel Nintendo Switch – Charging Grip — Obvious non-game/accessory/packaging listing
+- Puntos Zelda Spirit Tracks Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
