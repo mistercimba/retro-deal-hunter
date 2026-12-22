@@ -1,4 +1,5 @@
 import { bundleParseIsValuable } from './bundle-parser.mjs';
+import { isReproduction } from './listing-text-signals.mjs';
 import { parseListingSemantics } from './semantic-listing-parser.mjs';
 
 function semanticInput(title, description) {
@@ -94,6 +95,11 @@ export function sanitizeVintedReviewPayload(payload = {}) {
 
     const candidate = row?.candidate ?? {};
     const detail = row?.detail ?? {};
+    // Checked on the seller's own text: a lot read from the photos replaces it with its own list.
+    if (isReproduction(detail.title ?? candidate.title, detail.description)) {
+      valuationFilteredCount += 1;
+      continue;
+    }
     const result = semanticInput(detail.title ?? candidate.title ?? '', detail.description ?? '');
     if (!result.keep) {
       semanticFilteredCount += 1;

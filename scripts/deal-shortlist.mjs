@@ -4,6 +4,7 @@ import { atomicWriteJson, atomicWriteText, readConsistentGeneration } from './at
 import { pathToFileURL } from 'node:url';
 import { publisherRunMetadata } from './discord-natural-alerts.mjs';
 import { compareDeals } from './deal-score.mjs';
+import { listingAuthenticity, listingCompleteness } from './listing-text-signals.mjs';
 import {
   isCurrentValuationReport,
   VALUATION_REPORT_POLICY_COMPONENTS,
@@ -23,6 +24,7 @@ const OUTPUT_MD_PATH = path.join(DATA_DIR, 'deal-shortlist.md');
 const GENERATION_MANIFEST_PATH = path.join(DATA_DIR, 'enrich-cex-generation.json');
 const NOTIFICATION_STATE_PATH = path.join(DATA_DIR, 'notification-state.json');
 const DEFAULT_LIMIT = 10;
+const ALERT_CLASSES = new Set(['🔥 Strong Deal', '🔥 GRANDA BLAST']);
 const SURFACED_CLASSES = new Set(['👀 Watch', '🔥 Strong Deal', '🔥 GRANDA BLAST']);
 
 const finiteMoney = (value) => value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value))
@@ -31,6 +33,17 @@ const finiteMoney = (value) => value !== null && value !== undefined && value !=
 
 const money = (value) => finiteMoney(value) === null ? '—' : `${finiteMoney(value).toFixed(2).replace('.', ',')} €`;
 const escapeMd = (value) => String(value ?? '—').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+
+/** What the seller's text says, for the alert line. Not for lots: the text is about several games. */
+function listingTextSignals(item) {
+  if (item?.isBundle) return null;
+  const description = String(item?.description ?? '').trim();
+  return {
+    completeness: listingCompleteness(item?.title, description),
+    authenticity: listingAuthenticity(item?.title, description).status,
+    descriptionRead: Boolean(description)
+  };
+}
 
 function summarize(item) {
   const valuation = item?.valuation ?? {};
@@ -45,6 +58,7 @@ function summarize(item) {
     platform: item?.platform ?? null,
     askPrice: finiteMoney(valuation.askPrice ?? item?.price),
     condition: valuation.inferredCondition ?? 'Unknown',
+    listingText: listingTextSignals(item),
     pricecharting: {
       selectedCondition: pc.selectedCondition ?? null,
       selectedReferenceEur: finiteMoney(pc.selectedReferenceEur)
@@ -177,7 +191,17 @@ export async function applyDealNotificationLedger(payload, shortlist, {
   }
   await writeNotificationState(state, notificationStatePath);
 
-  const items = shortlist.items.map((item) => ({
+  // A 🔥 deal alerts only in the run that first sees it, and only from the shortlist. Older deals
+  // that already alerted must not hold every place (#44), so the new ones go first.
+  const newAlerts = (Array.isArray(payload?.items) ? payload.items : [])
+    .filter((item) => ALERT_CLASSES.has(item?.dealScore?.class)
+      && decisions.get(notificationKey(item.source, item.id))?.shouldNotify)
+    .sort(compareDeals)
+    .map(summarize);
+  const newKeys = new Set(newAlerts.map((item) => notificationKey(item.source, item.id)));
+  const ranked = [...newAlerts, ...shortlist.items.filter((item) => !newKeys.has(notificationKey(item.source, item.id)))]
+    .slice(0, shortlist.meta.limit ?? DEFAULT_LIMIT);
+  const items = ranked.map((item) => ({
     ...item,
     notification: decisions.get(notificationKey(item.source, item.id)) ?? {
       shouldNotify: false,
@@ -191,6 +215,7 @@ export async function applyDealNotificationLedger(payload, shortlist, {
     ...shortlist,
     meta: {
       ...shortlist.meta,
+      opportunityCount: items.length,
       notificationStateVersion: state.version,
       notificationCount: items.filter((item) => item.notification?.shouldNotify).length
     },

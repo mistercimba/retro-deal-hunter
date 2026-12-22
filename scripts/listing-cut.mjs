@@ -1,6 +1,9 @@
 // Listings that never reach Discord, in the digest or in the instant alerts (#26, #36):
 // Japanese releases and packaging-only listings (box or manual without the game).
-// Self-contained on purpose: the alert workflows check out only a few files.
+// Also listings whose title says the game is a reproduction (#48).
+// Few imports on purpose: the alert workflows check out only a few files.
+import { isReproduction } from './listing-text-signals.mjs';
+
 const normalize = (text) => String(text ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const JAPANESE = /\b(?:jap|japan|japanese|japonais|japonaise|japones|japonesa|japanisch|giapponese|jpn|jp|ntsc\s?j)\b/;
 const MANUAL_WORD = /\b(?:handleiding|anleitung|notice|manual|manuale|manuel|manuais|booklet|livret|instructions?)\b/;
@@ -19,4 +22,4 @@ export function isPackagingOnly(title) {
   return MANUAL_WORD.test(t) && !GAME_INCLUDED.test(String(title ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase());
 }
 
-export const isCutListing = (title) => isJapanese(title) || isPackagingOnly(title);
+export const isCutListing = (title) => isJapanese(title) || isPackagingOnly(title) || isReproduction(title);

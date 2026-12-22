@@ -50,6 +50,8 @@ assert.equal(judgeListing(target('Wii'), item('Wii Sports', 5)), 'hit');
 assert.equal(judgeListing(target('Soul'), item('Soul Blazer', 30, { currency: 'USD' })), null);
 assert.equal(confirmedByDetail(metroid, { title: 'Metroid Fusion', description: 'Jogo para Game Boy Advance' }), true);
 assert.equal(confirmedByDetail(metroid, { title: 'Metroid Fusion', description: 'Como novo' }), false);
+assert.equal(confirmedByDetail(metroid, { title: 'Metroid Fusion', description: 'Repro para GBA' }), false);
+assert.equal(judgeListing(metroid, item('Metroid Fusion GBA repro')), null);
 
 // An empty results page is not a failure; a block is.
 const page = (over) => ({ status: 200, vintedBrowserValidation: { blockedBy: [], itemLinkCount: 0, bytes: 90_000, ...over } });

@@ -10,7 +10,8 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { compileFeedback, compileWishlist, isMagicCards, platformKey, readFeedbackDecisions, sourceForWorkflow, wishlistMatch } from './discord-digest.mjs';
-import { isJapanese, isPackagingOnly } from './listing-cut.mjs';
+import { isCutListing, isJapanese } from './listing-cut.mjs';
+import { isReproduction } from './listing-text-signals.mjs';
 import { obviousNoise } from './triage.mjs';
 import { normalize } from './targets/vinted-text.mjs';
 
@@ -116,7 +117,7 @@ export function judgeListing(target, item) {
   if (!item?.id || !title || !Number.isFinite(price) || price <= 0 || (item.currency && item.currency !== 'EUR')) return null;
   if (price > Number(target.ceilingEur)) return null;
   if (!wishlistMatch([target], title, null)) return null;
-  if (isJapanese(title) || isPackagingOnly(title) || isMagicCards(item) || obviousNoise(normalize(title))) return null;
+  if (isCutListing(title) || isMagicCards(item) || obviousNoise(normalize(title))) return null;
   if (/^\s*(?:compro|procuro|troco)\b/i.test(title)) return null;
   const verdict = consoleVerdict(target, title);
   return verdict === 'confirmed' ? 'hit' : verdict === 'unknown' ? 'confirm' : null;
@@ -124,7 +125,7 @@ export function judgeListing(target, item) {
 
 export const confirmedByDetail = (target, detail) => {
   const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
-  return !isJapanese(text) && consoleVerdict(target, text) === 'confirmed';
+  return !isJapanese(text) && !isReproduction(detail?.title, detail?.description) && consoleVerdict(target, text) === 'confirmed';
 };
 
 // --- One run -------------------------------------------------------------------------------

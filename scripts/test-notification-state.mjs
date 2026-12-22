@@ -88,7 +88,23 @@ const firstDeepStrong = materialNotificationDeltas(notificationSnapshot({
   source: 'vinted', listingId: '77', title: 'Suikoden V PS2', price: 5,
   dealScore: { class: '🔥 GRANDA BLAST' }
 }));
-assert.equal(firstDeepStrong.includes('recommendation-upgrade'), false, 'fresh -> first deep score alone is not a duplicate alert');
+assert.deepEqual(firstDeepStrong, ['first-deal'], 'fresh -> first 🔥 valuation alerts once, and is not an upgrade (#44)');
+
+const freshThenValued = (dealClass) => {
+  let state = observeNotification({}, { source: 'vinted', listingId: '78', title: 'Splatoon 3 Switch', price: 15 },
+    { surface: 'vinted-fresh', now: '2026-12-22T09:20:00Z' }).state;
+  const decisions = [];
+  for (const now of ['2026-12-22T09:24:00Z', '2026-12-22T10:24:00Z']) {
+    const observed = observeNotification(state, { source: 'vinted', listingId: '78', title: 'Splatoon 3 Switch', price: 15,
+      dealScore: { class: dealClass } }, { surface: 'cex-deep-review', now });
+    state = observed.state;
+    decisions.push(observed.decision.shouldNotify);
+  }
+  return decisions;
+};
+assert.deepEqual(freshThenValued('🔥 Strong Deal'), [true, false], 'a 🔥 alerts at its first valuation and never again');
+assert.deepEqual(freshThenValued('👀 Watch'), [false, false], 'a first Watch is enrichment, not an alert');
+assert.deepEqual(freshThenValued('Pass'), [false, false]);
 
 const concurrentFresh = observeNotification({}, {
   source: 'olx', listingId: 'RACE1', title: 'Lote PS2', price: 20

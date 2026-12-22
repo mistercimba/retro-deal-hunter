@@ -278,6 +278,10 @@ assert.deepEqual(body.allowed_mentions, { parse: [] });
 // #574 part 2: a «reportar» link into the Collection's Ofertas, only for a well-formed listing key.
 assert.match(body.content, /\n\[reportar\]\(<https:\/\/retro-collection-psi\.vercel\.app\/opportunities\?reportar=olx%3Afixture-listing-id>\)$/);
 assert.doesNotMatch(renderNaturalAlert({ ...selected.candidate, listingId: undefined }).content, /reportar/);
+// #48: what the seller's text says about the copy, between the price and the link.
+assert.match(renderNaturalAlert({ ...selected.candidate, listingText: { completeness: 'Loose', authenticity: 'original', descriptionRead: true } }).content,
+  /12\.50 €\nSó o jogo, sem caixa · diz ser original\nhttps:/);
+assert.match(body.content, /12\.50 €\nhttps:/);
 assert.throws(() => renderNaturalAlert({ ...selected.candidate, url: 'https://evil.example/item' }), /URL rejected/);
 const sendEnv = {
   GITHUB_EVENT_NAME: 'workflow_run', GITHUB_REF: 'refs/heads/main', GITHUB_RUN_ATTEMPT: '1',

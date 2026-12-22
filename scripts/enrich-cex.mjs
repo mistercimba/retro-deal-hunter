@@ -24,10 +24,15 @@ import {
 } from './valuation-report-policy.mjs';
 import { buildMarketplaceValuationReportView } from './marketplace-valuation-report-view.mjs';
 import { buildDealRecallAudit, buildDealRecallAuditMarkdown } from './deal-recall-audit.mjs';
+import { loadCexPtLocalCatalog } from './cex-local-catalog.mjs';
+import { createVintedDetailProvider } from './vinted-detail-provider.mjs';
+import { readDealDescriptions } from './vinted-deal-description.mjs';
+import { DEFAULT_MAX_FRESH_VALUATIONS, freshVintedToValue } from './vinted-fresh-valuation.mjs';
 
 const DATA_DIR = path.resolve('data');
 const VINTED_REVIEW_PATH = process.env.VINTED_REVIEW_PATH || path.join(DATA_DIR, 'new-review.json');
 const OLX_REVIEW_PATH = process.env.OLX_REVIEW_PATH || path.join(DATA_DIR, 'olx-new-review.json');
+const FRESH_DELTA_VINTED_PATH = process.env.FRESH_DELTA_VINTED_PATH || path.join(DATA_DIR, 'fresh-delta-vinted.json');
 const VINTED_REVIEW_MANIFEST = process.env.VINTED_REVIEW_MANIFEST_PATH || path.join(DATA_DIR, 'enrich-new-generation.json');
 const OLX_REVIEW_MANIFEST = process.env.OLX_REVIEW_MANIFEST_PATH || path.join(DATA_DIR, 'olx-review-generation.json');
 const CACHE_PATH = path.join(DATA_DIR, 'cex-cache.json');
@@ -49,6 +54,9 @@ const RETRYABLE = new Set([429, 500, 502, 503, 504]);
 const MATCHER_VERSION = CEX_MATCHER_POLICY_VERSION;
 const PC_MARKETPLACE_REQUEST_BUDGET = Math.max(Number(process.env.PC_MARKETPLACE_REQUEST_BUDGET || 0), 0);
 const PC_MARKETPLACE_REQUEST_DELAY_MS = Math.max(Number(process.env.PC_MARKETPLACE_REQUEST_DELAY_MS || 1400), 0);
+const MAX_FRESH_VALUATIONS = Math.max(Number(process.env.VINTED_MAX_FRESH_VALUATIONS ?? DEFAULT_MAX_FRESH_VALUATIONS) || 0, 0);
+// Vinted pages opened to read the description of a would-be 🔥 (#48). 0 where there is no browser.
+const DEAL_DESCRIPTION_BUDGET = Math.max(Number(process.env.VINTED_DEAL_DESCRIPTION_BUDGET ?? 0) || 0, 0);
 const MAX_QUEUE_ITEMS = Math.max(Number(process.env.CEX_MAX_QUEUE_ITEMS || Math.max(1, MAX_NEW_QUERIES + PC_MARKETPLACE_REQUEST_BUDGET)), 0);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -264,7 +272,19 @@ const feedback = normalizeFeedbackState(await readJson(FEEDBACK_PATH, { version:
 const queuePayload = await readJson(QUEUE_PATH, { version: 1, items: {}, snapshots: {} });
 const now = new Date().toISOString();
 const discoveries = [];
-for (const [source, payload] of [['olx', olxPayload], ['vinted', vintedPayload]]) {
+// New Vinted listings of this run that look cheap are valued too, from the title only (no detail fetch).
+const reviewedVintedIds = new Set((Array.isArray(vintedPayload.items) ? vintedPayload.items : [])
+  .map((raw) => String(raw?.candidate?.id ?? raw?.detail?.id ?? '')).filter(Boolean));
+let localCatalog = null;
+try {
+  localCatalog = await loadCexPtLocalCatalog();
+} catch (error) {
+  console.warn(`CeX local catalog unavailable, fresh Vinted listings not valued: ${error.message}`);
+}
+const freshVintedRaws = freshVintedToValue(await readJson(FRESH_DELTA_VINTED_PATH, null), localCatalog, {
+  reviewedIds: reviewedVintedIds, max: MAX_FRESH_VALUATIONS, pricechartingCache, fxRate: cachedFxRate
+});
+for (const [source, payload] of [['olx', olxPayload], ['vinted', vintedPayload], ['vinted', { items: freshVintedRaws }]]) {
   for (const raw of Array.isArray(payload.items) ? payload.items : []) {
     const listing = listingInfo(source, raw);
     if (!listing.id || !listing.url || !listing.title) continue;
@@ -407,7 +427,7 @@ const marketplacePricecharting = await fillMarketplacePricechartingCache({
 const pricechartingDeferredKeys = new Set(marketplacePricecharting.deferredKeys);
 const pricechartingAttemptedKeys = new Set(marketplacePricecharting.attemptedKeys);
 
-for (const listing of listings) {
+const evaluate = (listing) => {
   listing.valuation = buildMarketplaceValuation({
     listing,
     lookups: listing.lookups,
@@ -415,6 +435,18 @@ for (const listing of listings) {
     fxRate: cachedFxRate
   });
   listing.dealScore = scoreDeal({ listing, valuation: listing.valuation });
+};
+for (const listing of listings) evaluate(listing);
+const dealDescriptions = await readDealDescriptions(listings, {
+  budget: DEAL_DESCRIPTION_BUDGET, createProvider: createVintedDetailProvider
+});
+for (const listing of dealDescriptions.read) {
+  // Kept in the queue too, so a retry does not go back to judging the title alone.
+  valuationQueue.items[listing.queueKey].offeredDescription = listing.description;
+  evaluate(listing);
+}
+
+for (const listing of listings) {
   listing.pricechartingDeferred = listing.lookups.some((lookup) => {
     const candidate = marketplacePricechartingCandidateForLookup(listing, lookup);
     return candidate && pricechartingDeferredKeys.has(marketplacePricechartingCacheKey(candidate));
@@ -452,6 +484,8 @@ const meta = {
   newRequestCount,
   cacheHitCount,
   errorCount: errors.length,
+  freshVintedSelected: freshVintedRaws.length,
+  dealDescriptions: dealDescriptions.meta,
   maxNewQueries: MAX_NEW_QUERIES,
   cacheTtlHours: CACHE_TTL_MS / (60 * 60 * 1000),
   queueSelection: {

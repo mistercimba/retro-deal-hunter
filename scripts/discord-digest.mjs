@@ -6,7 +6,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
-import { isJapanese, isPackagingOnly } from './listing-cut.mjs';
+import { isCutListing, isJapanese, isPackagingOnly } from './listing-cut.mjs';
 import { reportUrl } from './collection-links.mjs';
 
 export { reportUrl };
@@ -122,7 +122,7 @@ const MAX_WISHLIST = 8;
 const MAX_WATCHED = 5;
 const MAX_CEX_DEALS = 3;
 
-const isCut = (item) => isMagicCards(item) || isJapanese(item?.title ?? item?.boxName) || isPackagingOnly(item?.title ?? item?.boxName);
+const isCut = (item) => isMagicCards(item) || isCutListing(item?.title ?? item?.boxName);
 const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
 // The title itself is the link (masked link, preview suppressed): no long URL on screen.
 const titleLink = (title, url, max = 60) => {

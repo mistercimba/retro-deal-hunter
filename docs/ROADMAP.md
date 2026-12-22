@@ -470,10 +470,52 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Retirar as pesquisas de Zelda, lotes e consolas (#42)
+### Filtrar reproduções e ler o estado no texto do anúncio (#48)
+
+**Priority:** P1 — pedido do owner (22/12)
+**State:** PR em revisão, assente no de #44; depois do merge, confirmar `dealDescriptions` em `data/cex-review.json` na run Vinted seguinte (:20)
+
+**Factos (22/12):** 29 dos 38 anúncios Vinted com 🔥 em `cex-review.json` foram avaliados sem descrição. Nas descrições guardadas, vendedores de packs Zelda GBA escrevem «fabricados actualmente» ou «cartuchos de reproducción», que a regra antiga não apanhava.
+
+**Mudança:**
+- `listing-text-signals.mjs` lê título e descrição (PT, ES, FR, EN e algum IT, DE, NL), sem IA: reprodução, «diz ser original» ou não diz; completo, com caixa sem manual, só o jogo, ou selado. Negações («pas de reproduction») e caixas refeitas não contam como jogo falso.
+- Reprodução assumida, ou admitida como possível, é `Pass`; se estiver no título, também sai do resumo do Discord.
+- `vinted-deal-description.mjs` abre até 4 páginas por run, só de candidatos a 🔥 sem descrição, e volta a avaliar. Se a página não abrir, o alerta sai e diz que só o título foi lido.
+- O alerta 🔥 ganha uma linha com o estado e a origem que o anúncio declara.
+
+**Medido em 4 590 anúncios já avaliados:** 1 🔥 passa a `Pass` («cartmod»), 2 passam a 🔥 por a descrição dizer que é só o cartucho, 46 mantêm-se. O efeito de abrir as descrições só se mede em produção.
+
+**Limites:** um vendedor que não diga nada, ou minta, não é apanhado; as fotos não são analisadas aqui. Jogos em disco do Vinted sem estado no título continuam sem 🔥: em 17 runs houve 29 com preço de negócio, que só a descrição pode confirmar.
+
+**Hipótese:** os Zelda de GBA/GBC soltos a cerca de 10 € são reproduções (não confirmado).
+
+---
+
+**Todos os jogos do Vinted, com Switch, podem dar 🔥 (#44, PR #45).**
+
+**Priority:** P1 — decisão do owner (22/12)
+**State:** PR em revisão; depois do merge, confirmar `freshVintedSelected` e o shortlist na run Vinted seguinte (:20)
+
+**Factos (22/12):** uma run traz até 272 anúncios novos no Vinted e o limite é de 40 pedidos à CeX. O shortlist tem 10 lugares e estava cheio com 10 anúncios Zelda já alertados entre 10/12 e 21/12, por isso um 🔥 novo com pontuação mais baixa não chegava ao Discord.
+
+**Mudança:**
+- `vinted-fresh-valuation.mjs` escolhe até 20 anúncios novos por run que pareçam baratos face ao catálogo CeX local. O catálogo, mesmo antigo, é só uma pista: a referência é sempre a resposta da CeX em direto.
+- `notification-state.mjs`: a primeira avaliação que dá 🔥 passa a alertar. A pesquisa rápida regista cada anúncio novo antes de haver preço de referência, e por isso o alerta contava como já dado: há 30 anúncios Vinted 🔥 no registo que nunca puderam alertar.
+- `deal-shortlist.mjs` põe à frente os 🔥 que ainda não alertaram.
+- A valorização isolada do OLX SERP não recebe anúncios do Vinted.
+
+**Medido com a pista (61 runs, 18–22/12, preços CeX de 16/12 e PriceCharting local):** 18 anúncios com 🔥, cerca de 5 por dia; 7 são Zelda de GBC/GBA a cerca de 10 € e 6 são de Switch. Estimativa: os preços da CeX em direto podem dar outro resultado.
+
+**Limites conhecidos:** o alerta imediato envia 1 anúncio por run, por isso numa run com vários 🔥 só o primeiro chega ao Discord (na amostra, 7 dos 18 perdiam-se assim). Jogos em disco (PS1, PS2, GameCube, Wii) sem o estado no título continuam sem poder dar 🔥, pela regra de segurança existente.
+
+**Hipótese:** os Zelda de GBC/GBA a cerca de 10 € são reproduções (não confirmado) e continuam a poder dar 🔥.
+
+---
+
+**Integrado a 22/12 — Retirar as pesquisas de Zelda, lotes e consolas (#42, PR #43, `ccd77d3`).** Confirmação nas runs seguintes pendente. Histórico abaixo.
 
 **Priority:** P1 — pedido do owner (15/12, confirmado a 22/12)
-**State:** PR em revisão; depois do merge, confirmar as próximas runs Vinted (:20) e OLX (:23)
+**State:** integrado; confirmar as próximas runs Vinted (:20) e OLX (:23)
 
 **Factos (22/12):** 13 das 29 pesquisas Vinted e 38 das 59 OLX eram de Zelda, lotes ou consolas. Dos 15 anúncios Vinted com 🔥 no shortlist desde 08/12 e pesquisa de origem conhecida, 13 só apareceram nas pesquisas Zelda, 12 deles entre 9,98 € e 10,99 €.
 

@@ -7,6 +7,7 @@ import { getDefaultPricechartingLocalCatalogIndex } from './pricecharting-local-
 import { resolveMarketplaceLocalPricechartingCandidate } from './marketplace-pricecharting-local.mjs';
 import { bundleParseIsValuable } from './bundle-parser.mjs';
 import { scoreDeal } from './deal-score.mjs';
+import { listingAuthenticity, listingCompleteness } from './listing-text-signals.mjs';
 import { canonicalRuntimeLookups } from './marketplace-valuation-targets.mjs';
 import {
   MARKETPLACE_MEDIA_TYPES,
@@ -51,7 +52,19 @@ function selectedConditionSummary(fields) {
   return unique.length === 1 ? unique[0] : 'Mixed';
 }
 
-export function inferListingCondition(title, description) {
+/** `single`: the text is about one game, so what it says about box and manual is about that game. */
+export function inferListingCondition(title, description, { single = false } = {}) {
+  const explicit = explicitListingCondition(title, description);
+  if (!single) return explicit;
+  // A home-made box is never priced as a complete game (#48).
+  if (explicit === 'CIB' && listingAuthenticity(title, description).packagingRepro) return 'Unknown';
+  if (explicit !== 'Unknown') return explicit;
+  const read = listingCompleteness(title, description);
+  // Without the manual there is no price reference of its own: it stays to be confirmed.
+  return ['New', 'CIB', 'Loose'].includes(read) ? read : 'Unknown';
+}
+
+function explicitListingCondition(title, description) {
   const titleText = normalize(title ?? '');
   const text = normalize(`${title ?? ''} ${description ?? ''}`);
 
@@ -242,7 +255,7 @@ export function buildMarketplaceValuation({
   fxRate = null,
   localPricechartingCatalog = undefined
 }) {
-  const listingCondition = inferListingCondition(listing?.title, listing?.description);
+  const listingCondition = inferListingCondition(listing?.title, listing?.description, { single: !listing?.isBundle });
   const mediaType = marketplaceMediaType(listing);
   const unsafeBundleParse = listing?.isBundle && listing?.bundleParse && !bundleParseIsValuable(listing.bundleParse);
   const targets = !unsafeBundleParse ? canonicalRuntimeLookups(listing, lookups) : [];

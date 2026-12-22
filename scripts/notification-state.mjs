@@ -111,6 +111,13 @@ function recommendationUpgrade(previous, current) {
   return before >= 1 && after > before && after >= 2;
 }
 
+// The fresh feed records every new listing before it is valued and no longer alerts by itself, so
+// the first valuation that says 🔥 is the first time the owner can hear about it (#44).
+function firstDeal(previous, current) {
+  if (RECOMMENDATION_RANK.has(canonicalRecommendation(previous?.recommendation))) return false;
+  return ['strong', 'blast'].includes(canonicalRecommendation(current?.recommendation));
+}
+
 function meaningfulPriceDrop(previous, current, marketplaceEvent) {
   const previousPrice = finiteMoney(previous?.price);
   const currentPrice = finiteMoney(current?.price);
@@ -132,6 +139,7 @@ export function materialNotificationDeltas(previous, current, { marketplaceEvent
   }
   if (componentsChanged(previous, current)) deltas.push('bundle-components-changed');
   if (recommendationUpgrade(previous, current)) deltas.push('recommendation-upgrade');
+  if (firstDeal(previous, current)) deltas.push('first-deal');
   return [...new Set(deltas)];
 }
 
