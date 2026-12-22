@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-22T20:05:06.238Z
+Generated: 2026-12-22T21:45:01.741Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-22T20:04:12.265Z
+Catalog: 2026-12-22T21:44:59.910Z
 Bootstrap: no
-Current online: 5149
+Current online: 5143
 Tracked products: 16542
-Events: 15
+Events: 6
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 7 |
-| OUT_OF_STOCK | 8 |
+| RESTOCK | 0 |
+| OUT_OF_STOCK | 6 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,19 +25,10 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | WarioLand II, Sem Caixa | Game Boy | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS438C) |
-| RESTOCK | Van helsing | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3348542188914) |
-| OUT_OF_STOCK | Stunt GP | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3417243154327) |
-| RESTOCK | X-Men 2 - Wolverines Revenge | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917019791) |
-| RESTOCK | Onimusha Blade Warriors | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5055060921869) |
-| RESTOCK | Dynasty Warriors 5: Xtreme Legends | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060073301959) |
-| RESTOCK | Toy Story 3 | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8717418296674) |
-| OUT_OF_STOCK | Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), Sem Manual, Caixa | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGPS2S1669C) |
-| OUT_OF_STOCK | Farming Simulator **Use 3512899118935** | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3512899118973) |
-| RESTOCK | Contra: Rogue Corps | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927085417) |
-| OUT_OF_STOCK | Lego Marvel Super Heroes | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5051893240535) |
-| OUT_OF_STOCK | Overcooked 2 | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5056208802217) |
-| OUT_OF_STOCK | Nicktoons: Attack Of The Toybots | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209097048) |
-| OUT_OF_STOCK | Voz, La | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4260231341181) |
-| OUT_OF_STOCK | Everyone Sing (Sem Microfones) | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060015030084) |
+| OUT_OF_STOCK | Puppies World 3D | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307215588734) |
+| OUT_OF_STOCK | Looney Tunes Collector: Martian Revenge, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG210C) |
+| OUT_OF_STOCK | Tweety's High Flying Adventure, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG426C) |
+| OUT_OF_STOCK | Time Crisis: Project Titan, Platinum Ed., + Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G604AB) |
+| OUT_OF_STOCK | Backyard Wrestling 2 | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5032921021333) |
+| OUT_OF_STOCK | Marsupilami: Hoobadventure! | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3760156488004) |
 
