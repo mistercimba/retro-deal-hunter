@@ -495,8 +495,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 **Mudança:** só no resumo do Discord.
 - 🎯 só na primeira vez (`olx-seen.json` e as datas da fila). Descidas de preço e 👀 ficam iguais.
 - Os cartões novos da fila são comparados logo na run que os encontra, com o mesmo limite de preço e os filtros de qualidade do OLX.
-- Os que já estavam na fila antes de `OLX_CARDS_SINCE` contam como novos na primeira vez que forem abertos.
-- **Passagem única (#65, pedido do owner):** `olx-backlog-pass.yml`, corrido à mão uma vez, compara a fila antiga com a Wishlist, abre só os que batem certo (máx. 200 páginas) e envia ao Discord os que ainda estão à venda (máx. 40). Depois de correr, retirar o workflow e `OLX_CARDS_SINCE`.
+- Os que já estavam na fila tiveram uma passagem única a 22/12 (#65, PR #66), já retirada.
 
 ---
 

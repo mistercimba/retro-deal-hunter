@@ -240,12 +240,7 @@ console.log('Discord digest CLI tests passed.');
   const known = { id: 'IDb', url: 'https://www.olx.pt/d/anuncio/b-IDb.html', title: 'Max Payne PS2', platform: 'PS2', price: 9, fetchedAt: after, verdict: 'REVIEW' };
   assert.match(olx({ items: [known], seenIds: { IDb: { firstSeenAt: after } } }), /Max Payne PS2/);
   assert.equal(olx({ items: [known], seenIds: { IDb: { firstSeenAt: before } } }), '', 'opened again');
-  assert.match(olx({ items: [known], seenIds: { IDb: { firstSeenAt: after } }, timings: { IDb: { firstDirectObservedAt: before, detailSelectedAt: after } } }), /Max Payne PS2/, 'found before cards were compared');
-  {
-    const { isFirstOlxSight } = await import('./discord-digest.mjs');
-    const later = '2027-01-05T10:00:00.000Z';
-    assert.equal(isFirstOlxSight('x', { timings: { x: { firstDirectObservedAt: '2027-01-04T10:00:00.000Z', detailSelectedAt: later } } }, { ids: { x: { firstSeenAt: later } } }, later), false, 'its card was already compared');
-  }
+  assert.equal(olx({ items: [known], seenIds: { IDb: { firstSeenAt: after } }, timings: { IDb: { firstDirectObservedAt: before, detailSelectedAt: after } } }), '', 'its card was compared when it was found');
   assert.match(buildOlxDigest({ candidates: { meta: { generatedAt: after }, items: [known] }, queue: { entries: {} }, seen: { ids: { IDb: { firstSeenAt: before } } }, priceDrops: null, runStartedAt: started, wishlist: games, reference: cex, feedback: compileFeedback({ 'olx:IDb': 'watch' }) }), /👀 \[Max Payne PS2\]/);
   assert.match(olx({ items: [{ ...opened, description: 'Cartucho para Game Boy Color' }], timings: { IDa: { firstDirectObservedAt: after } } }), /\[Game Boy Color\] — \*\*50 €\*\* \(CeX 60 €\)$/m, 'the description names the console');
   assert.equal(olx({ items: [{ ...opened, description: 'Para Nintendo Switch' }], timings: { IDa: { firstDirectObservedAt: after } } }), '', 'the description names another console');
