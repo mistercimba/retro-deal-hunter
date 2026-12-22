@@ -3,8 +3,8 @@ import { execFile } from 'node:child_process';
 import fs from 'node:fs/promises';
 import { promisify } from 'node:util';
 import {
-  LIMITS, TRIAL_DAYS, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, judgeListing,
-  normalizeState, ranRecently, runNameSearch, searchText, searchableTargets, selectTargets, summaryLines, trialEnded,
+  LIMITS, TRIAL_DAYS, cexReference, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, judgeListing,
+  normalizeState, priceBand, ranRecently, runNameSearch, searchText, searchableTargets, selectTargets, summaryLines, trialEnded,
 } from './wishlist-name-search.mjs';
 
 const secret = 'test-secret-'.repeat(4);
@@ -15,17 +15,18 @@ const rows = [
   row('Metroid Fusion', 'Game Boy Advance', 40, 'Alta'), row('Soul Blazer', 'SNES'), row('Wii Sports', 'Wii', 10),
   row('Ico (PAL)', 'Sony Playstation 2', 20), row('Sem Teto', 'NES', null), row('Halo', 'Abacus'),
 ];
-const { usable, skipped } = searchableTargets(rows, fingerprint);
+const { usable, skipped, withCeiling } = searchableTargets(rows, fingerprint);
 const target = (title) => usable.find((t) => t.title.startsWith(title));
 
-// Selection: ceiling and console are required; priority and longest wait first.
-assert.deepEqual(skipped, { noCeiling: 1, unknownConsole: 1 });
+// Selection: a console is required, a ceiling is not; priority and longest wait first.
+assert.deepEqual(skipped, { unknownConsole: 1 });
+assert.deepEqual([usable.length, withCeiling], [5, 4]);
 assert.equal(target('Ico').platform, 'ps2');
 assert.equal(searchText('Ico (PAL)'), 'Ico');
 assert.equal(searchText('Pokémon: Edição Rubi'), 'Pokémon Edição Rubi');
 assert.equal(selectTargets(usable, {}, 1, now)[0].title, 'Metroid Fusion');
 const hoursAgo = (h) => new Date(now - h * 3_600_000).toISOString();
-const searched = { [target('Metroid').id]: hoursAgo(10), [target('Soul').id]: hoursAgo(15), [target('Wii').id]: hoursAgo(30), [target('Ico').id]: hoursAgo(1) };
+const searched = { [target('Sem').id]: hoursAgo(1), [target('Metroid').id]: hoursAgo(10), [target('Soul').id]: hoursAgo(15), [target('Wii').id]: hoursAgo(30), [target('Ico').id]: hoursAgo(1) };
 assert.deepEqual(selectTargets(usable, searched, 3, now).map((t) => t.title), ['Wii Sports', 'Metroid Fusion', 'Soul Blazer']);
 
 // Consoles in free text.
@@ -53,6 +54,17 @@ assert.equal(confirmedByDetail(metroid, { title: 'Metroid Fusion', description: 
 assert.equal(confirmedByDetail(metroid, { title: 'Metroid Fusion', description: 'Repro para GBA' }), false);
 assert.equal(judgeListing(metroid, item('Metroid Fusion GBA repro')), null);
 
+// Without a ceiling any price is read, and compared with what CeX charges.
+const free = target('Sem');
+assert.equal(judgeListing(free, item('Sem Teto NES', 900)), 'hit');
+const box = (boxName, platform, sellPrice) => ({ boxId: boxName, boxName, platform, sellPrice, productKind: 'game', categoryName: `${platform} Jogos` });
+const catalog = { byPlatform: new Map([['NES', [box('Battletoads, Sem Caixa', 'NES', 42)]]]) };
+const [toads] = searchableTargets([row('Battletoads', 'NES', null)], fingerprint).usable;
+assert.equal(cexReference(toads, catalog), 42);
+assert.equal(cexReference(free, catalog), null);
+assert.equal(cexReference({ ...toads, platform: 'ps3' }, catalog), null);
+assert.deepEqual([priceBand(toads, 42, 42), priceBand(toads, 43, 42), priceBand(toads, 5, null), priceBand(metroid, 5, 42)], ['below', 'above', 'unknown', 'ceiling']);
+
 // An empty results page is not a failure; a block is.
 const page = (over) => ({ status: 200, vintedBrowserValidation: { blockedBy: [], itemLinkCount: 0, bytes: 90_000, ...over } });
 assert.equal(isEmptyVintedResult(page()), true);
@@ -73,13 +85,21 @@ const provider = {
 const options = { source: 'vinted', targets: usable, state, provider, fingerprint, consoleSeen: (id) => id === '101' || id === '102',
   feedback: new Map([['vinted:105', 'ignored']]), now, pause: async () => {} };
 const run = await runNameSearch(options);
-assert.equal(run.searched, 4);
-assert.equal(run.empty, 3);
+assert.equal(run.searched, 5);
+assert.equal(run.empty, 4);
 assert.equal(run.fresh, 3); // 101, 102 and 104; 103 stays unconfirmed, 105 was ignored by the owner
 assert.equal(run.escaped, 2); // 102 (no console in the title) and 104 (never met)
-assert.equal(run.lines, 1); // one line per game
+assert.deepEqual([run.lines, run.linesGood, run.escapedGood], [1, 1, 2]); // one line per game
 assert.equal(run.unconfirmed, 1);
 assert.equal((await runNameSearch(options)).fresh, 0, 'a listing counts once');
+
+// Games without a ceiling: counted at any price, and apart when at or below CeX.
+const openState = normalizeState({ version: 1, startedAt: '2026-12-22T09:06:00.000Z' }, now);
+assert.equal(openState.startedAt, new Date(now).toISOString(), 'the empty first version starts again');
+const open = await runNameSearch({ ...options, targets: [toads], state: openState, referenceFor: () => 42,
+  provider: { async search() { return [item('Battletoads NES', 60, { id: '201' }), item('Battletoads NES', 40, { id: '202' })]; } } });
+assert.deepEqual([open.escaped, open.escapedGood, open.lines, open.linesGood], [2, 1, 1, 1]);
+assert.match(summaryLines(openState, 1, now).join('\n'), /1 at or below the CeX price, 1 above it, 0 without/);
 
 // Privacy: neither the state nor the summary names a game, a query or a listing.
 const published = [JSON.stringify(state), ...summaryLines(state, usable.length, now)].join('\n').toLowerCase();

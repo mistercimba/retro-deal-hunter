@@ -39,6 +39,7 @@ jobs:
             vendor
             data/seen.json
             data/olx-seen.json
+            data/reference/cex-pt-catalog.json
           sparse-checkout-cone-mode: false
 
       - name: Set up Node.js
@@ -54,8 +55,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .wishlist-name-search
-          key: wishlist-name-search-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: wishlist-name-search-v1-
+          key: wishlist-name-search-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wishlist-name-search-v2-
           enableCrossOsArchive: true
 
       - name: Search by name and count
@@ -78,5 +79,5 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .wishlist-name-search
-          key: wishlist-name-search-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: wishlist-name-search-v2-${{ github.run_id }}-${{ github.run_attempt }}
           enableCrossOsArchive: true
