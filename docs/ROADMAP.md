@@ -485,10 +485,24 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Jogos da Wishlist sem a consola no título (#61)
+### Um só 🎯 por anúncio do OLX, também para os que ficam na fila (#63)
 
 **Priority:** P1 — pedido do owner (22/12)
-**State:** PR em revisão; depois do merge, confirmar `with the console to confirm` no registo do «Discord Digest»
+**State:** PR em revisão; depois do merge, confirmar o primeiro resumo do OLX
+
+**Factos:** em 8 runs (21 e 22/12), 359 dos 395 anúncios do OLX que o resumo tratou como novos já eram conhecidos, porque são reabertos a cada 6 h. Os anúncios na fila por abrir nunca eram comparados com a Wishlist.
+
+**Mudança:** só no resumo do Discord.
+- 🎯 só na primeira vez (`olx-seen.json` e as datas da fila). Descidas de preço e 👀 ficam iguais.
+- Os cartões novos da fila são comparados logo na run que os encontra, com o mesmo limite de preço e os filtros de qualidade do OLX.
+- Os que já estavam na fila antes de `OLX_CARDS_SINCE` contam como novos na primeira vez que forem abertos.
+
+---
+
+**Jogos da Wishlist sem a consola no título (#61, PR #62).**
+
+**Priority:** P1 — pedido do owner (22/12)
+**State:** integrado (`178eb3f`); falta confirmar `with the console to confirm` no registo do «Discord Digest»
 
 **Facto:** a triagem do Vinted e a do OLX largavam estes anúncios antes de o resumo os comparar com a Wishlist.
 
@@ -501,7 +515,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 **Teste da pesquisa por nome (#46):** continua a contar estes anúncios como «escapou», para a semana ser comparável; o resumo passa a dar também os preços só dos nunca vistos.
 
-**Observado, fora deste trabalho:** um anúncio OLX é reaberto a cada 6 h e o resumo trata-o como novo, por isso um 🎯 com a consola no título pode repetir-se. Os anúncios OLX com consola no título que ficam na fila por abrir também não chegam ao resumo.
+**Observado:** repetidos e fila do OLX, tratados em #63.
 
 ---
 
