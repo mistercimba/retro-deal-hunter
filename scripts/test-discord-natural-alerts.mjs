@@ -7,7 +7,9 @@ import {
   finishIntent,
   normalizeDeliveryState,
   publisherRunMetadata,
+  MAX_RECOVERY_AGE_MS,
   qualifyNaturalSnapshot,
+  recoverPublishedSnapshot,
   renderNaturalAlert,
   reserveIntent,
   reserveIntents,
@@ -214,6 +216,59 @@ assert.equal(staleQualification.accepted, false);
 assert.equal(staleQualification.reason, 'published-shortlist-does-not-match-producer-run');
 assert.deepEqual(selectNewIntents(staleQualification, { version: 1, deliveries: {} }).candidates, [],
   'a replaced shortlist cannot select or send an intent from the older producer run');
+
+// #59: the delivery reads what its own run published when the other producer replaced it.
+const ownShortlist = shortlist();
+const finishedAt = Date.parse(olxRun().updated_at);
+const recoveryApi = (files, calls = []) => async (url) => {
+  const { pathname, searchParams } = new URL(url);
+  calls.push(url);
+  if (pathname.endsWith('/commits')) {
+    assert.equal(searchParams.get('sha'), 'main');
+    assert.equal(searchParams.get('since'), olxRun().run_started_at);
+    assert.equal(searchParams.get('until'), olxRun().updated_at);
+    return { status: 200, json: async () => Object.keys(files).map((sha) => ({ sha })) };
+  }
+  const file = files[searchParams.get('ref')];
+  return { status: 200, json: async () => (pathname.endsWith('/data/deal-shortlist.json') ? file : productionState()) };
+};
+const recoveryOptions = (overrides = {}) => ({
+  token: 'fixture-token', repository: 'mistercimba/retro-deal-hunter', now: finishedAt + 10 * 60_000,
+  fetchImpl: recoveryApi({ other: replacedShortlist, own: ownShortlist }), ...overrides,
+});
+const recoveredSnapshot = await recoverPublishedSnapshot(olxRun(), replacedShortlist, recoveryOptions());
+assert.deepEqual(recoveredSnapshot, { shortlist: ownShortlist, productionState: productionState() });
+const recoveredQualification = qualifyNaturalSnapshot({ event: externalEvent(), ...recoveredSnapshot });
+assert.equal(recoveredQualification.eligibleCount, 1);
+const recoveredClaim = reserveIntents({ version: 1, deliveries: {} }, recoveredQualification.candidates,
+  { runId: '1', runAttempt: 1, claimedAt: '2026-09-30T05:46:40Z' });
+assert.deepEqual(selectNewIntents(recoveredQualification, recoveredClaim.state).candidates, [],
+  'a recovered snapshot is still deduplicated by the delivery ledger');
+
+const noCalls = [];
+const silentApi = recoveryApi({ own: ownShortlist }, noCalls);
+for (const [run, current, overrides] of [
+  [olxRun(), ownShortlist, {}],
+  [olxRun(), replacedShortlist, { now: finishedAt + MAX_RECOVERY_AGE_MS + 1 }],
+  [olxRun(), replacedShortlist, { now: finishedAt - 1 }],
+  [olxRun(), replacedShortlist, { token: '' }],
+  [olxRun(), replacedShortlist, { repository: 'someone/fork' }],
+  [olxRun({ conclusion: 'failure' }), replacedShortlist, {}],
+  [olxRun({ head_branch: 'feature/test' }), replacedShortlist, {}],
+  [olxRun({ workflow_id: 1 }), replacedShortlist, {}],
+]) {
+  assert.equal(await recoverPublishedSnapshot(run, current, recoveryOptions({ ...overrides, fetchImpl: silentApi })), null);
+}
+assert.equal(noCalls.length, 0, 'current, old or unproven runs never reach the API');
+for (const fetchImpl of [
+  recoveryApi({ other: replacedShortlist }),
+  recoveryApi({ own: shortlist([baseItem()], { publisherRun: publisher({ runAttempt: 2 }) }) }),
+  async () => ({ status: 500, json: async () => ({}) }),
+  async () => { throw new Error('offline'); },
+]) {
+  assert.equal(await recoverPublishedSnapshot(olxRun(), replacedShortlist, recoveryOptions({ fetchImpl })), null,
+    'an unproven snapshot leaves the delivery rejected');
+}
 
 // One message per producer run and stable intent identity across workflow re-executions.
 const qualified = qualifyNaturalSnapshot({ event: externalEvent(), productionState: productionState(), shortlist: shortlist([baseItem(), baseItem({ id: 'second', notification: { key: 'olx:second', shouldNotify: true, deltas: ['new-listing'], notifiedAt: '2026-09-30T05:36:22Z' } })]) });

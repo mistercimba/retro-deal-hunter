@@ -9,6 +9,10 @@ import { listingTextLine } from './listing-text-signals.mjs';
 export const MAX_MESSAGES_PER_RUN = 1;
 export const MAX_DELIVERIES = 30_000;
 const MAX_CONTENT_LENGTH = 1_900;
+const REPOSITORY = 'mistercimba/retro-deal-hunter';
+const SHORTLIST_PATH = 'data/deal-shortlist.json';
+/** A delivery normally waits ~10 min for the other producer; older output is never recovered. */
+export const MAX_RECOVERY_AGE_MS = 60 * 60_000;
 export const REQUEST_TIMEOUT_MS = 3_000;
 export const DELIVERY_ENVIRONMENT = 'discord-shadow-canary';
 export const DELIVERY_CONFIRMATION = 'AUTHORIZE_DISCORD_NATURAL_ALERT';
@@ -82,7 +86,7 @@ export async function attestFailedProducerAttempts(run, {
   const attempt = Number(run?.run_attempt);
   if (!Number.isSafeInteger(attempt) || attempt < 1 || attempt > 5) return false;
   if (attempt === 1) return true;
-  if (repository !== 'mistercimba/retro-deal-hunter' ||
+  if (repository !== REPOSITORY ||
       !/^\d+$/.test(String(run?.id ?? '')) || !token ||
       typeof fetchImpl !== 'function') return false;
 
@@ -113,6 +117,58 @@ export async function attestFailedProducerAttempts(run, {
     }
   }
   return true;
+}
+
+const publishedBy = (shortlist, run) =>
+  String(shortlist?.meta?.publisherRun?.runId) === String(run?.id) &&
+  Number(shortlist?.meta?.publisherRun?.runAttempt) === Number(run?.run_attempt);
+
+/**
+ * When the other producer has replaced the shortlist while this delivery waited for the
+ * shared lock (#59), read the one this run published, from its own commit on main.
+ * Returns null when it is not needed, too old, or cannot be proven.
+ */
+export async function recoverPublishedSnapshot(run, currentShortlist, {
+  token = '',
+  repository = '',
+  now = Date.now(),
+  fetchImpl = globalThis.fetch,
+} = {}) {
+  const source = producerSource(run);
+  const since = run?.run_started_at || run?.created_at;
+  const until = run?.updated_at;
+  if (!source || publishedBy(currentShortlist, run) || run.conclusion !== 'success' ||
+      run.head_branch !== 'main' || !validDate(since) || !validDate(until) ||
+      repository !== REPOSITORY || !token) return null;
+  const age = now - Date.parse(until);
+  if (age < 0 || age > MAX_RECOVERY_AGE_MS) return null;
+
+  const get = async (route, params, accept) => {
+    const response = await fetchImpl(
+      `https://api.github.com/repos/${REPOSITORY}/${route}?${new URLSearchParams(params)}`,
+      {
+        headers: { accept, authorization: `Bearer ${token}`, 'x-github-api-version': '2022-11-28' },
+        signal: AbortSignal.timeout(5000),
+      },
+    );
+    if (response?.status !== 200) throw new Error('GitHub request failed');
+    return response.json();
+  };
+  const fileAt = (file, ref) => get(`contents/${file}`, { ref }, 'application/vnd.github.raw+json');
+
+  try {
+    const commits = await get('commits', {
+      sha: 'main', path: SHORTLIST_PATH, since, until, per_page: '10',
+    }, 'application/vnd.github+json');
+    for (const { sha } of commits) {
+      const shortlist = await fileAt(SHORTLIST_PATH, sha);
+      if (!publishedBy(shortlist, run)) continue;
+      return { shortlist, productionState: await fileAt(source.statePath, sha) };
+    }
+  } catch {
+    return null;
+  }
+  return null;
 }
 
 function stateMatchesRun(state, run, producer) {
@@ -471,13 +527,13 @@ async function qualifyCli([eventPath, shortlistPath, repoRoot, outputPath]) {
   const event = await readJson(eventPath);
   const run = event.workflow_run;
   const sourcePath = naturalSourcePath(run);
-  const productionState = sourcePath ? await readJson(path.join(repoRoot, sourcePath), { optional: true }) : null;
-  const shortlist = await readJson(shortlistPath);
+  let productionState = sourcePath ? await readJson(path.join(repoRoot, sourcePath), { optional: true }) : null;
+  let shortlist = await readJson(shortlistPath);
   const deliveryState = await readJson(path.join(repoRoot, 'data/discord-delivery-state.json'), { optional: true });
-  const retryAttested = await attestFailedProducerAttempts(run, {
-    token: process.env.GH_TOKEN,
-    repository: process.env.GITHUB_REPOSITORY,
-  });
+  const github = { token: process.env.GH_TOKEN, repository: process.env.GITHUB_REPOSITORY };
+  const retryAttested = await attestFailedProducerAttempts(run, github);
+  const recovered = await recoverPublishedSnapshot(run, shortlist, github);
+  if (recovered) ({ shortlist, productionState } = recovered);
   const qualification = qualifyNaturalSnapshot({ event, productionState, shortlist, retryAttested });
   const selected = selectNewIntents(qualification, deliveryState);
   const payload = {
@@ -498,7 +554,7 @@ async function qualifyCli([eventPath, shortlistPath, repoRoot, outputPath]) {
     eligible_vinted: payload.sourceCounts.vinted,
     suppressed_count: payload.suppressedCount,
   });
-  process.stdout.write(`Discord natural qualification: accepted=${payload.accepted} eligible=${payload.eligibleCount} selected=${payload.candidates.length} suppressed=${payload.suppressedCount} reason=${payload.reason}.\n`);
+  process.stdout.write(`Discord natural qualification: accepted=${payload.accepted} eligible=${payload.eligibleCount} selected=${payload.candidates.length} suppressed=${payload.suppressedCount} snapshot=${recovered ? 'recovered' : 'current'} reason=${payload.reason}.\n`);
 }
 
 async function reserveCli([payloadPath, statePath]) {
