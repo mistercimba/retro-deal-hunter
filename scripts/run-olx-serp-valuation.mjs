@@ -48,7 +48,8 @@ export async function runOlxSerpValuationIsolation({
   const backups = new Map();
   const previousEnv = {
     VINTED_REVIEW_PATH: process.env.VINTED_REVIEW_PATH,
-    VINTED_REVIEW_MANIFEST_PATH: process.env.VINTED_REVIEW_MANIFEST_PATH
+    VINTED_REVIEW_MANIFEST_PATH: process.env.VINTED_REVIEW_MANIFEST_PATH,
+    FRESH_DELTA_VINTED_PATH: process.env.FRESH_DELTA_VINTED_PATH
   };
 
   let completed = false;
@@ -87,6 +88,8 @@ export async function runOlxSerpValuationIsolation({
     });
     process.env.VINTED_REVIEW_PATH = vintedReviewPath;
     process.env.VINTED_REVIEW_MANIFEST_PATH = vintedManifestPath;
+    // Deliberately absent: the isolated OLX lane never values new Vinted listings.
+    process.env.FRESH_DELTA_VINTED_PATH = path.join(temporaryDirectory, 'no-fresh-delta-vinted.json');
 
     await run();
 
@@ -106,6 +109,8 @@ export async function runOlxSerpValuationIsolation({
     else process.env.VINTED_REVIEW_PATH = previousEnv.VINTED_REVIEW_PATH;
     if (previousEnv.VINTED_REVIEW_MANIFEST_PATH === undefined) delete process.env.VINTED_REVIEW_MANIFEST_PATH;
     else process.env.VINTED_REVIEW_MANIFEST_PATH = previousEnv.VINTED_REVIEW_MANIFEST_PATH;
+    if (previousEnv.FRESH_DELTA_VINTED_PATH === undefined) delete process.env.FRESH_DELTA_VINTED_PATH;
+    else process.env.FRESH_DELTA_VINTED_PATH = previousEnv.FRESH_DELTA_VINTED_PATH;
     await fs.rm(temporaryDirectory, { recursive: true, force: true });
   }
 

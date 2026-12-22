@@ -58,6 +58,7 @@ try {
       const review = JSON.parse(await fs.readFile(process.env.VINTED_REVIEW_PATH, 'utf8'));
       const manifest = JSON.parse(await fs.readFile(process.env.VINTED_REVIEW_MANIFEST_PATH, 'utf8'));
       assert.equal(review.generationId, manifest.generationId, 'temporary empty Vinted review must be generation-consistent');
+      assert.equal(await exists(process.env.FRESH_DELTA_VINTED_PATH), false, 'OLX SERP valuation must not value new Vinted listings');
       assert.deepEqual(review.items, [], 'OLX SERP valuation must not consume unrelated Vinted review rows');
       for (const canonicalName of OLX_SERP_ISOLATED_FILES.keys()) {
         if (canonicalName === 'marketplace-valuation-queue.json') {

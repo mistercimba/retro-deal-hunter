@@ -23,6 +23,7 @@ const OUTPUT_MD_PATH = path.join(DATA_DIR, 'deal-shortlist.md');
 const GENERATION_MANIFEST_PATH = path.join(DATA_DIR, 'enrich-cex-generation.json');
 const NOTIFICATION_STATE_PATH = path.join(DATA_DIR, 'notification-state.json');
 const DEFAULT_LIMIT = 10;
+const ALERT_CLASSES = new Set(['🔥 Strong Deal', '🔥 GRANDA BLAST']);
 const SURFACED_CLASSES = new Set(['👀 Watch', '🔥 Strong Deal', '🔥 GRANDA BLAST']);
 
 const finiteMoney = (value) => value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value))
@@ -177,7 +178,17 @@ export async function applyDealNotificationLedger(payload, shortlist, {
   }
   await writeNotificationState(state, notificationStatePath);
 
-  const items = shortlist.items.map((item) => ({
+  // A 🔥 deal alerts only in the run that first sees it, and only from the shortlist. Older deals
+  // that already alerted must not hold every place (#44), so the new ones go first.
+  const newAlerts = (Array.isArray(payload?.items) ? payload.items : [])
+    .filter((item) => ALERT_CLASSES.has(item?.dealScore?.class)
+      && decisions.get(notificationKey(item.source, item.id))?.shouldNotify)
+    .sort(compareDeals)
+    .map(summarize);
+  const newKeys = new Set(newAlerts.map((item) => notificationKey(item.source, item.id)));
+  const ranked = [...newAlerts, ...shortlist.items.filter((item) => !newKeys.has(notificationKey(item.source, item.id)))]
+    .slice(0, shortlist.meta.limit ?? DEFAULT_LIMIT);
+  const items = ranked.map((item) => ({
     ...item,
     notification: decisions.get(notificationKey(item.source, item.id)) ?? {
       shouldNotify: false,
@@ -191,6 +202,7 @@ export async function applyDealNotificationLedger(payload, shortlist, {
     ...shortlist,
     meta: {
       ...shortlist.meta,
+      opportunityCount: items.length,
       notificationStateVersion: state.version,
       notificationCount: items.filter((item) => item.notification?.shouldNotify).length
     },
