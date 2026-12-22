@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-22T20:23:49.924Z
+Generated: 2026-12-22T21:22:58.249Z
 Detail provider: direct-browser
-New candidates received: 228
+New candidates received: 235
 Carried from previous queue: 299
-Review queue considered: 527
-Uncached candidates before retention: 527
+Review queue considered: 534
+Uncached candidates before retention: 531
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 227 (0 stale + 227 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 231 (0 stale + 231 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot jeu game cube | 5.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeu game cube - Je vend ce lot de jeu game cube la plus part sont complet prix sur demande envoi rapide et soigner . | — | [Open on Vinted](https://www.vinted.pt/items/11211994655-lot-jeu-game-cube) |
 
 ## Deferred
 
-- Lot jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -186,6 +187,8 @@ No queued candidates have item details available yet.
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Sans Disque – Prince of Persia Les Deux Royaumes GameCube – Boîte + Notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu nintendo gamecube Les 4 Fantastiques — remains in bounded persistent queue; detail budget exhausted for this run
+- jeu video nintendo gamecube Spider man 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -229,6 +232,7 @@ No queued candidates have item details available yet.
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
@@ -249,6 +253,7 @@ No queued candidates have item details available yet.
 - Scooby- Doo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - BeyBlade Vforce Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey Konga GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Harry Potter: Coupe du Monde de Quidditch - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 – Nintendo GameCube – Losse disc — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars II Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario party 4 sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -259,6 +264,7 @@ No queued candidates have item details available yet.
 - Super Mario Sunshine - Nintendo GameCube - Le Choix des Joueurs — remains in bounded persistent queue; detail budget exhausted for this run
 - Shrek Super Party jeu Nintendo GameCube disque seul n°1449 — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario power tennis Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Donald couak attak Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Puzzle Collection GameCube NTSC-J import — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu gamecube starfox adventure #6058 — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -302,6 +308,7 @@ No queued candidates have item details available yet.
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Gamecube: DBZ, Naruto, Yu-Gi-Oh!, SoulCalibur II — remains in bounded persistent queue; detail budget exhausted for this run
+- Game cube seule dans l’état sans câble et sans manette — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda Windwaker Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Luigi's Mansion – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Bayten kaitos jeu Nintendo Game cube - Fr — remains in bounded persistent queue; detail budget exhausted for this run
@@ -318,12 +325,9 @@ No queued candidates have item details available yet.
 - Jeu Nintendo game cube The legend of Zelda the wind waker — remains in bounded persistent queue; detail budget exhausted for this run
 - Metal Gear Solid: The Twin Snakes – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Windwaker Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Paper Mario La Puerta Milenaria Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
-- Doshin the Giant para GameCube, PAL francés, completo con manual — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario kart et zelda gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- GameCube DOL-101 fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Gamecube violet (mauve) avec 1 manette et 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Lot 4 capuchons de joystick pour manette gamecube neuf — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot 2 manettes PDP Fight Pad Métal Chrome Mario edition collector Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
+- Accessoire Switch — Obvious non-game/accessory/packaging listing
+- Custodia playstation 1 — Obvious non-game/accessory/packaging listing
