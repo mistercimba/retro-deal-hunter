@@ -7,20 +7,12 @@ const select = (slot) => selectOlxSearches(config.searches, { queryLimit: DEFAUL
 const first = select(0);
 const second = select(1);
 assert.equal(first.meta.alwaysOnPriority, OLX_ALWAYS_ON_PRIORITY);
-assert.equal(first.meta.alwaysOnCount, 19, 'current strategic config must remain always-on (Magic searches removed 02/12)');
-assert.equal(first.meta.secondaryEligibleCount, 40, 'current lower-priority discovery must stay in the rotating pool');
+assert.equal(first.meta.alwaysOnCount, 0, 'no search is always-on since Zelda, lots and consoles were retired (#42)');
 assert.equal(first.meta.querySelectionLimit, 38, 'query coverage must leave HTTP capacity for pagination');
-assert.equal(first.meta.selectedCount, 38, 'selection must respect the query-selection limit');
-assert.equal(first.meta.rotatingCount, 19, 'remaining query capacity must be rotating secondary discovery');
-for (const result of [first, second]) assert.equal(result.searches.filter((search) => search.priority >= OLX_ALWAYS_ON_PRIORITY).length, 19,
-  'every strategic search must run every Heavy');
-assert.notDeepEqual(first.searches.map((search) => search.query), second.searches.map((search) => search.query),
-  'secondary discovery must rotate rather than always selecting the same first N queries');
-const third = select(2);
-const selectedSecondary = new Set([first, second, third].flatMap((result) => result.searches.filter((search) => search.priority < OLX_ALWAYS_ON_PRIORITY).map((search) => search.query)));
-assert.deepEqual(selectedSecondary, new Set(config.searches.filter((search) => search.priority < OLX_ALWAYS_ON_PRIORITY).map((search) => search.query)),
-  'all current secondary searches must receive first-page coverage within three Heavy cycles');
-assert.equal(first.meta.rotationCycles, 3, 'the current 40-secondary pool must have a finite three-cycle coverage bound');
+for (const result of [first, second]) assert.deepEqual(new Set(result.searches.map((search) => search.query)), new Set(config.searches.map((search) => search.query)),
+  'every configured search fits in every Heavy');
+for (const { label, query } of config.searches)
+  assert.ok(!/zelda|\b(?:lote|consola)\b/i.test(`${label} ${query}`), `Retired OLX search is back: ${query}`);
 assert.deepEqual(select(5), select(5), 'same slot/input must be deterministic');
 const synthetic = [{ label: 'High', query: 'high', priority: 120 }, { label: 'Low', query: 'low-1', priority: 1 }, { label: 'Low', query: 'low-2', priority: 1 }, { label: 'Low', query: 'low-3', priority: 1 }];
 assert.deepEqual(selectOlxSearches(synthetic, { queryLimit: 2, now: 0 }).searches.map((search) => search.query), ['high', 'low-1']);

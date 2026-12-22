@@ -207,7 +207,7 @@ function hasExplicitHardwareNoun(title) {
   return HARDWARE_SIGNAL.test(withoutAccessoryGovernedConsole);
 }
 
-function hasHardwareSignal(candidate) {
+export function hasHardwareSignal(candidate) {
   const title = normalize(candidate?.title);
   return hasExplicitHardwareNoun(title) || hasModelOnlyConsoleSignal(candidate);
 }

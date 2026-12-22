@@ -2,12 +2,10 @@
 // read this registry instead of naming targets themselves.
 // Adding a target = one module here + its search configuration.
 // Retiring a target = remove its import from TARGETS and delete its module.
-import { zeldaTarget } from './zelda.mjs';
-import { bundleTarget } from './bundle.mjs';
-import { consoleLeadTarget } from './console-lead.mjs';
+import { listingKindsTarget } from './listing-kinds.mjs';
 import { platformsTarget } from './platforms.mjs';
 
-export const TARGETS = Object.freeze([zeldaTarget, bundleTarget, consoleLeadTarget, platformsTarget]);
+export const TARGETS = Object.freeze([listingKindsTarget, platformsTarget]);
 
 function collect(key) {
   return TARGETS
@@ -36,7 +34,7 @@ export function inferOlxTargetFromNormalizedText(text) {
   return null;
 }
 
-// Identities that are never console hardware (a Zelda game, a Magic lot).
+// Identities that are never console hardware (e.g. a card lot).
 export const OLX_NON_HARDWARE_IDENTITIES = Object.freeze(new Set(flat('olxNonHardwareIdentities')));
 
 // Review-priority base per identified target, plus floors that targets impose.
@@ -67,7 +65,7 @@ export const VINTED_REVIEW_BASE_RULES = ordered('vintedReviewBaseRules');
 export const VINTED_REVIEW_BONUSES = Object.freeze(flat('vintedReviewBonuses'));
 // Category/label kept when title evidence corrects the platform; default is the platform's own.
 export const VINTED_PLATFORM_CORRECTIONS = ordered('vintedPlatformCorrections');
-// Extra Fresh platform aliases owned by targets (e.g. 'zelda nes' -> NES).
+// Extra Fresh platform aliases owned by targets (extra text -> platform).
 export const FRESH_PLATFORM_ALIASES = Object.freeze(flat('freshPlatformAliases'));
 
 // ---- OLX search groups, photo budget and Fresh cards

@@ -151,7 +151,7 @@ const refineManifest = await writeGeneration({
     'OLX retro candidates',
     generatedAt,
     eligible,
-    'Deal-hunter review after quality filtering. Clone/emulation hardware, unsupported-title mismatches, accessory/merchandise/packaging-only listings, and false Zelda matches are suppressed.'
+    'Deal-hunter review after quality filtering. Clone/emulation hardware, unsupported-title mismatches, and accessory/merchandise/packaging-only listings are suppressed.'
   ) },
   { path: NEW_MD, contents: markdown(
     'New OLX retro candidates',

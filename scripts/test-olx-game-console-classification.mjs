@@ -108,10 +108,10 @@ assert.deepEqual(queryIdentityEvidence([
 }], 'a Switch game returned by a Zelda search keeps Switch identity and ignores Zelda priority');
 
 const explicitCollectorGame = listing('The Legend of Zelda NES cartucho');
-assert.equal(inferPlatform(explicitCollectorGame), 'Zelda NES');
+assert.equal(inferPlatform(explicitCollectorGame), 'NES');
 assert.equal(queryIdentityEvidence([
-  { label: 'Zelda NES', query: 'zelda nes', priority: 220 }
-], explicitCollectorGame.title, 'Zelda NES')[0].confidenceBonus, 5,
+  { label: 'NES', query: 'jogos nes', priority: 60 }
+], explicitCollectorGame.title, 'NES')[0].confidenceBonus, 5,
 'title-explicit collector games retain aligned query evidence and its bounded bonus');
 
 function priority(title, dealType, searchMatches) {
@@ -119,11 +119,12 @@ function priority(title, dealType, searchMatches) {
   const matched = queryIdentityEvidence(searchMatches, title, identifiedTarget);
   return productTargetPriority({ identifiedTarget, identificationConfidence: 'high', dealType, title }, matched);
 }
-assert.equal(priority('The Legend of Zelda NES cartucho', 'Single', [{ label: 'Zelda NES', query: 'zelda nes', priority: 999 }]), 155);
-assert.equal(priority('Lote jogos GameCube', 'Bundle', [{ label: 'Bundle', query: 'lote gamecube', priority: 1 }]), 125);
-assert.equal(priority('Consola PlayStation 2 Slim', 'Console lead', [{ label: 'Console Lead', query: 'consola ps2', priority: 1 }]), 100);
-assert.equal(priority('Lote jogos Dreamcast', 'Bundle', [{ label: 'Sega', query: 'lote jogos sega', priority: 999 }]), 125);
-assert.equal(priority('Zelda Wind Waker GameCube', 'Single', [{ label: 'Zelda', query: 'zelda jogo nintendo', priority: 999 }]), 105);
+assert.equal(priority('The Legend of Zelda NES cartucho', 'Single', [{ label: 'NES', query: 'jogos nes', priority: 999 }]), 65);
+assert.equal(priority('Lote jogos GameCube', 'Bundle', [{ label: 'Bundle', query: 'lote gamecube', priority: 1 }]), 85);
+assert.equal(priority('Consola PlayStation 2 Slim', 'Console lead', [{ label: 'Console Lead', query: 'consola ps2', priority: 1 }]), 70);
+assert.equal(priority('Lote jogos Dreamcast', 'Bundle', [{ label: 'Sega', query: 'jogos dreamcast', priority: 999 }]), 75);
+assert.equal(priority('Zelda Wind Waker GameCube', 'Single', [{ label: 'Zelda', query: 'zelda jogo nintendo', priority: 999 }]), 85,
+  'Zelda, lots and consoles carry only the priority of their platform (#42)');
 assert.equal(priority('Super Mario Odyssey Nintendo Switch', 'Single', [{ label: 'Zelda', query: 'zelda jogo nintendo', priority: 999 }]), 40,
   'ordinary Switch products must not inherit collector priority from a Zelda result page');
 

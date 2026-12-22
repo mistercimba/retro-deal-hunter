@@ -453,7 +453,30 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Discord: só Wishlist, acompanhados e muito baratos (#40)
+### Retirar as pesquisas de Zelda, lotes e consolas (#42)
+
+**Priority:** P1 — pedido do owner (15/12, confirmado a 22/12)
+**State:** PR em revisão; depois do merge, confirmar as próximas runs Vinted (:20) e OLX (:23)
+
+**Factos (22/12):** 13 das 29 pesquisas Vinted e 38 das 59 OLX eram de Zelda, lotes ou consolas. Dos 15 anúncios Vinted com 🔥 no shortlist desde 08/12 e pesquisa de origem conhecida, 13 só apareceram nas pesquisas Zelda, 12 deles entre 9,98 € e 10,99 €.
+
+**Mudança:**
+- `config/`: ficam 16 pesquisas Vinted e 21 OLX, por consola. No Vinted todas têm a mesma vez (no máximo 3 runs de intervalo, antes até 14); no OLX correm todas em cada run.
+- `scripts/targets/`: apagados `zelda`, `bundle` e `console-lead`. `listing-kinds` só reconhece lotes e consolas, para não serem avaliados como um jogo solto.
+- Consolas soltas deixam de ser candidatas. `looksLikeConsole` ficou mais preciso, porque «Dick Tracy Sega Master System» ou «MERCS Sega Master System» passavam por consola e seriam perdidos.
+- Retirado `vintedHighlightsToValue`.
+
+**Efeito medido (teste dourado, 865 Vinted + 1 410 OLX):** saem do Vinted 14 consolas, 19 lotes sem consola única no título, 14 «Zelda» sem consola no título e 3 GBA SP; entram 20 que antes eram tomados por consolas caras.
+
+**Limites conhecidos:** um jogo sem a consola no título não é candidato. Já era assim para todos menos Zelda; agora é igual para todos (20 de 213 Zelda em 4 dias). Os 🔥 do Vinted ficam limitados aos poucos anúncios revistos com detalhe ou foto, até o owner decidir que jogos devem ser valorizados.
+
+**Hipótese:** os Zelda a cerca de 10 € são reproduções (preço e títulos repetidos; não confirmado).
+
+**Fora deste passo:** prioridades Zelda/GameCube em `deal-score`, `deal-recall-audit*`, `vinted-visual-*` e na fila de revisão.
+
+---
+
+**Concluído a 15/12 — Discord: só Wishlist, acompanhados e muito baratos (#40, PR #41).** Histórico abaixo.
 
 **Priority:** P1 — pedido do owner (15/12)
 **State:** PR em revisão; depois do merge, confirmar as próximas runs Vinted (:20), OLX (:23) e CeX (:40)

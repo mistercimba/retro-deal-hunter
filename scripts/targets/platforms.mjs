@@ -2,16 +2,16 @@
 // generic single-game / platform-bundle rule. Moved verbatim from triage.mjs.
 
 export const PLATFORM_DEFS = [
-  { platform: 'GameCube', category: 'gamecube', label: 'GameCube', searches: ['GameCube', 'Zelda GameCube', 'Console GameCube'], patterns: [/\bgame\s*cube\b/, /\bgamecube\b/] },
+  { platform: 'GameCube', category: 'gamecube', label: 'GameCube', searches: ['GameCube'], patterns: [/\bgame\s*cube\b/, /\bgamecube\b/] },
   { platform: 'PS1', category: 'ps1', label: 'PS1', searches: ['PS1'], patterns: [/\bps1\b/, /\bplaystation\s*(?:1|one)\b/, /\bpsx\b/] },
-  { platform: 'PS2', category: 'ps2', label: 'PS2', searches: ['PS2', 'Console PS2'], patterns: [/\bps2\b/, /\bplaystation\s*2\b/] },
-  { platform: 'NES', category: 'nes', label: 'NES', searches: ['NES', 'Zelda NES'], patterns: [/\bnes\b/, /nintendo entertainment system/] },
+  { platform: 'PS2', category: 'ps2', label: 'PS2', searches: ['PS2'], patterns: [/\bps2\b/, /\bplaystation\s*2\b/] },
+  { platform: 'NES', category: 'nes', label: 'NES', searches: ['NES'], patterns: [/\bnes\b/, /nintendo entertainment system/] },
   { platform: 'SNES', category: 'snes', label: 'SNES', searches: ['SNES'], patterns: [/\bsnes\b/, /super nintendo/] },
   { platform: 'N64', category: 'n64', label: 'N64', searches: ['N64'], patterns: [/\bn64\b/, /nintendo\s*64/] },
   { platform: 'GBA SP', category: 'gba-sp', label: 'GBA SP', searches: ['GBA SP', 'GBA', 'Game Boy'], patterns: [/game\s*boy\s*advance\s*sp/, /gameboy\s*advance\s*sp/, /\bgba\s*sp\b/] },
-  { platform: 'GBA', category: 'gba', label: 'GBA', searches: ['GBA', 'Game Boy', 'Zelda Game Boy', 'Zelda GBA'], patterns: [/\bgba\b/, /game\s*boy\s*advance/, /gameboy\s*advance/] },
-  { platform: 'GBC', category: 'gbc', label: 'GBC', searches: ['Game Boy', 'Zelda Game Boy', 'Zelda GBC'], patterns: [/\bgbc\b/, /game\s*boy\s*colou?r/, /gameboy\s*colou?r/] },
-  { platform: 'Game Boy', category: 'gameboy', label: 'Game Boy', searches: ['Game Boy', 'Zelda Game Boy'], patterns: [/\bgame\s*boy\b/, /\bgameboy\b/] },
+  { platform: 'GBA', category: 'gba', label: 'GBA', searches: ['GBA', 'Game Boy'], patterns: [/\bgba\b/, /game\s*boy\s*advance/, /gameboy\s*advance/] },
+  { platform: 'GBC', category: 'gbc', label: 'GBC', searches: ['Game Boy'], patterns: [/\bgbc\b/, /game\s*boy\s*colou?r/, /gameboy\s*colou?r/] },
+  { platform: 'Game Boy', category: 'gameboy', label: 'Game Boy', searches: ['Game Boy'], patterns: [/\bgame\s*boy\b/, /\bgameboy\b/] },
   { platform: 'Wii U', category: 'wii-u', label: 'Wii U', searches: ['Wii U', 'Wii'], patterns: [/\bwii\s*u\b/] },
   { platform: '3DS', category: '3ds', label: '3DS', searches: ['3DS', 'DS'], patterns: [/\b3ds\b/] },
   { platform: 'DS', category: 'ds', label: 'DS', searches: ['DS'], patterns: [/\bnintendo\s*ds\b/, /\bnds\b/] },
@@ -73,7 +73,7 @@ export const platformsTarget = {
   // OLX detail fetches per round-robin turn for each console search group (moved from search-olx.mjs).
   olxDetailGroupWeights: [
     ['GameCube', 2], ['PS1', 2], ['PS2', 2], ['NES', 2], ['SNES', 2], ['N64', 2], ['Game Boy', 2],
-    ['GBC', 2], ['GBA', 2], ['GBA SP', 2], ['DS', 2], ['3DS', 2], ['Wii', 2], ['Sega', 1]
+    ['GBC', 2], ['GBA', 2], ['DS', 2], ['3DS', 2], ['Wii', 2], ['Sega', 1]
   ],
   olxVisualBudgetBonuses: [
     (ctx) => (ctx.labels.has('GameCube') ? 60 : 0),
@@ -83,7 +83,7 @@ export const platformsTarget = {
   olxIdentityPriority: OLX_PLATFORM_PRIORITY,
   vintedTriageRules: [
     {
-      // A bare console that is not a cheap lead and not a bundle is not a candidate.
+      // A bare console that is not a bundle is not a candidate.
       id: 'drop-standalone-console',
       order: 90,
       apply(ctx) {

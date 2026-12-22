@@ -19,14 +19,11 @@ function deferredRuns(candidate) {
 
 function retentionTier(candidate) {
   const triage = candidate?.triage ?? {};
-  const category = String(triage.category ?? '');
   const platform = String(triage.platform ?? '');
   const priority = reviewPriority(candidate);
 
-  if (category.startsWith('zelda-')) return 'protected';
   if (platform === 'GameCube') return 'protected';
   if (triage.isBundle && priority >= 720) return 'protected';
-  if (triage.isConsoleLead && priority >= 740) return 'protected';
   if (priority >= 800) return 'protected';
   if (CORE_PLATFORMS.has(platform)) return 'core';
   return 'low';
