@@ -1,35 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-22T09:23:57.175Z
+Generated: 2026-12-22T13:23:52.332Z
 Detail provider: direct-browser
-New candidates received: 259
+New candidates received: 246
 Carried from previous queue: 299
-Review queue considered: 558
-Uncached candidates before retention: 558
+Review queue considered: 545
+Uncached candidates before retention: 544
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 258 (0 stale + 258 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 244 (0 stale + 244 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot de cartes mémoire gamecube non officielle | 3.00 EUR | — | GameCube explicit/inferred in search listing | Lot de cartes mémoire gamecube non officielle - Lot de cartes mémoire gamecube non officielle en bon et en bon état et peut contenir des traces d’usure | — | [Open on Vinted](https://www.vinted.pt/items/11215470429-lot-de-cartes-memoire-gamecube-non-officielle) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
-- lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 clips de blindage nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
 - lot Blindage bas - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -147,6 +141,7 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Micro Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -162,6 +157,8 @@ Terminal detail failures evicted: 0
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Sim 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube shadow outlaw golf et knockout 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube complets — remains in bounded persistent queue; detail budget exhausted for this run
@@ -170,158 +167,167 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 2005 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Starsky et hutch gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- SSX3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
+- Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Fight Night Round 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 cartes mémoire nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 Jeux Gamecube japonais complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR – Ratatouille, Gang de Requins & Catwoman (CIB) — remains in bounded persistent queue; detail budget exhausted for this run
+- Narnia Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Harry Potter et la coupe de feu Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Mega Collection - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Ultimate Spider-Man : Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Crash Bandicoot : La Vengeance de Cortex - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
+- Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
+- Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Juegos Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 manettes GameCube (1 officielle Nintendo + 1 compatible) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Scooby- Doo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Star Wars II Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Resident Evil – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Lord of the Rings: The Third Age – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Heroes - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Star Fox Adventures Nintendo GameCube PAL disque seul — remains in bounded persistent queue; detail budget exhausted for this run
+- carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Mario Sunshine – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Donkey Kong jungle Beat Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Billy Hatcher and the Giant Egg – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Baten kaitos les ailes éternelles et l’océan perdu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
+- Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda Windwaker Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Luigi's Mansion – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Warioworld gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- teenage mutant ninja turtles gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Pokémon Colosseum Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo game cube The legend of Zelda the wind waker — remains in bounded persistent queue; detail budget exhausted for this run
+- Paper Mario La Puerta Milenaria Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario kart et zelda gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Coffret jeu game cube odama + micro Nintendo game cube version PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo game cube Mario kart+zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- GameBoy player x GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Animal Crossing Pal Ita Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player Nintendo GameCube japonaise — remains in bounded persistent queue; detail budget exhausted for this run
-- Supporto / Stand pieghevole Nintendo Switch The Legend of Zelda (ufficiale) Descrizione — remains in bounded persistent queue; detail budget exhausted for this run
-- Puntos Zelda Spirit Tracks Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- 101 in 1 Games - Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Batterie rechargeable Nintendo Wii Fit Balance Board Battery Pack en boîte — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote 2 juegos Nintendo DS - Brain Training y TouchMaster (EUR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot complet d'accessoires Nintendo Wii (Balance Board, Zapper, Classic Controller.. — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Wii + giochi + accessori — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot coffret Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Asterix & Obelix XXL 2 wifix per Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Kit de protections d'écrans pour Nintendo New 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Cajita protectora roja original para juegos de Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Titeuf Ze gag machine sur Game Boy Advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Alexandra Ledermann Pippa Funnell sur Game Boy Advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo DS Baby Pals - Matti per i bimbi ITA — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo DS Nintendogs Chihuahua & Friends ITA — remains in bounded persistent queue; detail budget exhausted for this run
-- mon premier Karaoké - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- wii Play - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- wii fit plus - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- world sports Party - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- skylanders Racing - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- shaun White skateboarding - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- summer athletics - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- disney Princess royal Adventure - gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 08 - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 07 - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 10 - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- fort Boyard casse-têtes & énigmes - Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 09 - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- english Training Progressez en anglais sans stresser - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- tecktonik - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- tecktonik - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- lego marvel super heroes universe in peril - nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 12 - nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- best of board games - nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- reel fishing: angler's dream - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- let's sing 2018 : hits français Et internationaux - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 13 - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 12 - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- get Fit with mel b - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- fifa 08 - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Wii Pro Evolution Soccer 2008 PAL — remains in bounded persistent queue; detail budget exhausted for this run
-- Shaun Palmer's Pro Snowboarder sur Game Boy Advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- schedine nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 Housse silicone officielle Nintendo Wiimote transparente – Wii – BE — remains in bounded persistent queue; detail budget exhausted for this run
-- The Sims 3 Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- LEGO Batman 3: Más Allá de Gotham (Nintendo 3DS) — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack 3 juegos The Legend of Zelda – Game Boy Color GBC – Inglés — remains in bounded persistent queue; detail budget exhausted for this run
-- Housse rigide blanche Bigben pour Nintendo DS / DS Lite / DSi (bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Arthur et les Minimoys – Nintendo DS (cartouche seule, version FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Wii Music Nintendo Wii PAL avec notice — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo 3ds gioco lego movie videogame — remains in bounded persistent queue; detail budget exhausted for this run
-- Base di ricarica per Nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Just Dance 3 per Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Cargador Nintendo 3DS / A Estrenar — remains in bounded persistent queue; detail budget exhausted for this run
-- Funda Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendogs + Cats: Golden Retriever (Nintendo 3DS) — remains in bounded persistent queue; detail budget exhausted for this run
-- flingsmash - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- shrek : la fête foraine en délire – Mini-jeux - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- science papa - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- twilight scene It? - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- dessine Ton aventure - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- star wars: the clone wars – les héros De la république - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- planète nature : au secours des animaux Sauvages - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- total dérapage : prêts pour le grand frisson ? - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- super Truck racer - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- mon cheval & moi 2 - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- monsters inc - gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- dead to Rights - Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- shrek The Third - gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- the incredibles rise of the underminer - gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- criminology - nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- tom Clancy’s endwar - Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- tom clancy's ghost recon - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- g1 jockey wii - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- fritz - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- call of duty: World at war - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- far Cry vengeance - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia battles per Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Spider-Man 2 – Nintendo DS (cartouche seule, version EUR / FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Astérix aux Jeux Olympiques – Nintendo DS (cartouche seule, version FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo DS Kim Possible Kimmunicator. L 109 — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario Maker for Nintendo 3DS | 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Smash Bros. for Nintendo 3DS | 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Cars 2 – Nintendo DS (cartouche seule, version FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo Wii Skylanders Giants complet — remains in bounded persistent queue; detail budget exhausted for this run
-- Bakugan Nintendo ds — remains in bounded persistent queue; detail budget exhausted for this run
-- LEGO Chima : Le Voyage de Laval – Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo DS Les Incollables CE1-CE2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario&Sonic Juegos Olímpicos Rio 2016 Nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo 3ds gioco Lego City undercover — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario & Sonic aux Jeux Olympiques de Londres 2012 – Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- Gioco lego avergers Nintendo 3ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Skylanders : Spyro's Adventure - Nintendo Wii ( complet boite+ notice) — remains in bounded persistent queue; detail budget exhausted for this run
-- Capteur filaire Sensor Bar Subsonic Nintendo Wii et Wii U sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- Cocoto magic circus - Wii · Nintendo Wii · A78 — remains in bounded persistent queue; detail budget exhausted for this run
-- Fifa 10 · Nintendo Wii · Q1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The spiderwick chronicles · Nintendo Wii · P9 — remains in bounded persistent queue; detail budget exhausted for this run
-- Call of duty world at war · Nintendo Wii · P7 — remains in bounded persistent queue; detail budget exhausted for this run
-- Rabbids go home · Nintendo Wii · J8 — remains in bounded persistent queue; detail budget exhausted for this run
-- James cameron's avatar : the game - Wii · Nintendo Wii · H0 — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendogs Labrador & Friends - Nintendo DS (Solo Cartuccia) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo 3Ds - New Art Academy Pal Fr (Boîte + Cartouche) — remains in bounded persistent queue; detail budget exhausted for this run
-- Juego zumba 2 Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- FIFA 10 Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Tron: evolution: battle grids · Nintendo Wii · A67 — remains in bounded persistent queue; detail budget exhausted for this run
-- Shrek the third · Nintendo Wii · U6 — remains in bounded persistent queue; detail budget exhausted for this run
-- Art Academy Nintendo DS game — remains in bounded persistent queue; detail budget exhausted for this run
-- Spider-Man : Allié ou Ennemi – Nintendo DS (cartouche seule, version FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 4 jeux Nintendo DS Les Sims 3 Style Boutique Avatar Mes copines et moi PAL — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack mando plus para Wii y Wii U — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario World: Super Mario Advance 2 GBA Game Case — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario Advance GBA Game Case — remains in bounded persistent queue; detail budget exhausted for this run
-- Memory Sd per Nintendo Wii da 2 Gb Gigabyte marchio SanDisk — remains in bounded persistent queue; detail budget exhausted for this run
-- new style boutique 3ds nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Just dance 3 Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Juego Wii music Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Juego Wii sport Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- V-Rally Edition 99 N64 handleiding — remains in bounded persistent queue; detail budget exhausted for this run
-- FIFA Street 2 – Nintendo DS (cartouche seule, version EUR / FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Yu-Gi-Oh! GX Card Almanac – Nintendo DS (cartouche seule, version FR, très bon état) — remains in bounded persistent queue; detail budget exhausted for this run
-- Juego family sky Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Just dance 4 - Wii · Nintendo Wii · F2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lego rock band - Wii · Nintendo Wii · E8 — remains in bounded persistent queue; detail budget exhausted for this run
-- sega Superstars tennis - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- speed - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- pucca's race for Kisses (neuf) - nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- the hardy boys: the hidden theft - Nintendo wii — remains in bounded persistent queue; detail budget exhausted for this run
-- international karate 2000 - gameboy color — remains in bounded persistent queue; detail budget exhausted for this run
-- rayman Hoodlum's revenge - Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine — remains in bounded persistent queue; detail budget exhausted for this run
+- Resident Evil 4 Nintendo Gamecube neuf sous blister d'origine — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot One Piece Grand Battle 3– PS2 japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 cartes mémoires 8MB pour ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeu ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Mobile Suit Gundam SEED – 2 jeux PS2 japonais – Bandai – NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux ps1 Tycoon, Formula one.. — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Bleach Blade Battlers 1 & 2 – PS2 japonaise – NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
+- Manuali psone scph-102C originali inserti PlayStation 1 one ps1 starter pack sealed — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 buzzers officiels Sony Buzz filaires USB PS2 / PS3 (SCEH-0005) — remains in bounded persistent queue; detail budget exhausted for this run
+- Buzz quiz 4 jeux PS2 + 4 buzzers. — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Shin Sangokumusou – Dynasty Warriors – 4 jeux PS2 japonais — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 5 jogos para PS2, PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇩🇪Lot 4 jeux Ps1 Tarzan, Tycoon.. — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Capcom Classics Collection PS2 PAL España Completo PlayStation 2 Original — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇩🇪Lot jeux ps1 Z bitmap brothers et Swing — remains in bounded persistent queue; detail budget exhausted for this run
+- PS2 fat + 1 manette + 4 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- 7 Original PlayStation 1 Games Bundle – MediEvil 2, Harry Potter, Croc, Tarzan + More — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 18 jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 10x games for PlayStation 1 NTSC-J import Japan — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 15 jeux PlayStation 1 PS1 – Tekken, Mortal Kombat, Bomberman, Spider-Man — remains in bounded persistent queue; detail budget exhausted for this run
+- EyeToy Play 2 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Athens 2004 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 07 – PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- EyeToy Play Sports Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Happy Feet Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Racing simulator three-ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Fifa 09 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jogo motos de água splashdown ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Étui ps1 x3 — remains in bounded persistent queue; detail budget exhausted for this run
+- Étui ps1 x3 — remains in bounded persistent queue; detail budget exhausted for this run
+- PS2 Pinball — remains in bounded persistent queue; detail budget exhausted for this run
+- F1 06 - PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Carstulas marranos en guerra ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+- PS2 Asterix e Obelix — remains in bounded persistent queue; detail budget exhausted for this run
+- WWE SmackDown vs Raw 2004 – PS2 PlayStation 2 Platinum PAL ITA — remains in bounded persistent queue; detail budget exhausted for this run
+- F1 09 ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- 187 Ride or Die – PlayStation 2 PS2 – PAL ITA — remains in bounded persistent queue; detail budget exhausted for this run
+- NBA Live 09 ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Socom u.s. navy seals ps2 playstation 2 - sony — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA Football 2004- PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- gioco ps2 fifa 11 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jogo PlayStation 1 vintage NHL 2000 — remains in bounded persistent queue; detail budget exhausted for this run
+- Gioco Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- NBA street jogo PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Pes 6 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Burnout 2 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Smack Down vs Raw 2008 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- PES5 ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Astérix et obélix : XXL-Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pro Rally 2002 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Socom 3 U.S. Navy SEALs Platinum PS2 Pal Ita — remains in bounded persistent queue; detail budget exhausted for this run
+- EyeToy: Play PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- WRC: World Rally Championship II Extreme PAL Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pro Evolution Soccer 2008 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pro Evolution Soccer 2008 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pro Evolution Soccer 5 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 12 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Espn NBA 2K5 Sony PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Athens 2004 - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Artic Thunder PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Barbie Horse Adventures Wild Horse Rescue PS2 – Italiano — remains in bounded persistent queue; detail budget exhausted for this run
+- LEGO Indiana Jones : La Trilogie Originale – PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Catwoman – PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Inspecteur gadget-Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Transformers : Le Jeu – PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Gioco ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jogo vintage PlayStation 2 FIFA World Cup 2002 — remains in bounded persistent queue; detail budget exhausted for this run
+- WWE SmackDown! Here Comes the Pain – PS2 Platinum PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- Brothers In Arms Earned In Blood PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Getaway PAL Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Final Fantasy XII Playstation 2 pal — remains in bounded persistent queue; detail budget exhausted for this run
+- Shrek 2 Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Giochi PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot 3 notices de sécurité Nintendo game cube — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Accessoires joy stick switch 2 — Obvious non-game/accessory/packaging listing

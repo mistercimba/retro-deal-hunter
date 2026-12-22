@@ -10,6 +10,8 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { compileFeedback, compileWishlist, isMagicCards, platformKey, readFeedbackDecisions, sourceForWorkflow, wishlistMatch } from './discord-digest.mjs';
+import { loadCexPtLocalCatalog } from './cex-local-catalog.mjs';
+import { pickMatch, PRODUCT_KINDS } from './cex-match.mjs';
 import { isCutListing, isJapanese } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
 import { obviousNoise } from './triage.mjs';
@@ -25,7 +27,8 @@ const DAY_MS = 86_400_000;
 const VINTED_GAMES_CATALOG = ['3002'];
 const PAUSE_MS = 1_500;
 const MAX_CONSECUTIVE_FAILURES = 3;
-const STATE_VERSION = 1;
+// 2: games without a ceiling are searched too; version 1 searched nothing, so the week starts again.
+const STATE_VERSION = 2;
 const HIDDEN = new Set(['ignored', 'notInterested', 'rejected', 'sold', 'acquired']);
 
 // --- Fingerprints and state ----------------------------------------------------------------
@@ -52,18 +55,19 @@ export function ranRecently(state, source, now) {
 // --- Choosing names ------------------------------------------------------------------------
 const consoleKey = (platform) => platformKey(platform) ?? platformKey(String(platform ?? '').replace(/^\s*sony\s+/i, ''));
 
-/** Only games with a ceiling and a known console: without them every listing would count. */
+/** A console is required to tell a game apart; a ceiling is not (on 22/12 no Wishlist game had one). */
 export function searchableTargets(targets, fingerprint) {
   const usable = [];
-  const skipped = { noCeiling: 0, unknownConsole: 0 };
+  const skipped = { unknownConsole: 0 };
+  let withCeiling = 0;
   for (const target of targets) {
-    if (target.ceilingEur == null) { skipped.noCeiling += 1; continue; }
     const platform = consoleKey(target.platform);
     const [compiled] = compileWishlist([target]);
     if (!platform || !compiled) { skipped.unknownConsole += 1; continue; }
+    if (target.ceilingEur != null) withCeiling += 1;
     usable.push({ ...compiled, platform, id: fingerprint('target', target.key), query: searchText(target.title) });
   }
-  return { usable, skipped };
+  return { usable, skipped, withCeiling };
 }
 
 export function searchText(title) {
@@ -115,7 +119,7 @@ export function judgeListing(target, item) {
   const title = String(item?.title ?? '');
   const price = Number(item?.price);
   if (!item?.id || !title || !Number.isFinite(price) || price <= 0 || (item.currency && item.currency !== 'EUR')) return null;
-  if (price > Number(target.ceilingEur)) return null;
+  if (target.ceilingEur != null && price > Number(target.ceilingEur)) return null;
   if (!wishlistMatch([target], title, null)) return null;
   if (isCutListing(title) || isMagicCards(item) || obviousNoise(normalize(title))) return null;
   if (/^\s*(?:compro|procuro|troco)\b/i.test(title)) return null;
@@ -128,16 +132,40 @@ export const confirmedByDetail = (target, detail) => {
   return !isJapanese(text) && !isReproduction(detail?.title, detail?.description) && consoleVerdict(target, text) === 'confirmed';
 };
 
+// --- Price reference -----------------------------------------------------------------------
+const CEX_PLATFORMS = Object.freeze({
+  '3ds': '3DS', ds: 'DS', gb: 'Game Boy', gbc: 'GBC', gba: 'GBA', gc: 'GameCube', n64: 'N64', nes: 'NES', snes: 'SNES',
+  ps1: 'PS1', ps2: 'PS2', switch: 'Switch', wii: 'Wii', wiiu: 'Wii U',
+});
+
+/** What CeX Portugal charges for the game, or null when the catalog has no credible match. */
+export function cexReference(target, catalogIndex) {
+  const boxes = (catalogIndex?.byPlatform?.get(CEX_PLATFORMS[target.platform]) ?? []).filter((box) => box.productKind === PRODUCT_KINDS.GAME);
+  if (!boxes.length) return null;
+  const result = pickMatch(target.query, CEX_PLATFORMS[target.platform], boxes, PRODUCT_KINDS.GAME);
+  const price = Number(result?.match?.sellPrice);
+  return ['high', 'medium'].includes(result?.confidence) && price > 0 ? price : null;
+}
+
+/** 'ceiling' (the owner's own), else against CeX: 'below' | 'above' | 'unknown'. */
+export function priceBand(target, price, reference) {
+  if (target.ceilingEur != null) return 'ceiling';
+  if (reference == null) return 'unknown';
+  return Number(price) <= reference ? 'below' : 'above';
+}
+const GOOD_BANDS = new Set(['ceiling', 'below']);
+
 // --- One run -------------------------------------------------------------------------------
 /**
  * `provider`: { search(query) → items, detail(item) → {title, description}, close() }.
  * `consoleSeen(id)`: whether the console searches have already met this listing.
  */
-export async function runNameSearch({ source, targets, state, provider, fingerprint, consoleSeen, feedback = new Map(), now, pause = defaultPause }) {
+export async function runNameSearch({ source, targets, state, provider, fingerprint, consoleSeen, referenceFor = () => null, feedback = new Map(), now, pause = defaultPause }) {
   const limits = LIMITS[source];
   const day = new Date(now).toISOString().slice(0, 10);
-  const run = { searched: 0, empty: 0, failed: 0, blocked: false, listings: 0, details: 0, detailFailed: 0, unconfirmed: 0, fresh: 0, escaped: 0, lines: 0 };
+  const run = { searched: 0, empty: 0, failed: 0, blocked: false, listings: 0, details: 0, detailFailed: 0, unconfirmed: 0, fresh: 0, escaped: 0, escapedGood: 0, lines: 0, linesGood: 0 };
   const linesFor = new Set();
+  const goodLinesFor = new Set();
   let failuresInARow = 0;
 
   for (const target of selectTargets(targets, state.searched[source], limits.names, now)) {
@@ -158,7 +186,9 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
     if (items.length === 0) run.empty += 1;
     state.searched[source][target.id] = new Date(now).toISOString();
 
-    for (const item of items) {
+    const reference = items.length && target.ceilingEur == null ? referenceFor(target) : null;
+    // Cheapest first, so the pages opened to confirm the console go to the best prices.
+    for (const item of [...items].sort((a, b) => Number(a.price) - Number(b.price))) {
       const verdict = judgeListing(target, item);
       if (!verdict || HIDDEN.has(feedback.get(`${source}:${item.id}`))) continue;
       const id = fingerprint(`listing:${source}`, item.id);
@@ -176,17 +206,24 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
       const unseen = !consoleSeen(String(item.id));
       // A listing the console searches met but whose title hides the console never reached the digest.
       const escaped = unseen || verdict === 'confirm';
-      if (escaped) { run.escaped += 1; linesFor.add(target.id); }
-      state.found[id] = { source, day, target: target.id, unseen, noConsole: verdict === 'confirm' };
+      const band = priceBand(target, item.price, reference);
+      if (escaped) {
+        run.escaped += 1;
+        linesFor.add(target.id);
+        if (GOOD_BANDS.has(band)) { run.escapedGood += 1; goodLinesFor.add(target.id); }
+      }
+      state.found[id] = { source, day, target: target.id, unseen, noConsole: verdict === 'confirm', band };
     }
   }
   run.lines = linesFor.size;
-  const total = state.totals[source] ??= { runs: 0, searched: 0, failed: 0, blockedRuns: 0, lines: 0 };
+  run.linesGood = goodLinesFor.size;
+  const total = state.totals[source] ??= { runs: 0, searched: 0, failed: 0, blockedRuns: 0, lines: 0, linesGood: 0 };
   total.runs += 1;
   total.searched += run.searched;
   total.failed += run.failed;
   total.blockedRuns += run.blocked ? 1 : 0;
   total.lines += run.lines;
+  total.linesGood += run.linesGood;
   state.lastRunAt[source] = new Date(now).toISOString();
   return run;
 }
@@ -203,7 +240,10 @@ export function summaryLines(state, targetCount, now) {
     const escaped = found.filter((row) => row.unseen || row.noConsole);
     const games = new Set(escaped.map((row) => row.target)).size;
     lines.push(`${source} total: ${total.runs} runs, ${total.searched} searches, ${total.failed} failed, ${total.blockedRuns} blocked runs, ${Object.keys(state.searched[source]).length}/${targetCount} games covered.`);
-    lines.push(`${source} total: ${found.length} listings at or below the ceiling; ${escaped.length} missed by the console searches (${escaped.filter((row) => row.unseen).length} never met, ${escaped.filter((row) => row.noConsole).length} without the console in the title), ${games} games, ${total.lines} Discord lines.`);
+    const band = (name) => escaped.filter((row) => row.band === name).length;
+    lines.push(`${source} total: ${found.length} listings match the Wishlist; ${escaped.length} missed by the console searches (${escaped.filter((row) => row.unseen).length} never met, ${escaped.filter((row) => row.noConsole).length} without the console in the title), ${games} games.`);
+    lines.push(`${source} missed by price: ${band('ceiling')} within the owner's ceiling, ${band('below')} at or below the CeX price, ${band('above')} above it, ${band('unknown')} without a CeX price.`);
+    lines.push(`${source} Discord lines: ${total.lines} at any price, ${total.linesGood} within the ceiling or the CeX price.`);
     const days = [...new Set(escaped.map((row) => row.day))].sort();
     if (days.length) lines.push(`${source} missed per day: ${days.map((day) => `${day}=${escaped.filter((row) => row.day === day).length}`).join(' ')}`);
   }
@@ -280,21 +320,24 @@ async function main([workflowName, statePath]) {
   const read = await readRetroHubTargets({ token });
   if (read.status !== 'ok') { console.log(`Wishlist read: ${read.status} (${read.reason}); nothing searched.`); process.exitCode = 1; return; }
   const fingerprint = createFingerprint(token);
-  const { usable, skipped } = searchableTargets(read.projection.targets, fingerprint);
-  console.log(`Wishlist read: ok, ${read.projection.targets.length} games; ${usable.length} searchable, ${skipped.noCeiling} without a ceiling, ${skipped.unknownConsole} without a known console.`);
+  const { usable, skipped, withCeiling } = searchableTargets(read.projection.targets, fingerprint);
+  console.log(`Wishlist read: ok, ${read.projection.targets.length} games; ${usable.length} searchable (${withCeiling} with a ceiling), ${skipped.unknownConsole} without a known console.`);
   const decisions = await readFeedbackDecisions({ token });
   const feedback = decisions.status === 'ok' ? decisions.feedback : compileFeedback();
   const consoleSeen = await consoleSeenReader(source);
 
+  const catalog = await loadCexPtLocalCatalog();
+  const referenceFor = (target) => cexReference(target, catalog);
+
   const provider = source === 'vinted' ? await vintedProvider() : await olxProvider();
   let run;
   try {
-    run = await runNameSearch({ source, targets: usable, state, provider, fingerprint, consoleSeen, feedback, now });
+    run = await runNameSearch({ source, targets: usable, state, provider, fingerprint, consoleSeen, referenceFor, feedback, now });
   } finally { await provider.close().catch(() => {}); }
   await fs.mkdir(path.dirname(statePath), { recursive: true });
   await fs.writeFile(statePath, JSON.stringify(state));
   console.log(`${source} run: ${run.searched} searched (${run.empty} empty), ${run.failed} failed${run.blocked ? ', BLOCKED and stopped' : ''}; ${run.listings} listings read, ${run.details} opened to confirm the console (${run.detailFailed} failed), ${run.unconfirmed} left unconfirmed.`);
-  console.log(`${source} run: ${run.fresh} new listings at or below the ceiling, ${run.escaped} missed by the console searches.`);
+  console.log(`${source} run: ${run.fresh} new matching listings, ${run.escaped} missed by the console searches, ${run.escapedGood} of those within the ceiling or the CeX price.`);
   summaryLines(state, usable.length, now).forEach((line) => console.log(line));
   if (run.searched === 0 && run.failed > 0) process.exitCode = 1;
 }
