@@ -9,7 +9,7 @@ import {
   withLegacyCexScoutVolumes
 } from './cex-value-scout-local.mjs';
 import { isCexScoutGameCandidate } from './cex-value-scout-filter.mjs';
-import { queryCexSearch } from './cex-search-client.mjs';
+import { CEX_RATE_LIMITED, queryCexSearch } from './cex-search-client.mjs';
 import {
   allowedCexGameCategories,
   fetchAllCexCategoryPages,
@@ -132,6 +132,8 @@ async function cexCatalog() {
         reason: category.incompleteReason,
         error: category.error.message
       });
+      // The refresh is already incomplete and CeX asked us to stop: no more requests this run.
+      if (category.incompleteReason === CEX_RATE_LIMITED) break;
     }
 
     for (const hit of category.hits) {
