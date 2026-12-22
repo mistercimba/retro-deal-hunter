@@ -8,6 +8,7 @@ import { listingTextLine } from './listing-text-signals.mjs';
 
 export const MAX_MESSAGES_PER_RUN = 1;
 export const MAX_DELIVERIES = 30_000;
+const MAX_CONTENT_LENGTH = 1_900;
 export const REQUEST_TIMEOUT_MS = 3_000;
 export const DELIVERY_ENVIRONMENT = 'discord-shadow-canary';
 export const DELIVERY_CONFIRMATION = 'AUTHORIZE_DISCORD_NATURAL_ALERT';
@@ -234,16 +235,19 @@ export function normalizeDeliveryState(payload = {}) {
   return { version: 1, deliveries: { ...deliveries } };
 }
 
-export function selectOneNewIntent(qualification, deliveryState) {
+/** Every new 🔥 of the run that fits in its single message, in shortlist order (#52). */
+export function selectNewIntents(qualification, deliveryState) {
   const state = normalizeDeliveryState(deliveryState);
   const candidates = qualification?.accepted && Array.isArray(qualification.candidates)
     ? qualification.candidates : [];
-  const selected = candidates.find((candidate) => !state.deliveries[candidate.intentKey]) ?? null;
+  // A listing that cannot be rendered safely must not cost the others their alert.
+  const fresh = candidates.filter((candidate) => !state.deliveries[candidate.intentKey] && isRenderable(candidate));
+  const selected = fresh.slice(0, groupAlert(fresh).shown);
   return {
-    candidate: selected,
+    candidates: selected,
     eligibleCount: Number(qualification?.eligibleCount) || 0,
     sourceCounts: qualification?.sourceCounts ?? { olx: 0, vinted: 0 },
-    suppressedCount: candidates.length - Number(Boolean(selected)),
+    suppressedCount: candidates.length - selected.length,
   };
 }
 
@@ -266,6 +270,18 @@ export function reserveIntent(deliveryState, intent, { runId, runAttempt, claime
     runAttempt: Number(runAttempt),
     deltas: [...intent.deltas],
   };
+  return { reserved: true, state };
+}
+
+/** Claims all the listings of one message, or none. */
+export function reserveIntents(deliveryState, intents, context) {
+  if (!Array.isArray(intents) || !intents.length) throw new Error('Discord delivery candidate is absent');
+  let state = normalizeDeliveryState(deliveryState);
+  for (const intent of intents) {
+    const result = reserveIntent(state, intent, context);
+    if (!result.reserved) return { reserved: false, state: normalizeDeliveryState(deliveryState) };
+    state = result.state;
+  }
   return { reserved: true, state };
 }
 
@@ -295,11 +311,7 @@ export function finishIntent(deliveryState, intentKey, result, finishedAt) {
   return state;
 }
 
-export function renderNaturalAlert(intent) {
-  if (intent?.synthetic === true) {
-    if (intent.syntheticMarker !== 'TEST/SYNTHETIC') throw new Error('Discord synthetic payload rejected');
-    return { content: SYNTHETIC_ALERT_CONTENT, allowed_mentions: { parse: [] } };
-  }
+function alertParts(intent) {
   if (!intent || !['olx', 'vinted'].includes(intent.source) || !FINAL_CLASSES.has(intent.finalClassification)) {
     throw new Error('Discord alert payload rejected');
   }
@@ -314,13 +326,64 @@ export function renderNaturalAlert(intent) {
   const title = String(intent.title ?? '').replace(/[\r\n\t]+/g, ' ').trim().slice(0, 500)
     .replace(/@(everyone|here)/gi, '@\u200b$1');
   if (!title) throw new Error('Discord alert title missing');
-  const label = intent.finalClassification === '🔥 GRANDA BLAST' ? 'GRANDA BLAST' : 'Strong Deal';
+  return {
+    title,
+    url: listingUrl.toString(),
+    label: intent.finalClassification === '🔥 GRANDA BLAST' ? 'GRANDA BLAST' : 'Strong Deal',
+    state: intent.listingText ? listingTextLine(intent.listingText) : null,
+    // «reportar» opens the listing in the Collection's Ofertas with the report reasons showing (#574, part 2).
+    report: reportUrl(intent.source, intent.listingId),
+  };
+}
+
+function singleAlert(intent) {
+  const { title, url, label, state, report } = alertParts(intent);
   const price = Number.isFinite(intent.askPrice) ? `\n${intent.askPrice.toFixed(2)} €` : '';
-  const state = intent.listingText ? `\n${listingTextLine(intent.listingText)}` : '';
-  // «reportar» opens the listing in the Collection's Ofertas with the report reasons showing (#574, part 2).
-  const report = reportUrl(intent.source, intent.listingId);
-  const content = `🔥 ${label} · ${intent.source.toUpperCase()}\n${title}${price}${state}\n${listingUrl.toString()}${report ? `\n[reportar](<${report}>)` : ''}`;
-  if (content.length > 1_900) throw new Error('Discord alert payload exceeds safe size');
+  return `🔥 ${label} · ${intent.source.toUpperCase()}\n${title}${price}${state ? `\n${state}` : ''}\n${url}${report ? `\n[reportar](<${report}>)` : ''}`;
+}
+
+function groupLine(intent, withReport) {
+  const { title, url, label, state, report } = alertParts(intent);
+  const plain = title.replace(/[[\]()<>*_`~|\\]/g, ' ').replace(/\s+/g, ' ').trim() || 'anúncio';
+  const short = plain.length > 60 ? `${plain.slice(0, 59).trimEnd()}…` : plain;
+  // Encoded so that no character of the URL can close the masked link.
+  const href = url.replace(/\(/g, '%28').replace(/\)/g, '%29');
+  const price = Number.isFinite(intent.askPrice) ? ` — **${intent.askPrice.toFixed(2)} €**` : '';
+  return `🔥 ${label === 'GRANDA BLAST' ? '**GRANDA BLAST** ' : ''}[${short}](<${href}>)${price}${state ? ` · ${state}` : ''}${withReport && report ? ` · [reportar](<${report}>)` : ''}`;
+}
+
+/** The message for the 🔥 of one run. One listing keeps its own layout, several get one line each.
+ *  When space is short the «reportar» links go first, then the last listings. */
+function groupAlert(intents) {
+  if (!intents.length) return { content: '', shown: 0 };
+  if (intents.length === 1) return { content: singleAlert(intents[0]), shown: 1 };
+  const sources = [...new Set(intents.map((intent) => intent.source.toUpperCase()))].join(' + ');
+  const build = (count, withReport) => [`🔥 ${count} muito baratos · ${sources}`,
+    ...intents.slice(0, count).map((intent) => groupLine(intent, withReport))].join('\n');
+  let content = build(intents.length, true);
+  let shown = intents.length;
+  if (content.length > MAX_CONTENT_LENGTH) content = build(shown, false);
+  while (content.length > MAX_CONTENT_LENGTH && shown > 2) {
+    shown -= 1;
+    content = build(shown, false);
+  }
+  return content.length > MAX_CONTENT_LENGTH ? { content: singleAlert(intents[0]), shown: 1 } : { content, shown };
+}
+
+function isRenderable(intent) {
+  try { return singleAlert(intent).length <= MAX_CONTENT_LENGTH; } catch { return false; }
+}
+
+/** One Discord payload for one listing or for all the listings of a run. */
+export function renderNaturalAlert(intentOrList) {
+  if (intentOrList?.synthetic === true) {
+    if (intentOrList.syntheticMarker !== 'TEST/SYNTHETIC') throw new Error('Discord synthetic payload rejected');
+    return { content: SYNTHETIC_ALERT_CONTENT, allowed_mentions: { parse: [] } };
+  }
+  const intents = Array.isArray(intentOrList) ? intentOrList : [intentOrList];
+  if (!intents.length) throw new Error('Discord alert payload rejected');
+  const { content, shown } = groupAlert(intents);
+  if (content.length > MAX_CONTENT_LENGTH || shown !== intents.length) throw new Error('Discord alert payload exceeds safe size');
   return { content, allowed_mentions: { parse: [] } };
 }
 
@@ -416,41 +479,40 @@ async function qualifyCli([eventPath, shortlistPath, repoRoot, outputPath]) {
     repository: process.env.GITHUB_REPOSITORY,
   });
   const qualification = qualifyNaturalSnapshot({ event, productionState, shortlist, retryAttested });
-  const selected = selectOneNewIntent(qualification, deliveryState);
+  const selected = selectNewIntents(qualification, deliveryState);
   const payload = {
     accepted: qualification.accepted,
     reason: qualification.reason,
     eligibleCount: selected.eligibleCount,
     sourceCounts: selected.sourceCounts,
     suppressedCount: selected.suppressedCount,
-    candidate: selected.candidate,
+    candidates: selected.candidates,
     upstreamRunId: String(run?.id ?? ''),
     upstreamRunAttempt: Number(run?.run_attempt),
   };
   await writeJson(outputPath, payload);
   await emitOutput({
-    has_candidate: String(Boolean(payload.candidate)),
+    has_candidate: String(payload.candidates.length > 0),
     eligible_count: payload.eligibleCount,
     eligible_olx: payload.sourceCounts.olx,
     eligible_vinted: payload.sourceCounts.vinted,
     suppressed_count: payload.suppressedCount,
   });
-  process.stdout.write(`Discord natural qualification: accepted=${payload.accepted} eligible=${payload.eligibleCount} selected=${Number(Boolean(payload.candidate))} suppressed=${payload.suppressedCount} reason=${payload.reason}.\n`);
+  process.stdout.write(`Discord natural qualification: accepted=${payload.accepted} eligible=${payload.eligibleCount} selected=${payload.candidates.length} suppressed=${payload.suppressedCount} reason=${payload.reason}.\n`);
 }
 
 async function reserveCli([payloadPath, statePath]) {
   if (!payloadPath || !statePath) throw new Error('reserve expects qualification payload and delivery-state paths');
   const payload = await readJson(payloadPath);
-  if (!payload.candidate) throw new Error('Discord delivery candidate is absent');
   const state = await readJson(statePath, { optional: true });
-  const result = reserveIntent(state, payload.candidate, {
+  const result = reserveIntents(state, payload.candidates, {
     runId: payload.upstreamRunId,
     runAttempt: Number(payload.upstreamRunAttempt),
     claimedAt: new Date().toISOString(),
   });
   if (!result.reserved) throw new Error('Discord delivery was already reserved');
   await writeJson(statePath, result.state);
-  process.stdout.write('Discord natural delivery: one intent reserved; no message sent.\n');
+  process.stdout.write(`Discord natural delivery: ${payload.candidates.length} intent(s) reserved for one message; no message sent.\n`);
 }
 
 async function sendCli([payloadPath, resultPath]) {
@@ -458,7 +520,7 @@ async function sendCli([payloadPath, resultPath]) {
   const payload = await readJson(payloadPath);
   let result;
   try {
-    result = await sendOneDiscordAlert(payload.candidate, { env: process.env });
+    result = await sendOneDiscordAlert(payload.candidates, { env: process.env });
   } catch {
     result = { outcome: 'configuration-rejected', httpStatus: null, attempts: 0, elapsedMs: 0 };
   }
@@ -477,22 +539,24 @@ async function finishCli([payloadPath, resultPath, statePath]) {
   const payload = await readJson(payloadPath);
   const result = await readJson(resultPath);
   const state = await readJson(statePath);
-  const next = finishIntent(state, payload.candidate.intentKey, result, new Date().toISOString());
+  const finishedAt = new Date().toISOString();
+  const next = payload.candidates.reduce((current, intent) => finishIntent(current, intent.intentKey, result, finishedAt), state);
   await writeJson(statePath, next);
-  const record = next.deliveries[payload.candidate.intentKey];
+  const record = next.deliveries[payload.candidates[0].intentKey];
   await emitOutput({ acknowledgement: record.status === 'acknowledged' ? 'persisted-after-http-2xx' : 'not-acknowledged' });
-  process.stdout.write(`Discord delivery state: ${record.status}; http=${record.httpStatus ?? 'none'} elapsed_ms=${record.elapsedMs ?? 'unmeasured'}.\n`);
+  process.stdout.write(`Discord delivery state: ${record.status}; listings=${payload.candidates.length} http=${record.httpStatus ?? 'none'} elapsed_ms=${record.elapsedMs ?? 'unmeasured'}.\n`);
 }
 
 async function summaryCli([payloadPath, resultPath]) {
   const payload = await readJson(payloadPath);
-  const result = payload.candidate ? await readJson(resultPath) : null;
+  const result = payload.candidates?.length ? await readJson(resultPath) : null;
   const status = result?.httpStatus ?? 'not attempted';
   const outcome = result?.outcome ?? (payload.accepted ? payload.reason : 'producer-rejected');
   const lines = [
     '## Natural Discord alert delivery', '',
     `- Producer accepted: ${payload.accepted}`,
     `- Current eligible intents: ${payload.eligibleCount} (OLX ${payload.sourceCounts.olx}, Vinted ${payload.sourceCounts.vinted})`,
+    `- Listings in the message: ${payload.candidates?.length ?? 0}`,
     `- Messages attempted: ${result?.attempts ?? 0}`,
     `- Outcome: ${outcome}`,
     `- HTTP status: ${status}`,
