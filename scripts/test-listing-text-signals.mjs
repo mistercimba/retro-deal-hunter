@@ -49,6 +49,10 @@ for (const [expected, title, description] of [
   ['CIB', 'Zelda Oracle Of Ages Game Boy Color', 'En boite Avec cale Avec notice Avec fascicule'],
   ['CIB', 'World Cup USA 94 - Sega Mega Drive', 'Inclui caixa, manual e cartucho.'],
   ['CIB', 'Yu-Gi-Oh PS2 completo', 'em ótima condição'],
+  // First production alert (22/12): plurals were missed and it said «Não diz se está completo».
+  ['CIB', 'yo kai watch 2 3ds nintendo', 'viene venduta con la sua scatola originale e manuali, in condizioni come da foto'],
+  ['CIB', 'Dragon Ball Z Budokai PS2', 'Com caixas e manuais originais'],
+  ['Loose', 'Pokémon Pearl DS', 'Sem caixas nem manuais'],
   ['Loose', 'Zelda Breath of the Wild Switch', 'APENAS O CARTUCHO do Jogo . (sem a caixa)'],
   ['Loose', 'Zelda Tears of Kingdom Switch', 'em formato de cartão de jogo. CAIXA NÃO INCLUIDA'],
   ['Loose', 'Zelda nintendo nes', 'Cartouche seule Testé et fonctionnel'],
