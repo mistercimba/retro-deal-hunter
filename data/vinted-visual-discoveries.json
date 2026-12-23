@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T14:24:41.599Z",
-    "sourceReviewGeneratedAt": "2026-12-23T14:23:58.720Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T14:21:30.495Z",
+    "generatedAt": "2026-12-23T15:24:00.740Z",
+    "sourceReviewGeneratedAt": "2026-12-23T15:23:14.715Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T15:21:32.619Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 23,
-    "visualInputCount": 24,
+    "freshCandidateInputCount": 19,
+    "visualInputCount": 20,
     "enabled": true,
-    "eligibleCount": 24,
+    "eligibleCount": 20,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 2,
-      "bundle": 21,
+      "bundle": 16,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 2,
-      "bundle": 3,
+      "bundle": 2,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 18,
+      "bundle": 14,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 18,
+    "deferredByBudget": 14,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,38 +75,38 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11279268653",
-      "title": "Lot de 2 cartes mémoires gamecube",
+      "listingId": "10801132564",
+      "title": "Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06",
       "price": "6.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11279268653-lot-de-2-cartes-memoires-gamecube",
+      "url": "https://www.vinted.pt/items/10801132564-lot-2-jeux-gamecube-fifa-football-2003-fifa-06",
       "components": [
         {
-          "label": "DragonCube 64 Mega Memory Card",
-          "type": "accessory",
+          "label": "FIFA 06",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "Score Game Memory Card 16Mb",
-          "type": "accessory",
+          "label": "FIFA Football 2003",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -119,28 +119,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DragonCube 64 Mega Memory Card",
+            "title": "FIFA 06",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "Score Game Memory Card 16Mb",
+            "title": "FIFA Football 2003",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
@@ -177,21 +177,277 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "058e31fae010427d76411d01f5a68b5f52e7625a4480fe3539b651c3e14d8943"
+      "visualInputFingerprint": "0d9ffb0276bd4fe0c95151f3fb3c71d0e563afa15dceb91bacfde8290926a464"
     },
     {
       "source": "vinted",
-      "listingId": "11270917957",
-      "title": "Pack de 3 stylets blancs pour Nintendo DS lite et DSi",
-      "price": "1.50",
+      "listingId": "11303335667",
+      "title": "Pack de Juegos PS3, Xbox, Xbox ONE y Wii U",
+      "price": "6.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11270917957",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11303335667-pack-de-juegos-ps3-xbox-xbox-one-y-wii-u",
       "components": [
         {
-          "label": "Pack de 3 stylets blancs",
-          "type": "accessory",
-          "platform": "DS",
+          "label": "Animal Crossing: amiibo Festival",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "F1 2012",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 10",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 11",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 12",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PES 2013 Pro Evolution Soccer",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Skylanders Imaginators",
+          "type": "game",
+          "platform": "Xbox One",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "UFC Undisputed 2010",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Animal Crossing: amiibo Festival",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "F1 2012",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 10",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 11",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 12",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PES 2013 Pro Evolution Soccer",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Skylanders Imaginators",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "UFC Undisputed 2010",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 8,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 6,
+        "signals": {
+          "totalUnits": 8,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 0.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 1.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 6,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "84f5edc40f9cbe40f89f225b89a0615a07681059b7f2227f8473b43e8bc2b713"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11303689415",
+      "title": "Game Console R36S nuova. Emula fino alla Ps1",
+      "price": "110.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11303689415-game-console-r36s-nuova-emula-fino-alla-ps1",
+      "components": [
+        {
+          "label": "R36S Handheld Console",
+          "type": "console",
+          "platform": null,
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -207,8 +463,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pack de 3 stylets blancs",
-            "platform": "DS",
+            "title": "R36S Handheld Console",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -223,30 +479,31 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1.5,
+        "effectiveListingPrice": 110,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.5,
+          "bundleUnitPrice": 110,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.6667
+          "identifiedValueDensity": 0.0091
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1.5,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -254,24 +511,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b93b6777175875f383cf9a846eae00fe1e9fb852379ccbffd4f5191c5b895cb0"
+      "visualInputFingerprint": "9301bd509d41bca8c55b1caa0b176278719c68769f67e6ea571c836d7cf99147"
     },
     {
       "source": "vinted",
-      "listingId": "11270848206",
-      "title": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
-      "price": "1.50",
+      "listingId": "11303766110",
+      "title": "Game Boy Player-Game Cube",
+      "price": "90.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11270848206",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11303766110-game-boy-player-game-cube",
       "components": [
         {
-          "label": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
+          "label": "Game Boy Player",
           "type": "accessory",
-          "platform": "DS",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -284,14 +541,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
-            "platform": "DS",
+            "title": "Game Boy Player",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -300,30 +557,31 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1.5,
+        "effectiveListingPrice": 90,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.5,
+          "bundleUnitPrice": 90,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.6667
+          "identifiedValueDensity": 0.0111
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1.5,
+            "listingWideAskingPrice": 90,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -331,12 +589,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "DS",
-        "category": "ds",
-        "label": "DS",
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
         "source": "visual"
       },
-      "visualInputFingerprint": "a7e213b739817442750507ae6586f5d4bf6a568533d8a46f98e272ec2c1d5710"
+      "visualInputFingerprint": "5112d48295c6a68be271143e04948ebbb95e9cd8720f20762b5e599eba68aa50"
     }
   ]
 }
