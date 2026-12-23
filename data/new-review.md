@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T18:23:49.316Z
+Generated: 2026-12-23T19:23:25.397Z
 Detail provider: direct-browser
-New candidates received: 231
+New candidates received: 167
 Carried from previous queue: 299
-Review queue considered: 530
-Uncached candidates before retention: 526
+Review queue considered: 466
+Uncached candidates before retention: 464
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 226 (0 stale + 226 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 164 (0 stale + 164 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux Nintendo GameCube Les Sims | 7.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux Nintendo GameCube Les Sims - 🚨 Pas d'envoi en Vinted GO 🚨 Envoi exclusivement en Mondial Relay, Chronopost ou Colissimo Vends un lot de 3 jeux des Sims sur Nintendo GameCube Bon état voi… | — | [Open on Vinted](https://www.vinted.pt/items/11241617199-lot-3-jeux-nintendo-gamecube-les-sims) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -263,13 +260,13 @@ Terminal detail failures evicted: 0
 - Mario Kart Double Dash – Nintendo GameCube – Complet – NTSC-J Japon — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Lord of the Rings: The Third Age – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Mario Sunshine - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux resident evil gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Gamecube - Metroid Prime — remains in bounded persistent queue; detail budget exhausted for this run
 - [JAP] Jeu Nintendo GameCube Pokémon Colloseum — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Fox Adventures Nintendo GameCube PAL disque seul — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Heroes - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario Sunshine - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 sur Gamecube complet - FR / ES — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash disco + Custodia e manuale Super Mario Sunshine GameCube gioco vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - juego Metroid Prime GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,10 +322,13 @@ Terminal detail failures evicted: 0
 - Jeu de Playstation 1 ''Excalibur'' Sont inclus : boîte, notice et jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Turbo Schtroumpf'' Dès 4 ans Sont inclus : boîte, jeu et manette spéciale — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎁 Ps2 Fat e slim kit di gioco — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 5 boîtiers vides blancs format DVD / jeux Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de deux jeux gamecube gang de requins et Winnie — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes Wii Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Accessoires Nintendo 3ds My Blue Heart — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
-- Nunchuk blanche pour Wii — Obvious non-game/accessory/packaging listing
+- Accessoires pour Nintendo 3ds — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo 3ds 2ds — Obvious non-game/accessory/packaging listing

@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T18:24:33.180Z",
-    "sourceReviewGeneratedAt": "2026-12-23T18:23:49.316Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T18:21:38.661Z",
+    "generatedAt": "2026-12-23T19:24:06.324Z",
+    "sourceReviewGeneratedAt": "2026-12-23T19:23:25.397Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T19:21:29.256Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 20,
-    "visualInputCount": 21,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 10,
+    "visualInputCount": 10,
     "enabled": true,
-    "eligibleCount": 21,
+    "eligibleCount": 10,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 19,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 4,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 6,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 15,
+      "bundle": 4,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 15,
+    "deferredByBudget": 4,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,53 +75,77 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11241617199",
-      "title": "Lot 3 jeux Nintendo GameCube Les Sims",
-      "price": "7.00",
+      "listingId": "11305106217",
+      "title": "Lote 5 juegos Nintendo Game Boy Color",
+      "price": "9.95",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11241617199-lot-3-jeux-nintendo-gamecube-les-sims",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11305106217-lote-5-juegos-nintendo-game-boy-color",
       "components": [
         {
-          "label": "Les Sims",
+          "label": "Gokuu Densetsu: Magic Beasts Warriors",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBC",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
         },
         {
-          "label": "Les Sims 2 Animaux & Cie",
+          "label": "Jinsei Game: Tomodachi Takusan Tsukurou yo!",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBC",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
         },
         {
-          "label": "Les Urbz Les Sims in the City",
+          "label": "Kaibutsu-kun",
           "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "platform": "GBC",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
+          ]
+        },
+        {
+          "label": "Meitantei Conan: Chika Yuuenchi Satsujin Jiken",
+          "type": "game",
+          "platform": "GBC",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pochette Love Monogatari 2",
+          "type": "game",
+          "platform": "GBC",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
           ]
         }
       ],
@@ -131,72 +155,99 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims",
-            "platform": "GameCube",
+            "title": "Gokuu Densetsu: Magic Beasts Warriors",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
             ]
           },
           {
-            "title": "Les Sims 2 Animaux & Cie",
-            "platform": "GameCube",
+            "title": "Jinsei Game: Tomodachi Takusan Tsukurou yo!",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
             ]
           },
           {
-            "title": "Les Urbz Les Sims in the City",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
+            "title": "Kaibutsu-kun",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
+            ]
+          },
+          {
+            "title": "Meitantei Conan: Chika Yuuenchi Satsujin Jiken",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pochette Love Monogatari 2",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7,
+        "effectiveListingPrice": 9.95,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.33,
+          "bundleUnitPrice": 1.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4286
+          "identifiedValueDensity": 0.5025
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7,
+            "listingWideAskingPrice": 9.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -204,57 +255,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cdf7c9c2e76465781f622018a0cd00b34bb48830a54f221731952b7e2c3264b3"
+      "visualInputFingerprint": "d980cb28ce43924171bf296a9193f0142441326b2bdb695b9321757bed50f561"
     },
     {
       "source": "vinted",
-      "listingId": "11304661065",
-      "title": "Lot 5 Jeux Nintendo DS et 3DS Mario Sonic Les Sims",
-      "price": "15.00",
+      "listingId": "11305411359",
+      "title": "Lot 5 jeux Game Boy",
+      "price": "16.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11304661065-lot-5-jeux-nintendo-ds-et-3ds-mario-sonic-les-sims",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11305411359-lot-5-jeux-game-boy",
       "components": [
         {
-          "label": "Carnival",
+          "label": "A Bug's Life",
           "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MySims Agents",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Sims 2 Castaway",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic Generations",
-          "type": "game",
-          "platform": "3DS",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -264,9 +279,45 @@
           ]
         },
         {
-          "label": "Super Mario 3D Land",
+          "label": "Kick Off",
           "type": "game",
-          "platform": "3DS",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Lucky Luke",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nigel Mansell's World Championship Racing",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tennis",
+          "type": "game",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -282,50 +333,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Carnival",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MySims Agents",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Sims 2 Castaway",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Generations",
-            "platform": "3DS",
+            "title": "A Bug's Life",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -338,8 +347,50 @@
             ]
           },
           {
-            "title": "Super Mario 3D Land",
-            "platform": "3DS",
+            "title": "Kick Off",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Lucky Luke",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nigel Mansell's World Championship Racing",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tennis",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -359,13 +410,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 16,
         "signals": {
           "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 3.2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.3125
         },
         "evidence": {
           "positive": {
@@ -374,7 +425,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -382,115 +433,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c39b21671de645c15265612d38f6a8278d92c0fcfb30db55154aed3948afed94"
+      "visualInputFingerprint": "1a4f37f61b7be6ba27447b5042ef379e675d582f4371a94d6a04a3bb6d98b8e8"
     },
     {
       "source": "vinted",
-      "listingId": "11304649791",
-      "title": "Skylanders Trap Team – Starter Pack Nintendo Wii U",
-      "price": "30.00",
+      "listingId": "11305343381",
+      "title": "Gameboy lot - TMNT 1, 2 & 3",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11304649791-skylanders-trap-team-starter-pack-nintendo-wii-u",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11305343381-gameboy-lot-tmnt-1-2-3",
       "components": [
         {
-          "label": "Skylanders Trap Team Starter Pack",
+          "label": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
           "type": "game",
-          "platform": "Wii U",
-          "edition": "Starter Pack",
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Skylanders Trap Team Starter Pack",
-            "platform": "Wii U",
-            "edition": "Starter Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "194ad35661e3b276ac4e5cc5d9f5cd919b1f81b73e441e50e476864446b3f446"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11304742117",
-      "title": "🎁 Ps2 Fat e slim kit di gioco",
-      "price": "27.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11304742117-ps2-fat-e-slim-kit-di-gioco",
-      "components": [
-        {
-          "label": "DualShock 2 Controller",
-          "type": "accessory",
-          "platform": "PS2",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2",
-          "type": "console",
-          "platform": "PS2",
+          "label": "Teenage Mutant Ninja Turtles II: Back from the Sewers",
+          "type": "game",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Teenage Mutant Ninja Turtles III: Radical Rescue",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -503,28 +487,142 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DualShock 2 Controller",
-            "platform": "PS2",
+            "title": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "PlayStation 2",
-            "platform": "PS2",
+            "title": "Teenage Mutant Ninja Turtles II: Back from the Sewers",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Teenage Mutant Ninja Turtles III: Radical Rescue",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 23.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5289226827c784adf8da0b7788104b66c3b7b2cce090e8d17532835d0614363c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11305182041",
+      "title": "Pack GameBoy Pocket DMG Mod IPS + Pokémon Jaune",
+      "price": "140.00",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11305182041-pack-gameboy-pocket-dmg-mod-ips-pokemon-jaune",
+      "components": [
+        {
+          "label": "Game Boy Pocket",
+          "type": "console",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Yellow Version",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Pocket",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Yellow Version",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -538,13 +636,144 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 27,
+        "effectiveListingPrice": 140,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 13.5,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0741
+          "identifiedValueDensity": 0.0143
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 140,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "652f405579e883b5db499a2d57c8f6c1d103eb5bcc082c5bda85514017d7d221"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11305488718",
+      "title": "Lot Nintendo 3DS avec deux deux jeux Yo-Kai Watch 3 et Pokémon Y",
+      "price": "220.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11305488718-lot-nintendo-3ds-avec-deux-deux-jeux-yo-kai-watch-3-et-pokemon-y",
+      "components": [
+        {
+          "label": "Nintendo 3DS",
+          "type": "console",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Y",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Yo-Kai Watch 3",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo 3DS",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Y",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Yo-Kai Watch 3",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 220,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 73.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0136
         },
         "evidence": {
           "positive": {
@@ -553,7 +782,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 27,
+            "listingWideAskingPrice": 220,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -561,12 +790,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "1a153b02dc7f04be590b1bbc1a52c4e5c432659e6fd8f751fa212cbd201aee37"
+      "visualInputFingerprint": "e593c063a2f118c713d7b0f2f00721f34146b459b06d3208ee51ab18909e2794"
     }
   ]
 }

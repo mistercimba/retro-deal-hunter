@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T18:24:46.706Z",
-    "sourceGeneratedAt": "2026-12-23T18:24:45.459Z",
+    "generatedAt": "2026-12-23T19:24:46.698Z",
+    "sourceGeneratedAt": "2026-12-23T19:24:45.219Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 375,
+    "evaluatedCount": 390,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51405299022",
+      "runId": "51417456456",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 3,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,15 +40,124 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11304839553",
-      "url": "https://www.vinted.pt/items/11304839553-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi’s Mansion 2 Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 8.5,
+      "id": "11305431249",
+      "url": "https://www.vinted.pt/items/11305431249-pokemon-heartgold-nintendo-ds",
+      "title": "Pokemon Heartgold Nintendo ds",
+      "platform": "DS",
+      "askPrice": 32.99,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
-        "authenticity": "original",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 170,
+        "cashEur": 76,
+        "voucherEur": 98
+      },
+      "conservativeReferenceEur": 170,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1941,
+      "absoluteSpreadEur": 137.01,
+      "score": 88,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.4% of the conservative reference (137.01 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11305431249",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T19:24:45.219Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11250508398",
+      "url": "https://www.vinted.pt/items/11250508398-mickeys-speedway-usa-jeu-nintendo-game-boy-color",
+      "title": "Mickey’s speedway usa jeu Nintendo game boy color",
+      "platform": "GBC",
+      "askPrice": 5,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 18,
+        "cashEur": 4,
+        "voucherEur": 6
+      },
+      "conservativeReferenceEur": 18,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2778,
+      "absoluteSpreadEur": 13,
+      "score": 77,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11250508398",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T19:24:45.219Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11305129252",
+      "url": "https://www.vinted.pt/items/11305129252-luigis-mansion-2-nintendo-3ds",
+      "title": "Luigi's Mansion 2 Nintendo 3DS",
+      "platform": "3DS",
+      "askPrice": 7.95,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -62,12 +171,12 @@
       },
       "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.425,
-      "absoluteSpreadEur": 11.5,
-      "score": 60,
+      "askReferenceRatio": 0.3975,
+      "absoluteSpreadEur": 12.05,
+      "score": 69,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 42.5% of the conservative reference (11.50 EUR spread).",
+        "Ask is 39.8% of the conservative reference (12.05 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -77,13 +186,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11304839553",
+        "key": "vinted:11305129252",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T18:24:45.459Z",
+        "notifiedAt": "2026-12-23T19:24:45.219Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -513,112 +622,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-20T12:21:24.152Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11180253649",
-      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11180253649",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11201283382",
-      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
-      "title": "Zelda Link's Awakening DX – GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11201283382",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
