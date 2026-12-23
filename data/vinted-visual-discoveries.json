@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T12:25:15.353Z",
-    "sourceReviewGeneratedAt": "2026-12-23T12:23:44.929Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T12:21:38.145Z",
+    "generatedAt": "2026-12-23T13:23:44.599Z",
+    "sourceReviewGeneratedAt": "2026-12-23T13:23:03.831Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T13:21:22.619Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 32,
-    "visualInputCount": 32,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 17,
     "enabled": true,
-    "eligibleCount": 32,
+    "eligibleCount": 17,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 31,
+      "gamecube": 2,
+      "ps1-ps2": 5,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 2,
+      "ps1-ps2": 3,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 26,
+      "ps1-ps2": 2,
+      "bundle": 9,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 26,
+    "deferredByBudget": 11,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 3,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 0
     },
     "itemCount": 3,
     "promotedVisualOnlyReviewCount": 3
@@ -81,19 +81,31 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11301803118",
-      "title": "Pack 2 volantes Nintendo Wii Play Tools + 2 correas",
-      "price": "18.00",
+      "listingId": "11302510487",
+      "title": "Lot 2 jeux WiiU call of duty. Zombi wii u",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11301803118-pack-2-volantes-nintendo-wii-play-tools-2-correas",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11302510487-lot-2-jeux-wiiu-call-of-duty-zombi-wii-u",
       "components": [
         {
-          "label": "Pack 2 volantes Nintendo Wii Play Tools + 2 correas",
-          "type": "accessory",
-          "platform": "Wii",
+          "label": "Call of Duty: Black Ops II",
+          "type": "game",
+          "platform": "Wii U",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "ZombiU",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -103,12 +115,26 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pack 2 volantes Nintendo Wii Play Tools + 2 correas",
-            "platform": "Wii",
+            "title": "Call of Duty: Black Ops II",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "ZombiU",
+            "platform": "Wii U",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -121,62 +147,54 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 18,
+        "effectiveListingPrice": 20,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "38d4c05533c9646d9fd0851426a4c8de6b81a98816af77465bc326d948dc7141"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d3d6c53c35cee3111e0e34ce416db4ad62bcb387a750cc07282aafd2caf192e4"
     },
     {
       "source": "vinted",
-      "listingId": "11301849443",
-      "title": "Nintendo 3DS – Idol Time PriPara Gorgeous Pack – Collector japonais NEUF",
-      "price": "40.00",
+      "listingId": "11302722833",
+      "title": "Nintendo Game Boy Player - Gamecube",
+      "price": "65.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11301849443-nintendo-3ds-idol-time-pripara-gorgeous-pack-collector-japonais-neuf",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11302722833-nintendo-game-boy-player-gamecube",
       "components": [
         {
-          "label": "Idol Time PriPara: Yume All-Star Live! Gorgeous Pack",
-          "type": "game",
-          "platform": "3DS",
-          "edition": "Gorgeous Pack",
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "label": "Nintendo Game Boy Player",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -189,15 +207,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Idol Time PriPara: Yume All-Star Live! Gorgeous Pack",
-            "platform": "3DS",
-            "edition": "Gorgeous Pack",
+            "title": "Nintendo Game Boy Player",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -215,13 +232,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 65,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 65,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0154
         },
         "evidence": {
           "positive": {
@@ -230,56 +247,37 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 65,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2acc2f5062b5c12d907d829e876ae3df2c5f5ce4e4fb2f74d2d1b668bc43351d"
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c779e326bef17564905f720e788c9f135c9bf5e2a22d7a2bfa0baa567ab85f0c"
     },
     {
       "source": "vinted",
-      "listingId": "11301849245",
-      "title": "Nintendo Wii Pack avec Jeu Wii Sport",
-      "price": "70.00",
+      "listingId": "11301500543",
+      "title": "Sony PlayStation PS1 ECTS 1997 Press Kit – Rare Promo Collector – Namco SquareSoft",
+      "price": "350.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11301849245-nintendo-wii-pack-avec-jeu-wii-sport",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11301500543-sony-playstation-ps1-ects-1997-press-kit-rare-promo-collector-namco-squaresoft",
       "components": [
         {
-          "label": "Nintendo Wii Remote",
+          "label": "PlayStation Press Kit Case",
           "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
+          "platform": "PS1",
+          "edition": "ECTS 1997 Press Kit",
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Sports",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.85,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -288,66 +286,43 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Wii Remote",
-            "platform": "Wii",
+            "title": "PlayStation Press Kit Case",
+            "platform": "PS1",
+            "edition": "ECTS 1997 Press Kit",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Console",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Sports",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 350,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 23.33,
+          "bundleUnitPrice": 350,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0429
+          "identifiedValueDensity": 0.0029
         },
         "evidence": {
           "positive": {
@@ -356,20 +331,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 350,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "d1197274052eaf4c30d1055e5a174ce178710c4e7f0e88225d110a8080f35886"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4d551e75223f2ef62142e14b3da6cf1b7e3f3503953b357cb84ac766751aca1a"
     }
   ]
 }
