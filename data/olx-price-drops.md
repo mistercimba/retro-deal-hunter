@@ -1,6 +1,6 @@
 # OLX price drops
 
-Generated: 2026-12-23T05:24:11.347Z
+Generated: 2026-12-23T08:26:16.511Z
 Threshold: at least 5.00 EUR and 20.0%
 Price drops detected: 0
 Globally notifiable: 0
