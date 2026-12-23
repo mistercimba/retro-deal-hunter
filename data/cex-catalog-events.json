@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-23T12:41:50.997Z",
-    "catalogGeneratedAt": "2026-12-23T12:41:49.636Z",
+    "generatedAt": "2026-12-23T13:44:54.983Z",
+    "catalogGeneratedAt": "2026-12-23T13:44:53.459Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5140,
+    "currentOnlineCount": 5138,
     "trackedProductCount": 16542,
-    "eventCount": 2,
+    "eventCount": 4,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 1,
-      "OUT_OF_STOCK": 1,
+      "OUT_OF_STOCK": 3,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,23 +24,43 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|5060073301959",
-      "at": "2026-12-23T12:41:50.997Z",
+      "key": "PS2|5024866330700",
+      "at": "2026-12-23T13:44:54.983Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5060073301959",
-      "boxName": "Dynasty Warriors 5: Xtreme Legends",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060073301959"
+      "boxId": "5024866330700",
+      "boxName": "Micro Machines V4",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866330700"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3700664527444",
+      "at": "2026-12-23T13:44:54.983Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3700664527444",
+      "boxName": "Instant Sports Tennis",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700664527444"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4012927085417",
+      "at": "2026-12-23T13:44:54.983Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4012927085417",
+      "boxName": "Contra: Rogue Corps",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927085417"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii U|5030930110062",
-      "at": "2026-12-23T12:41:50.997Z",
+      "key": "Switch|5056280406723",
+      "at": "2026-12-23T13:44:54.983Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "5030930110062",
-      "boxName": "FIFA 13",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930110062"
+      "platform": "Switch",
+      "boxId": "5056280406723",
+      "boxName": "Fun! Fun! Animal Park",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056280406723"
     }
   ]
 }
