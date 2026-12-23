@@ -1,17 +1,17 @@
 # Retro deal shortlist
 
-Generated: 2026-12-23T16:25:00.285Z
-Source valuation: 2026-12-23T16:24:58.880Z
-Opportunities: 10/373 evaluated
+Generated: 2026-12-23T17:25:16.929Z
+Source valuation: 2026-12-23T17:25:14.825Z
+Opportunities: 10/376 evaluated
 Globally notifiable this run: 3
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
 
 | Deal | Score | Notify | Source | Listing | Ask | Condition | PriceCharting | CeX sell | CeX cash | Conservative ref | Ratio / spread | Link |
 |---|---:|---|---|---|---:|---|---:|---:|---:|---:|---|---|
-| 🔥 Strong Deal | 88 | YES: first-deal | vinted | New Style Boutique 3 Nintendo 3DS | 7,50 € | Unknown | Loose 34,25 € | 28,00 € | 9,00 € | 28,00 € (CeX sell (lower of CeX/PriceCharting)) | 26.8% / 20,50 € | [Open listing](https://www.vinted.pt/items/11303908384-new-style-boutique-3-nintendo-3ds) |
-| 🔥 Strong Deal | 74 | YES: first-deal | vinted | Mario Party Advance ⭐ GBA ⭐ USA | 9,95 € | Unknown | Loose — | 25,00 € | 11,00 € | 25,00 € (CeX sell) | 39.8% / 15,05 € | [Open listing](https://www.vinted.pt/items/11303922746-mario-party-advance-gba-usa) |
-| 🔥 Strong Deal | 71 | YES: first-deal | vinted | nintendo 3ds inazuma eleven go light | 9,00 € | Unknown | Loose 19,85 € | 30,00 € | 10,00 € | 19,85 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 45.3% / 10,85 € | [Open listing](https://www.vinted.pt/items/11304203647-nintendo-3ds-inazuma-eleven-go-light) |
+| 🔥 Strong Deal | 93 | YES: condition-resolved, first-deal | vinted | Jeu Animal Crossing Happy Home Designer Nintendo 3DS | 4,00 € | CIB | CIB — | 22,00 € | 7,00 € | 22,00 € (CeX sell) | 18.2% / 18,00 € | [Open listing](https://www.vinted.pt/items/11304221597-jeu-animal-crossing-happy-home-designer-nintendo-3ds) |
+| 🔥 Strong Deal | 86 | YES: bundle-components-changed, first-deal | vinted | Lot de 4 jeux Nintendo 3DS : FIFA 14, FIFA 15, Angry Birds Trilogy, Lego Ninjago | 5,99 € | Unknown | Loose 19,13 € | 48,00 € | 15,00 € | 19,13 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 31.3% / 13,14 € | [Open listing](https://www.vinted.pt/items/11304315841-lot-de-4-jeux-nintendo-3ds-fifa-14-fifa-15-angry-birds-trilogy-lego-ninjago) |
+| 🔥 Strong Deal | 85 | YES: condition-resolved, first-deal | vinted | Jeu Tomodachi Life Nintendo 3DS | 9,00 € | CIB | CIB 23,78 € | 40,00 € | 14,00 € | 23,78 € (PriceCharting CIB component mix (lower of CeX/PriceCharting)) | 37.9% / 14,78 € | [Open listing](https://www.vinted.pt/items/11304208018-jeu-tomodachi-life-nintendo-3ds) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | The Legend of Zelda The Minish Cap – Game Boy Advance GBA Multidioma | 9,98 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 17.2% / 48,02 € | [Open listing](https://www.vinted.pt/items/11277402824-the-legend-of-zelda-the-minish-cap-game-boy-advance-gba-multidioma) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda A Link to the Past Four Swords GBA | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11168942522-zelda-a-link-to-the-past-four-swords-gba) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Zelda A Link to the Past Four Swords Game Boy Advance | 9,99 € | Unknown | Loose — | 52,00 € | 28,00 € | 52,00 € (CeX sell) | 19.2% / 42,01 € | [Open listing](https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance) |

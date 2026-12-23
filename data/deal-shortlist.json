@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T16:25:00.285Z",
-    "sourceGeneratedAt": "2026-12-23T16:24:58.880Z",
+    "generatedAt": "2026-12-23T17:25:16.929Z",
+    "sourceGeneratedAt": "2026-12-23T17:25:14.825Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 373,
+    "evaluatedCount": 376,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51380200193",
+      "runId": "51392928869",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,106 +40,50 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11303908384",
-      "url": "https://www.vinted.pt/items/11303908384-new-style-boutique-3-nintendo-3ds",
-      "title": "New Style Boutique 3 Nintendo 3DS",
+      "id": "11304221597",
+      "url": "https://www.vinted.pt/items/11304221597-jeu-animal-crossing-happy-home-designer-nintendo-3ds",
+      "title": "Jeu Animal Crossing Happy Home Designer Nintendo 3DS",
       "platform": "3DS",
-      "askPrice": 7.5,
-      "condition": "Unknown",
+      "askPrice": 4,
+      "condition": "CIB",
       "listingText": {
-        "completeness": null,
+        "completeness": "CIB",
         "authenticity": "unstated",
         "descriptionRead": true
       },
       "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 34.25
-      },
-      "cex": {
-        "sellEur": 28,
-        "cashEur": 9,
-        "voucherEur": 13
-      },
-      "conservativeReferenceEur": 28,
-      "conservativeReferenceSource": "CeX sell (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2679,
-      "absoluteSpreadEur": 20.5,
-      "score": 88,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.8% of the conservative reference (20.50 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11303908384",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T16:24:58.880Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11303922746",
-      "url": "https://www.vinted.pt/items/11303922746-mario-party-advance-gba-usa",
-      "title": "Mario Party Advance ⭐ GBA ⭐ USA",
-      "platform": "GBA",
-      "askPrice": 9.95,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "original",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
+        "selectedCondition": "CIB",
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 25,
-        "cashEur": 11,
-        "voucherEur": 14
+        "sellEur": 22,
+        "cashEur": 7,
+        "voucherEur": 10
       },
-      "conservativeReferenceEur": 25,
+      "conservativeReferenceEur": 22,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.398,
-      "absoluteSpreadEur": 15.05,
-      "score": 74,
+      "askReferenceRatio": 0.1818,
+      "absoluteSpreadEur": 18,
+      "score": 93,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 39.8% of the conservative reference (15.05 EUR spread).",
+        "Ask is 18.2% of the conservative reference (18.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
         "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
+      "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11303922746",
+        "key": "vinted:11304221597",
         "deltas": [
+          "condition-resolved",
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T16:24:58.880Z",
+        "notifiedAt": "2026-12-23T17:25:14.825Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -150,51 +94,103 @@
     },
     {
       "source": "vinted",
-      "id": "11304203647",
-      "url": "https://www.vinted.pt/items/11304203647-nintendo-3ds-inazuma-eleven-go-light",
-      "title": "nintendo 3ds inazuma eleven go light",
+      "id": "11304315841",
+      "url": "https://www.vinted.pt/items/11304315841-lot-de-4-jeux-nintendo-3ds-fifa-14-fifa-15-angry-birds-trilogy-lego-ninjago",
+      "title": "Lot de 4 jeux Nintendo 3DS : FIFA 14, FIFA 15, Angry Birds Trilogy, Lego Ninjago",
       "platform": "3DS",
-      "askPrice": 9,
+      "askPrice": 5.99,
       "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
+      "listingText": null,
       "pricecharting": {
         "selectedCondition": "Loose",
-        "selectedReferenceEur": 19.85
+        "selectedReferenceEur": 19.13
       },
       "cex": {
-        "sellEur": 30,
-        "cashEur": 10,
-        "voucherEur": 14
+        "sellEur": 48,
+        "cashEur": 15,
+        "voucherEur": 21
       },
-      "conservativeReferenceEur": 19.85,
+      "conservativeReferenceEur": 19.13,
       "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.4534,
-      "absoluteSpreadEur": 10.85,
-      "score": 71,
+      "askReferenceRatio": 0.3131,
+      "absoluteSpreadEur": 13.14,
+      "score": 86,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 45.3% of the conservative reference (10.85 EUR spread).",
+        "Ask is 31.3% of the conservative reference (13.14 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
+        "Real bundle has full CeX and PriceCharting coverage."
       ],
       "warnings": [
         "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11304203647",
+        "key": "vinted:11304315841",
         "deltas": [
+          "bundle-components-changed",
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T16:24:58.880Z",
+        "notifiedAt": "2026-12-23T17:25:14.825Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11304208018",
+      "url": "https://www.vinted.pt/items/11304208018-jeu-tomodachi-life-nintendo-3ds",
+      "title": "Jeu Tomodachi Life Nintendo 3DS",
+      "platform": "3DS",
+      "askPrice": 9,
+      "condition": "CIB",
+      "listingText": {
+        "completeness": "CIB",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "CIB",
+        "selectedReferenceEur": 23.78
+      },
+      "cex": {
+        "sellEur": 40,
+        "cashEur": 14,
+        "voucherEur": 19
+      },
+      "conservativeReferenceEur": 23.78,
+      "conservativeReferenceSource": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.3785,
+      "absoluteSpreadEur": 14.78,
+      "score": 85,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 37.8% of the conservative reference (14.78 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11304208018",
+        "deltas": [
+          "condition-resolved",
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T17:25:14.825Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

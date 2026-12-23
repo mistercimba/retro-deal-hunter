@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T16:23:35.776Z
+Generated: 2026-12-23T17:23:22.244Z
 Detail provider: direct-browser
-New candidates received: 238
+New candidates received: 212
 Carried from previous queue: 299
-Review queue considered: 537
-Uncached candidates before retention: 536
+Review queue considered: 511
+Uncached candidates before retention: 507
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 236 (0 stale + 236 over capacity)
+Evicted by queue retention: 207 (0 stale + 207 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube Les Sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -292,6 +291,7 @@ No queued candidates have item details available yet.
 - Mega Man Anniversary Collection GameCube NTSC complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos les ailes éternelles et l’océan perdu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Billy Hatcher and the Giant Egg – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube mario party 4 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,7 +300,6 @@ No queued candidates have item details available yet.
 - Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
-- Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,6 +318,7 @@ No queued candidates have item details available yet.
 - Nintendo Game Boy Player - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player-Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Time Crisis Ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Expositor para PS1 y Mando Sony — remains in bounded persistent queue; detail budget exhausted for this run
 - Videojuego Playstation World Cup 98 Copa del Mundo 98 PS1 PSX — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Sydney 2000'' official video game Atd #JO #Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Excalibur'' Sont inclus : boîte, notice et jeu — remains in bounded persistent queue; detail budget exhausted for this run
@@ -330,4 +330,7 @@ No queued candidates have item details available yet.
 
 ## Skipped before details
 
-- Custodia Nintendo 3ds retro gaming — Obvious non-game/accessory/packaging listing
+- Lot accessoires Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo dsi, 2ds, 2ds xl, 3ds, 3ds xl, New 3ds — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour gamepad Nintendo wii u — Obvious non-game/accessory/packaging listing
+- Wiimote wii — Obvious non-game/accessory/packaging listing
