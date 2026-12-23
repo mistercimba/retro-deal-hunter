@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T11:34:54.150Z",
-    "sourceGeneratedAt": "2026-12-23T11:34:52.572Z",
+    "generatedAt": "2026-12-23T12:25:35.651Z",
+    "sourceGeneratedAt": "2026-12-23T12:25:34.084Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,32 +12,198 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 367,
+    "evaluatedCount": 349,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51320000556",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51330749110",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 2,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 0,
-      "matchedTargetCount": 0
+      "matchedItemCount": 1,
+      "matchedTargetCount": 1
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11302062594",
+      "url": "https://www.vinted.pt/items/11302062594-kirby-planet-robobot-nintendo-3ds",
+      "title": "Kirby Planet Robobot Nintendo 3ds",
+      "platform": "3DS",
+      "askPrice": 10,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 34.27
+      },
+      "cex": {
+        "sellEur": 45,
+        "cashEur": 15,
+        "voucherEur": 21
+      },
+      "conservativeReferenceEur": 34.27,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2918,
+      "absoluteSpreadEur": 24.27,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 29.2% of the conservative reference (24.27 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11302062594",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T12:25:34.084Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:kirby-planet-robobot",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Kirby: Planet Robobot",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 34,
+              "dealTargetEur": 27,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:kirby-planet-robobot",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Kirby: Planet Robobot",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 34,
+                "dealTargetEur": 27,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11302393542",
+      "url": "https://www.vinted.pt/items/11302393542-zelda-four-swords-link-to-the-past-game-boy-advance",
+      "title": "Zelda Four Swords + Link to the Past Game Boy Advance",
+      "platform": "GBA",
+      "askPrice": 23.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "original",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4613,
+      "absoluteSpreadEur": 28.01,
+      "score": 70,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 46.1% of the conservative reference (28.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11302393542",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T12:25:34.084Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -454,112 +620,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T07:21:38.404Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11277164444",
-      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 41.14
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 41.14,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2671,
-      "absoluteSpreadEur": 30.15,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11277164444",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-21T12:21:32.696Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11167634772",
-      "url": "https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.57
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.57,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2709,
-      "absoluteSpreadEur": 29.58,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27.1% of the conservative reference (29.58 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11167634772",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T12:21:36.755Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

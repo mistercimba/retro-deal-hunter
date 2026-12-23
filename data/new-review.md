@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T11:23:23.651Z
+Generated: 2026-12-23T12:23:44.929Z
 Detail provider: direct-browser
-New candidates received: 156
+New candidates received: 263
 Carried from previous queue: 299
-Review queue considered: 455
-Uncached candidates before retention: 453
+Review queue considered: 562
+Uncached candidates before retention: 556
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 153 (0 stale + 153 over capacity)
+Evicted by queue retention: 256 (0 stale + 256 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -175,9 +174,9 @@ No queued candidates have item details available yet.
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo gamecube bleach version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
+- Sans Disque – Prince of Persia Les Deux Royaumes GameCube – Boîte + Notice — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Sans Disque – Prince of Persia Les Deux Royaumes GameCube – Boîte + Notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube Les 4 Fantastiques — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu video nintendo gamecube Spider man 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -287,9 +286,9 @@ No queued candidates have item details available yet.
 - Super Mario sunshine GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 11 boîtes + notices Nintendo GameCube sans cd — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube - Dead to Rights - PAL - Occasion — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Adventure 2: Battle - Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Juego Resident Evil Zero GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey Kong jungle Beat Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Sonic Adventure 2: Battle - Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy player GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Star Wars Bounty Hunter - Version Française Complète — remains in bounded persistent queue; detail budget exhausted for this run
@@ -305,9 +304,9 @@ No queued candidates have item details available yet.
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Gamecube: DBZ, Naruto, Yu-Gi-Oh!, SoulCalibur II — remains in bounded persistent queue; detail budget exhausted for this run
 - Game cube seule dans l’état sans câble et sans manette — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +321,18 @@ No queued candidates have item details available yet.
 - console nintendo gamecube grise + jeu phantasy star online episode 1 & 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Videojuego Playstation World Cup 98 Copa del Mundo 98 PS1 PSX — remains in bounded persistent queue; detail budget exhausted for this run
 - Support Nintendo Wii officiel console jeux vidéo — remains in bounded persistent queue; detail budget exhausted for this run
-- Castlevania Double Pack cartmod– Nintendo Game Boy Advance – 2 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 boîtes vides jeux Nintendo DS Dragon Ball Z Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot gamecube game cube nintendo gc jeux les sims pochette boite mini cd fifa 2005 jaquette — Vinted public item returned HTTP 404; removed from persistent queue
+- vis et pièces internes en métal en lot dol-001 nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Pack de 8 accesorios para Nintendo Switch – Kit deportivo Nintendo Sports — Obvious non-game/accessory/packaging listing
-- Lemmings Megadrive Pal/FR [Boîte seule] — Obvious non-game/accessory/packaging listing
+- Lot 2 adaptateur Motion plus blanc pour manettes Wii prix fixe — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes rouge neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo ds — Obvious non-game/accessory/packaging listing
+- Action Replay DS Datel – Nintendo DS / DS Lite — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Blanches Noires White Black Wii Wii U — Obvious non-game/accessory/packaging listing
