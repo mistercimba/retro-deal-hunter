@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T19:23:25.397Z
+Generated: 2026-12-23T20:23:30.680Z
 Detail provider: direct-browser
-New candidates received: 167
+New candidates received: 160
 Carried from previous queue: 299
-Review queue considered: 466
-Uncached candidates before retention: 464
+Review queue considered: 459
+Uncached candidates before retention: 459
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 164 (0 stale + 164 over capacity)
+Evicted by queue retention: 159 (0 stale + 159 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +321,9 @@ No queued candidates have item details available yet.
 - Jeu de Playstation 1 ''Excalibur'' Sont inclus : boîte, notice et jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Turbo Schtroumpf'' Dès 4 ans Sont inclus : boîte, jeu et manette spéciale — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎁 Ps2 Fat e slim kit di gioco — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo ds 101 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 boîtiers vides blancs format DVD / jeux Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot de deux jeux gamecube gang de requins et Winnie — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Accessoires pour Nintendo 3ds — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo 3ds 2ds — Obvious non-game/accessory/packaging listing
+- Lot de deux manettes GameCube — Vinted public item returned HTTP 404; removed from persistent queue

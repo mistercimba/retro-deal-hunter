@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T19:24:46.698Z",
-    "sourceGeneratedAt": "2026-12-23T19:24:45.219Z",
+    "generatedAt": "2026-12-23T20:24:42.229Z",
+    "sourceGeneratedAt": "2026-12-23T20:24:40.499Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,43 +12,43 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 390,
+    "evaluatedCount": 396,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51417456456",
+      "runId": "51429365768",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 3,
+    "notificationCount": 2,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
     {
       "source": "vinted",
-      "id": "11305431249",
-      "url": "https://www.vinted.pt/items/11305431249-pokemon-heartgold-nintendo-ds",
-      "title": "Pokemon Heartgold Nintendo ds",
-      "platform": "DS",
-      "askPrice": 32.99,
+      "id": "11305886476",
+      "url": "https://www.vinted.pt/items/11305886476-mario-party-advance-gba-usa",
+      "title": "Mario Party Advance ⭐ GBA ⭐ USA",
+      "platform": "GBA",
+      "askPrice": 9.95,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
-        "authenticity": "unstated",
+        "authenticity": "original",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -56,18 +56,18 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 170,
-        "cashEur": 76,
-        "voucherEur": 98
+        "sellEur": 25,
+        "cashEur": 11,
+        "voucherEur": 14
       },
-      "conservativeReferenceEur": 170,
+      "conservativeReferenceEur": 25,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1941,
-      "absoluteSpreadEur": 137.01,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
+      "askReferenceRatio": 0.398,
+      "absoluteSpreadEur": 15.05,
+      "score": 74,
+      "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 19.4% of the conservative reference (137.01 EUR spread).",
+        "Ask is 39.8% of the conservative reference (15.05 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
@@ -78,13 +78,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11305431249",
+        "key": "vinted:11305886476",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T19:24:45.219Z",
+        "notifiedAt": "2026-12-23T20:24:40.499Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -95,65 +95,11 @@
     },
     {
       "source": "vinted",
-      "id": "11250508398",
-      "url": "https://www.vinted.pt/items/11250508398-mickeys-speedway-usa-jeu-nintendo-game-boy-color",
-      "title": "Mickey’s speedway usa jeu Nintendo game boy color",
-      "platform": "GBC",
-      "askPrice": 5,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 18,
-        "cashEur": 4,
-        "voucherEur": 6
-      },
-      "conservativeReferenceEur": 18,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2778,
-      "absoluteSpreadEur": 13,
-      "score": 77,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11250508398",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T19:24:45.219Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11305129252",
-      "url": "https://www.vinted.pt/items/11305129252-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi's Mansion 2 Nintendo 3DS",
+      "id": "11305521794",
+      "url": "https://www.vinted.pt/items/11305521794-nintendo-3ds-inazuma-eleven-3-foudre-celeste",
+      "title": "Nintendo 3ds Inazuma eleven 3 foudre céleste",
       "platform": "3DS",
-      "askPrice": 7.95,
+      "askPrice": 11,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -165,18 +111,18 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 20,
-        "cashEur": 7,
-        "voucherEur": 9
+        "sellEur": 30,
+        "cashEur": 10,
+        "voucherEur": 14
       },
-      "conservativeReferenceEur": 20,
+      "conservativeReferenceEur": 30,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3975,
-      "absoluteSpreadEur": 12.05,
+      "askReferenceRatio": 0.3667,
+      "absoluteSpreadEur": 19,
       "score": 69,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 39.8% of the conservative reference (12.05 EUR spread).",
+        "Ask is 36.7% of the conservative reference (19.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -186,79 +132,19 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11305129252",
+        "key": "vinted:11305521794",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T19:24:45.219Z",
+        "notifiedAt": "2026-12-23T20:24:40.499Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
           "kind": "game",
           "specialHardware": false
         }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "alias",
-            "region-unverified"
-          ],
-          "matchedName": "Luigi's Mansion 2",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 10,
-              "dealTargetEur": 8,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "alias",
-              "region-unverified"
-            ],
-            "matchedName": "Luigi's Mansion 2",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 10,
-                "dealTargetEur": 8,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     },
     {
@@ -622,6 +508,59 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-20T12:21:24.152Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11180253649",
+      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11180253649",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T23:21:29.446Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
