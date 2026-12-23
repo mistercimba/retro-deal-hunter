@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-23T07:24:22.150Z
-Source valuation: 2026-12-23T07:24:20.453Z
-Opportunities: 10/345 evaluated
+Generated: 2026-12-23T08:24:18.305Z
+Source valuation: 2026-12-23T08:24:16.804Z
+Opportunities: 10/339 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
