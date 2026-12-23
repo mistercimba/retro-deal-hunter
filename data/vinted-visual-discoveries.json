@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T13:23:44.599Z",
-    "sourceReviewGeneratedAt": "2026-12-23T13:23:03.831Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T13:21:22.619Z",
+    "generatedAt": "2026-12-23T14:24:41.599Z",
+    "sourceReviewGeneratedAt": "2026-12-23T14:23:58.720Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T14:21:30.495Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 17,
-    "visualInputCount": 17,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 23,
+    "visualInputCount": 24,
     "enabled": true,
-    "eligibleCount": 17,
+    "eligibleCount": 24,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 5,
-      "bundle": 10,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 21,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 3,
-      "bundle": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 2,
-      "bundle": 9,
+      "ps1-ps2": 0,
+      "bundle": 18,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 11,
+    "deferredByBudget": 18,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -76,40 +76,40 @@
       "listingTimeouts": 0
     },
     "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11302510487",
-      "title": "Lot 2 jeux WiiU call of duty. Zombi wii u",
-      "price": "20.00",
+      "listingId": "11279268653",
+      "title": "Lot de 2 cartes mémoires gamecube",
+      "price": "6.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11302510487-lot-2-jeux-wiiu-call-of-duty-zombi-wii-u",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11279268653-lot-de-2-cartes-memoires-gamecube",
       "components": [
         {
-          "label": "Call of Duty: Black Ops II",
-          "type": "game",
-          "platform": "Wii U",
+          "label": "DragonCube 64 Mega Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "ZombiU",
-          "type": "game",
-          "platform": "Wii U",
+          "label": "Score Game Memory Card 16Mb",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -119,31 +119,31 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Call of Duty: Black Ops II",
-            "platform": "Wii U",
+            "title": "DragonCube 64 Mega Memory Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "ZombiU",
-            "platform": "Wii U",
+            "title": "Score Game Memory Card 16Mb",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
@@ -151,16 +151,16 @@
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 6,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -169,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 6,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,24 +177,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d3d6c53c35cee3111e0e34ce416db4ad62bcb387a750cc07282aafd2caf192e4"
+      "visualInputFingerprint": "058e31fae010427d76411d01f5a68b5f52e7625a4480fe3539b651c3e14d8943"
     },
     {
       "source": "vinted",
-      "listingId": "11302722833",
-      "title": "Nintendo Game Boy Player - Gamecube",
-      "price": "65.00",
+      "listingId": "11270917957",
+      "title": "Pack de 3 stylets blancs pour Nintendo DS lite et DSi",
+      "price": "1.50",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11302722833-nintendo-game-boy-player-gamecube",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11270917957",
       "components": [
         {
-          "label": "Nintendo Game Boy Player",
+          "label": "Pack de 3 stylets blancs",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "DS",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -207,14 +207,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Game Boy Player",
-            "platform": "GameCube",
+            "title": "Pack de 3 stylets blancs",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -223,115 +223,30 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "unknown",
+        "saleMode": "whole-lot",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
+          "No supported component delimiter was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 1.5,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 65,
+          "bundleUnitPrice": 1.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
+          "identifiedValueDensity": 0.6667
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "c779e326bef17564905f720e788c9f135c9bf5e2a22d7a2bfa0baa567ab85f0c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11301500543",
-      "title": "Sony PlayStation PS1 ECTS 1997 Press Kit – Rare Promo Collector – Namco SquareSoft",
-      "price": "350.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11301500543-sony-playstation-ps1-ects-1997-press-kit-rare-promo-collector-namco-squaresoft",
-      "components": [
-        {
-          "label": "PlayStation Press Kit Case",
-          "type": "accessory",
-          "platform": "PS1",
-          "edition": "ECTS 1997 Press Kit",
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation Press Kit Case",
-            "platform": "PS1",
-            "edition": "ECTS 1997 Press Kit",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 350,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 350,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0029
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 350,
+            "listingWideAskingPrice": 1.5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -339,7 +254,89 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4d551e75223f2ef62142e14b3da6cf1b7e3f3503953b357cb84ac766751aca1a"
+      "visualInputFingerprint": "b93b6777175875f383cf9a846eae00fe1e9fb852379ccbffd4f5191c5b895cb0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11270848206",
+      "title": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
+      "price": "1.50",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11270848206",
+      "components": [
+        {
+          "label": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pack de 3 stylets verts pour Nintendo DS lite et DSi",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 1.5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.6667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 1.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a7e213b739817442750507ae6586f5d4bf6a568533d8a46f98e272ec2c1d5710"
     }
   ]
 }
