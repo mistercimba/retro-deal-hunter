@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T22:23:38.077Z",
+  "updatedAt": "2026-12-23T23:23:26.167Z",
   "items": {
     "4164907390": {
       "fingerprint": "75c43305bab2f7af2a07b64fd3ccad6e4f133a073d82d80ce739ee775ea7edf6",
@@ -105,6 +105,878 @@
       },
       "visualBundleParse": null,
       "blockingAutomatedValuation": true
+    },
+    "11306785447": {
+      "fingerprint": "4bfb9d5a919b4213360a6b5a5253dda42c90f47159d717f7d042d923079978ed",
+      "analyzedAt": "2026-12-23T23:23:26.165Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de jeux 3ds",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": "30.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_02183_2FCxnSgpN5xqdiFLqjnkPZC5/310x430/21d7f35e.webp?s=a776c44d1edac233fc1a4a3697e4c9cdeccbf4ba"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "New Super Mario Bros. 2",
+            "platform": "3DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney Cars 2",
+            "platform": "DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de jeux 3ds",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Disney Cars 2",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros. 2",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11306781333": {
+      "fingerprint": "ea4ce2eea58dce1d81facf3746d60dd3846e74af9e17e5897dfcf6d3f2ffe044",
+      "analyzedAt": "2026-12-23T23:23:20.591Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 6 jeux Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": "30.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_023b1_5Bj3M2mr9b4x4xkhmWebkRxa/310x430/33a8cb08.webp?s=1a65adf9e3a2c4035f9f9f0f17a1036bafb581a4"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mario & Sonic at the Olympic Winter Games",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Batman 2: DC Super Heroes",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Pirates of the Caribbean: The Video Game",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Izuna 2: The Unemployed Ninja Returns",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "New Super Mario Bros.",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Star Wars: The Complete Saga",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 6 jeux Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Izuna 2: The Unemployed Ninja Returns",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Lego Batman 2: DC Super Heroes",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Lego Pirates of the Caribbean: The Video Game",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Lego Star Wars: The Complete Saga",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario & Sonic at the Olympic Winter Games",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros.",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11306758706": {
+      "fingerprint": "76b10090bb877c4c48cd540674b51d9b521fa3cec883c50f0b1eeb3d793227a0",
+      "analyzedAt": "2026-12-23T23:23:11.756Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack d'accessoires noirs pour Nintendo 3DS",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": "5.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_01dcb_AwbJxnAV7npE6hpLWJtuBavq/310x430/336e9a08.webp?s=e63d0fa470e82d7cf5b9b0606904dfdea1f091ec"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Game Traveller Essentials Pack for Nintendo 3DS",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack d'accessoires noirs pour Nintendo 3DS",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Traveller Essentials Pack for Nintendo 3DS",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11306741881": {
+      "fingerprint": "fd91f9f8dfc802d2ae346a5ee98a5843f8331c2f79285d636721e7ce783cf08e",
+      "analyzedAt": "2026-12-23T23:23:04.383Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": "1.50",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/03_000a4_Lbhjcq9o7MTZR2nk3CF8xFQ1/310x430/0aeda85f.webp?s=387116c5ddb190aee1be90e18117b3ec86f8f67a"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 1.5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.6667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 1.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11306682988": {
+      "fingerprint": "24aa6bdccbfb2b7929a1981479175171eba5fce3235d81849c2a88fb48bff393",
+      "analyzedAt": "2026-12-23T23:22:58.172Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 2 pistolets blancs pour Nintendo Wii",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": "4.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_000e1_W6nwneBuptKdLTxVNh1zAjDp/310x430/a8597097.webp?s=967e1e65ea5c9fe8962e1036cd87d0e7471df623"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Nintendo Wii light guns",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 light guns",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 2 pistolets blancs pour Nintendo Wii",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": false
+    },
+    "10944995990": {
+      "fingerprint": "b865bf79bd50ed5b83e5692a5728b3eb83f310a92b928cdd26f96bfc7c04aa87",
+      "analyzedAt": "2026-12-23T23:22:51.135Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "🎮Lot 2 jeux Gamecube🎮",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "8.00",
+        "currency": "EUR",
+        "description": "🎮Lot 2 jeux Gamecube🎮 - 🌸Need for speed most wanted et Need for speed underground🌸\n🪷En loose, CD uniquement🪷\n🌺Les CD comportent des rayures mais sont parfaitement fonctionnels, voir photos🌺\n🕹Jeux, consoles dans mon dressing🕹",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/02_002c4_1fV7ZyngZQsAFZwbeQoBVDA9/f800/b3b499fe.webp?s=c3476463e6a09e9d014bd81d9018dedbae084755",
+          "https://images1.vinted.net/t/03_00c96_FZMxudN5KhE3P7zggDGp4Dbf/f800/763818c7.webp?s=29439b3e2c61b26a4446021945fd419fa0a1ec15",
+          "https://images1.vinted.net/t/04_01837_MykS9ioyHenHEc7WxQfoKyB7/f800/a8843819.webp?s=a565ef359846883eaba9a78523ed3a6c493170bb",
+          "https://images1.vinted.net/t/04_022b1_jz8wu9CeSrTEofzbqVzP2geW/f800/aee5ed3b.webp?s=dd17ebe04bf53305b1822e2f73b370e4e55d67b3",
+          "https://images1.vinted.net/t/04_00e15_vy6yCr5cTuQsFYXLNGyTX34u/f800/f525ea96.webp?s=2dddf8e2801ebc1d010f68896ebc2bdb6f34ee31",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/05_00123_Ef6qthp7TK5kK1xPhpVdAtZV/f800/4373720e.webp?s=8d8b781118fe565b7f2b655a801d03dbbe39a4ce",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.20-tvfo1f72cd.svg",
+          "https://images1.vinted.net/t/02_002c4_1fV7ZyngZQsAFZwbeQoBVDA9/310x430/b3b499fe.webp?s=036c26aad5dc80d85f0a6b846d2c82fc405f0a04"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Need for Speed: Most Wanted",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Need for Speed: Underground",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Lot 2 jeux Gamecube",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "🎮Lot 2 jeux Gamecube🎮",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Need for Speed: Most Wanted",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Need for Speed: Underground",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 8,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 8,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
     },
     "11306524828": {
       "fingerprint": "e788cc8ec077fc0a88458736b88f821f5420851195cbf8b5d1908d9d47a5ae57",
@@ -251470,1034 +252342,6 @@
             "listingWideAskingPrice": 34.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11056698982": {
-      "fingerprint": "e9b2dbd2a2bfbab12a85525e4cbbd7e24ca8a589c0f14135c23a5bf863e1b594",
-      "analyzedAt": "2026-12-02T10:49:44.526Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 2 jeux Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": "18.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/06_01526_SFN5kcJg9B4AKNXG2LY27SgE/310x430/5d602ebc.webp?s=672e3a9386eee1c1d9136074f4acdeada40c61e5"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Avatar The Last Airbender: Quest for Balance",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          },
-          {
-            "type": "game",
-            "label": "Gigantosaurus The Game",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          },
-          {
-            "type": "item-count",
-            "label": "Lot de 2 jeux Nintendo Switch",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 2 jeux Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": true
-    },
-    "11056649566": {
-      "fingerprint": "bd94f6a9338068e18db091a643a2f139a30a77654f80d5815378a6ab081bde9e",
-      "analyzedAt": "2026-12-02T10:49:38.495Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Castlevania Chronicles PlayStation 1 ps1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "150.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/05_0119d_LLxV6kUL5vYfYUid567WjUBe/310x430/7fc80980.webp?s=675e857bcf7ad237360fcd213ce1ac405a5945f9"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Castlevania Chronicles",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Castlevania Chronicles",
-        "visualPlatform": "PlayStation",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "mismatch",
-        "identityReasons": [
-          {
-            "type": "platform-mismatch",
-            "advertised": "PS1",
-            "visual": "PlayStation"
-          }
-        ],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Castlevania Chronicles PlayStation 1 ps1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": "Castlevania Chronicles",
-          "visualPlatform": "PlayStation",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "mismatch",
-          "reasons": [
-            {
-              "type": "platform-mismatch",
-              "advertised": "PS1",
-              "visual": "PlayStation"
-            }
-          ]
-        },
-        "conflicts": [
-          {
-            "type": "metadata-mismatch",
-            "code": "METADATA_MISMATCH",
-            "severity": "high",
-            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
-            "reasons": [
-              {
-                "type": "platform-mismatch",
-                "advertised": "PS1",
-                "visual": "PlayStation"
-              }
-            ]
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": true
-    },
-    "10992867744": {
-      "fingerprint": "76b16afc361ba45f58fbac1e8432393c6e37b3ccd54c71a1cf8e3519a37607da",
-      "analyzedAt": "2026-12-02T10:49:34.118Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda Collection GBA 7 jeux en 1",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": "34.99",
-        "currency": "EUR",
-        "description": "The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA — des débuts sur NES aux exclusivités GBC et GBA, tout l'héritage de Link rassemblé dans un seul jeu.\n\nLes jeux inclus sont :\n\nThe Legend of Zelda The Minish Cap (GBA)\nThe Legend of Zelda A Link to the Past & Four Swords (GBA)\nThe Legend of Zelda (NES original)\nThe Legend of Zelda 2 (NES original)\nThe Legend of Zelda Link's Awakening DX (GBC)\nThe Legend of Zelda Oracle of Ages (GBC)\nThe Legend of Zelda Oracle of Seasons (GBC)\nlangue anglais",
-        "images": [
-          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/02_01738_Pt8AdhcofRi9A5ezmrnGiFoS/f800/a7ec334a.webp?s=72aa5125901587de24f0062f922533b52ce7dabc",
-          "https://images1.vinted.net/t/04_00e9d_gsAu7sjSXiHrNsmszJggY5Vy/f800/5555186a.webp?s=fb2af1f8e92656e5083b54557a215bb52e22aaf4",
-          "https://images1.vinted.net/t/06_0128c_J78NPLkx8C2xhpEdb4HmmSv6/f800/9e98c253.webp?s=9dea9135b6f9ee1bb955f68f9e5202fca3208cb4",
-          "https://images1.vinted.net/t/05_024c4_khyGGJp4fx6k95KRgHnWp7L9/f800/d5ccd806.webp?s=b5cd0aa7e28369719418d78b63c62dc512b4da8c",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/05_02226_nqZi88v8Nrn6QeJpQs7VBqP9/f800/c84b2c82.webp?s=fea3d381e684ac1a3734898afedf6375f2850a32",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg",
-          "https://images1.vinted.net/t/02_01738_Pt8AdhcofRi9A5ezmrnGiFoS/310x430/a7ec334a.webp?s=33344d3f65c944c11b1078dcbb04c3b0ebf4bd19"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 7,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda Collection",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": true,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda Collection",
-        "visualPlatform": "GBA",
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": 0.95,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda Collection GBA 7 jeux en 1",
-          "advertisedPlatform": "GBA",
-          "visualTitle": "The Legend of Zelda Collection",
-          "visualPlatform": "GBA",
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": 0.95,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": true
-    },
-    "11056637227": {
-      "fingerprint": "2eb495d1dae8ebbd8b62967f242ddf73b103e39aea907fea119b1f21bdf5dfe8",
-      "analyzedAt": "2026-12-02T10:49:23.062Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo NES avec le jeu Zelda",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "145.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/01_00764_BuJV5rxraX1Z6DJjcP52uDbA/310x430/5e450d6a.webp?s=94810c6e7ef3224332e4a9d8cd4e4c2bbda68ae1"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo Entertainment System",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "NES Controller",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo NES avec le jeu Zelda",
-          "advertisedPlatform": "NES",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NES Controller",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Entertainment System",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 145,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 48.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0207
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 145,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11056336022": {
-      "fingerprint": "e5b51cd3a4c4c4e4c0b3987d95192fa3b807069225714a798c58a1e79911b6d6",
-      "analyzedAt": "2026-12-02T10:37:24.756Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot 24 jeux ps2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": "100.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/03_02526_K9TFNvnUHKPHKmYnCe18ib2i/310x430/df926330.webp?s=3fc81639a1479643f93b67d8a6dd7632d94831a1"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "Lot of 24 PS2 games",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 24,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pro Evolution Soccer 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sub Rebellion",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dragon Ball Z: Budokai 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tom Clancy's Splinter Cell Chaos Theory",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Medal of Honor En Premiere Ligne",
-            "platform": "PS2",
-            "edition": null,
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Medal of Honor Les Faucons de Guerre",
-            "platform": "PS2",
-            "edition": null,
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Crazy Taxi",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Le Monde des Bleus 2003",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Final Fantasy XII",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lara Croft Tomb Raider: Legend",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "EyeToy: Play 3",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Naruto Ultimate Ninja",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Spider-Man 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Project: Snowblind",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Marvel Ultimate Alliance",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "WWE SmackDown vs. Raw 2009",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Jak and Daxter: The Precursor Legacy",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Crash Bandicoot: La Vengeance de Cortex",
-            "platform": "PS2",
-            "edition": null,
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Ratchet & Clank",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Prince of Persia: Les Sables du Temps",
-            "platform": "PS2",
-            "edition": null,
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "X-Men Origins: Wolverine",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "God of War",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Harry Potter et la Coupe de Feu",
-            "platform": "PS2",
-            "edition": null,
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot 24 jeux ps2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": false
-    },
-    "11056053265": {
-      "fingerprint": "05fba6a61cc937b1ace529b58149b7711a79b49468db1daa426714ea726f6cb6",
-      "analyzedAt": "2026-12-02T10:37:13.586Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 3 jeux Les Sims – PlayStation 2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": "8.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/01_00788_CdcPag5sVjD4tJJ6khdrAU4X/310x430/47c1c971.webp?s=4fd1905288ba11620576b15888ab9ae31e4ecb44"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Les Sims 2",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Les Sims Histoires de Naufragés",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.88,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Les Sims 2 Urbanies",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.88,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 3 jeux Les Sims – PlayStation 2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Les Sims 2",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims 2 Urbanies",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.88",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims Histoires de Naufragés",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.88",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 8,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.375
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
           },
           "negative": []
         }

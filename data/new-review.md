@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T22:22:59.913Z
+Generated: 2026-12-23T23:22:46.110Z
 Detail provider: direct-browser
-New candidates received: 111
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 410
-Uncached candidates before retention: 409
+Review queue considered: 404
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 109 (0 stale + 109 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | 🎮Lot 2 jeux Gamecube🎮 | 8.00 EUR | — | GameCube explicit/inferred in search listing | 🎮Lot 2 jeux Gamecube🎮 - 🌸Need for speed most wanted et Need for speed underground🌸 🪷En loose, CD uniquement🪷 🌺Les CD comportent des rayures mais sont parfaitement fonctionnels, voir photos🌺 �… | — | [Open on Vinted](https://www.vinted.pt/items/10944995990-videogamelot-2-jeux-gamecubevideogame) |
 
 ## Deferred
 
-- 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,14 +321,11 @@ No queued candidates have item details available yet.
 - Jeu de Playstation 1 ''Excalibur'' Sont inclus : boîte, notice et jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Turbo Schtroumpf'' Dès 4 ans Sont inclus : boîte, jeu et manette spéciale — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎁 Ps2 Fat e slim kit di gioco — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack de 4 boîtiers de rangement pour jeux Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo ds 101 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 boîtiers vides blancs format DVD / jeux Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 pistolets blancs pour Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- Chargeur secteur gris pour Nintendo 3DS – Prise EU (4,6V 900mA) — Obvious non-game/accessory/packaging listing
+- Wiimote Wii U Nintendo Originale, Nunchuck - Noir — Obvious non-game/accessory/packaging listing
