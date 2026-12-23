@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T17:25:16.929Z",
-    "sourceGeneratedAt": "2026-12-23T17:25:14.825Z",
+    "generatedAt": "2026-12-23T17:35:26.992Z",
+    "sourceGeneratedAt": "2026-12-23T17:35:25.898Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 376,
+    "evaluatedCount": 380,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "51392928869",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "51393493360",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 3,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,167 +38,6 @@
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11304221597",
-      "url": "https://www.vinted.pt/items/11304221597-jeu-animal-crossing-happy-home-designer-nintendo-3ds",
-      "title": "Jeu Animal Crossing Happy Home Designer Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 4,
-      "condition": "CIB",
-      "listingText": {
-        "completeness": "CIB",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "CIB",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 22,
-        "cashEur": 7,
-        "voucherEur": 10
-      },
-      "conservativeReferenceEur": 22,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1818,
-      "absoluteSpreadEur": 18,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 18.2% of the conservative reference (18.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11304221597",
-        "deltas": [
-          "condition-resolved",
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T17:25:14.825Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11304315841",
-      "url": "https://www.vinted.pt/items/11304315841-lot-de-4-jeux-nintendo-3ds-fifa-14-fifa-15-angry-birds-trilogy-lego-ninjago",
-      "title": "Lot de 4 jeux Nintendo 3DS : FIFA 14, FIFA 15, Angry Birds Trilogy, Lego Ninjago",
-      "platform": "3DS",
-      "askPrice": 5.99,
-      "condition": "Unknown",
-      "listingText": null,
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 19.13
-      },
-      "cex": {
-        "sellEur": 48,
-        "cashEur": 15,
-        "voucherEur": 21
-      },
-      "conservativeReferenceEur": 19.13,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.3131,
-      "absoluteSpreadEur": 13.14,
-      "score": 86,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 31.3% of the conservative reference (13.14 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Real bundle has full CeX and PriceCharting coverage."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11304315841",
-        "deltas": [
-          "bundle-components-changed",
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T17:25:14.825Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11304208018",
-      "url": "https://www.vinted.pt/items/11304208018-jeu-tomodachi-life-nintendo-3ds",
-      "title": "Jeu Tomodachi Life Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 9,
-      "condition": "CIB",
-      "listingText": {
-        "completeness": "CIB",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "CIB",
-        "selectedReferenceEur": 23.78
-      },
-      "cex": {
-        "sellEur": 40,
-        "cashEur": 14,
-        "voucherEur": 19
-      },
-      "conservativeReferenceEur": 23.78,
-      "conservativeReferenceSource": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.3785,
-      "absoluteSpreadEur": 14.78,
-      "score": 85,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 37.8% of the conservative reference (14.78 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11304208018",
-        "deltas": [
-          "condition-resolved",
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T17:25:14.825Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -244,6 +83,57 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-20T16:21:27.055Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11304221597",
+      "url": "https://www.vinted.pt/items/11304221597-jeu-animal-crossing-happy-home-designer-nintendo-3ds",
+      "title": "Jeu Animal Crossing Happy Home Designer Nintendo 3DS",
+      "platform": "3DS",
+      "askPrice": 4,
+      "condition": "CIB",
+      "listingText": {
+        "completeness": "CIB",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "CIB",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 22,
+        "cashEur": 7,
+        "voucherEur": 10
+      },
+      "conservativeReferenceEur": 22,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1818,
+      "absoluteSpreadEur": 18,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 18.2% of the conservative reference (18.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11304221597",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T17:25:14.825Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -562,6 +452,112 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11277164444",
+      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
+      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
+      "platform": "GBC",
+      "askPrice": 10.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 41.14
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 41.14,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2671,
+      "absoluteSpreadEur": 30.15,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11277164444",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-21T12:21:32.696Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

@@ -122,7 +122,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-21T23:32:49.764Z",
+      "fetchedAt": "2026-12-23T17:34:24.967Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro Game Stick 4K - 20.000 JOGOS ARCADE (ARTIGO NOVO)",
@@ -153,12 +153,12 @@
         "visualEvidence": [
           {
             "type": "console",
-            "label": "Game Stick Lite 4K Console Set",
+            "label": "Game Stick 4K Lite",
             "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 4,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1524,7 +1524,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:55.849Z",
+      "fetchedAt": "2026-12-23T17:32:38.787Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consolas Retro - Mini Arcade/Portátil - 240 Jogos (ARTIGOS NOVOS/SELADOS)",
@@ -2289,7 +2289,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:19.495Z",
+      "fetchedAt": "2026-12-23T17:32:09.253Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Stick Retro 64GB 4K + 10000 Jogos",
@@ -4921,7 +4921,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:21.941Z",
+      "fetchedAt": "2026-12-23T17:32:10.587Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro Nova Portátil com 15.000 jogos",
@@ -5168,7 +5168,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:46.926Z",
+      "fetchedAt": "2026-12-23T17:32:32.474Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Jogos para Wii (ou individual)",
@@ -5905,7 +5905,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:27.474Z",
+      "fetchedAt": "2026-12-23T17:33:07.059Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote CAIXAS + MANUAIS Game Boy Color e Game Boy Advance",
@@ -7518,7 +7518,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T11:31:14.813Z",
+      "fetchedAt": "2026-12-23T17:32:00.816Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola vintage retro com 620 jogos incluidos tipo NES super mario NOV",
@@ -7544,7 +7544,38 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Consola tipo NES 620 jogos",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Controladores NES",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -7565,9 +7596,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDJtbbL": {
@@ -7671,7 +7701,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:16.728Z",
+      "fetchedAt": "2026-12-23T17:32:05.885Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola 10000 jogos Retro (Arcade, Nintendo, PS1, Gameboy, Mega Drive)",
@@ -7952,7 +7982,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:34.833Z",
+      "fetchedAt": "2026-12-23T17:33:16.329Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Nintendo 64 Zelda Majoras Mask",
@@ -8265,7 +8295,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:24.625Z",
+      "fetchedAt": "2026-12-23T17:33:03.468Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "conjunto jogos nintendo gamecube 4",
@@ -8593,7 +8623,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:51.263Z",
+      "fetchedAt": "2026-12-23T17:32:33.196Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Grande Lote Retro - Gameboy, Nintendo 64, Sega MegaDrive & Saturn",
@@ -10895,7 +10925,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:12.994Z",
+      "fetchedAt": "2026-12-23T17:32:50.705Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro Portátil com 6000+ Jogos Clássicos 7 Emuladores NOVO",
@@ -11975,7 +12005,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T11:31:23.967Z",
+      "fetchedAt": "2026-12-23T17:33:13.462Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Castlevania game Boy advance",
@@ -12151,7 +12181,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:18.545Z",
+      "fetchedAt": "2026-12-23T17:32:07.322Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro com 10.000 jogos *Portes grátis*",
@@ -13499,7 +13529,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:36.509Z",
+      "fetchedAt": "2026-12-23T17:33:17.800Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto nintendo wii vermelho",
@@ -13857,7 +13887,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:02.420Z",
+      "fetchedAt": "2026-12-23T17:32:45.026Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Jogo Disney Infinity Wii",
@@ -14231,7 +14261,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:25.194Z",
+      "fetchedAt": "2026-12-23T17:32:13.840Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola jogos antigos retro 40000 jogos comandos sem fios PRODUTO NOVO",
@@ -15928,7 +15958,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:15.322Z",
+      "fetchedAt": "2026-12-23T17:32:54.388Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
@@ -16997,7 +17027,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:57.131Z",
+      "fetchedAt": "2026-12-23T17:32:40.196Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 - jogos novos para PC (também vendidos separadamente)",
@@ -18762,7 +18792,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:42.053Z",
+      "fetchedAt": "2026-12-23T17:32:27.474Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 jogos Game Boy Advance",
@@ -19276,7 +19306,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:39.138Z",
+      "fetchedAt": "2026-12-23T17:32:24.179Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "cartucho snes super nintendo 900 jogos",
@@ -27634,7 +27664,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:33.011Z",
+      "fetchedAt": "2026-12-23T17:33:10.901Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 comandos + emuelec 4.7 (78 consolas + 48206 jogos)",
@@ -27802,7 +27832,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:58.569Z",
+      "fetchedAt": "2026-12-23T17:32:41.908Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo Coleção de Varios Jogos",
@@ -27996,7 +28026,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:30.377Z",
+      "fetchedAt": "2026-12-23T17:33:07.407Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Khank K36 videogame portátil,16000 jogos, emulador para ps1/psp etc...",
@@ -28215,7 +28245,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:31.861Z",
+      "fetchedAt": "2026-12-23T17:33:10.339Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "43 Jogos ps2 e psone ps1 psx varios ( novos preços )",
@@ -28877,7 +28907,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:26.885Z",
+      "fetchedAt": "2026-12-23T17:32:15.728Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixas e manuais para 3 jogos GameCube versão americana",
@@ -29062,7 +29092,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:26.322Z",
+      "fetchedAt": "2026-12-23T17:33:03.933Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS lite + 500 Jogos",
@@ -29625,7 +29655,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:18.217Z",
+      "fetchedAt": "2026-12-23T17:32:57.016Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos Playstation 2",
@@ -64200,7 +64230,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:22.198Z",
+      "fetchedAt": "2026-12-23T17:32:12.229Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro SF3000 64GB – +24.000 Jogos – 14 Plataformas",
@@ -65897,7 +65927,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:15.845Z",
+      "fetchedAt": "2026-12-23T17:32:02.275Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola nes com 600 jogos",
@@ -66400,7 +66430,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T11:31:19.724Z",
+      "fetchedAt": "2026-12-23T17:32:53.958Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de jogos usb retro",
@@ -81955,7 +81985,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:52.721Z",
+      "fetchedAt": "2026-12-23T17:32:35.784Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Comandos conjunto consola WII Nunchuk esquerda direita NOVO",
@@ -82941,7 +82971,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:18.727Z",
+      "fetchedAt": "2026-12-23T17:32:57.987Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "[Usado] Conjunto de 2 Jogos Sega Saturn Japoneses",
@@ -86390,7 +86420,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-24T05:32:13.742Z",
+      "fetchedAt": "2026-12-23T17:32:36.162Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Pack Disney Infinity 1.0 Nintendo Wii + 7 Figuras + Extras (Excelente Estado)",
@@ -86438,7 +86468,7 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
     "IDJjP1b": {
@@ -86539,7 +86569,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-24T05:34:07.483Z",
+      "fetchedAt": "2026-12-23T17:32:46.577Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Logitech G G635 Conjunto de auscultadores e microfone acoplado Preto,",
@@ -86588,7 +86618,7 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
     "IDJFoSo": {
@@ -99566,7 +99596,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:21.476Z",
+      "fetchedAt": "2026-12-23T17:33:01.163Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 12 Jogos PS3 Originais (Far Cry 4, SEGA Mega Drive, FIFA Street, etc.)",
@@ -105498,7 +105528,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:20.766Z",
+      "fetchedAt": "2026-12-23T17:33:00.211Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "[Avariado] Conjunto de 4 Jogos Sega Master System 2",
@@ -106275,7 +106305,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:45.407Z",
+      "fetchedAt": "2026-12-23T17:32:28.130Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 4 jogos para Dreamcast",
@@ -108639,7 +108669,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:36.074Z",
+      "fetchedAt": "2026-12-23T17:32:21.020Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 Jogos Nintendo DS",
@@ -108703,7 +108733,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:41.186Z",
+      "fetchedAt": "2026-12-23T17:32:24.829Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos nintendo ds",
@@ -109469,7 +109499,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:09.277Z",
+      "fetchedAt": "2026-12-23T17:32:47.690Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção Skylanders",
@@ -110000,7 +110030,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:34.146Z",
+      "fetchedAt": "2026-12-23T17:32:18.949Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 2 Jogos Nintendo Ds",
@@ -152096,7 +152126,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:37.874Z",
+      "fetchedAt": "2026-12-23T17:33:19.893Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Portátil Retro X7 Plus (Ecrã 5.1\" + 8GB + Jogos Incluídos) – Nova",
@@ -167645,7 +167675,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:00.224Z",
+      "fetchedAt": "2026-12-23T17:32:43.440Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Balança wii - Fazer ginástica e exercício físico + oferta de 2 jogos",
@@ -168004,7 +168034,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:37.750Z",
+      "fetchedAt": "2026-12-23T17:32:21.905Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "8 Jogos Sega Saturn - Black Fire - Daytona USA - Virtua Cop 2",
@@ -176157,7 +176187,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:31:10.518Z",
+      "fetchedAt": "2026-12-23T17:32:50.461Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Pack Fitness e Nutrição",
@@ -176581,7 +176611,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:44.355Z",
+      "fetchedAt": "2026-12-23T17:32:30.221Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de Jogos Nintendo 3DS testados entre 3,49 e 9,99 cada",
@@ -192304,7 +192334,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T11:31:17.183Z",
+      "fetchedAt": "2026-12-23T17:32:04.012Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Retro AtGames Sega Mega Drive Classic + 2 Comandos Sem Fios (80 Jogos)",
@@ -198637,7 +198667,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T08:30:28.268Z",
+      "fetchedAt": "2026-12-23T17:32:17.366Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS - 15 jogos",
@@ -219412,7 +219442,7 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
       }
     },
     "IDJLUHm": {
@@ -225063,7 +225093,2762 @@
         "visualEvidenceStatus": "deferred",
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
+    },
+    "IDJLWLy": {
+      "detailSchemaVersion": 5,
+      "id": "IDJLWLy",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-ring-fit-adventure-conjunto-completo-com-caixa-original-IDJLWLy.html",
+      "title": "Nintendo Switch – Ring Fit Adventure – Conjunto Completo com Caixa Original",
+      "description": "Vendo jogo Ring Fit Adventure para Nintendo Switch, com todos os acessórios e caixa original. O conjunto inclui: * Jogo Ring Fit Adventure em formato físico. * Anel original Ring-Con. * Fita de fixação à perna (Leg Strap). * Caixa original do conjunto. Uma forma divertida e interativa de praticar exercício físico em casa, combinando fitness com videojogos e aventuras. Ideal para crianças e adultos, com diferentes níveis de dificuldade e exercícios adaptados à condição física de cada jogador. Venda do conjunto completo. Entrego em mãos na zona de Lisboa.",
+      "price": 43,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/56xk7121tjvz2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/56xk7121tjvz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4mran7eiypzl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lqsoz8nvvlxl3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/56xk7121tjvz2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:14.354Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo Switch – Ring Fit Adventure – Conjunto Completo com Caixa Original",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 43,
+        "currency": "EUR",
+        "description": "Vendo jogo Ring Fit Adventure para Nintendo Switch, com todos os acessórios e caixa original. O conjunto inclui: * Jogo Ring Fit Adventure em formato físico. * Anel original Ring-Con. * Fita de fixação à perna (Leg Strap). * Caixa original do conjunto. Uma forma divertida e interativa de praticar exercício físico em casa, combinando fitness com videojogos e aventuras. Ideal para crianças e adultos, com diferentes níveis de dificuldade e exercícios adaptados à condição física de cada jogador. Venda do conjunto completo. Entrego em mãos na zona de Lisboa.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/56xk7121tjvz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4mran7eiypzl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lqsoz8nvvlxl3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/56xk7121tjvz2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo Switch – Ring Fit Adventure – Conjunto Completo com Caixa Original",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDH0yyF": {
+      "detailSchemaVersion": 5,
+      "id": "IDH0yyF",
+      "url": "https://www.olx.pt/d/anuncio/jogos-wii-somente-5-da-foto-IDH0yyF.html",
+      "title": "Jogos Wii (somente 5 da foto)",
+      "description": "Vendo jogos Wii originais Cada 10€ Preço a combinar na compra de vários Lista de jogos disponíveis: - TWIN STRIKE - Operation Thunder (vendido) - SPACE CHIMPS - BIG BEACH SPORTS - LEGO HARRY POTTER (vendido) - LEGO INDIANA JONES 2 (vendido) - LEGO STAR WARS - The Complete Saga (vendido) - WALL.E - MADDEN NFL 08 - MANHUNT 2 (vendido) - BAKUGAN",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/1el53dyau0sx-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1el53dyau0sx-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1el53dyau0sx-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:21.461Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Wii (somente 5 da foto)",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo jogos Wii originais Cada 10€ Preço a combinar na compra de vários Lista de jogos disponíveis: - TWIN STRIKE - Operation Thunder (vendido) - SPACE CHIMPS - BIG BEACH SPORTS - LEGO HARRY POTTER (vendido) - LEGO INDIANA JONES 2 (vendido) - LEGO STAR WARS - The Complete Saga (vendido) - WALL.E - MADDEN NFL 08 - MANHUNT 2 (vendido) - BAKUGAN",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1el53dyau0sx-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1el53dyau0sx-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Wii (somente 5 da foto)",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDH5nmq": {
+      "detailSchemaVersion": 5,
+      "id": "IDH5nmq",
+      "url": "https://www.olx.pt/d/anuncio/jogos-wii-originais-IDH5nmq.html",
+      "title": "Jogos Wii originais",
+      "description": "Vende-se jogos Wii originais usados, em bom estado. Entrega em mão em custóias. Preço unitário.",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lcc5q7903jha2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lcc5q7903jha2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7mbkeh5pktq01-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lcc5q7903jha2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:23.109Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Wii originais",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vende-se jogos Wii originais usados, em bom estado. Entrega em mão em custóias. Preço unitário.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lcc5q7903jha2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7mbkeh5pktq01-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lcc5q7903jha2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Wii originais",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHFUZV": {
+      "detailSchemaVersion": 5,
+      "id": "IDHFUZV",
+      "url": "https://www.olx.pt/d/anuncio/jogos-wii-e-wii-u-IDHFUZV.html",
+      "title": "jogos Wii e Wii-U",
+      "description": "Semi novo pois foi muito pouco jogado, devido a aquisição de nova consola. A preço acrescem os portes se enviado por encomenda",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pco294c5mf8q-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pco294c5mf8q-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pco294c5mf8q-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:24.763Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "jogos Wii e Wii-U",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Semi novo pois foi muito pouco jogado, devido a aquisição de nova consola. A preço acrescem os portes se enviado por encomenda",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pco294c5mf8q-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pco294c5mf8q-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "jogos Wii e Wii-U",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHFW11": {
+      "detailSchemaVersion": 5,
+      "id": "IDHFW11",
+      "url": "https://www.olx.pt/d/anuncio/wii-e-wii-u-todos-os-jogos-disponvel-IDHFW11.html",
+      "title": "Wii e wii- U - todos os jogos disponível",
+      "description": "jogos em estado quase novo, por aquisição de nova consola. A preço, acrescem os portes se enviado por encomenda. 15€ individualmente; 70 € se comprados em conjunto",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/b0wt1pij6ia51-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b0wt1pij6ia51-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b0wt1pij6ia51-PT/image;s=1200x0;r=90"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:26.342Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Wii e wii- U - todos os jogos disponível",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "jogos em estado quase novo, por aquisição de nova consola. A preço, acrescem os portes se enviado por encomenda. 15€ individualmente; 70 € se comprados em conjunto",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b0wt1pij6ia51-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b0wt1pij6ia51-PT/image;s=1200x0;r=90"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Wii e wii- U - todos os jogos disponível",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHJEqf": {
+      "detailSchemaVersion": 5,
+      "id": "IDHJEqf",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-switch-monster-hunter-fifa-20-IDHJEqf.html",
+      "title": "Jogos Nintendo Switch Monster Hunter, Fifa 20",
+      "description": "Jogos Nintendo Switch Monster Hunter Rise, Fifa 20",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gwb4eyioiauv3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gwb4eyioiauv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l24nslaxhqf32-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gwb4eyioiauv3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:27.577Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo Switch Monster Hunter, Fifa 20",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Jogos Nintendo Switch Monster Hunter Rise, Fifa 20",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gwb4eyioiauv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l24nslaxhqf32-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gwb4eyioiauv3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo Switch Monster Hunter, Fifa 20",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHoAb8": {
+      "detailSchemaVersion": 5,
+      "id": "IDHoAb8",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-jogos-em-caixa-IDHoAb8.html",
+      "title": "Nintendo DS - jogos - em caixa",
+      "description": "Mário kart, New Super Mário Bros e Super Mário DS, já vendidos. Vendo restantes . Veja igualmente os meus outros anúncios disponíveis.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ejph9iv9cy85-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ejph9iv9cy85-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ou1532jqs6171-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ejph9iv9cy85-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:31.335Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo DS - jogos - em caixa",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Mário kart, New Super Mário Bros e Super Mário DS, já vendidos. Vendo restantes . Veja igualmente os meus outros anúncios disponíveis.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ejph9iv9cy85-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ou1532jqs6171-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ejph9iv9cy85-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo DS - jogos - em caixa",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHoJgX": {
+      "detailSchemaVersion": 5,
+      "id": "IDHoJgX",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDHoJgX.html",
+      "title": "Jogos Nintendo DS",
+      "description": "Jogos para a Nintendo DS em ótimo estado e alguns nunca usados 1 jogo = 5€ Se levar 5 ou mais faço desconto de 20% Exemplo: 5 jogos = 20€",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/f50ytfs299713-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f50ytfs299713-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qhidgjs4mc6p-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/12g7dva8wc2q-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v12ffloqziww1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f50ytfs299713-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:30.795Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Jogos para a Nintendo DS em ótimo estado e alguns nunca usados 1 jogo = 5€ Se levar 5 ou mais faço desconto de 20% Exemplo: 5 jogos = 20€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f50ytfs299713-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qhidgjs4mc6p-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/12g7dva8wc2q-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v12ffloqziww1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f50ytfs299713-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 5,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHYK8o": {
+      "detailSchemaVersion": 5,
+      "id": "IDHYK8o",
+      "url": "https://www.olx.pt/d/anuncio/jogos-para-nintendo-ds-IDHYK8o.html",
+      "title": "Jogos para Nintendo DS",
+      "description": "Jogos para Nintendo DS. Imagina ser uma estilista, Little Pet Shops e Idade do Gelo 3. Venda em separado ou conjunto.",
+      "price": 3,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uvyjeuul6jst2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uvyjeuul6jst2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qjzazonivel82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uvyjeuul6jst2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:33.695Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos para Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 3,
+        "currency": "EUR",
+        "description": "Jogos para Nintendo DS. Imagina ser uma estilista, Little Pet Shops e Idade do Gelo 3. Venda em separado ou conjunto.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uvyjeuul6jst2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qjzazonivel82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uvyjeuul6jst2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos para Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDI3jPf": {
+      "detailSchemaVersion": 5,
+      "id": "IDI3jPf",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDI3jPf.html",
+      "title": "Jogos Nintendo DS",
+      "description": "Jogos para Nintendo DS. Já utilizados mas em perfeito estado. Valor definido para os 5 jogos apresentados na imagem mas também à venda de forma individual.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/keowe94tuwt91-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/keowe94tuwt91-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tijo9is7yxye1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/keowe94tuwt91-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:34.551Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Jogos para Nintendo DS. Já utilizados mas em perfeito estado. Valor definido para os 5 jogos apresentados na imagem mas também à venda de forma individual.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/keowe94tuwt91-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tijo9is7yxye1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/keowe94tuwt91-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 5,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDItNWN": {
+      "detailSchemaVersion": 5,
+      "id": "IDItNWN",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-wii-super-mario-bros-mario-sonic-mario-party-IDItNWN.html",
+      "title": "Jogos Nintendo WII Super Mario Bros / Mario & Sonic / Mario party",
+      "description": "Vendo varios jogos para Nintendo WII alguns deles bastante raros. Todos se encontram em óptimo estado de conservação e a funcionar na perfeição. - Disney Sing It - 5€ - Mario & Sonic jogos olímpicos de inverno - 15€ - Just Dance 4 - 10€ - New Super Mario Bros. - 25€ - Animal Crossing Let's go to the city - 13€ - Super Mario Galaxy 2 - 22€ - Mario & Sonic jogos olímpicos de Londres 2012 - 15€ - Mario Kart WII - 20€ - Mario Party 9 - 28€ - Bratz the Movie - 8€ - Rabbids go home - 4€ - My Vet Practice Marine Patrol - 5€ - U Draw Studio Artista Al Instante - 1€ - WII Party - 27€ - Spectrobes origins - 4€ - Big Beach Sports 2 - 4€ - Super Star Kartz - 4€ - Just Dance 2014 - 12€ - Disney Princess enchanted journey - 10€ Vendo em local a combinar. Envio para todo o pais com portes a cargo do comprador.",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/9jhw1clv8sdn2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9jhw1clv8sdn2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wchd3rjokk2o2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k9n5lr6k5ts82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/snhhry47gqdc-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4xuquopgvts13-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9jhw1clv8sdn2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:37.007Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo WII Super Mario Bros / Mario & Sonic / Mario party",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo varios jogos para Nintendo WII alguns deles bastante raros. Todos se encontram em óptimo estado de conservação e a funcionar na perfeição. - Disney Sing It - 5€ - Mario & Sonic jogos olímpicos de inverno - 15€ - Just Dance 4 - 10€ - New Super Mario Bros. - 25€ - Animal Crossing Let's go to the city - 13€ - Super Mario Galaxy 2 - 22€ - Mario & Sonic jogos olímpicos de Londres 2012 - 15€ - Mario Kart WII - 20€ - Mario Party 9 - 28€ - Bratz the Movie - 8€ - Rabbids go home - 4€ - My Vet Practice Marine Patrol - 5€ - U Draw Studio Artista Al Instante - 1€ - WII Party - 27€ - Spectrobes origins - 4€ - Big Beach Sports 2 - 4€ - Super Star Kartz - 4€ - Just Dance 2014 - 12€ - Disney Princess enchanted journey - 10€ Vendo em local a combinar. Envio para todo o pais com portes a cargo do comprador.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9jhw1clv8sdn2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wchd3rjokk2o2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k9n5lr6k5ts82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/snhhry47gqdc-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4xuquopgvts13-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9jhw1clv8sdn2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo WII Super Mario Bros / Mario & Sonic / Mario party",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHsjPl": {
+      "detailSchemaVersion": 5,
+      "id": "IDHsjPl",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-e-3ds-IDHsjPl.html",
+      "title": "Jogos Nintendo DS e 3DS",
+      "description": "Vendo em separado jogos para consola DS e 3DS com caixa e manuais. Bom estado. Cada jogo : 10€.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/wz3clkiiba-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wz3clkiiba-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x350rij484r8-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wz3clkiiba-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:40.092Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS e 3DS",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo em separado jogos para consola DS e 3DS com caixa e manuais. Bom estado. Cada jogo : 10€.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wz3clkiiba-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x350rij484r8-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wz3clkiiba-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS e 3DS",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDIPj4b": {
+      "detailSchemaVersion": 5,
+      "id": "IDIPj4b",
+      "url": "https://www.olx.pt/d/anuncio/jogo-pokemon-sapphire-gameboy-color-advance-sp-IDIPj4b.html",
+      "title": "Jogo pokemon sapphire gameboy color advance SP",
+      "description": "Vendo jogo pokemon sapphira Inglês A funcionar 100% Para a gameboy color, advance, SP Além deste jogo tenho os pokemon red, crystal, gold, yellow, green, blue, silver, fire red, leafgreen, emerald e ruby",
+      "price": 14,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2h7pr96p5i3i2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2h7pr96p5i3i2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/as1jk629co3v3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2h7pr96p5i3i2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:40.805Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogo pokemon sapphire gameboy color advance SP",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 14,
+        "currency": "EUR",
+        "description": "Vendo jogo pokemon sapphira Inglês A funcionar 100% Para a gameboy color, advance, SP Além deste jogo tenho os pokemon red, crystal, gold, yellow, green, blue, silver, fire red, leafgreen, emerald e ruby",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2h7pr96p5i3i2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/as1jk629co3v3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2h7pr96p5i3i2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogo pokemon sapphire gameboy color advance SP",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDEwZ5M": {
+      "detailSchemaVersion": 5,
+      "id": "IDEwZ5M",
+      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-advance-IDEwZ5M.html",
+      "title": "jogos gameboy advance",
+      "description": "Jogo beyblade 15€, 3 jogos 10€ cada.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m7v9zfn46aby1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m7v9zfn46aby1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m7v9zfn46aby1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:43.728Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "jogos gameboy advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Jogo beyblade 15€, 3 jogos 10€ cada.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m7v9zfn46aby1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m7v9zfn46aby1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 10,
+          "materialFromPhotos": false,
+          "statedCount": 3,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "jogos gameboy advance",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 10 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDFPlTL": {
+      "detailSchemaVersion": 5,
+      "id": "IDFPlTL",
+      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-ps2-IDFPlTL.html",
+      "title": "jogos Playstation Ps2",
+      "description": "tenho para venda os jogos da ps2 Playstation 2 Sonic Gems Collection Garfield Al rescate de Arlene Tony Hawk's Downhill Jam NBA 2k12 Jeep Thrills Cabela's Dangerous Hunts Syberia II SCAR Squadra Corse Alfa Romeo",
+      "price": 8,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/od0whnn76076-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/od0whnn76076-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v6udv02824xe1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hcchdjfkweee2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/93jyd9y24lf82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t6ew7dl3m2452-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/od0whnn76076-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:43.950Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "jogos Playstation Ps2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 8,
+        "currency": "EUR",
+        "description": "tenho para venda os jogos da ps2 Playstation 2 Sonic Gems Collection Garfield Al rescate de Arlene Tony Hawk's Downhill Jam NBA 2k12 Jeep Thrills Cabela's Dangerous Hunts Syberia II SCAR Squadra Corse Alfa Romeo",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/od0whnn76076-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v6udv02824xe1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hcchdjfkweee2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/93jyd9y24lf82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t6ew7dl3m2452-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/od0whnn76076-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "jogos Playstation Ps2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDGOItM": {
+      "detailSchemaVersion": 5,
+      "id": "IDGOItM",
+      "url": "https://www.olx.pt/d/anuncio/3-caixas-e-manuais-de-jogos-nintendo-3ds-verso-americana-IDGOItM.html",
+      "title": "3 caixas e manuais de jogos Nintendo 3DS versão americana.",
+      "description": "Tenho para venda um conjunto de 3 caixas e respectivos manuais e flyers para jogos 3DS versão americana. Os jogos não estão incluídos. São elas: - Super Smash Bros - Animal Crossing - Mario Kart 7 com sleeve de cartão. ATENÇÃO: As caixas do Pokemon X e Pokemon Omega Ruby já foram vendidas Entrego em mãos em Vila do Conde ou envio em correio registado com portes a cargo do comprador após transferência bancária.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/b035us0zuul91-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b035us0zuul91-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x7wxcvh3qaa93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dmavzff0r3tr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b035us0zuul91-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:46.619Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "3 caixas e manuais de jogos Nintendo 3DS versão americana.",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Tenho para venda um conjunto de 3 caixas e respectivos manuais e flyers para jogos 3DS versão americana. Os jogos não estão incluídos. São elas: - Super Smash Bros - Animal Crossing - Mario Kart 7 com sleeve de cartão. ATENÇÃO: As caixas do Pokemon X e Pokemon Omega Ruby já foram vendidas Entrego em mãos em Vila do Conde ou envio em correio registado com portes a cargo do comprador após transferência bancária.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b035us0zuul91-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x7wxcvh3qaa93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dmavzff0r3tr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b035us0zuul91-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "packaging-only",
+            "label": "Animal Crossing: New Leaf case and manual",
+            "platform": "3DS",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "packaging-only",
+            "label": "Mario Kart 7 case and manual",
+            "platform": "3DS",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "packaging-only",
+            "label": "Super Smash Bros. for Nintendo 3DS case and manual",
+            "platform": "3DS",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "packaging-only",
+            "label": "Pokemon X case and manual",
+            "platform": "3DS",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "packaging-only",
+            "label": "Pokemon Omega Ruby case and manual",
+            "platform": "3DS",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "3 caixas e manuais de jogos Nintendo 3DS versão americana.",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDGyxMa": {
+      "detailSchemaVersion": 5,
+      "id": "IDGyxMa",
+      "url": "https://www.olx.pt/d/anuncio/pelcula-protetora-de-ecr-para-gameboy-advance-sp-3-unidades-novo-IDGyxMa.html",
+      "title": "Película Protetora de Ecrã para Gameboy Advance SP (3 unidades) - Novo",
+      "description": "Vendo 3 películas para proteger o ecrã do Game Boy Advance SP. As películas estão novas e vão com instruções de aplicação. A película é super transparente, de fácil aplicação e tem as dimensões perfeitas para o ecrã. Veja as fotografias em que uma película igual está aplicada num Gameboy Advance SP. Produto feito na Alemanha. O preço inclui as 3 películas. Entrego em mãos em Foros de Vale de Figueira. Por mais 5€ entrego pessoalmente em Montemor-o-Novo. Envio também por correio com pré-pagamento por transferência bancária (custo de envio: 5€).",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/iw4qzw9mhct61-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iw4qzw9mhct61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ae5ccxy6pl1d-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rrlsyrvdmvfo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9valezalxbrj-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ffgqprxfpnev2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iw4qzw9mhct61-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:47.698Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Película Protetora de Ecrã para Gameboy Advance SP (3 unidades) - Novo",
+        "advertisedPlatform": "GBA SP",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo 3 películas para proteger o ecrã do Game Boy Advance SP. As películas estão novas e vão com instruções de aplicação. A película é super transparente, de fácil aplicação e tem as dimensões perfeitas para o ecrã. Veja as fotografias em que uma película igual está aplicada num Gameboy Advance SP. Produto feito na Alemanha. O preço inclui as 3 películas. Entrego em mãos em Foros de Vale de Figueira. Por mais 5€ entrego pessoalmente em Montemor-o-Novo. Envio também por correio com pré-pagamento por transferência bancária (custo de envio: 5€).",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iw4qzw9mhct61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ae5ccxy6pl1d-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rrlsyrvdmvfo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9valezalxbrj-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ffgqprxfpnev2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iw4qzw9mhct61-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Película Protetora de Ecrã para Gameboy Advance SP (3 unidades) - Novo",
+          "advertisedPlatform": "GBA SP",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHcB7G": {
+      "detailSchemaVersion": 5,
+      "id": "IDHcB7G",
+      "url": "https://www.olx.pt/d/anuncio/jogos-game-boy-chase-h-q-revenge-of-the-gator-e-double-dribble-5-on-5-IDHcB7G.html",
+      "title": "Jogos game boy Chase H.Q, Revenge of the Gator e Double Dribble 5 on 5",
+      "description": "Vendo jogos para game boy Chase H.Q., Revenge of the Gator e Double Dribble 5 on 5 a funcionar normalmente. Oferta de caixa conforme disponiblidade. Ver meu outro jogo game boy Desert Strike: Return of the Gulf. Na compra de mais de um faço atenção no valor. O valor é do conjunto. Cada jogo tem o valor de 6,5€. Entrego em mãos na zona de Almada e alguns arredores ou envio por CTT para qualquer zona do país.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/rajwm8ute0n92-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rajwm8ute0n92-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t8ujhwm34ltr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rajwm8ute0n92-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:49.903Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos game boy Chase H.Q, Revenge of the Gator e Double Dribble 5 on 5",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vendo jogos para game boy Chase H.Q., Revenge of the Gator e Double Dribble 5 on 5 a funcionar normalmente. Oferta de caixa conforme disponiblidade. Ver meu outro jogo game boy Desert Strike: Return of the Gulf. Na compra de mais de um faço atenção no valor. O valor é do conjunto. Cada jogo tem o valor de 6,5€. Entrego em mãos na zona de Almada e alguns arredores ou envio por CTT para qualquer zona do país.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rajwm8ute0n92-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t8ujhwm34ltr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rajwm8ute0n92-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos game boy Chase H.Q, Revenge of the Gator e Double Dribble 5 on 5",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHdTHf": {
+      "detailSchemaVersion": 5,
+      "id": "IDHdTHf",
+      "url": "https://www.olx.pt/d/anuncio/jogos-wii-wii-u-nintendo-originais-completos-verso-pt-IDHdTHf.html",
+      "title": "Jogos Wii/Wii U Nintendo (Originais,Completos,Versão PT)",
+      "description": "12 Jogos Originais Nintendo Wii/Wii U Versão PT Completos Limpos Testados LISTA JOGOS: Super Mario Galaxy: 20€ Mario Party 8: 20€ Mario Party 9: 25€ Mario Kart Wii: 20€ Mario & Sonic Jogos Olimpicos Londres 2012: 15€ Super Mario Galaxy 2: 20€ Super Mario Bros.: 20€ Wii Sports Resort: 10€ Sonic Secret Rings: 15€ Donkey kong: 20€ Sonic Unleschead: 15€ Wii Party: 20€ •••••••••••••••••••••••••••••••••••• NOTA:\"Compre com CONFIANÇA,se o artigo não funcionar fazemos a troca ou a devolução do dinheiro na totalidade\" ↔️ ENTREGA EM MÃO: -Braga/Famalicão/Guimarães/Barcelos ↔️ ENVIO VIA CTT: -Correio Normal: 2.35€ -Correio Azul: 3.90€ -Correio Registado: 5.40€ ↔️ PAGAMENTO: -Transferência Bancária -Mbway -Dinheiro Veja por favor os nossos outros ANÚNCIOS!!! Alguma dúvida ou ajuda disponha por favor, Obrigado atenciosamente!!!",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/o4z1ndhx4dns-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o4z1ndhx4dns-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4lwrurpgw28c3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6ni9d8vfifsv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g4khb5lnl5933-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o4y8xxvkohgb-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o4z1ndhx4dns-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:50.710Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Wii/Wii U Nintendo (Originais,Completos,Versão PT)",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "12 Jogos Originais Nintendo Wii/Wii U Versão PT Completos Limpos Testados LISTA JOGOS: Super Mario Galaxy: 20€ Mario Party 8: 20€ Mario Party 9: 25€ Mario Kart Wii: 20€ Mario & Sonic Jogos Olimpicos Londres 2012: 15€ Super Mario Galaxy 2: 20€ Super Mario Bros.: 20€ Wii Sports Resort: 10€ Sonic Secret Rings: 15€ Donkey kong: 20€ Sonic Unleschead: 15€ Wii Party: 20€ •••••••••••••••••••••••••••••••••••• NOTA:\"Compre com CONFIANÇA,se o artigo não funcionar fazemos a troca ou a devolução do dinheiro na totalidade\" ↔️ ENTREGA EM MÃO: -Braga/Famalicão/Guimarães/Barcelos ↔️ ENVIO VIA CTT: -Correio Normal: 2.35€ -Correio Azul: 3.90€ -Correio Registado: 5.40€ ↔️ PAGAMENTO: -Transferência Bancária -Mbway -Dinheiro Veja por favor os nossos outros ANÚNCIOS!!! Alguma dúvida ou ajuda disponha por favor, Obrigado atenciosamente!!!",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o4z1ndhx4dns-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4lwrurpgw28c3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6ni9d8vfifsv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g4khb5lnl5933-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o4y8xxvkohgb-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o4z1ndhx4dns-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 12,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Wii/Wii U Nintendo (Originais,Completos,Versão PT)",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHFYbS": {
+      "detailSchemaVersion": 5,
+      "id": "IDHFYbS",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps4-ps-vita-nintendo-3ds-10-cada-IDHFYbS.html",
+      "title": "Jogos Ps4/PS vita/Nintendo 3ds 10€ cada",
+      "description": "Jogos Ps4: FIFA 15 FIFA 16 FIFA 17 FIFA 18 FIFA 19 Farcry 4 Farcry 5 Assassin's Creed unity Assassin's Creed Syndicate Assassin's Creed black Flag Skylanders trap team ( personagens podem ser comprados separadamente) Call of duty black ops 3 GTA 5 Dirt rally Legend edition ( inclui documentário de Cólon McRae) Mortal Kombat X le tour de France 2017 Minecraft Nintendo 3ds: Mario kart 7 Mario party island tour PS vita: Minecraft Invizimals a aliança Invizimals a resistência Loney tunes galatic sports",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fufh3y9w7xh93-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fufh3y9w7xh93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fufh3y9w7xh93-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:52.882Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Ps4/PS vita/Nintendo 3ds 10€ cada",
+        "advertisedPlatform": "PS4",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Jogos Ps4: FIFA 15 FIFA 16 FIFA 17 FIFA 18 FIFA 19 Farcry 4 Farcry 5 Assassin's Creed unity Assassin's Creed Syndicate Assassin's Creed black Flag Skylanders trap team ( personagens podem ser comprados separadamente) Call of duty black ops 3 GTA 5 Dirt rally Legend edition ( inclui documentário de Cólon McRae) Mortal Kombat X le tour de France 2017 Minecraft Nintendo 3ds: Mario kart 7 Mario party island tour PS vita: Minecraft Invizimals a aliança Invizimals a resistência Loney tunes galatic sports",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fufh3y9w7xh93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fufh3y9w7xh93-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Ps4/PS vita/Nintendo 3ds 10€ cada",
+          "advertisedPlatform": "PS4",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHhtOd": {
+      "detailSchemaVersion": 5,
+      "id": "IDHhtOd",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-avatar-e-carros-IDHhtOd.html",
+      "title": "Jogos nintendo Ds (Avatar e Carros)",
+      "description": "Vendo por não usar a muito tempo Dois jogos de nintendo da mais uma capa com capacidade de carregar 16 jogos",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hh0ej21h9nyd1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hh0ej21h9nyd1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zcr5a1zbp2ns-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pk0mpqy8tjmb3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hh0ej21h9nyd1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:53.559Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos nintendo Ds (Avatar e Carros)",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo por não usar a muito tempo Dois jogos de nintendo da mais uma capa com capacidade de carregar 16 jogos",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hh0ej21h9nyd1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zcr5a1zbp2ns-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pk0mpqy8tjmb3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hh0ej21h9nyd1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 16,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos nintendo Ds (Avatar e Carros)",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHiFLQ": {
+      "detailSchemaVersion": 5,
+      "id": "IDHiFLQ",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDHiFLQ.html",
+      "title": "Jogos Nintendo DS",
+      "description": "Estou a vender jogos para a Nintendo DS, todos em bom estado de conservação. Vendo cada jogo a 5€. Entrego em mãos nas zonas de Lisboa, Oeiras e Cascais, ou envio através de CTT. Lista de jogos disponíveis: • PES 2008 • Herbie • BOLT • Gormiti • Harry Potter e a Ordem da Fénix • Guinness World Records",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hptowqc6dut23-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hptowqc6dut23-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hptowqc6dut23-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:55.874Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Estou a vender jogos para a Nintendo DS, todos em bom estado de conservação. Vendo cada jogo a 5€. Entrego em mãos nas zonas de Lisboa, Oeiras e Cascais, ou envio através de CTT. Lista de jogos disponíveis: • PES 2008 • Herbie • BOLT • Gormiti • Harry Potter e a Ordem da Fénix • Guinness World Records",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hptowqc6dut23-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hptowqc6dut23-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHyq43": {
+      "detailSchemaVersion": 5,
+      "id": "IDHyq43",
+      "url": "https://www.olx.pt/d/anuncio/jogos-para-a-nintendo-3ds-IDHyq43.html",
+      "title": "Jogos para a nintendo 3DS",
+      "description": "Vendo jogos para a nintendo 3DS em otimo estado, 10€ cada jogo. Entrego em mãos em Vila Franca de Xira Envio por correio normal ou registado",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/g55reqd0kez32-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g55reqd0kez32-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g55reqd0kez32-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:56.916Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos para a nintendo 3DS",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo jogos para a nintendo 3DS em otimo estado, 10€ cada jogo. Entrego em mãos em Vila Franca de Xira Envio por correio normal ou registado",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g55reqd0kez32-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g55reqd0kez32-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": 10,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos para a nintendo 3DS",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 10 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDI0yOW": {
+      "detailSchemaVersion": 5,
+      "id": "IDI0yOW",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps4-ps3-e-ps2-novos-e-selados-IDI0yOW.html",
+      "title": "Jogos PS4, PS3 e PS2 novos e selados",
+      "description": "Para venda os seguintes jogos PS4, PS3 e PS2: Tomb Raider: Definitive Edition PS4 -10€ Novo e embalado (vendido) Shadows of Tomb Raider: Definitive Edition PS4 -15€ Novo e embalado (vendido) Rise of the Tomb Raider: 20th year celebration PS4 -20€ Novo e embalado Dragon Ball Fighter Z PS4 - 15€ Novo e embalado (vendido) Dragon Ball Z KAKAROT PS4 - 15€ usado [vendido] No Man's Sky PS4 - 20€ Novo e embalado (vendido) FIFA 20 PS4 - 5€ (vendido) Mortal Kombat 11 Ultimate Edition PS4 - 35€ Novo Little Nightmares Six edition PS4 - 35€ Novo e embalado (vendido) Little Nightmares II Tv edition PS4 - 35€ Novo e embalado (vendido) For Honor Deluxe Edition PS4 - 15€ Usado Kingdom Heart PS2 - 15€ Novo e embalado (vendido) Kingdom Heart II PS2 - 15€ Novo e embalado (vendido) Kingdom Heart 1.5 PS3 - 10€ Usado Kingdom Heart 2.5 PS3 - 10€ Novo e embalado Entrego em mãos na zona de Matosinhos",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fj6wu26rwonx2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fj6wu26rwonx2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fj6wu26rwonx2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:58.704Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos PS4, PS3 e PS2 novos e selados",
+        "advertisedPlatform": "PS4",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Para venda os seguintes jogos PS4, PS3 e PS2: Tomb Raider: Definitive Edition PS4 -10€ Novo e embalado (vendido) Shadows of Tomb Raider: Definitive Edition PS4 -15€ Novo e embalado (vendido) Rise of the Tomb Raider: 20th year celebration PS4 -20€ Novo e embalado Dragon Ball Fighter Z PS4 - 15€ Novo e embalado (vendido) Dragon Ball Z KAKAROT PS4 - 15€ usado [vendido] No Man's Sky PS4 - 20€ Novo e embalado (vendido) FIFA 20 PS4 - 5€ (vendido) Mortal Kombat 11 Ultimate Edition PS4 - 35€ Novo Little Nightmares Six edition PS4 - 35€ Novo e embalado (vendido) Little Nightmares II Tv edition PS4 - 35€ Novo e embalado (vendido) For Honor Deluxe Edition PS4 - 15€ Usado Kingdom Heart PS2 - 15€ Novo e embalado (vendido) Kingdom Heart II PS2 - 15€ Novo e embalado (vendido) Kingdom Heart 1.5 PS3 - 10€ Usado Kingdom Heart 2.5 PS3 - 10€ Novo e embalado Entrego em mãos na zona de Matosinhos",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fj6wu26rwonx2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fj6wu26rwonx2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos PS4, PS3 e PS2 novos e selados",
+          "advertisedPlatform": "PS4",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDIBHLC": {
+      "detailSchemaVersion": 5,
+      "id": "IDIBHLC",
+      "url": "https://www.olx.pt/d/anuncio/jogos-game-boy-dmg-ler-descio-IDIBHLC.html",
+      "title": "Jogos Game Boy DMG - Ler descição",
+      "description": "Todos os jogos funcionam, alguns podem conter a label com desgaste, o cartucho pode ter sujidade e marcas de uso. As caixas protetoras da maioria dos jogos não são originais. Posso enviar fotos individuais se necessário. Duck Tales - 20€ Game & Watch Gallery 2 - 10€ Golf - 15€ International Superstar Soccer - 10€ Soccer Elite - 15€ (com manual em alemão) Tennis - 12€ Yoshi - 18€",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/djmc4qh9elrk-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/djmc4qh9elrk-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/djmc4qh9elrk-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:33:59.950Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Game Boy DMG - Ler descição",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Todos os jogos funcionam, alguns podem conter a label com desgaste, o cartucho pode ter sujidade e marcas de uso. As caixas protetoras da maioria dos jogos não são originais. Posso enviar fotos individuais se necessário. Duck Tales - 20€ Game & Watch Gallery 2 - 10€ Golf - 15€ International Superstar Soccer - 10€ Soccer Elite - 15€ (com manual em alemão) Tennis - 12€ Yoshi - 18€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/djmc4qh9elrk-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/djmc4qh9elrk-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Game Boy DMG - Ler descição",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDIn2Qf": {
+      "detailSchemaVersion": 5,
+      "id": "IDIn2Qf",
+      "url": "https://www.olx.pt/d/anuncio/jogos-colecionador-game-boy-IDIn2Qf.html",
+      "title": "Jogos colecionador game boy",
+      "description": "Jogos clássicos game Boy classico megamen e soldado universal Os jogos são de coleccionador podem facilmente ser vendidos aos dobro do preço , 25 cada um",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hmwf21nyfl0o2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hmwf21nyfl0o2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wtsmslqtv4ym2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hmwf21nyfl0o2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:01.968Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos colecionador game boy",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Jogos clássicos game Boy classico megamen e soldado universal Os jogos são de coleccionador podem facilmente ser vendidos aos dobro do preço , 25 cada um",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hmwf21nyfl0o2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wtsmslqtv4ym2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hmwf21nyfl0o2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": 25,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos colecionador game boy",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 25 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJ1PkT": {
+      "detailSchemaVersion": 5,
+      "id": "IDJ1PkT",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps1-sem-capa-IDJ1PkT.html",
+      "title": "Jogos ps1 sem capa",
+      "description": "Vendo 2 jogos da PS1 sem capa. 15€. Se for para enviar acresce portes de CTT. Pagamento é por mbway",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vrd1qjn3aoet-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vrd1qjn3aoet-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l81ib1sg4hpd-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vrd1qjn3aoet-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:02.962Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos ps1 sem capa",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vendo 2 jogos da PS1 sem capa. 15€. Se for para enviar acresce portes de CTT. Pagamento é por mbway",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vrd1qjn3aoet-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l81ib1sg4hpd-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vrd1qjn3aoet-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "capa"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "TOCA 2 Touring Cars",
+            "platform": "PS1",
+            "edition": "Bestsellers",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PS One Kids Autumn 2000",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "TOCA 2 Touring Cars",
+            "platform": "PS1",
+            "edition": "Bestsellers",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos ps1 sem capa",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDJ4RID": {
+      "detailSchemaVersion": 5,
+      "id": "IDJ4RID",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-IDJ4RID.html",
+      "title": "Jogos Nintendo Wii U",
+      "description": "Vários jogos para Nintendo Wii U disponíveis. Escolha entre uma variedade de títulos para desfrutar de horas de diversão. Ótima forma de melhorar a sua coleção de jogos. Tudo em óptimo estado de conservação. Cada jogo 15€, tirando o Super Smashbros wii u que é 20€ e o New Super Mário Bros.Wii & Wii U 20€ cada Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Obrigado",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gbegl9i2meor3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gbegl9i2meor3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4vjywwjtlz8w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gbegl9i2meor3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:04.981Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo Wii U",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vários jogos para Nintendo Wii U disponíveis. Escolha entre uma variedade de títulos para desfrutar de horas de diversão. Ótima forma de melhorar a sua coleção de jogos. Tudo em óptimo estado de conservação. Cada jogo 15€, tirando o Super Smashbros wii u que é 20€ e o New Super Mário Bros.Wii & Wii U 20€ cada Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Obrigado",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gbegl9i2meor3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4vjywwjtlz8w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gbegl9i2meor3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 20,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo Wii U",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 20 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJ86i4": {
+      "detailSchemaVersion": 5,
+      "id": "IDJ86i4",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-wii-3-80-IDJ86i4.html",
+      "title": "Jogos Nintendo Wii €3,80",
+      "description": "jogos originais Nintendo Wii (PAL), todos testados e em bom estado. Preço unitário: 3,80 € cada. Entrega em mão na zona de Aveiro ou envio por correio CTT expresso €3,50. Lista de títulos disponíveis: - Just Dance 2 - Just Dance 4 - Just Dance 2015 (Wii U) - Just Dance 2016 - Zumba Fitness - Wii Fit - UFC Trainer - The X Factor - Michael Jackson: The Experience - Disney Infinity - Skylanders Giants - SpongeBob Atlantis SquarePantis - SpongeBob & Friends: Attack of the Toybots - Raving Rabbids: Travel in Time - Rabbids Go Home - Rayman Raving Rabbids: Retour Vers Le Passé - Family Trainer: Treasure Adventure - Puzzle Adventures - Neopets Puzzle Adventure - Rubik’s Puzzle World - Rapala Pro Bass Fishing - Rally Racer - NASCAR - FaceBreaker KO Party - North American Hunting Extravaganza - The Sims 3 - FIFA 09, FIFA 10, FIFA 11, FIFA 13 - PES 2008, PES 2011",
+      "price": 3.8,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/l249oihddeme-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l249oihddeme-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r7ebiyyu0b8y1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l60w58yuqd9b3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lkn2x3p4e2k51-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3gg98gzs4iy8-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l249oihddeme-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:06.780Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo Wii €3,80",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 3.8,
+        "currency": "EUR",
+        "description": "jogos originais Nintendo Wii (PAL), todos testados e em bom estado. Preço unitário: 3,80 € cada. Entrega em mão na zona de Aveiro ou envio por correio CTT expresso €3,50. Lista de títulos disponíveis: - Just Dance 2 - Just Dance 4 - Just Dance 2015 (Wii U) - Just Dance 2016 - Zumba Fitness - Wii Fit - UFC Trainer - The X Factor - Michael Jackson: The Experience - Disney Infinity - Skylanders Giants - SpongeBob Atlantis SquarePantis - SpongeBob & Friends: Attack of the Toybots - Raving Rabbids: Travel in Time - Rabbids Go Home - Rayman Raving Rabbids: Retour Vers Le Passé - Family Trainer: Treasure Adventure - Puzzle Adventures - Neopets Puzzle Adventure - Rubik’s Puzzle World - Rapala Pro Bass Fishing - Rally Racer - NASCAR - FaceBreaker KO Party - North American Hunting Extravaganza - The Sims 3 - FIFA 09, FIFA 10, FIFA 11, FIFA 13 - PES 2008, PES 2011",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l249oihddeme-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r7ebiyyu0b8y1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l60w58yuqd9b3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lkn2x3p4e2k51-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3gg98gzs4iy8-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l249oihddeme-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 3.8,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo Wii €3,80",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 3.8 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJeQ6C": {
+      "detailSchemaVersion": 5,
+      "id": "IDJeQ6C",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-ler-descrio-IDJeQ6C.html",
+      "title": "Jogos Nintendo Wii U - Ler Descrição!",
+      "description": "Vendo Jogos Nintendo Wii U em excelente estado. Os preços variam conforme o jogo. Envie mensagem para mais informações, fotos e/ou preços. Lista de Jogos Disponíveis: Call Of Duty Black Ops II (2) Call Of Duty Ghosts Captain Toad Treasure Tracker Disney Infinity Disney Infinity Play Without Limits Donkey Kong Country Tropical Freeze Game Party Champions Guitar Hero Live Hyrule Warriors Just Dance 2015 Just Dance 2016 Just Dance Disney Party 2 LEGO Batman 2 DC Superheroes LEGO Jurassic World LEGO Marvel Avengers LEGO Marvel Super Heroes Legend of Zelda Breath Of The Wild Lego City Undercover Lego Dimensions Lego Movie The Videogame Mario & Sonic At The Rio 2016 Olympic Games Mario & Sonic Olympic Winter Games 2014 Mario Kart 8 Mario Party 10 Mario Tennis Ultra Smash Monster Hunter 3 Ultimate New Super Luigi U New Super Mario Bros U New Super Mario Bros U & New Super Luigi U Pokken Tournament Rabbids Land Sing Party Skylanders Superchargers Skylanders Swap Force Snoopys Grand Adventure Sonic All Stars Racing Transformed Sonic Boom Rise Of Lyric Splatoon Super Mario 3D World Super Mario Maker Super Smash Bros For Wii U The Amazing Spiderman 2 Wii Party U Yoshis Woolly World",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/sgo5wmkbrccn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/068wplownugn2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m6476qyqqjkk3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7y7q79a4yqqa1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:08.108Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo Wii U - Ler Descrição!",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo Jogos Nintendo Wii U em excelente estado. Os preços variam conforme o jogo. Envie mensagem para mais informações, fotos e/ou preços. Lista de Jogos Disponíveis: Call Of Duty Black Ops II (2) Call Of Duty Ghosts Captain Toad Treasure Tracker Disney Infinity Disney Infinity Play Without Limits Donkey Kong Country Tropical Freeze Game Party Champions Guitar Hero Live Hyrule Warriors Just Dance 2015 Just Dance 2016 Just Dance Disney Party 2 LEGO Batman 2 DC Superheroes LEGO Jurassic World LEGO Marvel Avengers LEGO Marvel Super Heroes Legend of Zelda Breath Of The Wild Lego City Undercover Lego Dimensions Lego Movie The Videogame Mario & Sonic At The Rio 2016 Olympic Games Mario & Sonic Olympic Winter Games 2014 Mario Kart 8 Mario Party 10 Mario Tennis Ultra Smash Monster Hunter 3 Ultimate New Super Luigi U New Super Mario Bros U New Super Mario Bros U & New Super Luigi U Pokken Tournament Rabbids Land Sing Party Skylanders Superchargers Skylanders Swap Force Snoopys Grand Adventure Sonic All Stars Racing Transformed Sonic Boom Rise Of Lyric Splatoon Super Mario 3D World Super Mario Maker Super Smash Bros For Wii U The Amazing Spiderman 2 Wii Party U Yoshis Woolly World",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/sgo5wmkbrccn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/068wplownugn2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m6476qyqqjkk3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7y7q79a4yqqa1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "limits donkey kong country tropical freeze game party champions guitar hero live hyrule warriors just dance 2015 just dance 2016 just dance disney party 2 lego batman 2 dc superheroes lego jurassic world lego marvel avengers lego marvel super heroes legend of zelda breath of the wild lego city undercover lego dimensions lego movie the videogame mario sonic at the rio 2016 olympic games mario sonic olympic winter games 2014 mario kart 8 mario party 10 mario tennis ultra smash monster hunter 3 ultimate new super luigi u new super mario bros u new super mario bros u new super luigi u pokken tournament rabbids land sing party skylanders superchargers skylanders swap force snoopys grand adventure sonic all stars racing transformed sonic boom rise of lyric splatoon super mario 3d world super mario maker super smash bros for wii u the amazing spiderman 2 wii party u yoshis woolly world"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo Wii U - Ler Descrição!",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJeQWk": {
+      "detailSchemaVersion": 5,
+      "id": "IDJeQWk",
+      "url": "https://www.olx.pt/d/anuncio/playstation-1-s-consola-IDJeQWk.html",
+      "title": "PlayStation 1 ( só consola )",
+      "description": "Consola PlayStation 1 à venda, apenas o equipamento principal disponível. Ótima oportunidade para os fãs de retro gaming. Sem cabos, sem jogos, sem comandos. A funcionar .",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zge9lwq4frd52-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zge9lwq4frd52-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/46v8m0l6lb492-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zb2z9v0cxebs-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jngyvxpw228y1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i5eu569tbp3i3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zge9lwq4frd52-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:09.800Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PlayStation 1 ( só consola )",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Consola PlayStation 1 à venda, apenas o equipamento principal disponível. Ótima oportunidade para os fãs de retro gaming. Sem cabos, sem jogos, sem comandos. A funcionar .",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zge9lwq4frd52-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/46v8m0l6lb492-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zb2z9v0cxebs-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jngyvxpw228y1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i5eu569tbp3i3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zge9lwq4frd52-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "cabos sem jogos sem comandos"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PlayStation 1 ( só consola )",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJk4Co": {
+      "detailSchemaVersion": 5,
+      "id": "IDJk4Co",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-3ds-pokmon-yo-kai-watch-skylanders-IDJk4Co.html",
+      "title": "Jogos Nintendo DS / 3DS (Pokémon, Yo-Kai Watch, Skylanders)",
+      "description": "Preços Individuais: Yo-Kai Watch - 5€ Skylanders Swap Force - 5€ Pokémon Alpha Sapphire - 30€ [VENDIDO] Pokémon Moon - 15€ [VENDIDO] Pokémon HeartGold Version - 45€",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8omaigmx1zei3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8omaigmx1zei3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8omaigmx1zei3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:11.352Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS / 3DS (Pokémon, Yo-Kai Watch, Skylanders)",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Preços Individuais: Yo-Kai Watch - 5€ Skylanders Swap Force - 5€ Pokémon Alpha Sapphire - 30€ [VENDIDO] Pokémon Moon - 15€ [VENDIDO] Pokémon HeartGold Version - 45€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8omaigmx1zei3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8omaigmx1zei3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS / 3DS (Pokémon, Yo-Kai Watch, Skylanders)",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJpzQR": {
+      "detailSchemaVersion": 5,
+      "id": "IDJpzQR",
+      "url": "https://www.olx.pt/d/anuncio/promoo-jogos-wii-nintendo-wii-wii-u-IDJpzQR.html",
+      "title": "PROMOÇÃO - Jogos Wii Nintendo Wii/Wii U",
+      "description": "LISTA JOGOS: Epic Mickey 2: 15€ Carnival 25 Games: 5€ Wii Party: 20€ Wii Play: 10€ Sniper Elite: 5€ Disney Bolt: 10€ Super Mario Bros.: 20€ Bash Party: 10€ Academy of Champions Football: 5€ Neopets Puzzle Adventure: 5€ Sonic Unleschead: 15€ Dangerous Hunts 2011: 5€ ••••••••••••••••••••••••••••••••••••• NOTA:\"Compre com CONFIANÇA,se o artigo não funcionar fazemos a troca ou a devolução do dinheiro na totalidade\" ↔️ ENTREGA EM MÃO: -Braga/Famalicão/Guimarães/Barcelos ↔️ ENVIO VIA CTT: -Correio Normal: 2.35€ -Correio Azul: 3.90€ -Correio Registado: 5.40€ ↔️ PAGAMENTO: -Transferência Bancária -Mbway -Dinheiro Veja por favor os nossos outros ANÚNCIOS!!! Alguma dúvida ou ajuda disponha por favor, Obrigado atenciosamente!!!",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/flkjjckz01l7-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/flkjjckz01l7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7v261627nmf82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8eppqwk10z091-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5j45ny6nmg1q3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5af1qvfcq9f02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/flkjjckz01l7-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:14.501Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PROMOÇÃO - Jogos Wii Nintendo Wii/Wii U",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "LISTA JOGOS: Epic Mickey 2: 15€ Carnival 25 Games: 5€ Wii Party: 20€ Wii Play: 10€ Sniper Elite: 5€ Disney Bolt: 10€ Super Mario Bros.: 20€ Bash Party: 10€ Academy of Champions Football: 5€ Neopets Puzzle Adventure: 5€ Sonic Unleschead: 15€ Dangerous Hunts 2011: 5€ ••••••••••••••••••••••••••••••••••••• NOTA:\"Compre com CONFIANÇA,se o artigo não funcionar fazemos a troca ou a devolução do dinheiro na totalidade\" ↔️ ENTREGA EM MÃO: -Braga/Famalicão/Guimarães/Barcelos ↔️ ENVIO VIA CTT: -Correio Normal: 2.35€ -Correio Azul: 3.90€ -Correio Registado: 5.40€ ↔️ PAGAMENTO: -Transferência Bancária -Mbway -Dinheiro Veja por favor os nossos outros ANÚNCIOS!!! Alguma dúvida ou ajuda disponha por favor, Obrigado atenciosamente!!!",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/flkjjckz01l7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7v261627nmf82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8eppqwk10z091-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5j45ny6nmg1q3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5af1qvfcq9f02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/flkjjckz01l7-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 25,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PROMOÇÃO - Jogos Wii Nintendo Wii/Wii U",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDy8SDZ": {
+      "detailSchemaVersion": 5,
+      "id": "IDy8SDZ",
+      "url": "https://www.olx.pt/d/anuncio/dreamcast-jogos-IDy8SDZ.html",
+      "title": "Dreamcast/ jogos",
+      "description": "Teclado com caixa Sega Dreamcast Official Racing Controller- 70 Todos os jogos, encontram-se Completos Ready 2 Rumble Boxing - 25 euros UEFA Dream Soccer - VENDIDO Daytona USA 2001/ Raro- VENDIDO Sega Rally Championship - 50 euros. Toy Commander- 45 euros. 102 Dalmatians/ Raro -70 euros. Quake III Arena - 30 euros. Dino Crisis/ Raro - 70 euros. Maken X / Raro - 170 euros. Extreme Sports - 25 euros. MSR Metropolis Street Racer - 50 euros. Sonic Adventure - VENDIDO",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/x9ge61qi0udk2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x9ge61qi0udk2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9kcqgna3bhqw1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9hkjpivi79q53-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x9ge61qi0udk2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:15.932Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Dreamcast/ jogos",
+        "advertisedPlatform": "Dreamcast",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Teclado com caixa Sega Dreamcast Official Racing Controller- 70 Todos os jogos, encontram-se Completos Ready 2 Rumble Boxing - 25 euros UEFA Dream Soccer - VENDIDO Daytona USA 2001/ Raro- VENDIDO Sega Rally Championship - 50 euros. Toy Commander- 45 euros. 102 Dalmatians/ Raro -70 euros. Quake III Arena - 30 euros. Dino Crisis/ Raro - 70 euros. Maken X / Raro - 170 euros. Extreme Sports - 25 euros. MSR Metropolis Street Racer - 50 euros. Sonic Adventure - VENDIDO",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x9ge61qi0udk2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9kcqgna3bhqw1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9hkjpivi79q53-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x9ge61qi0udk2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Dreamcast/ jogos",
+          "advertisedPlatform": "Dreamcast",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDDWkRt": {
+      "detailSchemaVersion": 5,
+      "id": "IDDWkRt",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDDWkRt.html",
+      "title": "Jogos Nintendo DS",
+      "description": "Jogo Big Brain Academy e English Training para consola Nintendo DS. Portes incluidos",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ddxsye0fu85u-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ddxsye0fu85u-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ddxsye0fu85u-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:17.633Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Jogo Big Brain Academy e English Training para consola Nintendo DS. Portes incluidos",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ddxsye0fu85u-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ddxsye0fu85u-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHTqge": {
+      "detailSchemaVersion": 5,
+      "id": "IDHTqge",
+      "url": "https://www.olx.pt/d/anuncio/dock-de-carregamento-consola-nintendo-dsi-xl-IDHTqge.html",
+      "title": "Dock de carregamento consola nintendo dsi xl",
+      "description": "Estação de carga homem aranha spiderman para colocar a sua consola e liga o cabo de carregamento não incluído na base de carregamento. Artigo de coleção raro Serve tambem para a nintendo new 3ds, ds lite e dsi apenas como dock de apoio pois não carrega.",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kf1w1t903yrc3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kf1w1t903yrc3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wb7vbmejcmmb2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kf1w1t903yrc3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:19.106Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Dock de carregamento consola nintendo dsi xl",
+        "advertisedPlatform": null,
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Estação de carga homem aranha spiderman para colocar a sua consola e liga o cabo de carregamento não incluído na base de carregamento. Artigo de coleção raro Serve tambem para a nintendo new 3ds, ds lite e dsi apenas como dock de apoio pois não carrega.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kf1w1t903yrc3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wb7vbmejcmmb2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kf1w1t903yrc3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "estacao de carga homem aranha spiderman para colocar a sua consola e liga o cabo de carregamento"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Dock de carregamento consola nintendo dsi xl",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJdHev": {
+      "detailSchemaVersion": 5,
+      "id": "IDJdHev",
+      "url": "https://www.olx.pt/d/anuncio/cartucho-2000-em-1-para-game-boy-color-advance-sp-4gb-novo-IDJdHev.html",
+      "title": "Cartucho 2000 em 1 para Game Boy Color Advance SP 4GB NOVO",
+      "description": "Reviva a nostalgia dos clássicos com este cartucho multifuncional 2000 em 1, compatível com Game Boy Color, Game Boy Advance, Game Boy SP e Game Boy Pocket. Com um design transparente roxo, ele une estilo, praticidade e diversão sem fim para os amantes dos consoles portáteis da Nintendo. 2.000 jogos clássicos pré-carregados em um único cartucho. Compatibilidade ampla: GBC, GBP, GBA, SP. Função de salvamento, permitindo guardar o progresso do jogo. Cartão TF de 4GB incluso para maior estabilidade e armazenamento. Sistema OS V4 atualizado, com interface amigável e navegação rápida entre jogos. Plug & Play, basta inserir no console e começar a jogar. Suporta retorno ao menu com um clique, sem necessidade de desligar ao trocar de jogo. Não suporta clock RTC Observação: os consoles GBA e GBA SP só podem rodar jogos GB/GBC Transforme seu Game Boy em uma verdadeira biblioteca de clássicos! Ideal para colecionadores, fãs retrô e quem quer ter centenas de jogos sempre à mão.",
+      "price": 29.99,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/wkmhmvycz9ii2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wkmhmvycz9ii2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wkmhmvycz9ii2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:22.178Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Cartucho 2000 em 1 para Game Boy Color Advance SP 4GB NOVO",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 29.99,
+        "currency": "EUR",
+        "description": "Reviva a nostalgia dos clássicos com este cartucho multifuncional 2000 em 1, compatível com Game Boy Color, Game Boy Advance, Game Boy SP e Game Boy Pocket. Com um design transparente roxo, ele une estilo, praticidade e diversão sem fim para os amantes dos consoles portáteis da Nintendo. 2.000 jogos clássicos pré-carregados em um único cartucho. Compatibilidade ampla: GBC, GBP, GBA, SP. Função de salvamento, permitindo guardar o progresso do jogo. Cartão TF de 4GB incluso para maior estabilidade e armazenamento. Sistema OS V4 atualizado, com interface amigável e navegação rápida entre jogos. Plug & Play, basta inserir no console e começar a jogar. Suporta retorno ao menu com um clique, sem necessidade de desligar ao trocar de jogo. Não suporta clock RTC Observação: os consoles GBA e GBA SP só podem rodar jogos GB/GBC Transforme seu Game Boy em uma verdadeira biblioteca de clássicos! Ideal para colecionadores, fãs retrô e quem quer ter centenas de jogos sempre à mão.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wkmhmvycz9ii2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wkmhmvycz9ii2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 0,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "fim para os amantes dos consoles portateis da nintendo",
+            "necessidade de desligar ao trocar de jogo"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Cartucho 2000 em 1 para Game Boy Color V4",
+            "platform": "GBC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Cartucho 2000 em 1 para Game Boy Color V4",
+            "platform": "GBC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Cartucho 2000 em 1 para Game Boy Color Advance SP 4GB NOVO",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDJk6GP": {
+      "detailSchemaVersion": 5,
+      "id": "IDJk6GP",
+      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-e-gameboy-color-IDJk6GP.html",
+      "title": "Jogos Gameboy e Gameboy Color",
+      "description": "Vendo vários jogos para a Nintendo Gameboy e Gameboy Color. Vendo individuais ou em conjunto. São todos originais menos os últimos dois (Jurássic Park e Rats!), sendo que estes dois eu posso oferecer de graça. Os preços variam dependendo do jogo, podendo ser entre 5€ e 15€. Qualquer questão ou para preços específicos, envie mensagem! Entrego em mãos em Coimbra.",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/1grm9ji65z1c-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1grm9ji65z1c-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uf0pr7hs8c7o3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d7ezzr9ft8ru-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1grm9ji65z1c-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-23T17:34:23.543Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Gameboy e Gameboy Color",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo vários jogos para a Nintendo Gameboy e Gameboy Color. Vendo individuais ou em conjunto. São todos originais menos os últimos dois (Jurássic Park e Rats!), sendo que estes dois eu posso oferecer de graça. Os preços variam dependendo do jogo, podendo ser entre 5€ e 15€. Qualquer questão ou para preços específicos, envie mensagem! Entrego em mãos em Coimbra.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1grm9ji65z1c-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uf0pr7hs8c7o3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d7ezzr9ft8ru-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1grm9ji65z1c-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Gameboy e Gameboy Color",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
     }
   },
-  "generationId": "af9d885b-f3d0-445d-aab5-e2568bce330c"
+  "generationId": "c73b8e63-9e8a-4cec-acc2-329371cbf243"
 }
