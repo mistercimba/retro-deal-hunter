@@ -1,18 +1,18 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-23T09:45:00.199Z",
-    "catalogGeneratedAt": "2026-12-23T09:44:58.584Z",
+    "generatedAt": "2026-12-23T12:41:50.997Z",
+    "catalogGeneratedAt": "2026-12-23T12:41:49.636Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5140,
     "trackedProductCount": 16542,
-    "eventCount": 1,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
+      "RESTOCK": 1,
       "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
@@ -24,13 +24,23 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG291C",
-      "at": "2026-12-23T09:45:00.199Z",
+      "key": "PS2|5060073301959",
+      "at": "2026-12-23T12:41:50.997Z",
       "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG291C",
-      "boxName": "Pokemon PiNBAll, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG291C"
+      "platform": "PS2",
+      "boxId": "5060073301959",
+      "boxName": "Dynasty Warriors 5: Xtreme Legends",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060073301959"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii U|5030930110062",
+      "at": "2026-12-23T12:41:50.997Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "5030930110062",
+      "boxName": "FIFA 13",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930110062"
     }
   ]
 }

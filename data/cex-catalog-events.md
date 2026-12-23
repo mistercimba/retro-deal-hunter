@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-23T09:45:00.199Z
+Generated: 2026-12-23T12:41:50.997Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-23T09:44:58.584Z
+Catalog: 2026-12-23T12:41:49.636Z
 Bootstrap: no
 Current online: 5140
 Tracked products: 16542
-Events: 1
+Events: 2
 Deal alerts: 0
 
 ## Event counts
@@ -15,7 +15,7 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 0 |
+| RESTOCK | 1 |
 | OUT_OF_STOCK | 1 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
@@ -25,5 +25,6 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Pokemon PiNBAll, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG291C) |
+| OUT_OF_STOCK | Dynasty Warriors 5: Xtreme Legends | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060073301959) |
+| RESTOCK | FIFA 13 | Wii U | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030930110062) |
 
