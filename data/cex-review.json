@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T09:25:09.154Z",
+    "generatedAt": "2026-12-23T10:24:26.869Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,16 +13,16 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 341,
-    "queryCount": 2,
-    "newRequestCount": 2,
+    "listingCount": 343,
+    "queryCount": 3,
+    "newRequestCount": 3,
     "cacheHitCount": 0,
     "errorCount": 0,
-    "freshVintedSelected": 2,
+    "freshVintedSelected": 1,
     "dealDescriptions": {
-      "wanted": 1,
-      "attempted": 1,
-      "read": 1,
+      "wanted": 0,
+      "attempted": 0,
+      "read": 0,
       "failed": 0
     },
     "maxNewQueries": 40,
@@ -52,7 +52,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 2
+        "pending": 3
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -65,7 +65,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 2,
+      "candidateCount": 3,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -74,8 +74,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 2,
-      "cacheSkips": 2,
+      "httpAttemptsSaved": 3,
+      "cacheSkips": 3,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -67909,6 +67909,549 @@
           "cexMatchesAllHighConfidence": true,
           "cexCashSupportsAsk": false,
           "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11301700925",
+      "url": "https://www.vinted.pt/items/11301700925-super-mario-maker-2-nintendo-switch-complet",
+      "title": "Super Mario Maker 2 Nintendo Switch complet",
+      "description": "",
+      "platform": "Switch",
+      "price": 25,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11301700925",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Super Mario Maker 2 Nintendo Switch complet",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-23T10:24:25.763Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "045496424343",
+            "boxName": "Super Mario Maker 2 (Sem DLC)",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 38,
+            "cashPrice": 18,
+            "exchangePrice": 22,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Barreiro B Planet",
+              "Lisboa Chiado",
+              "Almada Forum",
+              "Guimaraes Shopping",
+              "Telheiras",
+              "Alegro Sintra",
+              "Vila Real Nosso",
+              "Coimbra",
+              "Aveiro",
+              "Vila Nova de Gaia Republica",
+              "Braga Avenida Central",
+              "Porto Santa Catarina",
+              "Loures Shopping",
+              "Oeiras Parque",
+              "Leiria Shopping",
+              "Barra Shopping",
+              "Centro Vasco Da Gama",
+              "Forum Algarve",
+              "Forum Coimbra",
+              "Serra Shopping",
+              "Forum Castelo Branco",
+              "Avenida Sao Joao Da Madeira"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496424343"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "604565177933",
+              "boxName": "Q.U.B.E. 2 - Super Rare Games",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 25,
+              "cashPrice": 12,
+              "exchangePrice": 15,
+              "availability": [],
+              "stores": [],
+              "score": 74.4,
+              "titleScore": 0.444,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=604565177933"
+            },
+            {
+              "boxId": "0873124009019C",
+              "boxName": "Hori Nintendo Switch Horipad Mini - Super Mario, C",
+              "categoryName": "Switch Comandos",
+              "sellPrice": 15,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0873124009019C"
+            },
+            {
+              "boxId": "0873124009019A",
+              "boxName": "Hori Nintendo Switch Horipad Mini - Super Mario, A",
+              "categoryName": "Switch Comandos",
+              "sellPrice": 25,
+              "cashPrice": 11,
+              "exchangePrice": 14,
+              "availability": [],
+              "stores": [],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0873124009019A"
+            },
+            {
+              "boxId": "0873124009019",
+              "boxName": "Hori Nintendo Switch Horipad Mini - Super Mario, B",
+              "categoryName": "Switch Comandos",
+              "sellPrice": 20,
+              "cashPrice": 9,
+              "exchangePrice": 11,
+              "availability": [],
+              "stores": [],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0873124009019"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 38,
+      "cexCashTotal": 18,
+      "cexVoucherTotal": 22,
+      "cexBaselineSellTotal": 38,
+      "cexDiscountPct": 34.2,
+      "cexBaselineDiscountPct": 34.2,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 25,
+        "currency": "EUR",
+        "inferredCondition": "CIB",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "CIB",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93545
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "CIB",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "Super Mario Maker 2 (Sem DLC)",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "CIB",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 38,
+          "cashTotal": 18,
+          "voucherTotal": 22,
+          "identitySellTotal": 38,
+          "identityCashTotal": 18,
+          "identityVoucherTotal": 22
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Super Mario Maker 2 Nintendo Switch complet",
+              "platform": "Switch",
+              "condition": "CIB",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "CIB"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 38,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 38,
+          "source": "CeX sell",
+          "askSpreadEur": 13,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 18,
+          "voucherEur": 22,
+          "cashSpreadEur": -7,
+          "voucherSpreadEur": -3,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 42,
+        "class": "👀 Watch",
+        "askReferenceRatio": 0.6579,
+        "absoluteSpreadEur": 13,
+        "components": {
+          "economics": 22,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": 2,
+          "bundle": 0,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 65.8% of the conservative reference (13.00 EUR spread).",
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "CIB",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
@@ -204671,8 +205214,834 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11301638999",
+      "url": "https://www.vinted.pt/items/11301638999-nintendo-ds-1ere-generation-et-son-lot-de-jeux",
+      "title": "Nintendo DS 1ere génération et son lot de jeux",
+      "description": "Lote completo confirmado por análise visual\n• Nintendo DS\n• Mon Coach Personnel: J'enrichis mon vocabulaire",
+      "platform": "DS",
+      "price": 30,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "ds",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "DS is explicit in title",
+          "Bundle/lot signal in title",
+          "DS is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS",
+            "quantity": 1,
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11301638999",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Nintendo DS",
+          "platform": "DS",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-23T10:24:26.171Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496463403",
+              "boxName": "Nintendo DS Browser",
+              "categoryName": "DS Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [],
+              "stores": [],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ds"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496463403"
+            },
+            {
+              "boxId": "SDSCNINE003",
+              "boxName": "DS (Original) Cinzento, Descontada",
+              "categoryName": "DS Consolas",
+              "sellPrice": 110,
+              "cashPrice": 49,
+              "exchangePrice": 63,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Porto Santa Catarina",
+                "Aveiro",
+                "LA Vie Guarda"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ds"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SDSCNINE003"
+            },
+            {
+              "boxId": "045496462338",
+              "boxName": "Mario Kart DS",
+              "categoryName": "DS Jogos",
+              "sellPrice": 28,
+              "cashPrice": 9,
+              "exchangePrice": 13,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Madeira",
+                "Porto Santa Catarina",
+                "Coimbra",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Ubbo",
+                "Lisboa Chiado",
+                "Avenida Sao Joao Da Madeira",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Braga Parque",
+                "Telheiras",
+                "Forum Coimbra",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ds"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496462338"
+            },
+            {
+              "boxId": "45496734992",
+              "boxName": "Super Mario 64 DS",
+              "categoryName": "DS Jogos",
+              "sellPrice": 30,
+              "cashPrice": 10,
+              "exchangePrice": 14,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Porto Santa Catarina",
+                "Braga Avenida Central",
+                "Lisboa Almirante",
+                "Porto Alameda",
+                "Almada Forum",
+                "Forum Montijo",
+                "Maia Shopping",
+                "Forum Viseu",
+                "Ubbo",
+                "Forum Madeira",
+                "Aqua Portimao Shopping Centre",
+                "Telheiras",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Rio Sul Shopping"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ds"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=45496734992"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-23T10:24:26.581Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3307211644281",
+              "boxName": "My Cooking Coach",
+              "categoryName": "DS Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211644281"
+            },
+            {
+              "boxId": "3307211610705",
+              "boxName": "My Japanese Coach",
+              "categoryName": "DS Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 2,
+              "availability": [],
+              "stores": [],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211610705"
+            },
+            {
+              "boxId": "3307211607941",
+              "boxName": "My Dog Coach",
+              "categoryName": "DS Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Chiado"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211607941"
+            },
+            {
+              "boxId": "3505377144304",
+              "boxName": "Berlitz My English Coach",
+              "categoryName": "DS Jogos",
+              "sellPrice": 8,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [],
+              "stores": [],
+              "score": 52.2,
+              "titleScore": 0.222,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3505377144304"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 2,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 30,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93545
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "DS",
+              "queryTitle": "Nintendo DS",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "DS",
+              "queryTitle": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Nintendo DS",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "mixed-bundle",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "0/2",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "e0eef31d-2953-4b40-8724-f339e68a80bb"
+  "generationId": "221dd4e6-d5d4-426a-a4bb-d7516faab822"
 }

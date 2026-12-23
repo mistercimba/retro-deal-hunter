@@ -1,6 +1,171 @@
 {
   "version": 1,
   "entries": {
+    "11b4082ff16e3f0a7ec050b475312dc2f24116f5f04e985b603b10fefa3800d0": {
+      "createdAt": "2026-12-23T10:24:20.100Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo DS",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a13691aa0ba59dcfa8fda7e37539b756cfbac8d1fccbef643f669edffbefd997": {
+      "createdAt": "2026-12-23T10:24:13.232Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Game Boy",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Donkey Kong Land",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Super Mario Land",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "12 items total in lot",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 12,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a312337c9d26931a2a756ed422c069ace5709ba44cb2b9f5b7925e780b06527b": {
+      "createdAt": "2026-12-23T10:24:06.002Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Castlevania Dominus Collection",
+          "platform": "Nintendo Switch",
+          "edition": "Limited Run",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "3af491fa600ceb60cbc11a5db2a833feb2b9de61bc47de3834b39bde5c4a87e6": {
+      "createdAt": "2026-12-23T10:23:58.473Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "d9169d8ea4e126825d34f926e5fd782e40ebec60480ea8396953f778f65f12d5": {
+      "createdAt": "2026-12-23T10:23:52.032Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Castlevania Advance Collection",
+          "platform": "Nintendo Switch",
+          "edition": "Limited Edition",
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "6ed12ff9ad539ee5bef01cae69bf26c55441146c2665a96295fb35648ee3d89b": {
       "createdAt": "2026-12-23T07:24:05.366Z",
       "model": "gemini-3.5-flash-lite",
@@ -88569,142 +88734,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "ca781c8e3285d72fce97d851373a8756a38b6fe891a5d0849a74a99c9a4b921d": {
-      "createdAt": "2026-12-02T09:39:38.046Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Gran Turismo 4",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Star Wars Battlefront II",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Virtua Fighter 4",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "086cd95219c7295ac4c91c24436fa8779e94bc441f8291a11532b1336d8ee644": {
-      "createdAt": "2026-12-02T07:24:58.805Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Fisherman's Challenge",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "2ba7b37b2799053264780c8bd3ff58bd1e3d65a7a90edb6575c099cda033ab50": {
-      "createdAt": "2026-12-02T07:24:52.429Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda Collection 7-in-1",
-          "platform": "Game Boy Advance",
-          "edition": "Classic Edition 7-in-1",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "10a396d559d676f81259b0a59c4ea341ee91282297e8a52baef7dd921df9845c": {
-      "createdAt": "2026-12-02T07:24:45.204Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Jonah Lomu Rugby",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "8241234464c15cf8b42b883c61029dc6ca0418e8847f8f87e6100719307263ec": {
-      "createdAt": "2026-12-02T07:24:38.414Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Driving Emotion Type-S",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-23T07:24:05.366Z"
+  "updatedAt": "2026-12-23T10:24:20.100Z"
 }
