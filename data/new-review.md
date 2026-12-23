@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T20:23:30.680Z
+Generated: 2026-12-23T21:23:16.276Z
 Detail provider: direct-browser
 New candidates received: 160
 Carried from previous queue: 299
 Review queue considered: 459
-Uncached candidates before retention: 459
+Uncached candidates before retention: 455
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 159 (0 stale + 159 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot Documents Notice GameCube Nintendo Eur | 8.00 EUR | — | GameCube explicit/inferred in search listing | Lot Documents Notice GameCube Nintendo Eur - Lot de documents Nintendo GameCube | — | [Open on Vinted](https://www.vinted.pt/items/11116747515-lot-documents-notice-gamecube-nintendo-eur) |
 
 ## Deferred
 
-- Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible — remains in bounded persistent queue; detail budget exhausted for this run
@@ -297,10 +298,10 @@ No queued candidates have item details available yet.
 - Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Gamecube: DBZ, Naruto, Yu-Gi-Oh!, SoulCalibur II — remains in bounded persistent queue; detail budget exhausted for this run
 - Game cube seule dans l’état sans câble et sans manette — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda Windwaker Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,11 @@ No queued candidates have item details available yet.
 - 🎁 Ps2 Fat e slim kit di gioco — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo ds 101 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 boîtiers vides blancs format DVD / jeux Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
+- Pacman Collection ⭐ GBA — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Lot de deux manettes GameCube — Vinted public item returned HTTP 404; removed from persistent queue
+- Pack accessoires Nintendo wiiu — Obvious non-game/accessory/packaging listing
+- Chargeur nintendo 3ds — Obvious non-game/accessory/packaging listing
+- Chargeur officiel Nintendo DS lite — Obvious non-game/accessory/packaging listing
+- Wiimote Plus blanche + Nunchuk noir + housse + dragonne – Wii / Wii U — Obvious non-game/accessory/packaging listing

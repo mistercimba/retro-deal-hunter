@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T20:24:15.739Z",
-    "sourceReviewGeneratedAt": "2026-12-23T20:23:30.680Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T20:21:34.178Z",
+    "generatedAt": "2026-12-23T21:23:56.871Z",
+    "sourceReviewGeneratedAt": "2026-12-23T21:23:16.276Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T21:21:38.415Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 17,
-    "visualInputCount": 17,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 18,
+    "visualInputCount": 19,
     "enabled": true,
-    "eligibleCount": 17,
+    "eligibleCount": 19,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 17,
+      "bundle": 18,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 6,
+      "bundle": 5,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 11,
+      "bundle": 13,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 11,
+    "deferredByBudget": 13,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,41 +75,65 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
+    "itemCount": 6,
     "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11305705955",
-      "title": "Lote 2 Jogos Nintendo Game Boy Color Mickey e Hugo Retro",
-      "price": "10.00",
+      "listingId": "11116747515",
+      "title": "Lot Documents Notice GameCube Nintendo Eur",
+      "price": "8.00",
       "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11305705955-lote-2-jogos-nintendo-game-boy-color-mickey-e-hugo-retro",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11116747515-lot-documents-notice-gamecube-nintendo-eur",
       "components": [
         {
-          "label": "Hugo",
-          "type": "game",
-          "platform": "Game Boy",
+          "label": "Nintendo GameCube Consumer Information and Precaution Booklet",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Mickey's Racing Adventure",
-          "type": "game",
-          "platform": "GBC",
+          "label": "Nintendo GameCube Dock Games Hiver 2003 Promotional Flyer",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Health and Safety Precautions Booklet",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Mario Kart: Double Dash!! Manual",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
@@ -119,81 +143,114 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Hugo",
-            "platform": "Game Boy",
+            "title": "Nintendo GameCube Consumer Information and Precaution Booklet",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Mickey's Racing Adventure",
-            "platform": "GBC",
+            "title": "Nintendo GameCube Dock Games Hiver 2003 Promotional Flyer",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Health and Safety Precautions Booklet",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Mario Kart: Double Dash!! Manual",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 10,
+        "effectiveListingPrice": 8,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 2,
-            "titleQuantityInventory": 2,
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
+            "listingWideAskingPrice": 8,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b183ccc2dd008f9c2a6670eb88ddbeca3a771424d4f21816f82dc924c6706daa"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a52433d8da57d48bd749d1f40e1a30249e04904b8af57d90d89a3023750758e0"
     },
     {
       "source": "vinted",
-      "listingId": "11305736312",
-      "title": "Teenage mutant Ninja Turtles Double Pack gba Loose",
-      "price": "26.99",
+      "listingId": "11306062246",
+      "title": "Pack accessoires Nintendo wiiu",
+      "price": "4.90",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11305736312-teenage-mutant-ninja-turtles-double-pack-gba-loose",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11306062246-pack-accessoires-nintendo-wiiu",
       "components": [
         {
-          "label": "Teenage Mutant Ninja Turtles Double Pack",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Wii U Essential Pack",
+          "type": "accessory",
+          "platform": "Wii U",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -207,7 +264,89 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Teenage Mutant Ninja Turtles Double Pack",
+            "title": "Wii U Essential Pack",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 4.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2041
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 4.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii U",
+        "category": "wii-u",
+        "label": "Wii U",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "8104ee583ec79cf111ae63989a3732a6e2f88368b061730e98dc9663dd45890d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11305933229",
+      "title": "Pacman Collection ⭐ GBA",
+      "price": "4.95",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11305933229-pacman-collection-gba",
+      "components": [
+        {
+          "label": "Pac-Man Collection",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pac-Man Collection",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -232,13 +371,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 26.99,
+        "effectiveListingPrice": 4.95,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.99,
+          "bundleUnitPrice": 4.95,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0371
+          "identifiedValueDensity": 0.202
         },
         "evidence": {
           "positive": {
@@ -247,7 +386,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 26.99,
+            "listingWideAskingPrice": 4.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -255,47 +394,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "25c0667f117ec1617c5ba5aba432f326f6a44d1b89fe47310ffb1a018735ddd7"
+      "visualInputFingerprint": "dd13ab7c50e78ec70e6276703240a7d5f098ec55ef2b001fe26d53245ee93780"
     },
     {
       "source": "vinted",
-      "listingId": "11305816729",
-      "title": "Gameboy Lot - Spider-Man 1, 2 & 3",
-      "price": "40.00",
+      "listingId": "11306005960",
+      "title": "sonic classic collection pour Nintendo ds",
+      "price": "10.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11305816729-gameboy-lot-spider-man-1-2-3",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11306005960-sonic-classic-collection-pour-nintendo-ds",
       "components": [
         {
-          "label": "The Amazing Spider-Man",
+          "label": "Sonic Classic Collection",
           "type": "game",
-          "platform": "Game Boy",
+          "platform": "DS",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spider-Man 2",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spider-Man 3",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -305,40 +420,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Amazing Spider-Man",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spider-Man 2",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spider-Man 3",
-            "platform": "Game Boy",
+            "title": "Sonic Classic Collection",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -351,20 +438,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 13.33,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.075
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -373,76 +464,28 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d63a6f510b7b752e84d583021a5baf0f9ac483503da2b7f2b899b07b4230ff0a"
+      "visualInputFingerprint": "4c9e35e98e184046a13bc828d33434e4f3aac7ab450c01bd335967bf8630a3a4"
     },
     {
       "source": "vinted",
-      "listingId": "11305513700",
-      "title": "Nintendo Wii Mini Console Bundle + Wii Sports & Resort + Angry Birds (PAL)",
-      "price": "45.00",
+      "listingId": "11306107063",
+      "title": "Lote de 6 Videojuegos para Nintendo Wii",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11305513700-nintendo-wii-mini-console-bundle-wii-sports-resort-angry-birds-pal",
+      "url": "https://www.vinted.pt/items/11306107063-lote-de-6-videojuegos-para-nintendo-wii",
       "components": [
         {
-          "label": "Wii AV Cable and Power Supply",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Nunchuk (Red)",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Remote Plus (Red)",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Sensor Bar",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Mini",
-          "type": "console",
+          "label": "Battleship",
+          "type": "game",
           "platform": "Wii",
           "edition": null,
           "region": "PAL",
@@ -453,7 +496,55 @@
           ]
         },
         {
-          "label": "Angry Birds Trilogy",
+          "label": "Cocoto Magic Circus",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Imagina Ser Amazona en Competición",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Let's Sing 6",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA 2K12",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tiger Woods PGA Tour 07",
           "type": "game",
           "platform": "Wii",
           "edition": null,
@@ -471,63 +562,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii AV Cable and Power Supply",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Nunchuk (Red)",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Remote Plus (Red)",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Sensor Bar",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Mini",
+            "title": "Battleship",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -541,7 +576,63 @@
             ]
           },
           {
-            "title": "Angry Birds Trilogy",
+            "title": "Cocoto Magic Circus",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Imagina Ser Amazona en Competición",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Let's Sing 6",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA 2K12",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tiger Woods PGA Tour 07",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -562,49 +653,44 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
+          "bundleUnitPrice": 3.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
+          "identifiedValueDensity": 0.3
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "12d5e863f7000702f9ca03556af4e0ecf480da5356b56ac3e4ee9022a427f258"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "0efe20c4c9c8201281a754d135d3ec43320c8a9c5750b7406c2ebc150151663b"
     },
     {
       "source": "vinted",
-      "listingId": "11305711878",
-      "title": "Console Nintendo Wii U 32 Go. Mario & Luigi premium pack",
-      "price": "110.00",
+      "listingId": "11305897463",
+      "title": "Lot Collector Nintendo 3ds XL Zelda edition, jeux rares inclus !",
+      "price": "400.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11305711878-console-nintendo-wii-u-32-go-mario-luigi-premium-pack",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11305897463-lot-collector-nintendo-3ds-xl-zelda-edition-jeux-rares-inclus",
       "components": [
         {
-          "label": "Wii Sensor Bar",
+          "label": "Nintendo 3DS Charger",
           "type": "accessory",
-          "platform": "Wii U",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -614,9 +700,21 @@
           ]
         },
         {
-          "label": "Wii U GamePad",
-          "type": "accessory",
-          "platform": "Wii U",
+          "label": "Nintendo 3DS XL",
+          "type": "console",
+          "platform": "3DS",
+          "edition": "Zelda Edition",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Skylanders Giants",
+          "type": "game",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -626,21 +724,9 @@
           ]
         },
         {
-          "label": "Nintendo Wii U 32GB Mario & Luigi Premium Pack",
-          "type": "console",
-          "platform": "Wii U",
-          "edition": "Mario & Luigi Premium Pack",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros. U + New Super Luigi U",
+          "label": "Yoshi's New Island",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -656,8 +742,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Sensor Bar",
-            "platform": "Wii U",
+            "title": "Nintendo 3DS Charger",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -670,8 +756,23 @@
             ]
           },
           {
-            "title": "Wii U GamePad",
-            "platform": "Wii U",
+            "title": "Nintendo 3DS XL",
+            "platform": "3DS",
+            "edition": "Zelda Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Skylanders Giants",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -684,23 +785,8 @@
             ]
           },
           {
-            "title": "Nintendo Wii U 32GB Mario & Luigi Premium Pack",
-            "platform": "Wii U",
-            "edition": "Mario & Luigi Premium Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros. U + New Super Luigi U",
-            "platform": "Wii U",
+            "title": "Yoshi's New Island",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -720,13 +806,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 110,
+        "effectiveListingPrice": 400,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
+          "bundleUnitPrice": 100,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
+          "identifiedValueDensity": 0.01
         },
         "evidence": {
           "positive": {
@@ -735,15 +821,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 400,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7255d42dd77ae6a397338b2ec7ffc720b9de1cc31c398e856b8bf398981113ea"
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6f0866c9e55a26ea504ff569156aaca314015ec7cba476c0f4f55320cc3edc77"
     }
   ]
 }
