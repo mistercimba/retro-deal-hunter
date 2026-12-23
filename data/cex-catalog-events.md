@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-23T19:45:23.508Z
+Generated: 2026-12-23T21:44:55.752Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-23T19:45:22.325Z
+Catalog: 2026-12-23T21:44:54.177Z
 Bootstrap: no
-Current online: 5134
+Current online: 5126
 Tracked products: 16542
-Events: 7
+Events: 10
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 2 |
-| OUT_OF_STOCK | 5 |
+| RESTOCK | 1 |
+| OUT_OF_STOCK | 9 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,11 +25,14 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Superbike Masters, Sem Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G534B) |
-| RESTOCK | T'ai Fu: Wrath of the Tiger, Sem Manual, Caixa | PS1 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G552B) |
-| OUT_OF_STOCK | Need For Speed Most Wanted Black Edition | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030942049190) |
-| OUT_OF_STOCK | Fire Blade | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5037930070877) |
-| OUT_OF_STOCK | Odin Sphere | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060121822610) |
-| OUT_OF_STOCK | Shadow Hearts - Covenant, + Manual, Caixa | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGPS2S1635B) |
-| RESTOCK | Smurfs, The - Dance Party | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307219949210) |
+| OUT_OF_STOCK | Yo-Kai Watch 2: Mentespectros | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496475864) |
+| RESTOCK | Angry Birds Star Wars | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917132179) |
+| OUT_OF_STOCK | Killer 7, Perfeito | GameCube | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGGCS140A) |
+| OUT_OF_STOCK | Nightmare Before Christmas, The, + Manual, Caixa | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGPS2S1297B) |
+| OUT_OF_STOCK | Smurfs 2, The: Prisoner of the Green Stone | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3701529508554) |
+| OUT_OF_STOCK | Hot Lap Racing | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5016488141512) |
+| OUT_OF_STOCK | Rocket League | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5051892213592) |
+| OUT_OF_STOCK | Star Wars Jedi Knight Collection | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=9120080076847) |
+| OUT_OF_STOCK | All Star Karate | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209132473) |
+| OUT_OF_STOCK | Rock n Roll Adventures | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060048319293) |
 
