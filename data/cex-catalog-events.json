@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-23T01:45:00.150Z",
-    "catalogGeneratedAt": "2026-12-23T01:44:58.815Z",
+    "generatedAt": "2026-12-23T01:49:44.857Z",
+    "catalogGeneratedAt": "2026-12-23T01:49:43.021Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5141,
     "trackedProductCount": 16542,
-    "eventCount": 6,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 2,
-      "OUT_OF_STOCK": 4,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,66 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|45496737054",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "45496737054",
-      "boxName": "Super Princess Peach",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=45496737054"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|4906571817237",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4906571817237",
-      "boxName": "Top Gear Dare Devil",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4906571817237"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5032921016346",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5032921016346",
-      "boxName": "Deus Ex",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5032921016346"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5021290095984",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5021290095984",
-      "boxName": "Theatrhythm Final Bar Line",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290095984"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5060015537019",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060015537019",
-      "boxName": "King of Clubs",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060015537019"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5603625199064",
-      "at": "2026-12-23T01:45:00.150Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5603625199064",
-      "boxName": "History Channel: Battle for the Pacific",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625199064"
-    }
-  ]
+  "events": []
 }
