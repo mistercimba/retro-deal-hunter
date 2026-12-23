@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T08:24:12.701Z",
-    "sourceReviewGeneratedAt": "2026-12-23T08:22:49.548Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T08:21:31.908Z",
+    "generatedAt": "2026-12-23T09:25:00.379Z",
+    "sourceReviewGeneratedAt": "2026-12-23T09:22:54.473Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T09:21:36.594Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 13,
-    "visualInputCount": 14,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 8,
+    "visualInputCount": 8,
     "enabled": true,
-    "eligibleCount": 14,
+    "eligibleCount": 8,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
@@ -17,7 +17,7 @@
       "zelda-other": 0,
       "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 13,
+      "bundle": 7,
       "other": 0
     },
     "selectedByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 8,
+      "bundle": 2,
       "other": 0
     },
     "completedCount": 0,
     "failedCount": 0,
     "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 8,
+    "deferredByBudget": 2,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 3,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 3,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 5
     },
     "itemCount": 0,
     "promotedVisualOnlyReviewCount": 0
