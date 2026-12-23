@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T15:24:00.740Z",
-    "sourceReviewGeneratedAt": "2026-12-23T15:23:14.715Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T15:21:32.619Z",
+    "generatedAt": "2026-12-23T16:24:26.647Z",
+    "sourceReviewGeneratedAt": "2026-12-23T16:23:35.776Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T16:21:30.203Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 19,
-    "visualInputCount": 20,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 23,
+    "visualInputCount": 23,
     "enabled": true,
-    "eligibleCount": 20,
+    "eligibleCount": 23,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 16,
+      "gamecube": 1,
+      "ps1-ps2": 0,
+      "bundle": 22,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 2,
+      "gamecube": 1,
+      "ps1-ps2": 0,
+      "bundle": 5,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 14,
+      "bundle": 17,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 14,
+    "deferredByBudget": 17,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 3,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,125 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
+    "itemCount": 3,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10801132564",
-      "title": "Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06",
-      "price": "6.00",
+      "listingId": "11303838938",
+      "title": "Lot 2 jeux Nintendo Game Boy Advance originaux – Dom & GT Advance – 2001 – Vintage",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10801132564-lot-2-jeux-gamecube-fifa-football-2003-fifa-06",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11303838938-lot-2-jeux-nintendo-game-boy-advance-originaux-dom-gt-advance-2001-vintage",
       "components": [
         {
-          "label": "FIFA 06",
+          "label": "Doom",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "FIFA Football 2003",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA 06",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "FIFA Football 2003",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 6,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0d9ffb0276bd4fe0c95151f3fb3c71d0e563afa15dceb91bacfde8290926a464"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11303335667",
-      "title": "Pack de Juegos PS3, Xbox, Xbox ONE y Wii U",
-      "price": "6.00",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11303335667-pack-de-juegos-ps3-xbox-xbox-one-y-wii-u",
-      "components": [
-        {
-          "label": "Animal Crossing: amiibo Festival",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -201,83 +101,11 @@
           ]
         },
         {
-          "label": "F1 2012",
+          "label": "GT Advance Championship Racing",
           "type": "game",
-          "platform": "PS3",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 10",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 11",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 12",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PES 2013 Pro Evolution Soccer",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Skylanders Imaginators",
-          "type": "game",
-          "platform": "Xbox One",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "UFC Undisputed 2010",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -291,8 +119,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Animal Crossing: amiibo Festival",
-            "platform": "Wii U",
+            "title": "Doom",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -305,8 +133,95 @@
             ]
           },
           {
-            "title": "F1 2012",
+            "title": "GT Advance Championship Racing",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "92911f4fb7c4625ddf5825e7e5751c42e59ffb7bd010d04c050f16c611ffbffa"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11303826664",
+      "title": "game boy advance texas hold em players pack",
+      "price": "299.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11303826664-game-boy-advance-texas-hold-em-players-pack",
+      "components": [
+        {
+          "label": "Poker Chips and Carrying Case",
+          "type": "accessory",
+          "platform": null,
+          "edition": "Player's Pack",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Texas Hold 'Em Poker",
+          "type": "game",
+          "platform": "GBA",
+          "edition": "Player's Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Poker Chips and Carrying Case",
             "platform": null,
+            "edition": "Player's Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -319,78 +234,9 @@
             ]
           },
           {
-            "title": "FIFA 10",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 11",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 12",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PES 2013 Pro Evolution Soccer",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Skylanders Imaginators",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "UFC Undisputed 2010",
-            "platform": null,
+            "title": "Texas Hold 'Em Poker",
+            "platform": "GBA",
+            "edition": "Player's Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -403,98 +249,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 8,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 6,
+        "effectiveListingPrice": 299,
         "signals": {
-          "totalUnits": 8,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 0.75,
+          "bundleUnitPrice": 149.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 1.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "84f5edc40f9cbe40f89f225b89a0615a07681059b7f2227f8473b43e8bc2b713"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11303689415",
-      "title": "Game Console R36S nuova. Emula fino alla Ps1",
-      "price": "110.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11303689415-game-console-r36s-nuova-emula-fino-alla-ps1",
-      "components": [
-        {
-          "label": "R36S Handheld Console",
-          "type": "console",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "R36S Handheld Console",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 110,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 110,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0091
+          "identifiedValueDensity": 0.0067
         },
         "evidence": {
           "positive": {
@@ -503,31 +271,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 299,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9301bd509d41bca8c55b1caa0b176278719c68769f67e6ea571c836d7cf99147"
+      "visualInputFingerprint": "640c7fedf96d6f25059dc4468ac5621b852b443a0938e1b1aa5fcb35bc2dc56d"
     },
     {
       "source": "vinted",
-      "listingId": "11303766110",
-      "title": "Game Boy Player-Game Cube",
-      "price": "90.00",
+      "listingId": "11304200799",
+      "title": "mario power tennis nintendo gamecube",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11303766110-game-boy-player-game-cube",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11304200799-mario-power-tennis-nintendo-gamecube",
       "components": [
         {
-          "label": "Game Boy Player",
-          "type": "accessory",
+          "label": "Mario Power Tennis",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "NTSC-U",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -541,7 +309,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Player",
+            "title": "Mario Power Tennis",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -566,13 +334,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 15,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 90,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0111
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -581,20 +349,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "5112d48295c6a68be271143e04948ebbb95e9cd8720f20762b5e599eba68aa50"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4da70eebb9a47dd5b77fc9dfc5f59da94ce873bd178d52f3cab35309bc321204"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T15:24:18.092Z",
-    "sourceGeneratedAt": "2026-12-23T15:24:16.831Z",
+    "generatedAt": "2026-12-23T16:25:00.285Z",
+    "sourceGeneratedAt": "2026-12-23T16:24:58.880Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 363,
+    "evaluatedCount": 373,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51367289545",
+      "runId": "51380200193",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 3,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,15 +40,70 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11303348645",
-      "url": "https://www.vinted.pt/items/11303348645-yo-kai-watch-2-esprits-farceurs-nintendo-3ds",
-      "title": "Yo-Kai Watch 2: Esprits Farceurs - Nintendo 3DS",
+      "id": "11303908384",
+      "url": "https://www.vinted.pt/items/11303908384-new-style-boutique-3-nintendo-3ds",
+      "title": "New Style Boutique 3 Nintendo 3DS",
       "platform": "3DS",
-      "askPrice": 11.99,
-      "condition": "Loose",
+      "askPrice": 7.5,
+      "condition": "Unknown",
       "listingText": {
-        "completeness": "Loose",
+        "completeness": null,
         "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 34.25
+      },
+      "cex": {
+        "sellEur": 28,
+        "cashEur": 9,
+        "voucherEur": 13
+      },
+      "conservativeReferenceEur": 28,
+      "conservativeReferenceSource": "CeX sell (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2679,
+      "absoluteSpreadEur": 20.5,
+      "score": 88,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 26.8% of the conservative reference (20.50 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11303908384",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T16:24:58.880Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11303922746",
+      "url": "https://www.vinted.pt/items/11303922746-mario-party-advance-gba-usa",
+      "title": "Mario Party Advance ⭐ GBA ⭐ USA",
+      "platform": "GBA",
+      "askPrice": 9.95,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "original",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -56,32 +111,90 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 30,
-        "cashEur": 10,
+        "sellEur": 25,
+        "cashEur": 11,
         "voucherEur": 14
       },
-      "conservativeReferenceEur": 30,
+      "conservativeReferenceEur": 25,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3997,
-      "absoluteSpreadEur": 18.01,
+      "askReferenceRatio": 0.398,
+      "absoluteSpreadEur": 15.05,
       "score": 74,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 40% of the conservative reference (18.01 EUR spread).",
+        "Ask is 39.8% of the conservative reference (15.05 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11303348645",
+        "key": "vinted:11303922746",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-23T15:24:16.831Z",
+        "notifiedAt": "2026-12-23T16:24:58.880Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11304203647",
+      "url": "https://www.vinted.pt/items/11304203647-nintendo-3ds-inazuma-eleven-go-light",
+      "title": "nintendo 3ds inazuma eleven go light",
+      "platform": "3DS",
+      "askPrice": 9,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 19.85
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 10,
+        "voucherEur": 14
+      },
+      "conservativeReferenceEur": 19.85,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.4534,
+      "absoluteSpreadEur": 10.85,
+      "score": 71,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 45.3% of the conservative reference (10.85 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11304203647",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T16:24:58.880Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -453,112 +566,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11201283382",
-      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
-      "title": "Zelda Link's Awakening DX – GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11201283382",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-14T07:21:38.404Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11277164444",
-      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 41.14
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 41.14,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2671,
-      "absoluteSpreadEur": 30.15,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11277164444",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-21T12:21:32.696Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

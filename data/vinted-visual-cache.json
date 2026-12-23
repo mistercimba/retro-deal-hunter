@@ -1,6 +1,99 @@
 {
   "version": 1,
   "entries": {
+    "28b55829324e3afd58771879433f6156264ed1bd9d21717c9d1490e17ee0aadc": {
+      "createdAt": "2026-12-23T16:24:02.209Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "GT Advance Championship Racing",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Doom",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b1523bc33ebf495eb5e75ccbed83aaedef83fdbaecb66f338eecd0afd2061632": {
+      "createdAt": "2026-12-23T16:23:53.613Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Texas Hold 'Em Poker",
+          "platform": "Game Boy Advance",
+          "edition": "Player's Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Poker Chips and Carrying Case",
+          "platform": null,
+          "edition": "Player's Pack",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "50428232e0107647744e8409d714e5df5a203c648224ea984090958eadc9eae1": {
+      "createdAt": "2026-12-23T16:23:39.706Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Mario Power Tennis",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "48b8052c65f6d689e51c2341ed7a2f94c3a84fa2752b47d531787f1b54d71317": {
       "createdAt": "2026-12-23T15:24:00.710Z",
       "model": "gemini-3.5-flash-lite",
@@ -87606,130 +87699,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "4e10b74f79eb415d54b665abffc727cace0297a5cab9aa39292cbd24d81f36ab": {
-      "createdAt": "2026-12-02T12:24:07.361Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Winnie l'Ourson à la Recherche des Souvenirs Oubliés",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Sonic Heroes",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Tom Clancy's Ghost Recon",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Kelly Slater's Pro Surfer",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "c6918d2f7642943fcc375d6c689cfe16dc3ca9a47cdeff68e0ddc1c8dd352595": {
-      "createdAt": "2026-12-02T12:23:59.653Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "Lot of 26 Magic the Gathering cards",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": 26,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "315193406606716d9d3502ce9b288145c2b86b914f1490a886e3d8d98b266684": {
-      "createdAt": "2026-12-02T12:23:52.818Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Digimon World 4",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "EyeToy: Play",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-23T15:24:00.710Z"
+  "updatedAt": "2026-12-23T16:24:02.209Z"
 }
