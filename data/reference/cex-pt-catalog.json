@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:49:43.021Z",
+  "generatedAt": "2026-12-23T05:45:01.776Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
-  "pagesFetched": 55,
+  "pagesFetched": 53,
   "gameCount": 16536,
   "categoryStats": [
     {
@@ -129,13 +129,13 @@
       "uniqueHits": 1524,
       "duplicateHits": 0,
       "firstPageHits": 1000,
-      "pagesFetched": 7,
-      "totalRequests": 7,
-      "partitionRequests": 6,
-      "partitionCount": 4,
-      "maxPartitionDepth": 3,
+      "pagesFetched": 5,
+      "totalRequests": 5,
+      "partitionRequests": 4,
+      "partitionCount": 3,
+      "maxPartitionDepth": 2,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 74,
+      "observedNbHitsMin": 75,
       "observedNbHitsMax": 1524,
       "complete": true,
       "incompleteReason": null
@@ -64549,8 +64549,7 @@
         "Braga Parque",
         "Forum Castelo Branco",
         "Loures Shopping",
-        "Parque Nascente",
-        "Vila Nova de Gaia Republica"
+        "Parque Nascente"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030944058756"
     },
@@ -463787,8 +463786,7 @@
       "stores": [
         "Forum Castelo Branco",
         "Forum Viseu",
-        "Loures Shopping",
-        "Vila Nova de Gaia Republica"
+        "Loures Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4012927023167"
     },
@@ -478138,7 +478136,6 @@
         "Forum Madeira",
         "Glicínias Plaza",
         "La Vie Funchal",
-        "Lisboa Almirante",
         "Lisboa Chiado",
         "Madeira Shopping",
         "Oeiras Parque",
@@ -494077,7 +494074,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Avenida Sao Joao Da Madeira",
         "Braga Avenida Central",
         "Centro Vasco Da Gama",
         "Forum Algarve",
@@ -736263,19 +736259,24 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-23T01:44:58.815Z",
+    "previousGeneratedAt": "2026-12-23T01:49:43.021Z",
     "addedOnlineCount": 0,
     "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 4,
+    "changedProductCount": 4,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "DS|5030944058756",
+      "PS2|3563650103417",
+      "PS2|4012927023167",
+      "PS2|711719102571"
+    ]
   }
 }
