@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T10:24:20.144Z",
-    "sourceReviewGeneratedAt": "2026-12-23T10:23:17.876Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T10:21:38.317Z",
+    "generatedAt": "2026-12-23T11:25:16.612Z",
+    "sourceReviewGeneratedAt": "2026-12-23T11:23:23.651Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T11:21:42.504Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 15,
-    "visualInputCount": 15,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 17,
     "enabled": true,
-    "eligibleCount": 15,
+    "eligibleCount": 17,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 1,
-      "bundle": 14,
+      "ps1-ps2": 0,
+      "bundle": 17,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 1,
-      "bundle": 5,
+      "ps1-ps2": 0,
+      "bundle": 6,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 9,
+      "bundle": 11,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 9,
+    "deferredByBudget": 11,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,42 +56,137 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 4,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 3
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11301638999",
-      "title": "Nintendo DS 1ere génération et son lot de jeux",
-      "price": "30.00",
+      "listingId": "11302114185",
+      "title": "Nintendo Switch Noire – Très bon état – Pack complet avec accessoires 🎮",
+      "price": "140.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11301638999-nintendo-ds-1ere-generation-et-son-lot-de-jeux",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11302114185-nintendo-switch-noire-tres-bon-etat-pack-complet-avec-accessoires",
       "components": [
         {
-          "label": "Nintendo DS",
+          "label": "Nintendo Switch Console",
           "type": "console",
-          "platform": "DS",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Switch Console",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 140,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 140,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0071
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 140,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "804567365b73bc68afcd634c4dae54d545e18ed76a712b3e51e624f3e0d232ed"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11302052504",
+      "title": "Lot Sega Genesis Mega Drive – 2 jeux EA Sports + câble Péritel – Rétrogaming années 90",
+      "price": "19.00",
+      "currency": "EUR",
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11302052504-lot-sega-genesis-mega-drive-2-jeux-ea-sports-cable-peritel-retrogaming-annees-90",
+      "components": [
+        {
+          "label": "Scart Cable",
+          "type": "accessory",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 96 Soccer",
+          "type": "game",
+          "platform": "Mega Drive",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -101,11 +196,11 @@
           ]
         },
         {
-          "label": "Mon Coach Personnel: J'enrichis mon vocabulaire",
+          "label": "NBA Live 97",
           "type": "game",
-          "platform": "DS",
+          "platform": "Mega Drive",
           "edition": null,
-          "region": "FR",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,8 +214,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo DS",
-            "platform": "DS",
+            "title": "Scart Cable",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 96 Soccer",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,8 +242,8 @@
             ]
           },
           {
-            "title": "Mon Coach Personnel: J'enrichis mon vocabulaire",
-            "platform": "DS",
+            "title": "NBA Live 97",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +256,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 19,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 6.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.1579
         },
         "evidence": {
           "positive": {
@@ -169,178 +278,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 19,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "DS",
-        "category": "ds",
-        "label": "DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a2e7878e6358ed0bc14cd23d5d5438f533debfa2c16750cd21e716afac900358"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11301598344",
-      "title": "Switch Castlevania Dominus Collection",
-      "price": "88.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11301598344-switch-castlevania-dominus-collection",
-      "components": [
-        {
-          "label": "Castlevania Dominus Collection",
-          "type": "game",
-          "platform": "Switch",
-          "edition": "Limited Run",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Castlevania Dominus Collection",
-            "platform": "Switch",
-            "edition": "Limited Run",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 88,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 88,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0114
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 88,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b1ed86744212c9c7ad5dcae828f627d77c149afaec6e0e367276724545051b14"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11301582472",
-      "title": "Switch Castlevania Advance Collection",
-      "price": "92.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11301582472-switch-castlevania-advance-collection",
-      "components": [
-        {
-          "label": "Castlevania Advance Collection",
-          "type": "game",
-          "platform": "Switch",
-          "edition": "Limited Edition",
-          "region": "NTSC-U",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Castlevania Advance Collection",
-            "platform": "Switch",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 92,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 92,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0109
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 92,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "298f46cfcb9bd9429276c05f00f5a59b513df43e50e9af1ba830bda610072ca4"
+      "visualInputFingerprint": "0799492fc11ec563a20a7805a579a758dc50cc0f8f7b250116fbabfd4aadb9aa"
     }
   ]
 }
