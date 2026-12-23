@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T17:35:26.992Z",
-    "sourceGeneratedAt": "2026-12-23T17:35:25.898Z",
+    "generatedAt": "2026-12-23T18:24:46.706Z",
+    "sourceGeneratedAt": "2026-12-23T18:24:45.459Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,32 +12,146 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 380,
+    "evaluatedCount": 375,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51393493360",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51405299022",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 0,
-      "matchedTargetCount": 0
+      "matchedItemCount": 1,
+      "matchedTargetCount": 1
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11304839553",
+      "url": "https://www.vinted.pt/items/11304839553-luigis-mansion-2-nintendo-3ds",
+      "title": "Luigi’s Mansion 2 Nintendo 3DS",
+      "platform": "3DS",
+      "askPrice": 8.5,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "original",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 20,
+        "cashEur": 7,
+        "voucherEur": 9
+      },
+      "conservativeReferenceEur": 20,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.425,
+      "absoluteSpreadEur": 11.5,
+      "score": 60,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 42.5% of the conservative reference (11.50 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11304839553",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-23T18:24:45.459Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:luigi-s-mansion-2-dark-moon",
+          "priority": "P1",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "alias",
+            "region-unverified"
+          ],
+          "matchedName": "Luigi's Mansion 2",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 10,
+              "dealTargetEur": 8,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:luigi-s-mansion-2-dark-moon",
+            "priority": "P1",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "alias",
+              "region-unverified"
+            ],
+            "matchedName": "Luigi's Mansion 2",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 10,
+                "dealTargetEur": 8,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -505,59 +619,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T07:21:38.404Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11277164444",
-      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 41.14
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 41.14,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2671,
-      "absoluteSpreadEur": 30.15,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11277164444",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-21T12:21:32.696Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

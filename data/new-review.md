@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-23T17:23:22.244Z
+Generated: 2026-12-23T18:23:49.316Z
 Detail provider: direct-browser
-New candidates received: 212
+New candidates received: 231
 Carried from previous queue: 299
-Review queue considered: 511
-Uncached candidates before retention: 507
+Review queue considered: 530
+Uncached candidates before retention: 526
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 207 (0 stale + 207 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 226 (0 stale + 226 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 3 jeux Nintendo GameCube Les Sims | 7.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux Nintendo GameCube Les Sims - 🚨 Pas d'envoi en Vinted GO 🚨 Envoi exclusivement en Mondial Relay, Chronopost ou Colissimo Vends un lot de 3 jeux des Sims sur Nintendo GameCube Bon état voi… | — | [Open on Vinted](https://www.vinted.pt/items/11241617199-lot-3-jeux-nintendo-gamecube-les-sims) |
 
 ## Deferred
 
-- Lot 3 jeux Nintendo GameCube Les Sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
@@ -186,6 +187,7 @@ No queued candidates have item details available yet.
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Enter The Matrix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Boîtes vide 5 gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jogo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube eaxus — remains in bounded persistent queue; detail budget exhausted for this run
@@ -198,7 +200,6 @@ No queued candidates have item details available yet.
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ultimate Spider-Man : Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -212,19 +213,19 @@ No queued candidates have item details available yet.
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP F-Zero GX Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
-- Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,14 +324,11 @@ No queued candidates have item details available yet.
 - Jeu de Playstation 1 ''Sydney 2000'' official video game Atd #JO #Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Excalibur'' Sont inclus : boîte, notice et jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu de Playstation 1 ''Turbo Schtroumpf'' Dès 4 ans Sont inclus : boîte, jeu et manette spéciale — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 2 jeux Nintendo game Cube — Vinted public item returned HTTP 404; removed from persistent queue
+- 🎁 Ps2 Fat e slim kit di gioco — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot accessoires Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Chargeur pour Nintendo dsi, 2ds, 2ds xl, 3ds, 3ds xl, New 3ds — Obvious non-game/accessory/packaging listing
-- Chargeur secteur pour gamepad Nintendo wii u — Obvious non-game/accessory/packaging listing
-- Wiimote wii — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes Wii Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 3ds My Blue Heart — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Nunchuk blanche pour Wii — Obvious non-game/accessory/packaging listing

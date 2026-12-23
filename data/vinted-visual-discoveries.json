@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T17:24:38.968Z",
-    "sourceReviewGeneratedAt": "2026-12-23T17:23:22.244Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T17:21:31.560Z",
+    "generatedAt": "2026-12-23T18:24:33.180Z",
+    "sourceReviewGeneratedAt": "2026-12-23T18:23:49.316Z",
+    "sourceCandidatesGeneratedAt": "2026-12-23T18:21:38.661Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 29,
-    "visualInputCount": 29,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 20,
+    "visualInputCount": 21,
     "enabled": true,
-    "eligibleCount": 29,
+    "eligibleCount": 21,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 1,
-      "bundle": 28,
+      "bundle": 19,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 1,
-      "bundle": 5,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 23,
+      "bundle": 15,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 23,
+    "deferredByBudget": 15,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,43 +73,55 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11304364993",
-      "title": "Lot de 2 jeux Nintendo 3DS Skylanders",
-      "price": "4.99",
+      "listingId": "11241617199",
+      "title": "Lot 3 jeux Nintendo GameCube Les Sims",
+      "price": "7.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11304364993-lot-de-2-jeux-nintendo-3ds-skylanders",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11241617199-lot-3-jeux-nintendo-gamecube-les-sims",
       "components": [
         {
-          "label": "Skylanders SuperChargers Racing",
+          "label": "Les Sims",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Skylanders Swap Force",
+          "label": "Les Sims 2 Animaux & Cie",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Les Urbz Les Sims in the City",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
@@ -119,309 +131,46 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Skylanders SuperChargers Racing",
-            "platform": "3DS",
+            "title": "Les Sims",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Skylanders Swap Force",
-            "platform": "3DS",
+            "title": "Les Sims 2 Animaux & Cie",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 4.99,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4008
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ec8019ec8a6329fa83e16603e875127bac2e177957fb4900024509ea08fe1cf2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11304315841",
-      "title": "Lot de 4 jeux Nintendo 3DS : FIFA 14, FIFA 15, Angry Birds Trilogy, Lego Ninjago",
-      "price": "5.99",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11304315841-lot-de-4-jeux-nintendo-3ds-fifa-14-fifa-15-angry-birds-trilogy-lego-ninjago",
-      "components": [
-        {
-          "label": "Angry Birds Trilogy",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 14",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 15",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego Ninjago Nindroids",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "Angry Birds Trilogy",
-            "platform": "3DS",
+            "title": "Les Urbz Les Sims in the City",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 14",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 15",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego Ninjago Nindroids",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5.99,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.6678
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a8d5c5b2e474c4d431508d1634df64df5d46ea52dc9235f7e23beb069871b983"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11304265280",
-      "title": "Lot de 3 jeux Nintendo 3DS/DS Monster High",
-      "price": "7.99",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11304265280-lot-de-3-jeux-nintendo-3dsds-monster-high",
-      "components": [
-        {
-          "label": "Monster High 13 Wishes",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monster High Ghoul Spirit",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monster High Skultimate Roller Maze",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Monster High 13 Wishes",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster High Ghoul Spirit",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster High Skultimate Roller Maze",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
@@ -429,16 +178,16 @@
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7.99,
+        "effectiveListingPrice": 7,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.66,
+          "bundleUnitPrice": 2.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3755
+          "identifiedValueDensity": 0.4286
         },
         "evidence": {
           "positive": {
@@ -447,7 +196,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7.99,
+            "listingWideAskingPrice": 7,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -455,110 +204,57 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "31baa3ffcf3e0968bc70d7aec39f98861cce9f1afb43badffe459190b0310a71"
+      "visualInputFingerprint": "cdf7c9c2e76465781f622018a0cd00b34bb48830a54f221731952b7e2c3264b3"
     },
     {
       "source": "vinted",
-      "listingId": "11304303700",
-      "title": "Lote Skylanders Trap Team + 2 Portales + 4 Trampas + 8 Figuras (Wii/Wii U/PS3/PS4)",
-      "price": "27.00",
+      "listingId": "11304661065",
+      "title": "Lot 5 Jeux Nintendo DS et 3DS Mario Sonic Les Sims",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11304303700-lote-skylanders-trap-team-2-portales-4-trampas-8-figuras-wiiwii-ups3ps4",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11304661065-lot-5-jeux-nintendo-ds-et-3ds-mario-sonic-les-sims",
       "components": [
         {
-          "label": "Skylanders Trap Team Portal and Figures Lot",
-          "type": "accessory",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Skylanders Trap Team Portal and Figures Lot",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 27,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 27,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.037
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 27,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e059891a24f938887b72ac482fbc8c8bd68baa6cd9da91eaa7b7c92a4a7e24fb"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11303628246",
-      "title": "Lot 8 jeux Nintendo Wii avec Pack Disney Infinity",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11303628246-lot-8-jeux-nintendo-wii-avec-pack-disney-infinity",
-      "components": [
-        {
-          "label": "Disney Infinity Base and Figures",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Disney Infinity",
+          "label": "Carnival",
           "type": "game",
-          "platform": "Wii",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MySims Agents",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Sims 2 Castaway",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic Generations",
+          "type": "game",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -568,33 +264,9 @@
           ]
         },
         {
-          "label": "Dragon Ball Revenge of King Piccolo",
+          "label": "Super Mario 3D Land",
           "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Inazuma Eleven Strikers",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spider-Man 3",
-          "type": "game",
-          "platform": "Wii",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -610,8 +282,50 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Disney Infinity Base and Figures",
-            "platform": "Wii",
+            "title": "Carnival",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MySims Agents",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Sims 2 Castaway",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic Generations",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -624,50 +338,8 @@
             ]
           },
           {
-            "title": "Disney Infinity",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball Revenge of King Piccolo",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Inazuma Eleven Strikers",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spider-Man 3",
-            "platform": "Wii",
+            "title": "Super Mario 3D Land",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -687,13 +359,92 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 15,
         "signals": {
           "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c39b21671de645c15265612d38f6a8278d92c0fcfb30db55154aed3948afed94"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11304649791",
+      "title": "Skylanders Trap Team – Starter Pack Nintendo Wii U",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11304649791-skylanders-trap-team-starter-pack-nintendo-wii-u",
+      "components": [
+        {
+          "label": "Skylanders Trap Team Starter Pack",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": "Starter Pack",
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Skylanders Trap Team Starter Pack",
+            "platform": "Wii U",
+            "edition": "Starter Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 30,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -704,13 +455,118 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "988e992dcc29b3db009cb1c184aec64b6412a4fb1112a1a155656399a0eb2cc5"
+      "visualInputFingerprint": "194ad35661e3b276ac4e5cc5d9f5cd919b1f81b73e441e50e476864446b3f446"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11304742117",
+      "title": "🎁 Ps2 Fat e slim kit di gioco",
+      "price": "27.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11304742117-ps2-fat-e-slim-kit-di-gioco",
+      "components": [
+        {
+          "label": "DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "DualShock 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 27,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 13.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0741
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 27,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "1a153b02dc7f04be590b1bbc1a52c4e5c432659e6fd8f751fa212cbd201aee37"
     }
   ]
 }
