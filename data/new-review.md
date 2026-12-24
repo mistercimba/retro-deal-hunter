@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T07:24:25.834Z
+Generated: 2026-12-24T08:23:21.146Z
 Detail provider: direct-browser
-New candidates received: 348
+New candidates received: 149
 Carried from previous queue: 299
-Review queue considered: 647
-Uncached candidates before retention: 640
+Review queue considered: 448
+Uncached candidates before retention: 447
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 340 (0 stale + 340 over capacity)
+Evicted by queue retention: 147 (0 stale + 147 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 7
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible | 8.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible - Lot de 2 jeux game cube Bonne etat comme en photos ( une boite abime ) | — | [Open on Vinted](https://www.vinted.pt/items/10917703191-lot-de-2-jeux-nintendo-gc-gamecube-game-cube-les-sims-et-indestructrible) |
+| GameCube | Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city | 8.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city - 2 jeux les sims comme en photos Pour Nintendo gamecube | — | [Open on Vinted](https://www.vinted.pt/items/10734658825-lot-de-2-jeux-nintendo-gc-gamecube-game-cube-les-sims-permis-de-sortir-et-in-the-city) |
 
 ## Deferred
 
-- Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
@@ -306,6 +305,7 @@ Terminal detail failures evicted: 0
 - Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pitfall game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,10 +328,4 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Lot 2 manettes noir pour Wii — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes Wii blanche — Obvious non-game/accessory/packaging listing
-- Lot 3 manettes Wii blanche — Obvious non-game/accessory/packaging listing
-- Soporte para mando Nintendo Switch 2 Resident Evil — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch – Mario Kart — Obvious non-game/accessory/packaging listing
-- Controladores Joycon Nintendo Switch 1 rojos — Obvious non-game/accessory/packaging listing
-- Chargeur Sega master system — Obvious non-game/accessory/packaging listing
+- Stand Nintendo Switch 2 Super Mario — Obvious non-game/accessory/packaging listing

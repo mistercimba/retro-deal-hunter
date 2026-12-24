@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T07:25:43.788Z",
-    "sourceGeneratedAt": "2026-12-24T07:25:42.301Z",
+    "generatedAt": "2026-12-24T08:25:31.447Z",
+    "sourceGeneratedAt": "2026-12-24T08:25:29.636Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 408,
+    "evaluatedCount": 404,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51534894990",
+      "runId": "51544388086",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,11 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11307946735",
-      "url": "https://www.vinted.pt/items/11307946735-rayman-legends-definitive-edition-nintendo-switch",
-      "title": "Rayman Legends Definitive Edition – Nintendo Switch",
+      "id": "11308060517",
+      "url": "https://www.vinted.pt/items/11308060517-my-little-pony-voor-nintendo-switch",
+      "title": "My little pony voor Nintendo Switch",
       "platform": "Switch",
-      "askPrice": 12,
+      "askPrice": 10,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -56,35 +56,34 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 25,
-        "cashEur": 12,
-        "voucherEur": 15
+        "sellEur": 20,
+        "cashEur": 9,
+        "voucherEur": 12
       },
-      "conservativeReferenceEur": 25,
+      "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.48,
-      "absoluteSpreadEur": 13,
-      "score": 65,
+      "askReferenceRatio": 0.5,
+      "absoluteSpreadEur": 10,
+      "score": 60,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 48% of the conservative reference (13.00 EUR spread).",
+        "Ask is 50% of the conservative reference (10.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "Identity confirmation: confirmed via triage+high-cex."
       ],
       "warnings": [
         "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11307946735",
+        "key": "vinted:11308060517",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-24T07:25:42.301Z",
+        "notifiedAt": "2026-12-24T08:25:29.636Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
