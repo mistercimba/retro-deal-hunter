@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T20:23:39.479Z",
-    "sourceReviewGeneratedAt": "2026-12-24T20:23:01.533Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T20:21:28.764Z",
+    "generatedAt": "2026-12-24T21:22:31.502Z",
+    "sourceReviewGeneratedAt": "2026-12-24T21:22:21.952Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T21:21:14.248Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 10,
-    "visualInputCount": 11,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 2,
+    "visualInputCount": 2,
     "enabled": true,
-    "eligibleCount": 11,
-    "selectedCount": 6,
+    "eligibleCount": 2,
+    "selectedCount": 2,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 10,
+      "bundle": 1,
       "other": 0
     },
     "selectedByBucket": {
@@ -25,7 +25,7 @@
       "zelda-other": 0,
       "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 0,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 5,
+    "deferredByBudget": 0,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 3,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 2,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -72,155 +72,29 @@
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
-      "listingCalls": 6,
+      "listingCalls": 2,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11277456703",
-      "title": "Lot les sims gamecube",
-      "price": "12.00",
+      "listingId": "11311322272",
+      "title": "Console Wii, avec jeux",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11277456703-lot-les-sims-gamecube",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11311322272-console-wii-avec-jeux",
       "components": [
         {
-          "label": "Les Sims 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Les Sims 2 Animaux & Cie",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Les Sims Permis de Sortir",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Les Sims 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Les Sims 2 Animaux & Cie",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Les Sims Permis de Sortir",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 12,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "32e2fa63bdb3789a563bf85d996337935c37e79d3e490ea12d34ae084ccfacbb"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11311073794",
-      "title": "1 poly pour pack snes long",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "SNES",
-      "url": "https://www.vinted.pt/items/11311073794-1-poly-pour-pack-snes-long",
-      "components": [
-        {
-          "label": "SNES Console Styrofoam Insert",
-          "type": "accessory",
-          "platform": "SNES",
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -233,14 +107,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "SNES Console Styrofoam Insert",
-            "platform": "SNES",
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -258,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 80,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 35,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
@@ -273,7 +147,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -281,26 +155,26 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "SNES",
-        "category": "snes",
-        "label": "SNES",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "b377d4de055752095d56bfb64b040efb3ba2f4775dda6d737b75371a0977121b"
+      "visualInputFingerprint": "2625db3a61bb5866bb51bd138635bf515969d6631329f4554b40c544874a21f6"
     },
     {
       "source": "vinted",
-      "listingId": "11311085033",
-      "title": "Pack Pokémon Groudon Bigben Nintendo 3DS / XL – Neuf Scellé Collector",
-      "price": "60.00",
+      "listingId": "11311410535",
+      "title": "🇪🇸 Tarjeta Memoria Animal Crossing GameCube",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11311085033-pack-pokemon-groudon-bigben-nintendo-3ds-xl-neuf-scelle-collector",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11311410535-tarjeta-memoria-animal-crossing-gamecube",
       "components": [
         {
-          "label": "Pokémon Groudon Essentials Pack",
+          "label": "Animal Crossing Memory Card 59",
           "type": "accessory",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -316,8 +190,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pokémon Groudon Essentials Pack",
-            "platform": "3DS",
+            "title": "Animal Crossing Memory Card 59",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -332,30 +206,31 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 60,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0167
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -363,7 +238,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dac1a7f1b3da693c140a6e826407c119b1ef8160ddc2995db99975e2b629ce1c"
+      "visualInputFingerprint": "45bee07be85e9d3ac9f1b9b23b33035a90e91fbaba32b7fe932d3287280c9674"
     }
   ]
 }

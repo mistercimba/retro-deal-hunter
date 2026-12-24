@@ -1,6 +1,48 @@
 {
   "version": 1,
   "entries": {
+    "7b3b51534c071741943d68399a80685c1a9ac32d28272812fd72147ec98653b4": {
+      "createdAt": "2026-12-24T21:22:31.443Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii Console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a71a4ceb8bfbec8e2b062a636774ffd8c82391859e474fe624a79fb9a9c6366c": {
+      "createdAt": "2026-12-24T21:22:24.565Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Animal Crossing Memory Card 59",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "894fb4e5335a7756ad5be8c788ef9a8c818f645bf02c6da6140b9ba4e0953798": {
       "createdAt": "2026-12-24T20:23:39.431Z",
       "model": "gemini-3.5-flash-lite",
@@ -86821,79 +86863,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "463bf4a0306dde32f935f408594e045eb40bf63a1d70cb9865b72d1d25a93a5b": {
-      "createdAt": "2026-12-03T15:24:18.208Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: The Minish Cap",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "4f4848e25edc64811a43a3112ee8c26a2cc333042f0b53346efd75ad1db6384b": {
-      "createdAt": "2026-12-03T15:24:07.933Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Pimp My Ride",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Ratchet & Clank 2",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Les Rebelles de la Forêt",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-24T20:23:39.431Z"
+  "updatedAt": "2026-12-24T21:22:31.443Z"
 }

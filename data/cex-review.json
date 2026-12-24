@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T20:34:27.312Z",
+    "generatedAt": "2026-12-24T21:22:37.781Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,12 +13,12 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 441,
-    "queryCount": 11,
-    "newRequestCount": 7,
-    "cacheHitCount": 4,
+    "listingCount": 435,
+    "queryCount": 2,
+    "newRequestCount": 2,
+    "cacheHitCount": 0,
     "errorCount": 0,
-    "freshVintedSelected": 0,
+    "freshVintedSelected": 1,
     "dealDescriptions": {
       "wanted": 0,
       "attempted": 0,
@@ -28,22 +28,20 @@
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 9,
-      "selectedCount": 9,
-      "currentRunPriorityEligible": 8,
-      "currentRunPrioritySelected": 8,
+      "eligibleCount": 2,
+      "selectedCount": 2,
+      "currentRunPriorityEligible": 2,
+      "currentRunPrioritySelected": 2,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 8,
+      "neverAttemptedSelected": 2,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 1,
-      "retrySelectedShare": 0.1111111111111111,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "pending": 8,
-        "partial-bundle-coverage": 1
+        "pending": 2
       },
       "bySource": {
-        "olx": 8,
-        "vinted": 1
+        "vinted": 2
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -54,7 +52,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 7
+        "pending": 2
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -67,7 +65,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 10,
+      "candidateCount": 2,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -76,8 +74,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 10,
-      "cacheSkips": 10,
+      "httpAttemptsSaved": 2,
+      "cacheSkips": 2,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -256577,237 +256575,151 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDIh2JP",
-      "url": "https://www.olx.pt/d/anuncio/carcaas-jogos-de-game-boy-novas-de-alta-qualidade-IDIh2JP.html",
-      "title": "Carcaças jogos de game boy novas de alta qualidade",
-      "description": "Carcaças jogos de game boy novas de alta qualidade para substituir e voltar a dar uma nova vida aos seus antigos jogos com a carcaça já velha, riscada, partida ou amarelada no caso das cinzentas mais tradicionais. Preço é por unidade Modalidade de pagamento: Transferência bancária ou entregue em mão na zona do Funchal. Portes a cargo e a responsabilidade do comprador: Correio Normal: 1,60€ Correio Azul: 2,10€ Correio Registado: 4,60€",
-      "platform": "Game Boy",
-      "price": 5,
+      "source": "vinted",
+      "id": "11311412220",
+      "url": "https://www.vinted.pt/items/11311412220-nintendo-switch-2",
+      "title": "Nintendo switch 2",
+      "description": "",
+      "platform": "Switch",
+      "price": 16,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 15,
-        "verdict": "REVIEW",
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
         "reasons": [],
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "olx:IDIh2JP",
-      "availability": "https://schema.org/InStock",
+      "queueKey": "vinted:11311412220",
+      "availability": null,
       "lookups": [
         {
-          "query": "Carcaças jogos de game boy novas de alta qualidade",
-          "platform": "Game Boy",
+          "query": "Nintendo switch 2",
+          "platform": "Switch",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:26.264Z",
-          "confidence": "none",
-          "match": null,
+          "fetchedAt": "2026-12-24T21:22:37.053Z",
+          "confidence": "low",
+          "match": {
+            "boxId": "0045496313081",
+            "boxName": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition",
+            "categoryName": "Switch 2 Jogos",
+            "sellPrice": 50,
+            "cashPrice": 24,
+            "exchangePrice": 30,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Torres Vedras Arena Shopping",
+              "Porto Santa Catarina",
+              "Vila Nova de Gaia Republica",
+              "Lisboa Almirante",
+              "Aveiro",
+              "Coimbra",
+              "Vila Real Nosso",
+              "Porto Alameda",
+              "Estacao Viana",
+              "LA Vie Guarda",
+              "Guimaraes Shopping",
+              "Almada Forum",
+              "Forum Viseu",
+              "La Vie Funchal",
+              "Barreiro B Planet",
+              "Rio Sul Shopping",
+              "Loures Shopping",
+              "Braga Parque",
+              "Oeiras Parque",
+              "Centro Vasco Da Gama",
+              "Forum Algarve",
+              "Glicínias Plaza",
+              "Serra Shopping"
+            ],
+            "score": 95,
+            "titleScore": 0.5,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=0045496313081"
+          },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SGBOS388C",
-              "boxName": "Super Mario Land, Sem Caixa",
-              "categoryName": "Game Boy Jogos",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping",
-                "Glicínias Plaza"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SGBOS388C"
-            },
-            {
-              "boxId": "SGBOS308C",
-              "boxName": "Pokemon: Yellow Version: Special Pikachu Edition, Sem Caixa",
-              "categoryName": "Game Boy Jogos",
-              "sellPrice": 48,
-              "cashPrice": 21,
-              "exchangePrice": 27,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Algarve"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SGBOS308C"
-            },
-            {
-              "boxId": "SGBOS307C",
-              "boxName": "Pokemon: Red Version, Sem Caixa",
-              "categoryName": "Game Boy Jogos",
-              "sellPrice": 45,
-              "cashPrice": 20,
-              "exchangePrice": 26,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Olhao Algarve Outlet",
-                "Porto Santa Catarina",
-                "Forum Montijo",
-                "Leiria Shopping",
-                "Madeira Shopping",
-                "Oeiras Parque"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SGBOS307C"
-            },
-            {
-              "boxId": "SGBOS410C",
-              "boxName": "Tetris, Sem Caixa",
-              "categoryName": "Game Boy Jogos",
+              "boxId": "045496321468",
+              "boxName": "Oficial Nintendo Switch 2 Câmara",
+              "categoryName": "Switch 2 Acessorios",
               "sellPrice": 18,
-              "cashPrice": 4,
-              "exchangePrice": 6,
+              "cashPrice": 8,
+              "exchangePrice": 10,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
+                "Forum Algarve",
+                "Porto Santa Catarina",
+                "Estacao Viana",
                 "Alegro Sintra",
-                "Madeira Shopping"
+                "Ubbo",
+                "La Vie Funchal",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente"
               ],
-              "score": 30,
-              "titleScore": 0,
+              "score": 111.7,
+              "titleScore": 0.667,
               "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -256838,14 +256750,210 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "loose",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SGBOS410C"
+              "url": "https://pt.webuy.com/product-detail?id=045496321468"
+            },
+            {
+              "boxId": "0045496312978",
+              "boxName": "Kirby and the Forgotten Land - Nintendo Switch 2 Edition",
+              "categoryName": "Switch 2 Jogos",
+              "sellPrice": 58,
+              "cashPrice": 27,
+              "exchangePrice": 34,
+              "availability": [],
+              "stores": [],
+              "score": 85,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0045496312978"
+            },
+            {
+              "boxId": "045496321437",
+              "boxName": "Oficial Nintendo Switch 2 Carrying Case - Preto",
+              "categoryName": "Switch 2 Acessorios",
+              "sellPrice": 20,
+              "cashPrice": 9,
+              "exchangePrice": 11,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Parque",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Almada Forum",
+                "Barreiro B Planet",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Glicínias Plaza",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 78.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496321437"
+            },
+            {
+              "boxId": "045496313951",
+              "boxName": "Super Mario Bros. Wonder - Nintendo Switch 2 Edition",
+              "categoryName": "Switch 2 Jogos",
+              "sellPrice": 55,
+              "cashPrice": 26,
+              "exchangePrice": 33,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Algarve",
+                "Rio Sul Shopping",
+                "La Vie Funchal",
+                "Olhao Algarve Outlet"
+              ],
+              "score": 78.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496313951"
             }
           ],
           "error": null,
@@ -256857,15 +256965,15 @@
       "cexSellTotal": null,
       "cexCashTotal": null,
       "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
+      "cexBaselineSellTotal": 50,
       "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
+      "cexBaselineDiscountPct": 68,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
       "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 5,
+        "askPrice": 16,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -256895,8 +257003,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "Game Boy",
-              "queryTitle": "Carcaças jogos de game boy novas de alta qualidade",
+              "platform": "Switch",
+              "queryTitle": "Nintendo switch 2",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -256941,8 +257049,8 @@
           "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "Carcaças jogos de game boy novas de alta qualidade",
-              "platform": "Game Boy",
+              "query": "Nintendo switch 2",
+              "platform": "Switch",
               "condition": "Unknown",
               "mediaType": "cartridge",
               "pricechartingCondition": "Loose"
@@ -256988,7 +257096,7 @@
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 4,
+          "identification": 8,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
@@ -257001,7 +257109,7 @@
         },
         "reasons": [
           "supported Nintendo priority contributes 1 point.",
-          "Identification confidence: medium.",
+          "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
@@ -257019,7 +257127,7 @@
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "medium",
+          "identificationConfidence": "high",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
@@ -257062,109 +257170,54 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDJEunz",
-      "url": "https://www.olx.pt/d/anuncio/sega-saturn-jogos-dragon-ball-IDJEunz.html",
-      "title": "Sega saturn jogos Dragon Ball",
-      "description": "Jogos para a sega saturn a funcionar. Não envio à cobrança Sega touring car - 25eur Virtua Fighter 2 - 12eur Worldwide soccer 97 - 5 Dragon ball Z Legends - vendido",
-      "platform": "Saturn",
-      "price": 5,
+      "source": "vinted",
+      "id": "11311410535",
+      "url": "https://www.vinted.pt/items/11311410535-tarjeta-memoria-animal-crossing-gamecube",
+      "title": "🇪🇸 Tarjeta Memoria Animal Crossing GameCube",
+      "description": "",
+      "platform": "GameCube",
+      "price": 20,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 15,
-        "verdict": "REVIEW",
-        "reasons": [],
+        "category": "gamecube",
+        "confidence": "high",
+        "score": 70,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [
+          "GameCube is explicit in title"
+        ],
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "olx:IDJEunz",
-      "availability": "https://schema.org/InStock",
+      "queueKey": "vinted:11311410535",
+      "availability": null,
       "lookups": [
         {
-          "query": "Sega saturn jogos Dragon Ball",
-          "platform": "Saturn",
+          "query": "🇪🇸 Tarjeta Memoria Animal Crossing GameCube",
+          "platform": "GameCube",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:25.145Z",
-          "confidence": "low",
-          "match": {
-            "boxId": "SSEGSATG061AB",
-            "boxName": "Dragon Ball Z: The Legend, + Manual, Caixa",
-            "categoryName": "Sega Saturn Jogos",
-            "sellPrice": 70,
-            "cashPrice": 38,
-            "exchangePrice": 47,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Barreiro B Planet",
-              "Almada Forum"
-            ],
-            "score": 74.4,
-            "titleScore": 0.444,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "boxed",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061AB"
-          },
+          "fetchedAt": "2026-12-24T21:22:37.476Z",
+          "confidence": "none",
+          "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SSEGSATG061B",
-              "boxName": "Dragon Ball Z: The Legend, Sem Manual, Caixa",
-              "categoryName": "Sega Saturn Jogos",
-              "sellPrice": 38,
-              "cashPrice": 17,
-              "exchangePrice": 22,
+              "boxId": "SLEGGCS008C",
+              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, Sem Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 80,
+              "cashPrice": 44,
+              "exchangePrice": 54,
               "availability": [],
               "stores": [],
               "score": 74.4,
               "titleScore": 0.444,
               "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
+              "productKind": null,
+              "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -257202,320 +257255,79 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061B"
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008C"
             },
             {
-              "boxId": "SSEGSATG061A",
-              "boxName": "Dragon Ball Z: The Legend, Perfeito",
-              "categoryName": "Sega Saturn Jogos",
-              "sellPrice": 80,
-              "cashPrice": 44,
-              "exchangePrice": 54,
+              "boxId": "SLEGGCS008B",
+              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, + Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 100,
+              "cashPrice": 55,
+              "exchangePrice": 68,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque"
+              ],
+              "score": 74.4,
+              "titleScore": 0.444,
+              "platformMatch": true,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008B"
+            },
+            {
+              "boxId": "SLEGGCS008A",
+              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, Perfeito",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 130,
+              "cashPrice": 81,
+              "exchangePrice": 94,
               "availability": [],
               "stores": [],
               "score": 74.4,
               "titleScore": 0.444,
               "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061A"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 70,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": 92.9,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 5,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Saturn",
-              "queryTitle": "Sega saturn jogos Dragon Ball",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "other",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Sega saturn jogos Dragon Ball",
-              "platform": "Saturn",
-              "condition": "Unknown",
-              "mediaType": "other",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 0,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "other supported target priority contributes 0 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "other supported target",
-          "inferredCondition": "Unknown",
-          "mediaType": "other",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJFVml",
-      "url": "https://www.olx.pt/d/anuncio/promoo-jogos-originais-wii-nintendo-wii-wii-u-gamecube-nintendo-ds-playstation-IDJFVml.html",
-      "title": "PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation",
-      "description": "FOTO 1: FiFa 10: 7€ 2KSPORTS TopSpin 3: 5€ Tiger Woods Pga Tour 10: 5€ Formula 1 2009: 15€ Barn Yard - La Ferme En Folie: 5€ Lego Stars Wars The Complete Saga: 15€ Lego Disney Pirates of the Caribbean: 20€ Disney Pirates of the Caribbean: 5€ Wonder World: 5€ Disney Hannah Montana: 5€ Just Dance 3 Special Edition: 20€ Disney Sing It + Microfone: 15€ SkyLanders: 5€ Cocoto Kart Racer GameCube: 50€ Wii Fit Plus: 2€ Wii Fit: 2€ FOTO 4: Big Brain Academy for Wii: 5€ Chicken Blaster: 10€ Tony Hawk's Downhill Jam: 5€ Epic Mickey 2 The Power Of Two: 15€ Sega Bass Fishing: 10€ Disney Violetta: 10€ Let's Sing 2015 + Microfone: 20€ The Adventure of Tintin: 10€ Big Family Games: 10€ Gormiti The Lords Of Nature: 10€ Need For Speed Hot Pursuit: 10€ Big Beach Sports 2: 10€ Dangerous Hunts 2011: 5€ Disney Tron Evolution Battle Grids: 5€ Green Lantern: 5€ Rayman Raving Rabbids Tv Party: 10€ FOTO 7: Boogie: 5€ I'm a Celebrity: 5€ Transformers Ultimate Battle Edition: 10€ Carnival Games: 5€ Sniper Elite: 5€ Virtua Tennis 4: 5€ Babysitting Party: 5€ Pes 2013: 8€ Legend Of The Guardians: 5€ Punch-Out!!: 30€ Inazuma Eleven Strikers: 10€ Disney Bolt: 10€ Academy Of Champions Football: 5€ Destroy All Humans!: 10€ Neopets Puzzle Adventure: 5€ FiFa 13: 10€ FOTO 8: Sports Champions Ps3: 5€ Mortal Kombat 11 Ps4: 20€ SkyLanders Giants Ps3: 5€ NintendoLand Wii U: 10€ The Last Of Us Ps4: 15€ Just Dance 4 Wii U: 10€ Cars 2 Nintendo Ds: 5€ SyphonFilter Ps2: 5€ SmackDown Vs Raw 2008 Ps2: 2€ Wild 9 Ps1: 5€ Dragon Ball Z Budokai Tenkaichi 2 Ps2: 15€ Vietcong Ps2: 3€ Gran Turismo 2 Arcade Mode Ps1: 10€ Marvel Super Heroes 3D Wii: 5€ !!!Jogos Originais e Testados Wii,Nintendo Wii,Wii U,GameCube,Nintendo Ds,Playstation 4,Playstation 3,Playstation 2,Playstation 1,Ps4,Ps3,Ps2,Ps1!!! ••••••••••••••••••••••••••••••••••••• NOTA:\"Compre com CONFIANÇA,se o artigo não funcionar fazemos a troca ou a devolução do dinheiro na totalidade\" ↔️ ENTREGA EM MÃO: -Braga/Famalicão/Guimarães/Barcelos ↔️ ENVIO VIA CTT: -Correio Normal: 2.35€ -Correio Azul: 3.90€ -Correio Registado: 5.40€ ↔️ PAGAMENTO: -Transferência Bancária -Mbway -Dinheiro Veja por favor os nossos outros ANÚNCIOS!!! Alguma dúvida ou ajuda disponha por favor, Obrigado atenciosamente!!!",
-      "platform": "GameCube",
-      "price": 5,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDJFVml",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation",
-          "platform": "GameCube",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:24.776Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "731855080052",
-              "boxName": "Nintendo Official Headset Wii U/3DS",
-              "categoryName": "Wii-U Acessorios",
-              "sellPrice": 25,
-              "cashPrice": 11,
-              "exchangePrice": 14,
-              "availability": [],
-              "stores": [],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "accessory",
+              "productKind": null,
               "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
@@ -257554,1065 +257366,26 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=731855080052"
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008A"
             },
             {
-              "boxId": "04549633280G",
-              "boxName": "Wii Party U (So Jogo)",
-              "categoryName": "Wii-U Jogos",
-              "sellPrice": 15,
-              "cashPrice": 5,
-              "exchangePrice": 7,
+              "boxId": "SLEGGCS0008C",
+              "boxName": "Animal Crossing, w/Animal Crossing Memory Card, Sem Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 110,
+              "cashPrice": 60,
+              "exchangePrice": 74,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Glicínias Plaza",
-                "Aqua Portimao Shopping Centre",
-                "Leiria Shopping",
-                "Lisboa Chiado",
-                "Avenida Sao Joao Da Madeira",
-                "Barreiro B Planet",
-                "Guimaraes Shopping",
-                "Ubbo",
-                "Forum Montijo",
-                "Vila Real Nosso",
-                "LA Vie Guarda",
-                "Porto Alameda",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Aveiro",
-                "Oeiras Parque",
-                "Loures Shopping",
-                "La Vie Funchal",
-                "Estacao Viana"
+                "Forum Algarve"
               ],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=04549633280G"
-            },
-            {
-              "boxId": "45496331283",
-              "boxName": "Wii Fit U + Fit Meter",
-              "categoryName": "Wii-U Jogos",
-              "sellPrice": 32,
-              "cashPrice": 11,
-              "exchangePrice": 15,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Santa Catarina"
-              ],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=45496331283"
-            },
-            {
-              "boxId": "045496333355",
-              "boxName": "Wii Sport Club",
-              "categoryName": "Wii-U Jogos",
-              "sellPrice": 25,
-              "cashPrice": 8,
-              "exchangePrice": 12,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Almada Forum"
-              ],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496333355"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 5,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "GameCube",
-              "queryTitle": "PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 4,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "GameCube",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "complete"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJ7WE7",
-      "url": "https://www.olx.pt/d/anuncio/novidades-jogos-nintendo-wii-IDJ7WE7.html",
-      "title": "Novidades Jogos Nintendo Wii",
-      "description": "Descubra as novidades em jogos para a Nintendo Wii. Tudo em óptimo estado de conservação e funcionamento, jogos completos como se pode ver nas fotos. Cada jogo 10€ Temos mais jogos e acessórios disponíveis, veja os nossos outros anúncios. Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Alguma coisa disponha sempre Vejam os nossos outros anúncios. Obrigado",
-      "platform": "Wii",
-      "price": 10,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDJ7WE7",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Novidades Jogos Nintendo Wii",
-          "platform": "Wii",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T02:31:54.093Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5055277000906",
-              "boxName": "Mario & Sonic: Nos Jogos Ol?mpicos De Inverno",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 18,
-              "cashPrice": 6,
-              "exchangePrice": 8,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Rio Sul Shopping",
-                "Barreiro B Planet",
-                "Ubbo",
-                "Forum Viseu",
-                "LA Vie Guarda",
-                "Estacao Viana",
-                "Vila Real Nosso",
-                "Aveiro",
-                "Vila Nova de Gaia Republica",
-                "Centro Vasco Da Gama",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Torres Vedras Arena Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Serra Shopping",
-                "Telheiras",
-                "Forum Coimbra",
-                "Oeiras Parque",
-                "Forum Madeira"
-              ],
-              "score": 52.2,
-              "titleScore": 0.222,
+              "score": 74.4,
+              "titleScore": 0.444,
               "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5055277000906"
-            },
-            {
-              "boxId": "SWIISPOE001",
-              "boxName": "Wii Sports (Cardboard Sleeve)",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 8,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Vila Real Nosso",
-                "Estacao Viana",
-                "Olhao Algarve Outlet",
-                "LA Vie Guarda",
-                "Alegro Sintra",
-                "Coimbra",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica",
-                "Braga Avenida Central",
-                "Porto Santa Catarina",
-                "Forum Montijo",
-                "Leiria Shopping",
-                "Almada Forum",
-                "Forum Viseu",
-                "La Vie Funchal",
-                "Lisboa Chiado",
-                "Barreiro B Planet",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Guimaraes Shopping",
-                "Torres Vedras Arena Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Serra Shopping",
-                "Glicínias Plaza",
-                "Telheiras",
-                "Forum Coimbra",
-                "Forum Algarve",
-                "Centro Vasco Da Gama",
-                "Barra Shopping"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SWIISPOE001"
-            },
-            {
-              "boxId": "045496367701",
-              "boxName": "Mario Kart Wii (Solo Jogo, Normal DVD Case)",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 28,
-              "cashPrice": 9,
-              "exchangePrice": 13,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Centro Vasco Da Gama",
-                "Porto Santa Catarina",
-                "Barra Shopping",
-                "Oeiras Parque",
-                "Parque Nascente",
-                "Alegro Sintra",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Porto Alameda",
-                "Coimbra",
-                "Aveiro",
-                "Vila Nova de Gaia Republica",
-                "Vila Real Nosso",
-                "Loures Shopping",
-                "Almada Forum",
-                "Forum Viseu",
-                "Ubbo",
-                "La Vie Funchal",
-                "Barreiro B Planet",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Forum Algarve",
-                "Forum Castelo Branco",
-                "Maia Shopping",
-                "Torres Vedras Arena Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Serra Shopping",
-                "Glicínias Plaza",
-                "Telheiras",
-                "Forum Coimbra"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496367701"
-            },
-            {
-              "boxId": "045496368098",
-              "boxName": "New Super Mario Bros. Wii (Normal DVD Case)",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 28,
-              "cashPrice": 9,
-              "exchangePrice": 13,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Barreiro B Planet",
-                "La Vie Funchal",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Maia Shopping",
-                "Torres Vedras Arena Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Serra Shopping",
-                "Glicínias Plaza",
-                "Olhao Algarve Outlet",
-                "Porto Santa Catarina",
-                "Braga Avenida Central",
-                "Vila Nova de Gaia Republica",
-                "Aveiro",
-                "Coimbra",
-                "Vila Real Nosso",
-                "Porto Alameda",
-                "Estacao Viana",
-                "Parque Nascente",
-                "LA Vie Guarda",
-                "Alegro Sintra",
-                "Guimaraes Shopping",
-                "Almada Forum",
-                "Forum Montijo",
-                "Forum Viseu",
-                "Ubbo",
-                "Forum Algarve",
-                "Telheiras",
-                "Centro Vasco Da Gama",
-                "Barra Shopping",
-                "Leiria Shopping",
-                "Oeiras Parque"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496368098"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 10,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Wii",
-              "queryTitle": "Novidades Jogos Nintendo Wii",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "Novidades Jogos Nintendo Wii",
-              "platform": "Wii",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 1,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "supported Nintendo priority contributes 1 point.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJfIzx",
-      "url": "https://www.olx.pt/d/anuncio/caixa-jogos-nintendo-switch-IDJfIzx.html",
-      "title": "Caixa jogos Nintendo Switch",
-      "description": "Caixa para transportar jogos da Nintendo switch, ideal para organizar e proteger os seus jogos.",
-      "platform": "Switch",
-      "price": 10,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDJfIzx",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Caixa jogos Nintendo Switch",
-          "platform": "Switch",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:26.636Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454964NSL32GR02",
-              "boxName": "Nintendo Switch Lite Consola, 32GB Cinza, Sem Caixa",
-              "categoryName": "Switch Consolas",
-              "sellPrice": 160,
-              "cashPrice": 56,
-              "exchangePrice": 72,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Alameda",
-                "Forum Viseu",
-                "Avenida Sao Joao Da Madeira",
-                "Torres Vedras Arena Shopping",
-                "Serra Shopping",
-                "Telheiras",
-                "Oeiras Parque"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "hardware",
+              "productKind": null,
               "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
@@ -258644,666 +257417,14 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "loose",
+                "packaging": "boxed-no-manual",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=0454964NSL32GR02"
-            },
-            {
-              "boxId": "0454964NSL32TB02",
-              "boxName": "Nintendo Switch Lite Consola, 32GB Turquesa, Sem Caixa",
-              "categoryName": "Switch Consolas",
-              "sellPrice": 150,
-              "cashPrice": 52,
-              "exchangePrice": 67,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Alameda",
-                "Porto Santa Catarina",
-                "Braga Avenida Central",
-                "Aveiro",
-                "Coimbra"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454964NSL32TB02"
-            },
-            {
-              "boxId": "0454964NSL32BL02",
-              "boxName": "Nintendo Switch Lite Consola, 32GB Azul, Sem Caixa",
-              "categoryName": "Switch Consolas",
-              "sellPrice": 160,
-              "cashPrice": 56,
-              "exchangePrice": 72,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Braga Parque",
-                "Forum Castelo Branco",
-                "Aveiro",
-                "Braga Avenida Central"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454964NSL32BL02"
-            },
-            {
-              "boxId": "0454964NS32NE02",
-              "boxName": "Nintendo Switch Consola + Neon Vermelho/Azul Joy-Con, Sem Caixa",
-              "categoryName": "Switch Consolas",
-              "sellPrice": 225,
-              "cashPrice": 101,
-              "exchangePrice": 130,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Telheiras",
-                "Aqua Portimao Shopping Centre",
-                "Madeira Shopping",
-                "Forum Madeira",
-                "LA Vie Guarda",
-                "Lisboa Almirante"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454964NS32NE02"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 10,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Switch",
-              "queryTitle": "Caixa jogos Nintendo Switch",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Caixa jogos Nintendo Switch",
-              "platform": "Switch",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 1,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "supported Nintendo priority contributes 1 point.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
-          "inferredCondition": "Unknown",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJzvgS",
-      "url": "https://www.olx.pt/d/anuncio/snoopys-grand-adventure-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJzvgS.html",
-      "title": "Snoopy's grand adventure PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)",
-      "description": "Vendo jogo Snoopy's grand adventure para PS4; Preço fixo para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse; Envio via CTT com acréscimo de portes de envio.",
-      "platform": "PS1",
-      "price": 20,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDJzvgS",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Snoopy's grand adventure PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)",
-          "platform": "PS1",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:25.511Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "4961818025127",
-              "boxName": "Hori Fighting Stick Mini 4 (PS4 / PS3), B",
-              "categoryName": "Playstation4 Comandos",
-              "sellPrice": 28,
-              "cashPrice": 12,
-              "exchangePrice": 16,
-              "availability": [],
-              "stores": [],
-              "score": 35.3,
-              "titleScore": 0.353,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4961818025127"
-            },
-            {
-              "boxId": "4961818025127C",
-              "boxName": "Hori Fighting Stick Mini 4 (PS4 / PS3), C",
-              "categoryName": "Playstation4 Comandos",
-              "sellPrice": 25,
-              "cashPrice": 11,
-              "exchangePrice": 14,
-              "availability": [],
-              "stores": [],
-              "score": 35.3,
-              "titleScore": 0.353,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4961818025127C"
-            },
-            {
-              "boxId": "4961818025127A",
-              "boxName": "Hori Fighting Stick Mini 4 (PS4 / PS3), A",
-              "categoryName": "Playstation4 Comandos",
-              "sellPrice": 30,
-              "cashPrice": 13,
-              "exchangePrice": 17,
-              "availability": [],
-              "stores": [],
-              "score": 35.3,
-              "titleScore": 0.353,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4961818025127A"
-            },
-            {
-              "boxId": "8436532169250",
-              "boxName": "Krom K-Wheel Steering Wheel + Pedals (PS3/PS4/Xbox One)",
-              "categoryName": "Playstation4 Acessorios",
-              "sellPrice": 38,
-              "cashPrice": 17,
-              "exchangePrice": 22,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque",
-                "Torres Vedras Arena Shopping",
-                "Glicínias Plaza",
-                "Telheiras"
-              ],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=8436532169250"
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS0008C"
             }
           ],
           "error": null,
@@ -259353,8 +257474,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "PS1",
-              "queryTitle": "Snoopy's grand adventure PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)",
+              "platform": "GameCube",
+              "queryTitle": "🇪🇸 Tarjeta Memoria Animal Crossing GameCube",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -259399,8 +257520,8 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Snoopy's grand adventure PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)",
-              "platform": "PS1",
+              "query": "🇪🇸 Tarjeta Memoria Animal Crossing GameCube",
+              "platform": "GameCube",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
@@ -259446,7 +257567,7 @@
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 4,
+          "identification": 8,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
@@ -259454,12 +257575,12 @@
           "liquidity": 0,
           "condition": -3,
           "bundle": 0,
-          "targetPriority": 2,
+          "targetPriority": 4,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
-          "Identification confidence: medium.",
+          "GameCube priority contributes 4 points.",
+          "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
@@ -259478,12 +257599,12 @@
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "medium",
+          "identificationConfidence": "high",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
+          "targetPriority": "GameCube",
           "inferredCondition": "Unknown",
           "mediaType": "optical",
           "conditionCompatible": false,
@@ -259519,1864 +257640,8 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJG5j5",
-      "url": "https://www.olx.pt/d/anuncio/ctr-crash-team-racing-plants-vs-zombies-gw2-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJG5j5.html",
-      "title": "CTR Crash Team Racing + Plants vs Zombies GW2, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)",
-      "description": "Vendo pack de 2 jogos para PlayStation 4: CTR Crash Team Racing nitro fueled + Plants vs Zombies GW2; Preço fixo pelo conjunto para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse bem como alguns acessórios e consolas; Envio via CTT com acréscimo de portes de envio.",
-      "platform": "PS1",
-      "price": 30,
-      "currency": "EUR",
-      "isBundle": true,
-      "sourceTriage": {
-        "dealType": "Bundle",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Vendo pack de 2 jogos para PlayStation 4: CTR Crash Team Racing nitro fueled + Plants vs Zombies GW2",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Preço fixo pelo conjunto para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse bem como alguns acessórios e consolas",
-            "quantity": 1,
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "semicolon",
-        "warnings": [],
-        "marketplace": "olx",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": 2,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": 2,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        },
-        "visualComponents": []
-      },
-      "queueKey": "olx:IDJG5j5",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Vendo pack de 2 jogos para PlayStation 4: CTR Crash Team Racing nitro fueled + Plants vs Zombies GW2",
-          "platform": "PS1",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:25.891Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SPS1G1205AB",
-              "boxName": "Crash Team Racing, Platinum Ed., + Manual, Caixa",
-              "categoryName": "PS1 Jogos",
-              "sellPrice": 60,
-              "cashPrice": 33,
-              "exchangePrice": 40,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Madeira Shopping",
-                "La Vie Funchal"
-              ],
-              "score": 18.6,
-              "titleScore": 0.286,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [
-                "platinum"
-              ],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [
-                "2",
-                "4"
-              ],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": true,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [
-                    "platinum"
-                  ],
-                  "premium": [],
-                  "isStandard": false
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SPS1G1205AB"
-            },
-            {
-              "boxId": "5030917283284",
-              "boxName": "Crash Team Racing Nitro-Fueled (Sem DLC)",
-              "categoryName": "Playstation4 Jogos",
-              "sellPrice": 25,
-              "cashPrice": 12,
-              "exchangePrice": 15,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Vila Real Nosso",
-                "Aveiro",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica",
-                "Porto Santa Catarina",
-                "Estacao Viana",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Guimaraes Shopping",
-                "Braga Parque",
-                "Forum Coimbra",
-                "Barra Shopping",
-                "Forum Castelo Branco",
-                "Loures Shopping",
-                "Forum Madeira",
-                "Avenida Sao Joao Da Madeira",
-                "Barreiro B Planet"
-              ],
-              "score": 7.6,
-              "titleScore": 0.476,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [
-                "2",
-                "4"
-              ],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917283284"
-            },
-            {
-              "boxId": "5030917269806",
-              "boxName": "Crash Team Racing Nitro-Fueled (Sem DLC)",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 28,
-              "cashPrice": 13,
-              "exchangePrice": 16,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Torres Vedras Arena Shopping",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica"
-              ],
-              "score": 7.6,
-              "titleScore": 0.476,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [
-                "2",
-                "4"
-              ],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917269806"
-            },
-            {
-              "boxId": "5030939116379",
-              "boxName": "Plants vs. Zombies: Garden Warfare 2",
-              "categoryName": "Playstation4 Jogos",
-              "sellPrice": 8,
-              "cashPrice": 3,
-              "exchangePrice": 4,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Coimbra",
-                "LA Vie Guarda",
-                "Estacao Viana",
-                "Porto Alameda",
-                "Alegro Sintra",
-                "Oeiras Parque",
-                "Almada Forum",
-                "Forum Viseu",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Braga Parque",
-                "Torres Vedras Arena Shopping",
-                "Barra Shopping"
-              ],
-              "score": -1.9,
-              "titleScore": 0.381,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [
-                "2",
-                "4"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030939116379"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Preço fixo pelo conjunto para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse bem como alguns acessórios e consolas",
-          "platform": "PS1",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T20:34:26.998Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SSONPSACCCON07",
-              "boxName": "Sony Playstation Oficial Dual Shock Comando (SCPH-1200), Cinzento",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping",
-                "Lisboa Almirante",
-                "Aveiro",
-                "LA Vie Guarda",
-                "Alegro Sintra",
-                "Ubbo",
-                "Maia Shopping",
-                "Forum Coimbra",
-                "Forum Algarve",
-                "Centro Vasco Da Gama",
-                "Barra Shopping",
-                "Oeiras Parque"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON07"
-            },
-            {
-              "boxId": "711719679264D",
-              "boxName": "Buzz Controllers Wired (PS2/PS3)",
-              "categoryName": "Playstation2 Acessórios",
-              "sellPrice": 28,
-              "cashPrice": 6,
-              "exchangePrice": 10,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Barra Shopping",
-                "Braga Avenida Central",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Coimbra",
-                "Leiria Shopping",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Telheiras",
-                "Serra Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Braga Parque",
-                "Maia Shopping",
-                "Madeira Shopping",
-                "Loures Shopping",
-                "Barreiro B Planet",
-                "La Vie Funchal",
-                "Ubbo",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Almada Forum",
-                "Guimaraes Shopping",
-                "Alegro Sintra",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Vila Real Nosso",
-                "Aveiro"
-              ],
-              "score": 13.8,
-              "titleScore": 0.138,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=711719679264D"
-            },
-            {
-              "boxId": "8436018300801",
-              "boxName": "Official Composite AV Cable (PS2/PS3)",
-              "categoryName": "Playstation2 Acessórios",
-              "sellPrice": 12,
-              "cashPrice": 2,
-              "exchangePrice": 4,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Aqua Portimao Shopping Centre",
-                "Torres Vedras Arena Shopping",
-                "Braga Parque",
-                "Maia Shopping",
-                "Serra Shopping",
-                "Glicínias Plaza",
-                "Telheiras",
-                "Porto Alameda",
-                "Barra Shopping",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Guimaraes Shopping",
-                "Vila Real Nosso",
-                "Coimbra",
-                "Aveiro",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica",
-                "Braga Avenida Central",
-                "Estacao Viana",
-                "Alegro Sintra",
-                "Madeira Shopping",
-                "Almada Forum",
-                "Forum Viseu",
-                "Ubbo",
-                "La Vie Funchal",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco"
-              ],
-              "score": 13.8,
-              "titleScore": 0.138,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=8436018300801"
-            },
-            {
-              "boxId": "SINGSTARUSB",
-              "boxName": "Official Singstar Microfones com Fio (PS2/PS3) (Par)",
-              "categoryName": "Playstation3 Acessórios",
-              "sellPrice": 12,
-              "cashPrice": 5,
-              "exchangePrice": 6,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "La Vie Funchal",
-                "Maia Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Barra Shopping",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Telheiras",
-                "Braga Parque",
-                "Aqua Portimao Shopping Centre",
-                "Serra Shopping",
-                "Glicínias Plaza",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Almada Forum",
-                "Guimaraes Shopping",
-                "Alegro Sintra",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Coimbra",
-                "Aveiro",
-                "Ubbo",
-                "Porto Santa Catarina"
-              ],
-              "score": 13.3,
-              "titleScore": 0.133,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SINGSTARUSB"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 2,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 2,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 30,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 2,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "PS1",
-              "queryTitle": "Vendo pack de 2 jogos para PlayStation 4: CTR Crash Team Racing nitro fueled + Plants vs Zombies GW2",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS1",
-              "queryTitle": "Preço fixo pelo conjunto para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse bem como alguns acessórios e consolas",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 2,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "Vendo pack de 2 jogos para PlayStation 4: CTR Crash Team Racing nitro fueled + Plants vs Zombies GW2",
-              "platform": "PS1",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Preço fixo pelo conjunto para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 PS2 e PS3 do meu interesse bem como alguns acessórios e consolas",
-              "platform": "PS1",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 2,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": -5,
-          "targetPriority": 2,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/2",
-          "cexIdentityMatchCoverage": "0/2",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/2",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": true,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11310926633",
-      "url": "https://www.vinted.pt/items/11310926633-lot-switch-pokemon-powera-manette-argentee-etui-neuf",
-      "title": "Lot Switch Pokémon PowerA – Manette argentée + Étui neuf",
-      "description": "Lote completo confirmado por análise visual\n• PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver\n• PowerA Protection Case for Nintendo Switch - Pokémon",
-      "platform": "Switch",
-      "price": 35,
-      "currency": "EUR",
-      "isBundle": true,
-      "sourceTriage": {
-        "category": "switch",
-        "confidence": "high",
-        "score": 108,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "Switch is explicit in title",
-          "Bundle/lot signal in title",
-          "Switch is explicit in visual evidence"
-        ],
-        "warnings": []
-      },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-            "quantity": 1,
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "PowerA Protection Case for Nintendo Switch - Pokémon",
-            "quantity": 1,
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0571
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11310926633",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-          "platform": "Switch",
-          "expectedProductKind": "accessory",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T19:23:40.211Z",
-          "confidence": "low",
-          "match": {
-            "boxId": "873124006049C",
-            "boxName": "Hori Nintendo Switch Horipad Wired Controller, C",
-            "categoryName": "Switch Comandos",
-            "sellPrice": 15,
-            "cashPrice": 6,
-            "exchangePrice": 8,
-            "availability": [],
-            "stores": [],
-            "score": 66.4,
-            "titleScore": 0.364,
-            "platformMatch": true,
-            "productKind": "accessory",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=873124006049C"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "873124006049A",
-              "boxName": "Hori Nintendo Switch Horipad Wired Controller, A",
-              "categoryName": "Switch Comandos",
-              "sellPrice": 25,
-              "cashPrice": 11,
-              "exchangePrice": 14,
-              "availability": [],
-              "stores": [],
-              "score": 66.4,
-              "titleScore": 0.364,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=873124006049A"
-            },
-            {
-              "boxId": "873124006049",
-              "boxName": "Hori Nintendo Switch Horipad Wired Controller, B",
-              "categoryName": "Switch Comandos",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Alameda",
-                "Avenida Sao Joao Da Madeira"
-              ],
-              "score": 66.4,
-              "titleScore": 0.364,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=873124006049"
-            },
-            {
-              "boxId": "SNSWVAL12",
-              "boxName": "Generico 3rd Party Switch Wired Controller, B",
-              "categoryName": "Switch Comandos",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Ubbo",
-                "Telheiras",
-                "Glicínias Plaza",
-                "Serra Shopping",
-                "Maia Shopping",
-                "Madeira Shopping",
-                "Forum Castelo Branco",
-                "Avenida Sao Joao Da Madeira",
-                "Rio Sul Shopping",
-                "Lisboa Chiado",
-                "La Vie Funchal",
-                "Leiria Shopping",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Almada Forum",
-                "Guimaraes Shopping",
-                "Alegro Sintra",
-                "LA Vie Guarda",
-                "Estacao Viana",
-                "Porto Alameda",
-                "Porto Santa Catarina",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Oeiras Parque"
-              ],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNSWVAL12"
-            },
-            {
-              "boxId": "SNSWVAL12A",
-              "boxName": "Generico 3rd Party Switch Wired Controller, A",
-              "categoryName": "Switch Comandos",
-              "sellPrice": 18,
-              "cashPrice": 4,
-              "exchangePrice": 6,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Serra Shopping",
-                "Madeira Shopping",
-                "Lisboa Almirante",
-                "Estacao Viana",
-                "Loures Shopping"
-              ],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNSWVAL12A"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "PowerA Protection Case for Nintendo Switch - Pokémon",
-          "platform": "Switch",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-24T19:23:40.601Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0196188048498",
-              "boxName": "HyperX ChargePlay Charging Case for Nintendo Switch",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 6,
-              "cashPrice": 1.4,
-              "exchangePrice": 2,
-              "availability": [],
-              "stores": [],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0196188048498"
-            },
-            {
-              "boxId": "0873124006858",
-              "boxName": "Hori Nintendo Switch Aluminium Case",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 20,
-              "cashPrice": 9,
-              "exchangePrice": 11,
-              "availability": [],
-              "stores": [],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0873124006858"
-            },
-            {
-              "boxId": "SNSWVAL01",
-              "boxName": "Generico Switch Carry Case",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 1,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Santa Catarina",
-                "Alegro Sintra",
-                "Lisboa Almirante",
-                "Coimbra",
-                "Vila Real Nosso",
-                "Olhao Algarve Outlet",
-                "LA Vie Guarda",
-                "Barreiro B Planet",
-                "Rio Sul Shopping",
-                "Leiria Shopping",
-                "Barra Shopping",
-                "Centro Vasco Da Gama",
-                "Forum Coimbra",
-                "Telheiras",
-                "Glicínias Plaza",
-                "Torres Vedras Arena Shopping",
-                "Maia Shopping",
-                "Madeira Shopping",
-                "Guimaraes Shopping",
-                "Forum Montijo",
-                "Forum Viseu",
-                "La Vie Funchal",
-                "Lisboa Chiado",
-                "Loures Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Castelo Branco"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNSWVAL01"
-            },
-            {
-              "boxId": "45496430597",
-              "boxName": "Official Nintendo Switch Preto Carry Case",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 4,
-              "cashPrice": 0.6,
-              "exchangePrice": 1.2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Madeira",
-                "Avenida Sao Joao Da Madeira",
-                "Barreiro B Planet",
-                "LA Vie Guarda",
-                "La Vie Funchal",
-                "Alegro Sintra",
-                "Olhao Algarve Outlet",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Glicínias Plaza",
-                "Forum Algarve",
-                "Oeiras Parque",
-                "Centro Vasco Da Gama",
-                "Loures Shopping"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=45496430597"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 2,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 15,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 35,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 2,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Switch",
-              "queryTitle": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "Switch",
-              "queryTitle": "PowerA Protection Case for Nintendo Switch - Pokémon",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 2,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-              "platform": "Switch",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            },
-            {
-              "query": "PowerA Protection Case for Nintendo Switch - Pokémon",
-              "platform": "Switch",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 2,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": -5,
-          "targetPriority": 1,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "supported Nintendo priority contributes 1 point.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
-          "inferredCondition": "Unknown",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/2",
-          "cexIdentityMatchCoverage": "0/2",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/2",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": true,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "with-accessory"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "6b396f60-33bd-4111-85fa-0294c73d9d30"
+  "generationId": "51605a01-51f1-4b41-aba3-6da6570f3def"
 }
