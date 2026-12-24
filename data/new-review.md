@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T10:23:29.215Z
+Generated: 2026-12-24T11:23:36.773Z
 Detail provider: direct-browser
-New candidates received: 173
+New candidates received: 192
 Carried from previous queue: 299
-Review queue considered: 472
-Uncached candidates before retention: 471
+Review queue considered: 491
+Uncached candidates before retention: 491
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 171 (0 stale + 171 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 191 (0 stale + 191 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 3 jeux gamecube Hs | 8.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube Hs - Vend un lot de 3 jeux gamecube non fonctionnel voir photos | — | [Open on Vinted](https://www.vinted.pt/items/10555260760-lot-3-jeux-gamecube-hs) |
 
 ## Deferred
 
-- Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -137,6 +138,7 @@ No queued candidates have item details available yet.
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les sims permis de sortir Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter La chambre des secrets Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -177,6 +179,7 @@ No queued candidates have item details available yet.
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret d'instructions et précautions Nintendo GameCube EUR-1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Enter The Matrix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -232,13 +235,13 @@ No queued candidates have item details available yet.
 - Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - X-Men: Next Dimension – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - La Somme de toutes Les peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
+- mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spiderman 2 Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Gamecube - Bounty Hunter — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Juegos Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 Hoodlum Havoc - Jeu Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -293,6 +296,7 @@ No queued candidates have item details available yet.
 - Pochette officielle pour gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Power Tennis Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Piscine Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario kart double dash. Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 11 boîtes + notices Nintendo GameCube sans cd — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube - Dead to Rights - PAL - Occasion — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,13 +325,3 @@ No queued candidates have item details available yet.
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Resident Evil Nintendo GameCube PAL – Edizione Originale 2 Dischi — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collector's edition Game cube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 3 jeux sims gamecube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Support switch — Obvious non-game/accessory/packaging listing
