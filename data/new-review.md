@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T19:22:55.232Z
+Generated: 2026-12-24T20:23:01.533Z
 Detail provider: direct-browser
-New candidates received: 105
+New candidates received: 112
 Carried from previous queue: 299
-Review queue considered: 404
-Uncached candidates before retention: 401
+Review queue considered: 411
+Uncached candidates before retention: 410
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
+Evicted by queue retention: 110 (0 stale + 110 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu console Nintendo gamecube nba street v 3 | 11.00 EUR | — | GameCube explicit/inferred in search listing | Jeu console Nintendo gamecube nba street v 3 - Jeu gamecube Nintendo NBA street v 3 Test ok Boîtier ok Notice ok | — | [Open on Vinted](https://www.vinted.pt/items/11144435035-jeu-console-nintendo-gamecube-nba-street-v-3) |
+| GameCube | Lot les sims gamecube | 12.00 EUR | — | GameCube explicit/inferred in search listing | Lot les sims gamecube - 3 jeux complets en tres bon état en fr | — | [Open on Vinted](https://www.vinted.pt/items/11277456703-lot-les-sims-gamecube) |
 
 ## Deferred
 
-- Lot les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -309,6 +308,7 @@ Terminal detail failures evicted: 0
 - Mega Man Anniversary Collection GameCube NTSC complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos les ailes éternelles et l’océan perdu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Billy Hatcher and the Giant Egg – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Pitfall game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -318,16 +318,14 @@ Terminal detail failures evicted: 0
 - Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
-- Pitfall game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 GameCube complet + boîte notice Mario Party 5 — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 Nintendo Gamecube argentée — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Bundle of black wii sports accesories — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Stand per Gameboy Dmg01 Nintendo — Obvious non-game/accessory/packaging listing
-- Custodia grande switch — Obvious non-game/accessory/packaging listing
-- Stand supporto Gameboy Classic — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 64 performance — Obvious non-game/accessory/packaging listing

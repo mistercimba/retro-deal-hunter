@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T19:23:33.420Z",
-    "sourceReviewGeneratedAt": "2026-12-24T19:22:55.232Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T19:21:26.029Z",
+    "generatedAt": "2026-12-24T20:23:39.479Z",
+    "sourceReviewGeneratedAt": "2026-12-24T20:23:01.533Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T20:21:28.764Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 7,
-    "visualInputCount": 8,
+    "freshCandidateInputCount": 10,
+    "visualInputCount": 11,
     "enabled": true,
-    "eligibleCount": 8,
+    "eligibleCount": 11,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 6,
+      "ps1-ps2": 0,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 4,
+      "ps1-ps2": 0,
+      "bundle": 5,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 2,
+      "bundle": 5,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 2,
+    "deferredByBudget": 5,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,21 +75,45 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11144435035",
-      "title": "Jeu console Nintendo gamecube nba street v 3",
-      "price": "11.00",
+      "listingId": "11277456703",
+      "title": "Lot les sims gamecube",
+      "price": "12.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11144435035-jeu-console-nintendo-gamecube-nba-street-v-3",
+      "url": "https://www.vinted.pt/items/11277456703-lot-les-sims-gamecube",
       "components": [
         {
-          "label": "NBA Street V3",
+          "label": "Les Sims 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Sims 2 Animaux & Cie",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -103,11 +127,39 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "NBA Street V3",
+            "title": "Les Sims 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims 2 Animaux & Cie",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -121,22 +173,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 11,
+        "effectiveListingPrice": 12,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0909
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -145,32 +195,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 11,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cc1b2a51858b58bde406ff7a98c9e7e40de4f5968fbbca515624b8e06335fa48"
+      "visualInputFingerprint": "32e2fa63bdb3789a563bf85d996337935c37e79d3e490ea12d34ae084ccfacbb"
     },
     {
       "source": "vinted",
-      "listingId": "11310785568",
-      "title": "Phantasy Star Collection - Game Boy Advance (GBA, EUR)",
-      "price": "25.00",
+      "listingId": "11311073794",
+      "title": "1 poly pour pack snes long",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11310785568-phantasy-star-collection-game-boy-advance-gba-eur",
+      "platform": "SNES",
+      "url": "https://www.vinted.pt/items/11311073794-1-poly-pour-pack-snes-long",
       "components": [
         {
-          "label": "Phantasy Star Collection",
-          "type": "game",
-          "platform": "GBA",
+          "label": "SNES Console Styrofoam Insert",
+          "type": "accessory",
+          "platform": "SNES",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -183,14 +233,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Phantasy Star Collection",
-            "platform": "GBA",
+            "title": "SNES Console Styrofoam Insert",
+            "platform": "SNES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -208,113 +258,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 35,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "14c3c5e33afa3564a6c897ef823bb253499f185b8e3bc66f56dacbfb2fbccfce"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310926633",
-      "title": "Lot Switch Pokémon PowerA – Manette argentée + Étui neuf",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11310926633-lot-switch-pokemon-powera-manette-argentee-etui-neuf",
-      "components": [
-        {
-          "label": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PowerA Protection Case for Nintendo Switch - Pokémon",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PowerA Protection Case for Nintendo Switch - Pokémon",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0571
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -325,35 +275,35 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "SNES",
+        "category": "snes",
+        "label": "SNES",
         "source": "visual"
       },
-      "visualInputFingerprint": "af1864f968f8923c1ea562c51564ef6811d51efd4bbb0d70fcc9fbfa04ac0e05"
+      "visualInputFingerprint": "b377d4de055752095d56bfb64b040efb3ba2f4775dda6d737b75371a0977121b"
     },
     {
       "source": "vinted",
-      "listingId": "11310847107",
-      "title": "Lote ,super Nintendo y juegos pal ,ESP",
-      "price": "195.00",
+      "listingId": "11311085033",
+      "title": "Pack Pokémon Groudon Bigben Nintendo 3DS / XL – Neuf Scellé Collector",
+      "price": "60.00",
       "currency": "EUR",
-      "platform": "SNES",
-      "url": "https://www.vinted.pt/items/11310847107-lote-super-nintendo-y-juegos-pal-esp",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11311085033-pack-pokemon-groudon-bigben-nintendo-3ds-xl-neuf-scelle-collector",
       "components": [
         {
-          "label": "Super Nintendo Entertainment System",
-          "type": "console",
-          "platform": "SNES",
+          "label": "Pokémon Groudon Essentials Pack",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -366,14 +316,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Super Nintendo Entertainment System",
-            "platform": "SNES",
+            "title": "Pokémon Groudon Essentials Pack",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -390,13 +340,13 @@
           "No supported component delimiter was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 195,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 195,
+          "bundleUnitPrice": 60,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0051
+          "identifiedValueDensity": 0.0167
         },
         "evidence": {
           "positive": {
@@ -405,7 +355,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 195,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -413,85 +363,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "503bf7ab4bcfa1c1c951cfae0425fda34d4c36558cb196c51c5823e32c724655"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310921955",
-      "title": "Jaquette Grand Theft Auto PS1",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11310921955-jaquette-grand-theft-auto-ps1",
-      "components": [
-        {
-          "label": "Grand Theft Auto",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Grand Theft Auto",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2e2f4648c1f9c28ca81368994e12f64409e387ebae96eef84891fcfbb0c81754"
+      "visualInputFingerprint": "dac1a7f1b3da693c140a6e826407c119b1ef8160ddc2995db99975e2b629ce1c"
     }
   ]
 }

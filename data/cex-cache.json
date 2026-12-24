@@ -35622,44 +35622,96 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|les sims 2": {
-      "fetchedAt": "2026-12-20T16:23:27.594Z",
+      "fetchedAt": "2026-12-24T20:23:39.750Z",
       "query": "Les Sims 2",
       "platform": "GameCube",
-      "confidence": "none",
-      "match": null,
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-24T19:42:57.613Z",
+      "catalogAgeMinutesAtSeed": 40.7,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5030930046187",
+        "boxName": "Sims 2, The",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 10,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Oeiras Parque"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2"
+        ],
+        "resultNumbering": [
+          "2"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030930046187"
+      },
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5030944046166",
-          "boxName": "SIMS 2",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
+          "boxId": "3455196531413",
+          "boxName": "Burnout 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Lisboa Almirante",
-            "Telheiras",
-            "Braga Avenida Central",
-            "Barra Shopping",
-            "Olhao Algarve Outlet",
-            "Torres Vedras Arena Shopping",
-            "Madeira Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Ubbo",
-            "Forum Viseu",
-            "Forum Montijo",
-            "Almada Forum",
-            "Guimaraes Shopping",
-            "Coimbra"
+            "Braga Parque"
           ],
-          "score": 95,
-          "titleScore": 0.8,
-          "platformMatch": false,
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -35703,141 +35755,29 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944046166"
+          "url": "https://pt.webuy.com/product-detail?id=3455196531413"
         },
         {
-          "boxId": "5030930052997",
-          "boxName": "Sims 2, The",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 4,
-          "cashPrice": 0.9,
-          "exchangePrice": 1.5,
+          "boxId": "045496391300",
+          "boxName": "Soulcalibur 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 28,
+          "cashPrice": 6,
+          "exchangePrice": 10,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Forum Madeira",
-            "Avenida Sao Joao Da Madeira",
-            "Rio Sul Shopping",
-            "Barreiro B Planet",
-            "La Vie Funchal",
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Barra Shopping",
-            "Centro Vasco Da Gama",
-            "Forum Algarve",
-            "Telheiras",
-            "Glicínias Plaza",
-            "Serra Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Torres Vedras Arena Shopping",
-            "Braga Parque",
-            "Maia Shopping",
-            "Madeira Shopping",
-            "Forum Viseu",
-            "Ubbo",
-            "Porto Santa Catarina",
-            "Vila Nova de Gaia Republica",
-            "Lisboa Almirante",
             "Aveiro",
-            "Coimbra",
-            "Estacao Viana",
-            "Olhao Algarve Outlet",
-            "LA Vie Guarda",
-            "Alegro Sintra",
-            "Guimaraes Shopping",
-            "Almada Forum",
-            "Forum Montijo"
-          ],
-          "score": 80,
-          "titleScore": 0.8,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "2"
-          ],
-          "resultNumbering": [
-            "2"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5030930052997"
-        },
-        {
-          "boxId": "5030944051801",
-          "boxName": "Sims 2 Animais De Estimacao (Pets)",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.1,
-          "exchangePrice": 0.2,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Braga Parque",
-            "Torres Vedras Arena Shopping",
-            "Braga Avenida Central",
-            "Forum Algarve",
-            "Telheiras",
-            "Serra Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Lisboa Almirante",
-            "Leiria Shopping",
-            "Barra Shopping",
-            "Vila Real Nosso",
-            "Olhao Algarve Outlet",
-            "Alegro Sintra",
-            "Almada Forum",
-            "Forum Montijo",
-            "Ubbo",
             "Barreiro B Planet",
-            "Forum Madeira",
-            "Loures Shopping",
-            "Forum Castelo Branco",
-            "Madeira Shopping",
-            "Maia Shopping"
+            "Forum Algarve",
+            "Forum Montijo",
+            "Glicínias Plaza"
           ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -35881,39 +35821,87 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944051801"
+          "url": "https://pt.webuy.com/product-detail?id=045496391300"
         },
         {
-          "boxId": "8414185035139",
-          "boxName": "Sims 2 Animais de Estimacao , Os (S/N)",
-          "categoryName": "PC Jogos",
-          "sellPrice": 1.5,
-          "cashPrice": 0.01,
-          "exchangePrice": 0.1,
+          "boxId": "5030930051792",
+          "boxName": "Sims 2 Pets",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Alegro Sintra",
-            "Olhao Algarve Outlet",
-            "Lisboa Almirante",
-            "Almada Forum",
-            "Forum Algarve",
-            "Forum Montijo",
-            "Forum Viseu",
-            "Rio Sul Shopping",
-            "Loures Shopping",
-            "Forum Castelo Branco",
-            "Madeira Shopping",
-            "Torres Vedras Arena Shopping",
-            "Centro Vasco Da Gama",
-            "Oeiras Parque",
-            "Leiria Shopping"
+            "Forum Algarve"
           ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
+          "score": 66.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030930051792"
+        },
+        {
+          "boxId": "4012927090077",
+          "boxName": "International Superstar Soccer 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Glicínias Plaza"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -35957,7 +35945,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=8414185035139"
+          "url": "https://pt.webuy.com/product-detail?id=4012927090077"
         }
       ],
       "error": null,
@@ -40158,540 +40146,6 @@
       "error": null,
       "deferred": false
     },
-    "m23|prod_cex_pt|gba sp|game|legend of zelda the minish cap gba": {
-      "fetchedAt": "2026-12-17T19:24:34.609Z",
-      "query": "Legend of Zelda: The Minish Cap gba 🇪🇸",
-      "platform": "GBA SP",
-      "confidence": "none",
-      "match": null,
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "SNINGBAG056C",
-          "boxName": "Legend of Zelda - The Minish Cap, Sem Caixa",
-          "categoryName": "GBA Jogos",
-          "sellPrice": 58,
-          "cashPrice": 31,
-          "exchangePrice": 39,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Barra Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Avenida Sao Joao Da Madeira",
-            "Aveiro"
-          ],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "loose",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056C"
-        },
-        {
-          "boxId": "SNINGBAG056B",
-          "boxName": "Legend of Zelda - The Minish Cap, Sem Manual, Caixa",
-          "categoryName": "GBA Jogos",
-          "sellPrice": 155,
-          "cashPrice": 97,
-          "exchangePrice": 113,
-          "availability": [],
-          "stores": [],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed-no-manual",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056B"
-        },
-        {
-          "boxId": "SNINGBAG056AB",
-          "boxName": "Legend of Zelda - The Minish Cap, + Manual, Caixa",
-          "categoryName": "GBA Jogos",
-          "sellPrice": 195,
-          "cashPrice": 122,
-          "exchangePrice": 142,
-          "availability": [],
-          "stores": [],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056AB"
-        },
-        {
-          "boxId": "SNINGBAG056A",
-          "boxName": "Legend of Zelda - The Minish Cap, Perfeito",
-          "categoryName": "GBA Jogos",
-          "sellPrice": 210,
-          "cashPrice": 132,
-          "exchangePrice": 153,
-          "availability": [],
-          "stores": [],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056A"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
-    "m23|prod_cex_pt|3ds|game|zelda ocarina of time nintendo 3ds": {
-      "fetchedAt": "2026-12-17T19:24:35.046Z",
-      "query": "Zelda Ocarina of Time Nintendo 3Ds",
-      "platform": "3DS",
-      "confidence": "high",
-      "match": {
-        "boxId": "045496520793",
-        "boxName": "Legend Of Zelda Ocarina Of Time 3D",
-        "categoryName": "3DS Jogos",
-        "sellPrice": 50,
-        "cashPrice": 17,
-        "exchangePrice": 24,
-        "availability": [
-          "Disponível em loja",
-          "Disponível online"
-        ],
-        "stores": [
-          "Alegro Sintra",
-          "Porto Santa Catarina",
-          "Braga Avenida Central",
-          "Guimaraes Shopping",
-          "Ubbo",
-          "La Vie Funchal",
-          "Forum Madeira",
-          "Braga Parque",
-          "Leiria Shopping",
-          "Barreiro B Planet",
-          "Oeiras Parque",
-          "Parque Nascente"
-        ],
-        "score": 105,
-        "titleScore": 0.75,
-        "platformMatch": true,
-        "productKind": "game",
-        "productKindMatch": true,
-        "hardwareModelMatch": true,
-        "mediumIdentityCoherent": true,
-        "editionExact": true,
-        "baselineOnly": false,
-        "missingEditionTerms": [],
-        "unexpectedEditionTerms": [],
-        "cameraVariantExact": true,
-        "cameraVariantReason": null,
-        "numberingExact": true,
-        "wantedNumbering": [],
-        "resultNumbering": [],
-        "variantSignals": {
-          "version": 1,
-          "edition": {
-            "flags": {
-              "limited": false,
-              "collector": false,
-              "steel": false,
-              "platinum": false,
-              "playersChoice": false,
-              "nintendoSelects": false,
-              "essentials": false,
-              "greatestHits": false,
-              "nesClassics": false,
-              "dayOne": false
-            },
-            "branded": [],
-            "premium": [],
-            "isStandard": true
-          },
-          "packaging": "standard",
-          "accessory": {
-            "camera": "unspecified",
-            "withoutGame": false
-          },
-          "hardwareModel": null
-        },
-        "url": "https://pt.webuy.com/product-detail?id=045496520793"
-      },
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "045496870041C",
-          "boxName": "Legend of Zelda: Ocarina of Time, Sem Caixa",
-          "categoryName": "Nintendo 64 Jogos",
-          "sellPrice": 40,
-          "cashPrice": 18,
-          "exchangePrice": 23,
-          "availability": [],
-          "stores": [],
-          "score": 85.7,
-          "titleScore": 0.857,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "loose",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=045496870041C"
-        },
-        {
-          "boxId": "0045496315511",
-          "boxName": "Legend of Zelda: Ocarina of Time",
-          "categoryName": "Switch 2 Jogos",
-          "sellPrice": 68,
-          "cashPrice": 42,
-          "exchangePrice": 49,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Ubbo",
-            "Rio Sul Shopping",
-            "Forum Castelo Branco",
-            "Guimaraes Shopping",
-            "Alegro Sintra"
-          ],
-          "score": 85.7,
-          "titleScore": 0.857,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=0045496315511"
-        },
-        {
-          "boxId": "045496870041B",
-          "boxName": "Legend of Zelda: Ocarina of Time, Sem Manual, Caixa",
-          "categoryName": "Nintendo 64 Jogos",
-          "sellPrice": 95,
-          "cashPrice": 52,
-          "exchangePrice": 64,
-          "availability": [],
-          "stores": [],
-          "score": 75,
-          "titleScore": 0.75,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed-no-manual",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=045496870041B"
-        },
-        {
-          "boxId": "045496870041AB",
-          "boxName": "Legend of Zelda: Ocarina of Time, + Manual, Caixa",
-          "categoryName": "Nintendo 64 Jogos",
-          "sellPrice": 130,
-          "cashPrice": 81,
-          "exchangePrice": 94,
-          "availability": [],
-          "stores": [],
-          "score": 75,
-          "titleScore": 0.75,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=045496870041AB"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
     "m23|prod_cex_pt|nes|game|the legend of zelda nes": {
       "fetchedAt": "2026-12-21T20:23:53.046Z",
       "query": "The Legend of Zelda - NES",
@@ -40969,454 +40423,6 @@
             "hardwareModel": null
           },
           "url": "https://pt.webuy.com/product-detail?id=045496830076C"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
-    "m23|prod_cex_pt|gamecube|game|game cube en boite": {
-      "fetchedAt": "2026-12-17T19:24:36.354Z",
-      "query": "Game cube en boite",
-      "platform": "GameCube",
-      "confidence": "none",
-      "match": null,
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "4005209082174",
-          "boxName": "La Ferme En Folie",
-          "categoryName": "GameCube Jogos",
-          "sellPrice": 6,
-          "cashPrice": 1.4,
-          "exchangePrice": 2,
-          "availability": [],
-          "stores": [],
-          "score": 63.3,
-          "titleScore": 0.333,
-          "platformMatch": true,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=4005209082174"
-        },
-        {
-          "boxId": "SLEGGCS343C",
-          "boxName": "Wario Ware Inc. Mega Party Games, Sem Manual, Caixa",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 45,
-          "cashPrice": 20,
-          "exchangePrice": 26,
-          "availability": [],
-          "stores": [],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": null,
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed-no-manual",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343C"
-        },
-        {
-          "boxId": "SLEGGCS343B",
-          "boxName": "Wario Ware Inc. Mega Party Games, + Manual, Caixa",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 55,
-          "cashPrice": 24,
-          "exchangePrice": 31,
-          "availability": [],
-          "stores": [],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": null,
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343B"
-        },
-        {
-          "boxId": "SLEGGCS343A",
-          "boxName": "Wario Ware Inc. Mega Party Games, Perfeito",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 70,
-          "cashPrice": 38,
-          "exchangePrice": 47,
-          "availability": [],
-          "stores": [],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": null,
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343A"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
-    "m23|prod_cex_pt|3ds|game|new nintendo 3ds xl edition collector zelda hyrule boite d origine": {
-      "fetchedAt": "2026-12-17T19:24:36.780Z",
-      "query": "New Nintendo 3DS XL Édition Collector Zelda Hyrule + Boîte d'origine",
-      "platform": "3DS",
-      "confidence": "none",
-      "match": null,
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "04549650NXLHE02",
-          "boxName": "NEW 3DS XL Hyrule Ed. (Sem Jogo), Sem Caixa",
-          "categoryName": "3DS Consolas",
-          "sellPrice": 320,
-          "cashPrice": 176,
-          "exchangePrice": 217,
-          "availability": [],
-          "stores": [],
-          "score": 84.5,
-          "titleScore": 0.545,
-          "platformMatch": true,
-          "productKind": "hardware",
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "loose",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": true
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=04549650NXLHE02"
-        },
-        {
-          "boxId": "04549650NXLHE01",
-          "boxName": "NEW 3DS XL Hyrule Ed. (Sem Jogo), Caixa",
-          "categoryName": "3DS Consolas",
-          "sellPrice": 340,
-          "cashPrice": 187,
-          "exchangePrice": 231,
-          "availability": [],
-          "stores": [],
-          "score": 84.5,
-          "titleScore": 0.545,
-          "platformMatch": true,
-          "productKind": "hardware",
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": true
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=04549650NXLHE01"
-        },
-        {
-          "boxId": "04549650NXLHE03",
-          "boxName": "NEW 3DS XL Hyrule Ed. (Sem Jogo), Descontada",
-          "categoryName": "3DS Consolas",
-          "sellPrice": 290,
-          "cashPrice": 159,
-          "exchangePrice": 197,
-          "availability": [],
-          "stores": [],
-          "score": 80,
-          "titleScore": 0.5,
-          "platformMatch": true,
-          "productKind": "hardware",
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": true
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=04549650NXLHE03"
-        },
-        {
-          "boxId": "045496510176",
-          "boxName": "New Nintendo 3DS XL Charging Cradle",
-          "categoryName": "3DS Acessórios",
-          "sellPrice": 22,
-          "cashPrice": 9,
-          "exchangePrice": 12,
-          "availability": [],
-          "stores": [],
-          "score": 66.4,
-          "titleScore": 0.364,
-          "platformMatch": true,
-          "productKind": "accessory",
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=045496510176"
         }
       ],
       "error": null,
@@ -326606,48 +325612,96 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|les sims 2 animaux cie": {
-      "fetchedAt": "2026-12-23T20:24:28.456Z",
+      "fetchedAt": "2026-12-24T20:23:39.750Z",
       "query": "Les Sims 2 Animaux & Cie",
       "platform": "GameCube",
-      "confidence": "none",
-      "match": null,
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-24T19:42:57.613Z",
+      "catalogAgeMinutesAtSeed": 40.7,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "5030930046187",
+        "boxName": "Sims 2, The",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 10,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Oeiras Parque"
+        ],
+        "score": 87.1,
+        "titleScore": 0.571,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2"
+        ],
+        "resultNumbering": [
+          "2"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030930046187"
+      },
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5030944046166",
-          "boxName": "SIMS 2",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
+          "boxId": "5030930051792",
+          "boxName": "Sims 2 Pets",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Vila Nova de Gaia Republica",
-            "Braga Avenida Central",
-            "Barra Shopping",
-            "Centro Vasco Da Gama",
-            "Telheiras",
-            "Torres Vedras Arena Shopping",
-            "Madeira Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Avenida Sao Joao Da Madeira",
-            "Ubbo",
-            "Forum Viseu",
-            "Forum Montijo",
-            "Almada Forum",
-            "Guimaraes Shopping",
-            "Alegro Sintra",
-            "Olhao Algarve Outlet",
-            "Coimbra",
-            "Lisboa Almirante"
+            "Forum Algarve"
           ],
-          "score": 72.1,
-          "titleScore": 0.571,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -326691,57 +325745,91 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944046166"
+          "url": "https://pt.webuy.com/product-detail?id=5030930051792"
         },
         {
-          "boxId": "5030930052997",
-          "boxName": "Sims 2, The",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 4,
-          "cashPrice": 0.9,
-          "exchangePrice": 1.5,
+          "boxId": "3455196531413",
+          "boxName": "Burnout 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Avenida Sao Joao Da Madeira",
-            "Rio Sul Shopping",
+            "Braga Parque"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3455196531413"
+        },
+        {
+          "boxId": "045496391300",
+          "boxName": "Soulcalibur 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 28,
+          "cashPrice": 6,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
             "Barreiro B Planet",
-            "La Vie Funchal",
-            "Ubbo",
-            "Forum Viseu",
+            "Forum Algarve",
             "Forum Montijo",
-            "Almada Forum",
-            "Guimaraes Shopping",
-            "Alegro Sintra",
-            "LA Vie Guarda",
-            "Olhao Algarve Outlet",
-            "Estacao Viana",
-            "Coimbra",
-            "Aveiro",
-            "Forum Madeira",
-            "Loures Shopping",
-            "Forum Castelo Branco",
-            "Madeira Shopping",
-            "Braga Parque",
-            "Torres Vedras Arena Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Serra Shopping",
-            "Glicínias Plaza",
-            "Telheiras",
-            "Forum Algarve",
-            "Centro Vasco Da Gama",
-            "Barra Shopping",
-            "Leiria Shopping",
-            "Oeiras Parque",
-            "Porto Santa Catarina",
-            "Vila Nova de Gaia Republica",
-            "Lisboa Almirante"
+            "Glicínias Plaza"
           ],
-          "score": 57.1,
-          "titleScore": 0.571,
-          "platformMatch": false,
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -326785,38 +325873,25 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030930052997"
+          "url": "https://pt.webuy.com/product-detail?id=045496391300"
         },
         {
-          "boxId": "5030930059286",
-          "boxName": "Sims 2 - Naufragos",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 1.5,
-          "cashPrice": 0.2,
-          "exchangePrice": 0.4,
+          "boxId": "4012927090077",
+          "boxName": "International Superstar Soccer 2",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Porto Santa Catarina",
-            "Vila Nova de Gaia Republica",
-            "Lisboa Almirante",
-            "Coimbra",
-            "Estacao Viana",
-            "Forum Viseu",
-            "Lisboa Chiado",
-            "Loures Shopping",
-            "Maia Shopping",
-            "Torres Vedras Arena Shopping",
-            "Barra Shopping",
-            "Leiria Shopping",
-            "Oeiras Parque",
-            "Barreiro B Planet"
+            "Glicínias Plaza"
           ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -326860,85 +325935,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030930059286"
-        },
-        {
-          "boxId": "5030930043209",
-          "boxName": "Sims 2 (SN)",
-          "categoryName": "PC Jogos",
-          "sellPrice": 3.5,
-          "cashPrice": 0.5,
-          "exchangePrice": 1,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Braga Avenida Central",
-            "Aveiro",
-            "Vila Real Nosso",
-            "Coimbra",
-            "Parque Nascente",
-            "Leiria Shopping",
-            "Centro Vasco Da Gama",
-            "Forum Algarve",
-            "Forum Coimbra",
-            "Telheiras",
-            "Aqua Portimao Shopping Centre",
-            "Torres Vedras Arena Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Avenida Sao Joao Da Madeira",
-            "La Vie Funchal",
-            "Porto Alameda"
-          ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "2"
-          ],
-          "resultNumbering": [
-            "2"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5030930043209"
+          "url": "https://pt.webuy.com/product-detail?id=4012927090077"
         }
       ],
       "error": null,
@@ -375711,313 +374708,6 @@
       "error": null,
       "deferred": false
     },
-    "m23|prod_cex_pt|gamecube|game|jogo nintendo gamecube crash bandicoot the wrath of cortex": {
-      "fetchedAt": "2026-12-24T19:23:33.692Z",
-      "query": "Jogo Nintendo Gamecube Crash Bandicoot The Wrath of Cortex",
-      "platform": "GameCube",
-      "source": "local-catalog",
-      "freshnessState": "fresh-local",
-      "catalogGeneratedAt": "2026-12-24T17:44:59.892Z",
-      "catalogAgeMinutesAtSeed": 98.56,
-      "catalogMaxAgeMinutes": 240,
-      "confidence": "high",
-      "match": {
-        "boxId": "3348542154803",
-        "boxName": "Crash Bandicoot - Wrath Of Cortex",
-        "categoryName": "GameCube Jogos",
-        "sellPrice": 25,
-        "cashPrice": 6,
-        "exchangePrice": 9,
-        "availability": [
-          "Disponível em loja",
-          "Disponível online"
-        ],
-        "stores": [
-          "Forum Algarve",
-          "Maia Shopping"
-        ],
-        "score": 130,
-        "titleScore": 1,
-        "platformMatch": true,
-        "productKind": "game",
-        "productKindMatch": true,
-        "hardwareModelMatch": true,
-        "mediumIdentityCoherent": true,
-        "editionExact": true,
-        "baselineOnly": false,
-        "missingEditionTerms": [],
-        "unexpectedEditionTerms": [],
-        "cameraVariantExact": true,
-        "cameraVariantReason": null,
-        "numberingExact": true,
-        "wantedNumbering": [],
-        "resultNumbering": [],
-        "variantSignals": {
-          "version": 1,
-          "edition": {
-            "flags": {
-              "limited": false,
-              "collector": false,
-              "steel": false,
-              "platinum": false,
-              "playersChoice": false,
-              "nintendoSelects": false,
-              "essentials": false,
-              "greatestHits": false,
-              "nesClassics": false,
-              "dayOne": false
-            },
-            "branded": [],
-            "premium": [],
-            "isStandard": true
-          },
-          "packaging": "standard",
-          "accessory": {
-            "camera": "unspecified",
-            "withoutGame": false
-          },
-          "hardwareModel": null
-        },
-        "url": "https://pt.webuy.com/product-detail?id=3348542154803"
-      },
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "SLEGGCS013B",
-          "boxName": "Baten Kaitos, + Manual, Caixa",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 60,
-          "cashPrice": 27,
-          "exchangePrice": 34,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Forum Montijo"
-          ],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013B"
-        },
-        {
-          "boxId": "SLEGGCS013A",
-          "boxName": "Baten Kaitos, Perfeito",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 70,
-          "cashPrice": 38,
-          "exchangePrice": 47,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Guimaraes Shopping"
-          ],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013A"
-        },
-        {
-          "boxId": "SLEGGCS013C",
-          "boxName": "Baten Kaitos, Sem Manual, Caixa",
-          "categoryName": "GameCube Raridades",
-          "sellPrice": 40,
-          "cashPrice": 18,
-          "exchangePrice": 23,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Braga Parque"
-          ],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "boxed-no-manual",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013C"
-        },
-        {
-          "boxId": "5030917016103",
-          "boxName": "Bloody Roar Primal Fury",
-          "categoryName": "GameCube Jogos",
-          "sellPrice": 28,
-          "cashPrice": 6,
-          "exchangePrice": 10,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Vila Real Nosso"
-          ],
-          "score": 30,
-          "titleScore": 0,
-          "platformMatch": true,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5030917016103"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
     "m23|prod_cex_pt|gamecube|game|kit condensateur pour reparation lecteur gamecube": {
       "fetchedAt": "2026-12-24T18:24:02.497Z",
       "query": "Kit condensateur pour réparation lecteur GameCube",
@@ -383337,7 +382027,1148 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|jogo nintendo gamecube crash bandicoot the wrath of cortex": {
+      "fetchedAt": "2026-12-24T20:23:39.750Z",
+      "query": "Jogo Nintendo Gamecube Crash Bandicoot The Wrath of Cortex",
+      "platform": "GameCube",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-24T19:42:57.613Z",
+      "catalogAgeMinutesAtSeed": 40.7,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "3348542154803",
+        "boxName": "Crash Bandicoot - Wrath Of Cortex",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 25,
+        "cashPrice": 6,
+        "exchangePrice": 9,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Forum Algarve",
+          "Maia Shopping"
+        ],
+        "score": 130,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3348542154803"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SLEGGCS013B",
+          "boxName": "Baten Kaitos, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 60,
+          "cashPrice": 27,
+          "exchangePrice": 34,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013B"
+        },
+        {
+          "boxId": "SLEGGCS013A",
+          "boxName": "Baten Kaitos, Perfeito",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Guimaraes Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013A"
+        },
+        {
+          "boxId": "SLEGGCS013C",
+          "boxName": "Baten Kaitos, Sem Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013C"
+        },
+        {
+          "boxId": "5030917016103",
+          "boxName": "Bloody Roar Primal Fury",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 28,
+          "cashPrice": 6,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917016103"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|the legend of zelda tears of the kingdom": {
+      "fetchedAt": "2026-12-24T20:23:46.727Z",
+      "query": "The Legend of Zelda: Tears of the Kingdom",
+      "platform": "Switch",
+      "confidence": "high",
+      "match": {
+        "boxId": "0045496478766",
+        "boxName": "Legend of Zelda: Tears of the Kingdom",
+        "categoryName": "Switch Jogos",
+        "sellPrice": 50,
+        "cashPrice": 24,
+        "exchangePrice": 30,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Lisboa Almirante",
+          "Braga Parque",
+          "Maia Shopping",
+          "Loures Shopping",
+          "Rio Sul Shopping",
+          "Barreiro B Planet",
+          "Lisboa Chiado",
+          "Porto Santa Catarina",
+          "Vila Nova de Gaia Republica",
+          "Aqua Portimao Shopping Centre",
+          "Vila Real Nosso",
+          "Porto Alameda",
+          "Olhao Algarve Outlet",
+          "Alegro Sintra",
+          "Guimaraes Shopping",
+          "Almada Forum",
+          "Forum Montijo",
+          "Forum Viseu",
+          "Glicínias Plaza",
+          "Forum Coimbra",
+          "Forum Algarve",
+          "Centro Vasco Da Gama",
+          "Barra Shopping",
+          "Parque Nascente"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=0045496478766"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496431648",
+          "boxName": "Official Nintendo Switch Legend of Zelda: Tears of the Kingdom Carry Case",
+          "categoryName": "Switch Acessorios",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Vila Nova de Gaia Republica",
+            "Rio Sul Shopping",
+            "Madeira Shopping"
+          ],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496431648"
+        },
+        {
+          "boxId": "045496431631",
+          "boxName": "Nintendo Switch Zelda Tears of the Kingdom Pro Controller, B",
+          "categoryName": "Switch Comandos",
+          "sellPrice": 62,
+          "cashPrice": 34,
+          "exchangePrice": 42,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Nova de Gaia Republica",
+            "Ubbo",
+            "Forum Castelo Branco",
+            "Maia Shopping"
+          ],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496431631"
+        },
+        {
+          "boxId": "045496431631C",
+          "boxName": "Nintendo Switch Zelda Tears of the Kingdom Pro Controller, C",
+          "categoryName": "Switch Comandos",
+          "sellPrice": 60,
+          "cashPrice": 33,
+          "exchangePrice": 40,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Glicínias Plaza"
+          ],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496431631C"
+        },
+        {
+          "boxId": "045496381219",
+          "boxName": "Nintendo Amiibo The Legend of Zelda: Tears of the Kingdom - Riju",
+          "categoryName": "Figuras NFC",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [],
+          "stores": [],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496381219"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|spyro reignited trilogy": {
+      "fetchedAt": "2026-12-24T20:23:47.088Z",
+      "query": "Spyro Reignited Trilogy",
+      "platform": "Switch",
+      "confidence": "high",
+      "match": {
+        "boxId": "5030917284540",
+        "boxName": "Spyro Reignited Trilogy",
+        "categoryName": "Switch Jogos",
+        "sellPrice": 32,
+        "cashPrice": 15,
+        "exchangePrice": 19,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Parque",
+          "Oeiras Parque",
+          "Telheiras",
+          "Serra Shopping",
+          "La Vie Funchal",
+          "Alegro Sintra",
+          "Estacao Viana",
+          "Vila Real Nosso",
+          "Aveiro",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030917284540"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030917265976",
+          "boxName": "Spyro Reignited Trilogy",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 10,
+          "exchangePrice": 13,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Alameda",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Barreiro B Planet",
+            "Vila Real Nosso",
+            "Rio Sul Shopping",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Aveiro"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917265976"
+        },
+        {
+          "boxId": "5030917242281",
+          "boxName": "Spyro Reignited Trilogy",
+          "categoryName": "Xbox One Jogos",
+          "sellPrice": 15,
+          "cashPrice": 6,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado",
+            "Estacao Viana",
+            "Rio Sul Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917242281"
+        },
+        {
+          "boxId": "5030917289842",
+          "boxName": "Crash Team Racing: Nitro Fueled & Spyro Reignited Trilogy",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 48,
+          "cashPrice": 23,
+          "exchangePrice": 28,
+          "availability": [],
+          "stores": [],
+          "score": 69.5,
+          "titleScore": 0.545,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917289842"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|super mario 3d all stars": {
+      "fetchedAt": "2026-12-24T20:23:47.459Z",
+      "query": "Super Mario 3D All-Stars",
+      "platform": "Switch",
+      "confidence": "high",
+      "match": {
+        "boxId": "045496426705",
+        "boxName": "Super Mario 3D All-Stars",
+        "categoryName": "Switch Jogos",
+        "sellPrice": 68,
+        "cashPrice": 37,
+        "exchangePrice": 46,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Forum Algarve",
+          "Braga Avenida Central",
+          "Vila Nova de Gaia Republica",
+          "Lisboa Almirante",
+          "Aveiro",
+          "Estacao Viana",
+          "LA Vie Guarda",
+          "Guimaraes Shopping",
+          "Ubbo",
+          "Oeiras Parque",
+          "Leiria Shopping",
+          "Barra Shopping",
+          "Forum Coimbra",
+          "Telheiras",
+          "Glicínias Plaza",
+          "Braga Parque",
+          "Forum Castelo Branco",
+          "Loures Shopping",
+          "Avenida Sao Joao Da Madeira",
+          "Rio Sul Shopping",
+          "Almada Forum",
+          "Aqua Portimao Shopping Centre"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496426705"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|super mario 3d world bowser s fury": {
+      "fetchedAt": "2026-12-24T20:23:47.839Z",
+      "query": "Super Mario 3D World + Bowser's Fury",
+      "platform": "Switch",
+      "confidence": "high",
+      "match": {
+        "boxId": "0045496426989",
+        "boxName": "Super Mario 3D World + Bowser's Fury",
+        "categoryName": "Switch Jogos",
+        "sellPrice": 45,
+        "cashPrice": 21,
+        "exchangePrice": 27,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "LA Vie Guarda",
+          "Porto Alameda",
+          "Vila Real Nosso",
+          "Aveiro",
+          "Lisboa Almirante",
+          "Vila Nova de Gaia Republica",
+          "Guimaraes Shopping",
+          "Forum Montijo",
+          "Avenida Sao Joao Da Madeira",
+          "Forum Madeira",
+          "Forum Castelo Branco",
+          "Maia Shopping",
+          "Braga Parque",
+          "Torres Vedras Arena Shopping",
+          "Aqua Portimao Shopping Centre",
+          "Glicínias Plaza",
+          "Telheiras",
+          "Centro Vasco Da Gama"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=0045496426989"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|yoshi s crafted world": {
+      "fetchedAt": "2026-12-24T20:23:48.200Z",
+      "query": "Yoshi's Crafted World",
+      "platform": "Switch",
+      "confidence": "high",
+      "match": {
+        "boxId": "0045496422660",
+        "boxName": "Yoshi's Crafted World",
+        "categoryName": "Switch Jogos",
+        "sellPrice": 40,
+        "cashPrice": 22,
+        "exchangePrice": 27,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Guimaraes Shopping",
+          "LA Vie Guarda",
+          "Avenida Sao Joao Da Madeira",
+          "Almada Forum",
+          "Olhao Algarve Outlet",
+          "Torres Vedras Arena Shopping",
+          "Forum Coimbra"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=0045496422660"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "74ec0972-5dff-404e-ae59-49fc12aaaf9f"
+  "generationId": "44b6da88-c5aa-4441-8533-d57e0ff01048"
 }
