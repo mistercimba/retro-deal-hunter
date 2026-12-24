@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T08:25:31.447Z",
-    "sourceGeneratedAt": "2026-12-24T08:25:29.636Z",
+    "generatedAt": "2026-12-24T08:35:14.510Z",
+    "sourceGeneratedAt": "2026-12-24T08:35:13.128Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 404,
+    "evaluatedCount": 409,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "51544388086",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "51544824444",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,60 +38,6 @@
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11308060517",
-      "url": "https://www.vinted.pt/items/11308060517-my-little-pony-voor-nintendo-switch",
-      "title": "My little pony voor Nintendo Switch",
-      "platform": "Switch",
-      "askPrice": 10,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 20,
-        "cashEur": 9,
-        "voucherEur": 12
-      },
-      "conservativeReferenceEur": 20,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 10,
-      "score": 60,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 50% of the conservative reference (10.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11308060517",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-24T08:25:29.636Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -559,6 +505,59 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T07:21:38.404Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11277164444",
+      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
+      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
+      "platform": "GBC",
+      "askPrice": 10.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 41.14
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 41.14,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2671,
+      "absoluteSpreadEur": 30.15,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11277164444",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-21T12:21:32.696Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
