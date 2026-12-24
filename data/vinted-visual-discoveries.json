@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T16:24:50.819Z",
-    "sourceReviewGeneratedAt": "2026-12-24T16:23:18.514Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T16:21:37.185Z",
+    "generatedAt": "2026-12-24T17:24:13.447Z",
+    "sourceReviewGeneratedAt": "2026-12-24T17:23:07.908Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T17:21:28.775Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 30,
-    "visualInputCount": 31,
+    "freshCandidateInputCount": 14,
+    "visualInputCount": 15,
     "enabled": true,
-    "eligibleCount": 31,
+    "eligibleCount": 15,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 6,
-      "bundle": 22,
+      "gamecube": 5,
+      "ps1-ps2": 0,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 2,
+      "gamecube": 5,
+      "ps1-ps2": 0,
       "bundle": 1,
       "other": 0
     },
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 4,
-      "bundle": 21,
+      "ps1-ps2": 0,
+      "bundle": 9,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 25,
+    "deferredByBudget": 9,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 3,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,28 +73,64 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 1
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11310051196",
-      "title": "Splashdown ps2",
-      "price": "3.00",
+      "listingId": "11310241883",
+      "title": "PACK Nintendo:Switch lite bleu+chargeur+3jeux.très bon état.Prix négociable.",
+      "price": "149.99",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11310051196-splashdown-ps2",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11310241883-pack-nintendoswitch-lite-bleuchargeur3jeuxtres-bon-etatprix-negociable",
       "components": [
         {
-          "label": "Splashdown",
-          "type": "game",
-          "platform": "PS2",
+          "label": "AC Adapter",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Lite",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Minecraft",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Violet",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -103,12 +139,26 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Splashdown",
-            "platform": "PS2",
+            "title": "AC Adapter",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Lite",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -119,56 +169,85 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Minecraft",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Violet",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3,
+        "effectiveListingPrice": 149.99,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 37.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.0267
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
+            "listingWideAskingPrice": 149.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e46e33673d6dd2ce5ff340be09e33c8d3d30921a7d6a6526d661d8eccea2f41a"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6177b708e7edfb169176f2cc97a9e2b9ae91b9d399032fc6e794407500387d1b"
     },
     {
       "source": "vinted",
-      "listingId": "11310185856",
-      "title": "🎮 Nintendo Gamecube argentée",
-      "price": "40.00",
+      "listingId": "11310386678",
+      "title": "Dk donkey konga bongo Nintendo GameCube",
+      "price": "24.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310185856-nintendo-gamecube-argentee",
+      "url": "https://www.vinted.pt/items/11310386678-dk-donkey-konga-bongo-nintendo-gamecube",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
+          "label": "Donkey Konga Bongo Controller",
+          "type": "accessory",
           "platform": "GameCube",
           "edition": null,
           "region": null,
@@ -185,7 +264,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
+            "title": "Donkey Konga Bongo Controller",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -210,13 +289,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 24,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 24,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0417
         },
         "evidence": {
           "positive": {
@@ -225,9 +304,111 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 24,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ec0d79644267ccf36d7821c783d53bf25b19a7fb05ba7458d1de9a3c9161da66"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310291686",
+      "title": "Nintendo game cube",
+      "price": "110.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11310291686-nintendo-game-cube",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller (Spice Orange)",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": "Spice Orange",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console (Spice Orange)",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Spice Orange",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller (Spice Orange)",
+            "platform": "GameCube",
+            "edition": "Spice Orange",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console (Spice Orange)",
+            "platform": "GameCube",
+            "edition": "Spice Orange",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 110,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 55,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0182
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 110,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -238,24 +419,24 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "e74ec9d9e4c7cd28d1c0de0782ca1202bdb7fe215816899d6076b0ce3024e222"
+      "visualInputFingerprint": "dbfa70e84cf907ef3190b9ae9ad1360ff5ec57dd673c2ff75feed8d22b5a4a1e"
     },
     {
       "source": "vinted",
-      "listingId": "11310141387",
-      "title": "Nintendo GameCube Game Boy Player",
-      "price": "70.00",
+      "listingId": "11310451969",
+      "title": "Gamecube édition tales of symphonia",
+      "price": "195.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11310141387-nintendo-gamecube-game-boy-player",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11310451969-gamecube-edition-tales-of-symphonia",
       "components": [
         {
-          "label": "Game Boy Player",
-          "type": "accessory",
+          "label": "Nintendo GameCube Tales of Symphonia Edition",
+          "type": "console",
           "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "edition": "Tales of Symphonia Edition",
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -268,14 +449,15 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Player",
+            "title": "Nintendo GameCube Tales of Symphonia Edition",
             "platform": "GameCube",
+            "edition": "Tales of Symphonia Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -293,13 +475,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 195,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 70,
+          "bundleUnitPrice": 195,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0143
+          "identifiedValueDensity": 0.0051
         },
         "evidence": {
           "positive": {
@@ -308,7 +490,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 195,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -316,12 +498,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "01489a91e418a92b9fa77c7b7e5aae33a68b22558b354f169f6d9545b8b8578e"
+      "visualInputFingerprint": "a6f073727e29c60ce1d4099f785738b72be74d589d9d34f419e3ebecadaafd77"
     }
   ]
 }

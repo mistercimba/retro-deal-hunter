@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T16:23:18.514Z
+Generated: 2026-12-24T17:23:07.908Z
 Detail provider: direct-browser
-New candidates received: 128
+New candidates received: 145
 Carried from previous queue: 299
-Review queue considered: 427
-Uncached candidates before retention: 418
+Review queue considered: 444
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 118 (0 stale + 118 over capacity)
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 9
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 2 cartes mémoire gamecube | 10.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 cartes mémoire gamecube - 2 cartes mémoire gamecube Carte mémoire comprenant 59 blocs Nintendo gamecube Fonctionnelles | — | [Open on Vinted](https://www.vinted.pt/items/11164619394-lot-de-2-cartes-memoire-gamecube) |
+| GameCube | Lot de 2 jeux gamecube : need for speed underground + ssx on tour | 10.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux gamecube : need for speed underground + ssx on tour - Fonctionnent tous les 2 Faites un lot pour avoir 10% de réduction automatique | — | [Open on Vinted](https://www.vinted.pt/items/11094591210-lot-de-2-jeux-gamecube-need-for-speed-underground-ssx-on-tour) |
 
 ## Deferred
 
-- Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -270,6 +269,7 @@ Terminal detail failures evicted: 0
 - Shrek Super Party jeu Nintendo GameCube disque seul n°1449 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Puzzle Collection GameCube NTSC-J import — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu gamecube starfox adventure #6058 — remains in bounded persistent queue; detail budget exhausted for this run
+- Dk donkey konga bongo Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 6 – Nintendo GameCube – Boîte et notice – NTSC-J Japon — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash – Nintendo GameCube – Complet – NTSC-J Japon — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,12 +328,9 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Lot 2 manettes Wii noires — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes Wii noires + 2 Joysticks — Obvious non-game/accessory/packaging listing
-- Accessoires switch — Obvious non-game/accessory/packaging listing
-- Stand supporto Gameboy Classic — Obvious non-game/accessory/packaging listing
-- Custodia nintendo switch 2 — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
-- Nunchuk rouge & Coque/Housse en silicone rouge wii — Obvious non-game/accessory/packaging listing
-- custodia nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia GameBoy Color Pokemon — Obvious non-game/accessory/packaging listing
+- Suporte para Controle Nintendo Switch Resident Evil – Base Decorativa Gamer Umbrella Corporation — Obvious non-game/accessory/packaging listing
+- Accessoire switch — Obvious non-game/accessory/packaging listing
+- Custodia BIGBEN rossa per Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur secteur USB-C Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia da viaggio Nintendo switch — Obvious non-game/accessory/packaging listing
+- Soporte mando switch pro — Obvious non-game/accessory/packaging listing

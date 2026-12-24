@@ -1,9 +1,9 @@
 # Vinted retro candidates
 
-Generated: 2026-12-24T16:21:37.185Z
-Raw listings: 627
-Plausible candidates: 365
-New plausible candidates: 128
+Generated: 2026-12-24T17:21:28.775Z
+Raw listings: 607
+Plausible candidates: 340
+New plausible candidates: 145
 
 > Candidate means worth reviewing. It does not mean the listing is a deal or authentic. Standalone consoles and PSP are excluded.
 
@@ -11,37 +11,31 @@ New plausible candidates: 128
 
 | Target | Title | Price | Condition | Confidence | Warnings | Link |
 |---|---|---:|---|---|---|---|
-| DS bundle | 101 in 1 Games - Nintendo ds | 2.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11289068867) |
-| GBA bundle | Shark Tale and Shrek 2 gba - 2 games in 1, cart only | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible multicart/reproduction | [Open on Vinted](https://www.vinted.pt/items/11302149301-shark-tale-and-shrek-2-gba-2-games-in-1-cart-only) |
-| Switch bundle | One Piece Pack d'accessoires Nintendo switch - housse - boîtier - écran de protection - écouteurs | 10.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310169757-one-piece-pack-daccessoires-nintendo-switch-housse-boitier-ecran-de-protection-ecouteurs) |
-| Game Boy bundle | 2 jeux Nintendo Game Boy (Mickey Mouse, Game Boy Gallery) | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310080300-2-jeux-nintendo-game-boy-mickey-mouse-game-boy-gallery) |
+| Switch bundle | Lot pour switch lite | 8.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310488995-lot-pour-switch-lite) |
+| 3DS bundle | Pack Hello kitty 3DS | 14.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310460883-pack-hello-kitty-3ds) |
 | Switch bundle | Lot de 2 Manettes switch Nintendo | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309148250-lot-de-2-manettes-switch-nintendo) |
-| Wii bundle | Lot 2 manettes Wii noires | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310228456-lot-2-manettes-wii-noires) |
-| Wii bundle | Lot 2 manettes Wii noires + 2 Joysticks | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310234376-lot-2-manettes-wii-noires-2-joysticks) |
-| Switch bundle | Lot d'accessoires pour console Switch | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310160670-lot-daccessoires-pour-console-switch) |
 | GBA bundle | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | Muito bom | high | Possible multicart/reproduction | [Open on Vinted](https://www.vinted.pt/items/11309978885-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 | Switch bundle | Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Mario | 35.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310127783-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-mario) |
 | N64 bundle | Lot jeux n64 | 45.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309576679-lot-jeux-n64) |
 | N64 bundle | Pack jeux Nintendo 64 | 49.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310100847-pack-jeux-nintendo-64) |
 | DS bundle | Pack Console Nintendo DS Lite + Jeux | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310225154-pack-console-nintendo-ds-lite-jeux) |
-| Game Boy bundle | Lot5 originele game boy spellen,console niet inbegrepen | 54.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309994415-lot5-originele-game-boy-spellenconsole-niet-inbegrepen) |
-| Game Boy bundle | Nintendo Game Boy Classic DMG-01 – Console vintage 1989 | 69.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310045003-nintendo-game-boy-classic-dmg-01-console-vintage-1989) |
+| Wii bundle | Nintendo Wii complète, 2 manettes, 4 jeux | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310250298-nintendo-wii-complete-2-manettes-4-jeux) |
+| Switch bundle | Pack 5 joycons azules Nintendo Switch | 65.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310405392-pack-5-joycons-azules-nintendo-switch) |
+| Game Boy bundle | Nintendo Game Boy Classic DMG-01 – Console vintage 1989 | 69.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310045003-nintendo-game-boy-classic-dmg-01-console-vintage-1989) |
 | N64 bundle | Pack Nintendo 64 testée + manette + alim + câble AV. #2 | 90.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308431026-pack-nintendo-64-testee-manette-alim-cable-av-2) |
 | GBA bundle | Lot console Gameboy Advance + jeu super Mario advance | 95.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/10255018863) |
-| Switch bundle | Nintendo Switch Lote | 100.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11310124907-nintendo-switch-lote) |
-| N64 bundle | Nintendo 64 avec expansion pack | 109.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310091915-nintendo-64-avec-expansion-pack) |
-| Wii bundle | Nintendo Wii \| 70 games \| 4 controllers \| EXTRAS | 109.95 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310138071-nintendo-wii-70-games-4-controllers-extras) |
-| Wii bundle | Pack Nintendo Wii Blanca completa en caja + 6 Juegos | 109.95 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310130681-pack-nintendo-wii-blanca-completa-en-caja-6-juegos) |
-| GBA SP bundle | Nintendo Game Boy Advance SP zwart + 2 games en oplader | 125.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11309917448-nintendo-game-boy-advance-sp-zwart-2-games-en-oplader) |
+| GBC bundle | Console de jeux Nintendo game boy color | 95.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310309808-console-de-jeux-nintendo-game-boy-color) |
+| 3DS bundle | Nintendo 3ds Inclusief 4 Games | 119.95 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310320230-nintendo-3ds-inclusief-4-games) |
+| N64 bundle | Nintendo 64 avec 2 manettes et 3 jeux Mario kart 64 | 120.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310340002-nintendo-64-avec-2-manettes-et-3-jeux-mario-kart-64) |
 | N64 bundle | lot console Nintendo 64 en boite 3 jeux et 1 manette | 130.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/10129342628) |
 | SNES bundle | Complete Retro Super Nintendo (SNES) Bundle 2 Controllers 4 Games & Carrying Bag | 140.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310129026-complete-retro-super-nintendo-snes-bundle-2-controllers-4-games-carrying-bag) |
+| Switch bundle | PACK Nintendo:Switch lite bleu+chargeur+3jeux.très bon état.Prix négociable. | 149.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310241883-pack-nintendoswitch-lite-bleuchargeur3jeuxtres-bon-etatprix-negociable) |
 | Game Boy bundle | Lot Game Boy Pocket rouge HS et Pokemon version rouge avec boite | 150.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309959996-lot-game-boy-pocket-rouge-hs-et-pokemon-version-rouge-avec-boite) |
 | N64 bundle | Console Nintendo 64 + Expansion Pak + 3 Jeux + Manette | 169.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309011150-console-nintendo-64-expansion-pak-3-jeux-manette) |
+| Switch bundle | Lot Nintendo Switch + Dock + Accessoires + 2 jeux (FC 24 & FIFA 22) | 170.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310406085-lot-nintendo-switch-dock-accessoires-2-jeux-fc-24-fifa-22) |
 | GameCube bundle | lot Game cube édition collector Métroïd + 2 manettes + 2 jeux + 1 carte mémoire | 175.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/10082692135) |
-| GBA bundle | Console Nintendo game boy advance écran IPS batterie USB type C funny playing | 175.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11309991257-console-nintendo-game-boy-advance-ecran-ips-batterie-usb-type-c-funny-playing) |
-| Switch bundle | Nintendo Switch + 5 jeux – Animal Crossing, Mario, Pokémon | 200.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310164063-nintendo-switch-5-jeux-animal-crossing-mario-pokemon) |
 | N64 bundle | Rare Nintendo 64 Clear Ice Blue (pal/eur) Matching Controller + 3 Games | 225.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310114098-rare-nintendo-64-clear-ice-blue-paleur-matching-controller-3-games) |
-| SNES bundle | 🎮 Super Nintendo snes pal– pack Super Mario World complet | 299.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310149323-super-nintendo-snes-pal-pack-super-mario-world-complet) |
+| Master System bundle | Jeu The Ninja Sega master system en loose | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot; May be loose/incomplete | [Open on Vinted](https://www.vinted.pt/items/11310360680-jeu-the-ninja-sega-master-system-en-loose) |
 | Master System bundle | Jeux complets Sega Master System PAL Casino | 12.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11305669215-jeux-complets-sega-master-system-pal-casino) |
 | Master System bundle | 4 jeux sega master system | 79.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11304789910-4-jeux-sega-master-system) |
 
@@ -49,233 +43,232 @@ New plausible candidates: 128
 
 | Target | Title | Price | Condition | Confidence | Warnings | Link |
 |---|---|---:|---|---|---|---|
-| Wii | Twilight Scene It - Nintendo Wii - Pal fr - Complet | 1.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281531395) |
-| Switch | Etui Switch Lite | 2.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310218945-etui-switch-lite) |
-| Wii | Pictionary Udraw - Nintendo Wii - Pal fr - Complet | 2.49 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281582962) |
-| Wii | UDraw Studio Dessiner Facilement - Nintendo Wii - Pal fr - Complet | 2.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281618927) |
-| Wii | Wild Earth African Safari - Nintendo Wii - Pal - Complet | 2.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281690168) |
-| Wii | UDraw Studio - Nintendo Wii - Pal fr - Complet | 2.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281604191) |
 | PS2 | Splashdown ps2 | 3.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310051196-splashdown-ps2) |
-| Wii | Wii Fit - Nintendo Wii | 3.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11284673522) |
-| Wii | Wii Fit - Nintendo Wii - Pal - Complet | 3.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281634434) |
-| DS | criminology - nintendo ds | 4.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11292004957) |
-| Wii | dessine Ton aventure - nintendo wii | 4.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11292693733) |
-| Wii | X Factor - Nintendo Wii - Pal fr - Complet | 4.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11282864014) |
-| Wii | U-Sing Johnny Hallyday - Nintendo Wii - Pal fr - Complet | 4.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281549939) |
-| GameCube | Fifa Football 2003 - Nintendo Gamecube GC | 5.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308084065) |
-| 3DS | Super Mario Maker for Nintendo 3DS \| 3DS | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11292794807) |
-| Switch | Accessoires switch | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310169038-accessoires-switch) |
-| GBA | The Incredibles gba (Les Indestructibles) - no english in game, cart only | 5.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302156034-the-incredibles-gba-les-indestructibles-no-english-in-game-cart-only) |
-| Game Boy | Game Boy - Cartuccia Multigioco 32 in 1 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309971132-game-boy-cartuccia-multigioco-32-in-1) |
-| Wii | Jeu Nintendo Wii Play fonctionnel | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304714201) |
-| DS | Jeu Nintendo Ds Pirates des Caraïbes Jusqu'au bout du monde fonctionnel | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304614623) |
-| DS | Jeu Nintendo Ds Boogie cartouche seule fonctionnel | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304551019) |
-| DS | Jeu Nintendo Ds Flushed Away cartouche seule fonctionnel | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304588530) |
+| 3DS | Cargador Nintendo 3DS / A Estrenar | 4.50 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310394372-cargador-nintendo-3ds-a-estrenar) |
+| DS | Carica batteria compatibile per Nintendo DS Lite | 4.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310496544-carica-batteria-compatibile-per-nintendo-ds-lite) |
+| Wii | Accessori Nintendo Wii | 4.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310259845-accessori-nintendo-wii) |
+| Switch | Cover Nintendo Switch 1 | 5.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310399458-cover-nintendo-switch-1) |
+| Switch | House switch | 5.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310312405-house-switch) |
+| 3DS | Magnet Yokai Watch 3DS | 5.69 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308301323-magnet-yokai-watch-3ds) |
 | N64 | jeu nintendo 64 mario tennis 64 japon - cartouche loose / n64 / nus-nm8j-jpn | 5.99 EUR | Bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version; May be loose/incomplete | [Open on Vinted](https://www.vinted.pt/items/11309085078-jeu-nintendo-64-mario-tennis-64-japon-cartouche-loose-n64-nus-nm8j-jpn) |
-| GBA | Monsters Inc gba - cart only | 6.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302162568-monsters-inc-gba-cart-only) |
-| Game Boy | Supporto esposizione 5 cartucce Gameboy classic | 6.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310067074-supporto-esposizione-5-cartucce-gameboy-classic) |
-| Game Boy | Tintin Le Temple du Soleil – Nintendo Game Boy – Infogrames – Version FAH française | 6.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309907079-tintin-le-temple-du-soleil-nintendo-game-boy-infogrames-version-fah-francaise) |
-| Wii | Wii Play - Nintendo Wii - Pal fr - Complet | 6.49 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281666416) |
-| Wii | Wii Fit Plus - Nintendo Wii - Pal - Complet | 6.49 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281649922) |
-| GBA | Atomic Betty gba - cart only | 6.50 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302135885-atomic-betty-gba-cart-only) |
-| 3DS | Caricatore compatibile con Nintendo 3ds/3dsxl/ 2ds/2ds xl e dsi | 6.60 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310197891-caricatore-compatibile-con-nintendo-3ds3dsxl-2ds2ds-xl-e-dsi) |
-| DS | Jeu Nintendo Ds Bob l'éponge The Yellow Avenger cartouche fonctionnel | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304603453) |
-| Wii | Jeu Nintendo Wii Skylanders Giants fonctionnel | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304701024) |
-| Wii | Jeu Nintendo Wii Sports fonctionnel | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304676520) |
-| Wii | Udraw Disney Princesse - Nintendo Wii - Pal fr - Complet | 6.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11281565781) |
+| Switch | Housse de protection Nintendo switch | 6.50 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310481477-housse-de-protection-nintendo-switch) |
+| Switch | Suporte para Controle Nintendo Switch Resident Evil – Base Decorativa Gamer Umbrella Corporation | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310337670-suporte-para-controle-nintendo-switch-resident-evil-base-decorativa-gamer-umbrella-corporation) |
 | N64 | jeu nintendo 64 pokemon snap japon - cartouche loose / n64 / nus-npfj-jpn / pikachu / retrogaming | 6.99 EUR | Bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version; May be loose/incomplete | [Open on Vinted](https://www.vinted.pt/items/11309077700-jeu-nintendo-64-pokemon-snap-japon-cartouche-loose-n64-nus-npfj-jpn-pikachu-retrogaming) |
+| Game Boy | The Hunt For Red October - Gameboy | 6.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310251114-the-hunt-for-red-october-gameboy) |
+| NES | Pro Wrestling sur Nintendo Nes - PAL FRA | 7.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310304436-pro-wrestling-sur-nintendo-nes-pal-fra) |
 | SNES | On the ball sur Super Nintendo - PAL FAH | 7.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310124613-on-the-ball-sur-super-nintendo-pal-fah) |
-| GBA | World Poker Tour gba - cart only | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302142595-world-poker-tour-gba-cart-only) |
-| Wii | Jeu Nintendo Wii The Lapins Crétins Show fonctionnel | 7.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304688173) |
-| DS | Jeu Nintendo Ds Go West! A Lucky Luke Adventure cartouche fonctionnel | 7.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304573796) |
-| Wii | tenchu: shadow Assassins - nintendo wii | 7.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308459117) |
-| PS2 | Battle stadium D.O.N. ps2 jap | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310218520-battle-stadium-don-ps2-jap) |
-| PS2 | Battle stadium D.O.N. ps2 jap | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310215495-battle-stadium-don-ps2-jap) |
+| GBA | Buscando a Nemo juego Game Boy Advance | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310436107-buscando-a-nemo-juego-game-boy-advance) |
+| Switch | Accessoire switch | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310322964-accessoire-switch) |
 | SNES | Fun'n Games sur Super Nintendo - PAL | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310103695-funn-games-sur-super-nintendo-pal) |
-| Game Boy | Stand supporto Gameboy Classic | 8.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310089404-stand-supporto-gameboy-classic) |
-| GameCube | Micro - Nintendo Gamecube GC | 9.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308099109) |
+| Switch | House switch | 8.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310467639-house-switch) |
+| Switch | Custodia BIGBEN rossa per Nintendo Switch | 8.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310417296-custodia-bigben-rossa-per-nintendo-switch) |
+| 3DS | New Super Mario Bros 2 - Nintendo 3DS | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310433442-new-super-mario-bros-2-nintendo-3ds) |
+| Switch | Chargeur secteur USB-C Nintendo Switch | 8.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310485162-chargeur-secteur-usb-c-nintendo-switch) |
+| Game Boy | Opuscoli Game Boy | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310501361-opuscoli-game-boy) |
+| GBA | FIFA Football 2005 juego Game Boy Advance | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310443610-fifa-football-2005-juego-game-boy-advance) |
+| GBA | Harry Potter y la Camara Secreta juego Game Boy Advance | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310420148-harry-potter-y-la-camara-secreta-juego-game-boy-advance) |
+| GBA | Bob Esponja La Pelicula juego Game Boy Advance | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310373289-bob-esponja-la-pelicula-juego-game-boy-advance) |
+| GBA | Los 4 Fantasticos juego Game Boy Advance | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310368498-los-4-fantasticos-juego-game-boy-advance) |
+| DS | New Super Mario Bros. Nintendo DS – Cartouche seule EUR, testé | 9.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310239756-new-super-mario-bros-nintendo-ds-cartouche-seule-eur-teste) |
 | Game Boy | Game Boy Gauntlet 2 pal ITA Nintendo GameBoy funzionante testato originale | 9.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309968243-game-boy-gauntlet-2-pal-ita-nintendo-gameboy-funzionante-testato-originale) |
-| Game Boy | Choplifter 2 – Nintendo Game Boy – Notice originale FAH | 9.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310234284-choplifter-2-nintendo-game-boy-notice-originale-fah) |
-| SNES | Stunt Race FX Super Nintendo | 9.95 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302892013) |
-| DS | Mario Party DS Nintendo DS Japonés Completo CIB | 9.95 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11308899542-mario-party-ds-nintendo-ds-japones-completo-cib) |
+| Game Boy | Top Rank Tennis – Nintendo Game Boy – Notice originale USA | 9.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310301038-top-rank-tennis-nintendo-game-boy-notice-originale-usa) |
+| Game Boy | Side Pocket – Nintendo Game Boy – Notice originale FAH | 9.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310285360-side-pocket-nintendo-game-boy-notice-originale-fah) |
+| Game Boy | Nintendo Game Boy – Notice originale FAH-2 – Bandai – Version française | 9.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310251863-nintendo-game-boy-notice-originale-fah-2-bandai-version-francaise) |
 | GBA | Gameboy Advance Bratz Forever Diamondz precintado | 9.95 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310149549-gameboy-advance-bratz-forever-diamondz-precintado) |
-| DS | galactic taz ball - nintendo ds | 9.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11292226216) |
-| Wii | Wings Island - Nintendo Wii - Pal de - Complet | 9.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11282856663) |
+| DS | Nintendo ds lite custodie | 9.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310306110-nintendo-ds-lite-custodie) |
 | PS2 | One piece gran battle 3 ps2 jap | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310062452-one-piece-gran-battle-3-ps2-jap) |
+| SNES | Barkley Shut Up And Jam ! Super Nintendo - PAL | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310317300-barkley-shut-up-and-jam-super-nintendo-pal) |
 | NES | Shadowgate sur Nintendo Nes | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310231465-shadowgate-sur-nintendo-nes) |
-| GameCube | Bilbo le Hobbit nintendo GameCube | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11282226397) |
-| DS | Ghostbusters The Video Game - Nintendo DS | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11293609602) |
-| NES | Jeu Nintendo NES « California Games » | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309652863-jeu-nintendo-nes-california-games) |
 | NES | Boutons Power & Reset Nintendo NES originaux | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309671801-boutons-power-reset-nintendo-nes-originaux) |
+| NES | Jeu Nintendo NES « California Games » | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309652863-jeu-nintendo-nes-california-games) |
 | NES | Nes skate or die | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308324044-nes-skate-or-die) |
-| Switch | Custodia nintendo switch 2 | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310152104-custodia-nintendo-switch-2) |
-| DS | Chargeur Nintendo DS | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310138440-chargeur-nintendo-ds) |
-| GBA | Scooby-Doo! Mystery Mayhem - Game Boy Advance (Solo cartuccia) | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310116470-scooby-doo-mystery-mayhem-game-boy-advance-solo-cartuccia) |
-| NES | Jeu Nes Track & Field Ii Konami cartouche avec étui fonctionnelle | 10.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11164629697) |
-| GBA | Lucky Luke Wanted gba - cart only | 11.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302145187-lucky-luke-wanted-gba-cart-only) |
-| 3DS | Jeu Nintendo 3ds Mario Kart 7 cartouche seule fonctionnel | 11.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304564651) |
-| Wii | Nunchuk rouge & Coque/Housse en silicone rouge wii | 11.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310187614-nunchuk-rouge-coquehousse-en-silicone-rouge-wii) |
-| Game Boy | Alleyway ⭐ Game Boy ⭐ Clasicazo | 11.95 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309927955-alleyway-game-boy-clasicazo) |
+| Switch | Custodia da viaggio Nintendo switch | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310469822-custodia-da-viaggio-nintendo-switch) |
+| Game Boy | Les razmoket le film game boy | 10.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310480906-les-razmoket-le-film-game-boy) |
+| Game Boy | Jeu Scooby Doo game boy | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310473629-jeu-scooby-doo-game-boy) |
+| GBA | 10 Fundas Transparentes para Cartuchos GBA | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310389471-10-fundas-transparentes-para-cartuchos-gba) |
+| GBC | Jeu Harry Potter Game boy color | 10.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310355762-jeu-harry-potter-game-boy-color) |
+| GBA | Titeuf jeu Game Boy Advance | 10.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310342020-titeuf-jeu-game-boy-advance) |
+| Switch | Étui Nintendo switch 1 | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310326665-etui-nintendo-switch-1) |
+| Switch | Pochette switch Nintendo 2 | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310308909-pochette-switch-nintendo-2) |
+| GBC | Présentoir GameBoy Color | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310303150-presentoir-gameboy-color) |
+| Switch | Soporte mando switch pro | 11.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310254442-soporte-mando-switch-pro) |
 | NES | Cartouche Les schtroumpfs jeu Nintendo nes | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310217123-cartouche-les-schtroumpfs-jeu-nintendo-nes) |
-| 3DS | Super smash bros - Nintendo 3DS - Complet avec boîte et notice | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310210809-super-smash-bros-nintendo-3ds-complet-avec-boite-et-notice) |
 | N64 | Nintendo 64 VRS Unit Speech Input System NUS-020 | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309136736-nintendo-64-vrs-unit-speech-input-system-nus-020) |
-| GBA | Star Wars Trilogy Apprentice of the Force gba - cart only | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302151824-star-wars-trilogy-apprentice-of-the-force-gba-cart-only) |
-| Game Boy | Super Mario Land ⭐ Nintendo Game Boy | 12.50 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309925898-super-mario-land-nintendo-game-boy) |
-| DS | Jeu Nintendo Ds Mario Party Ds cartouche seule fonctionnel | 12.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304487711) |
+| GBA | Présentoir GameBoy Advance | 12.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310308711-presentoir-gameboy-advance) |
+| GBC | Présentoir GameBoy Color | 12.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310299367-presentoir-gameboy-color) |
 | GameCube | Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare | 12.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309323086-medal-of-honor-european-assault-nintendo-gamecube-pal-esp-ita-sealed-rare) |
+| GBA | Harry Potter Quidditch GBA | 12.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310355394-harry-potter-quidditch-gba) |
+| Game Boy | Choplifter 2 – Nintendo Game Boy – Notice originale FAH | 12.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310234284-choplifter-2-nintendo-game-boy-notice-originale-fah) |
+| Switch | Nintendo switch funda | 13.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310432462-nintendo-switch-funda) |
 | GBC | Porta cartucce gameboy Color | 13.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310210091-porta-cartucce-gameboy-color) |
+| 3DS | Pochette Officielle 3DS XL Pokemon | 13.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310343063-pochette-officielle-3ds-xl-pokemon) |
 | NES | Blades of Steel NES Pal | 13.20 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309996584-blades-of-steel-nes-pal) |
-| GBA | Yoshi’s Island + Super Mario Advance 3 ⭐ GBA | 13.95 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309923715-yoshis-island-super-mario-advance-3-gba) |
-| N64 | F-1 World Grand Prix Ii Nintendo 64 N64 cartouche seule fonctionnel | 14.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11304417348) |
-| GBA | Super Mario Bros 3 ⭐ GBA | 14.95 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309921561-super-mario-bros-3-gba) |
-| DS | alice au pays des merveilles - Nintendo ds | 14.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11307558447) |
-| Wii | sonic riders: Zero gravity - nintendo wii | 14.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11299826341) |
-| DS | yu-gi-oh! spirit caller - Nintendo ds | 14.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11307293208) |
 | Switch | Two Point Campus : Enrolment Edition - Jeu Nintendo Switch | 14.99 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309564374-two-point-campus-enrolment-edition-jeu-nintendo-switch) |
 | N64 | Spiderman N64 | 14.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309186507-spiderman-n64) |
 | PS2 | Battle stadium D.O.N. ps2 jap | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310082201-battle-stadium-don-ps2-jap) |
 | NES | Cartouche Super Mario Bros 3 pour Nintendo NES code nes um fra | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310224085-cartouche-super-mario-bros-3-pour-nintendo-nes-code-nes-um-fra) |
-| DS | Mario & Luigi Voyage Au Centre De Bowser - Nintendo DS | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308094564) |
-| GBA | LarryBoy And The Bad Apple - Nintendo Game Boy Advance GBA | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11284451768) |
 | SNES | Asterix Super Nintendo | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309846721-asterix-super-nintendo) |
-| Switch | nintendo switch contoller | 15.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310169210-nintendo-switch-contoller) |
 | N64 | Superman - Nintendo 64 - PAL | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310040949-superman-nintendo-64-pal) |
-| N64 | Wetrix - Nintendo 64 | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308923496-wetrix-nintendo-64) |
-| Game Boy | Super Mario Land 2 – 6 Golden Coins \| Nintendo Game Boy | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310061463-super-mario-land-2-6-golden-coins-nintendo-game-boy) |
-| GBC | Game Boy Color | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310030053-game-boy-color) |
-| Game Boy | Juego de game boy - spirou | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309918049-juego-de-game-boy-spirou) |
 | N64 | Micro Machines Nintendo 64 | 15.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309173889-micro-machines-nintendo-64) |
-| NES | Mando Nes | 16.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309156307-mando-nes) |
-| Switch | Faux Joy con droit switch avec led | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310150541-faux-joy-con-droit-switch-avec-led) |
-| Switch | Lotto accessori Nintendo Switch: 4 volanti + impugnatura Grip (no Joy-Con) | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310131597-lotto-accessori-nintendo-switch-4-volanti-impugnatura-grip-no-joy-con) |
-| Game Boy | Pokémon Rouge ⭐ Nintendo Game Boy ⭐ FRA ⭐ Pile neuve | 17.50 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309930238-pokemon-rouge-nintendo-game-boy-fra-pile-neuve) |
-| NES | Super Mario Bros / Duck Hunt Nintendo NES | 17.95 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302966604) |
+| GBC | Présentoir GameBoy Color | 16.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310307335-presentoir-gameboy-color) |
 | N64 | Super Mario 64 Nintendo 64 – Cartouche originale PAL | 18.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309829332-super-mario-64-nintendo-64-cartouche-originale-pal) |
-| GBA | Winx Club gba - us version, cart only | 18.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302159920-winx-club-gba-us-version-cart-only) |
-| GBA | Spyro Attack of the Rhynocs gba - us version, cart only | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11302140029-spyro-attack-of-the-rhynocs-gba-us-version-cart-only) |
-| 3DS | myst - nintendo 3ds | 19.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11290572898) |
+| SNES | Mando original de la Super Nintendo SNES | 18.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310269729-mando-original-de-la-super-nintendo-snes) |
+| GBA | Hermano Oso juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310411360-hermano-oso-juego-game-boy-advance) |
+| Game Boy | Toy Story juego Game Boy | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310402386-toy-story-juego-game-boy) |
+| GBA | Monstruos SA juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310400416-monstruos-sa-juego-game-boy-advance) |
+| Game Boy | Street Fighter II juego Game Boy | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310396800-street-fighter-ii-juego-game-boy) |
+| GBA | Chicken Little juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310392093-chicken-little-juego-game-boy-advance) |
+| GBA | Los Increibles juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310387458-los-increibles-juego-game-boy-advance) |
+| GBA | Maya la Abeja juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310382429-maya-la-abeja-juego-game-boy-advance) |
+| GBA | Lilo y Stitch 2 juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310377580-lilo-y-stitch-2-juego-game-boy-advance) |
+| GBA | Spyro Season of Ice juego Game Boy Advance | 19.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310374662-spyro-season-of-ice-juego-game-boy-advance) |
+| GBA | Final Fantasy Tactics Advance – GBA – Cartouche européenne – Français | 19.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11310221587-final-fantasy-tactics-advance-gba-cartouche-europeenne-francais) |
 | N64 | Tonic Nintendo 64 | 19.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309171110-tonic-nintendo-64) |
 | N64 | Banjo-Kazooie N64 | 19.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309190782-banjo-kazooie-n64) |
-| N64 | F-Zero X N64 | 19.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309182742-f-zero-x-n64) |
 | N64 | Diddy Kong Racing N64 | 19.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309178816-diddy-kong-racing-n64) |
-| Wii | Platine DJ Hero Complet - Nintendo Wii | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308108968) |
+| N64 | F-Zero X N64 | 19.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11309182742-f-zero-x-n64) |
 | NES | Etuis pour boite Nes control deck The legend of zelda Custom | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309746632-etuis-pour-boite-nes-control-deck-the-legend-of-zelda-custom) |
-| NES | Zapper NES Nintendo 1985 | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308821973-zapper-nes-nintendo-1985) |
+| Wii | pedana wii ottime condizioni poco usata | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310394825-pedana-wii-ottime-condizioni-poco-usata) |
 | N64 | Diddy Kong Racing Nintendo 64 | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309582499-diddy-kong-racing-nintendo-64) |
 | N64 | Jeu Nintendo64 star wars rogue squadron | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309148996-jeu-nintendo64-star-wars-rogue-squadron) |
-| GBA | Pokémon Mystery Dungeon: Squadra Rossa - Game Boy Advance (Originale PAL EUR) | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310126496-pokemon-mystery-dungeon-squadra-rossa-game-boy-advance-originale-pal-eur) |
-| Game Boy | Warioland Gameboy | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310127226-warioland-gameboy) |
-| GBA | Lego Racers 2 sur Game Boy Advance (complet) | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310063018-lego-racers-2-sur-game-boy-advance-complet) |
-| Switch | Harvest Moon One World - Nintendo Switch | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309944575-harvest-moon-one-world-nintendo-switch) |
-| DS | Dragon Quest IX Les Sentinelles Du Firmament - Nintendo DS | 21.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301219209) |
-| N64 | Nintendo 64 - Hyper Olympics in Nagano 64 - Boîte + cartouche - Import JP | 21.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309797299-nintendo-64-hyper-olympics-in-nagano-64-boite-cartouche-import-jp) |
+| SNES | Nekketsu Tairiku Burning Heroes sur Super Famicom / Super Nintendo - JAP | 20.00 EUR | Muito bom | high | Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310319913-nekketsu-tairiku-burning-heroes-sur-super-famicom-super-nintendo-jap) |
 | N64 | Nintendo 64 - Baku Bomberman (Bomberman 64) - Boîte + cartouche - Import JP | 21.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309743885-nintendo-64-baku-bomberman-bomberman-64-boite-cartouche-import-jp) |
+| N64 | Nintendo 64 - Hyper Olympics in Nagano 64 - Boîte + cartouche - Import JP | 21.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309797299-nintendo-64-hyper-olympics-in-nagano-64-boite-cartouche-import-jp) |
 | N64 | Donkey Kong Country N64 | 22.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309685423-donkey-kong-country-n64) |
+| DS | New Super Mario Bros Nintendo DS con custodia | 22.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310384507-new-super-mario-bros-nintendo-ds-con-custodia) |
 | DS | Last Window Nintendo DS - Jeu + mode d'emploi + carte VIP - Version française | 22.50 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11310118268-last-window-nintendo-ds-jeu-mode-demploi-carte-vip-version-francaise) |
 | N64 | Rayman 2 Nintendo N64 | 23.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309726957-rayman-2-nintendo-n64) |
 | Game Boy | Valigetta originale Nuby vintage per Nintendo Game Boy – Nuby Manufacturing Co. | 23.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310075958-valigetta-originale-nuby-vintage-per-nintendo-game-boy-nuby-manufacturing-co) |
-| SNES | John Madden Football '93 Super Nintendo | 24.95 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11304438733) |
+| Switch | New Super Mario Bros. U Deluxe - Nintendo Switch (Solo cartuccia) | 24.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310463460-new-super-mario-bros-u-deluxe-nintendo-switch-solo-cartuccia) |
+| GameCube | Dk donkey konga bongo Nintendo GameCube | 24.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310386678-dk-donkey-konga-bongo-nintendo-gamecube) |
 | NES | NES Four Score, nieuw in zakje | 25.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11309814622-nes-four-score-nieuw-in-zakje) |
-| Switch | Ring Fit + Anneau - Nintendo Switch | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301268129) |
 | SNES | Cartouche Burn in Test pour Super Nintendo | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309625786-cartouche-burn-in-test-pour-super-nintendo) |
-| Switch | custodia nintendo switch | 25.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310192676-custodia-nintendo-switch) |
-| DS | Nintendo DS Lite bien lire l'annonce | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308507168) |
-| DS | Nintendo DS Lite bien lire l'annonce | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308604326) |
 | Switch | A Little to the Left - NEUF sous blister - Jeu Nintendo Switch | 25.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310207296-a-little-to-the-left-neuf-sous-blister-jeu-nintendo-switch) |
-| N64 | Re-volt - Nintendo 64 | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308954318-re-volt-nintendo-64) |
-| Switch | The Stanely Parable Ultra Deluxe - NEUF sous blister - Jeu Nintendo Switch | 26.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11309983210-the-stanely-parable-ultra-deluxe-neuf-sous-blister-jeu-nintendo-switch) |
-| Switch | super mario party nintendo switch | 26.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301303051) |
-| Switch | super mario prty superstars nintendo switch | 29.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301305544) |
+| GBA | Robots juego Game Boy Advance | 28.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310370450-robots-juego-game-boy-advance) |
+| GBA | Jimmy Neutron Attack of the Twonkies Game Boy Advance | 28.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310364653-jimmy-neutron-attack-of-the-twonkies-game-boy-advance) |
+| Switch | Ring Fit Adventure Nintendo Switch - Como nuevo con caja original | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310503644-ring-fit-adventure-nintendo-switch-como-nuevo-con-caja-original) |
+| GBC | Pokemon Pinball juego Game Boy Color | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310426630-pokemon-pinball-juego-game-boy-color) |
+| Game Boy | Donkey Kong Land juego Game Boy castellano | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310407113-donkey-kong-land-juego-game-boy-castellano) |
 | N64 | Yoshi story Nintendo 64 jeu | 29.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11305197879-yoshi-story-nintendo-64-jeu) |
-| SNES | Super Battletank Super Nintendo | 29.95 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11302902195) |
+| Game Boy | Nigel Mansell's World Championship Racing Gameboy classic complete | 29.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310434340-nigel-mansells-world-championship-racing-gameboy-classic-complete) |
+| SNES | Shaq Fu sur Super Nintendo (complet) | 30.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310252843-shaq-fu-sur-super-nintendo-complet) |
 | NES | Robocop Jeu Nintendo (Nes) | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309280319-robocop-jeu-nintendo-nes) |
+| Switch | Dock originale Nintendo switch + cavo HDMI | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310495932-dock-originale-nintendo-switch-cavo-hdmi) |
+| Wii | Plataforma Nintendo Wii fit balance board | 30.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310368506-plataforma-nintendo-wii-fit-balance-board) |
 | 3DS | Star Fox 64 3D Nintendo 3DS PAL España completo | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310132024-star-fox-64-3d-nintendo-3ds-pal-espana-completo) |
 | N64 | Airboarder 64 - Nintendo 64 - PAL | 30.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310016595-airboarder-64-nintendo-64-pal) |
-| GBC | Custodia GameBoy Color Pokemon | 30.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11310095933-custodia-gameboy-color-pokemon) |
-| Switch | super mario bros u deluxe nintendo switch | 33.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301299284) |
-| Switch | super mario 3d world + bowser fury nintendo switch | 33.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301314740) |
-| Switch | super mario odissey nintendo switch | 34.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301311711) |
+| Wii | Wii Balance | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310263845-wii-balance) |
 | PS1 | Colin Mcrae 2 ps1 jap | 35.00 EUR | Muito bom | high | Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11310042590-colin-mcrae-2-ps1-jap) |
-| Wii | Nintedo Wii | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310141112-nintedo-wii) |
-| Switch | New Super Mario Bros. U Deluxe – Nintendo Switch | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310193549-new-super-mario-bros-u-deluxe-nintendo-switch) |
 | Game Boy | Pokémon Version Rouge – Game Boy Cartouche seule, version française, non testée | 35.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11310145476-pokemon-version-rouge-game-boy-cartouche-seule-version-francaise-non-testee) |
-| 3DS | Pokémon Version X - Nintendo 3DS | 37.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301266902) |
 | N64 | Super smash bros Nintendo 64 | 37.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11305195941-super-smash-bros-nintendo-64) |
-| Switch | super mario bros wonder nintendo switch | 38.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301321739) |
 | Game Boy | Trax - Nintendo GameBoy Cartridge | 39.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310204013-trax-nintendo-gameboy-cartridge) |
-| SNES | champions world class soccer – Ryan giggs - super nintendo | 39.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11302619001) |
 | N64 | Banjo & Kazooie Nintendo 64 Complet version PAL | 39.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308998117-banjo-kazooie-nintendo-64-complet-version-pal) |
-| NES | Blowout Nintendo nes | 40.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11282430601) |
-| NES | Quickjoy n pro nintendo nes | 40.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309001522-quickjoy-n-pro-nintendo-nes) |
-| GameCube | 🎮 Nintendo Gamecube argentée | 40.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11310185856-nintendo-gamecube-argentee) |
-| Switch | Joy-Con Nintendo Switch (2 unidades) | 40.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310161167-joy-con-nintendo-switch-2-unidades) |
-| N64 | Super Smash Bros Nintendo 64 | 40.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11308975234-super-smash-bros-nintendo-64) |
+| GBC | Tom and Jerry Mouse Hunt Gameboy color | 39.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310502666-tom-and-jerry-mouse-hunt-gameboy-color) |
 | GBA | Pokémon version rubis GBA – cartouche originale française | 40.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310230563-pokemon-version-rubis-gba-cartouche-originale-francaise) |
-| Switch | Wunderling DX - NEUF sous blister - Jeu Nintendo Switch | 42.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310035909-wunderling-dx-neuf-sous-blister-jeu-nintendo-switch) |
-| Wii | nintendo wii con scatola originale completa e wii sports | 43.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11293948809) |
-| Switch | super mario party jamboree nintendo switch | 44.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301308245) |
-| Game Boy | Pokémon versione oro ITA originale Nintendo Game Boy (solo cartuccia) | 45.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310014660-pokemon-versione-oro-ita-originale-nintendo-game-boy-solo-cartuccia) |
+| Switch | Jeu Nintendo Switch Super Mario Bros WONDER | 40.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310292229-jeu-nintendo-switch-super-mario-bros-wonder) |
+| Switch | Super Mario 3D All-Stars – Nintendo Switch 🎮 | 48.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310413113-super-mario-3d-all-stars-nintendo-switch) |
 | NES | Popeye Nintendo Nes | 49.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309349264-popeye-nintendo-nes) |
-| Game Boy | ModRetro Chromatic – Self Simulated (Game Boy game) | 49.95 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310126350-modretro-chromatic-self-simulated-game-boy-game) |
-| Game Boy | Turok 2 Gameboy | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309003499-turok-2-gameboy) |
-| Game Boy | Pokémon versione rossa ITA originale Nintendo Game Boy (solo cartuccia) | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310002631-pokemon-versione-rossa-ita-originale-nintendo-game-boy-solo-cartuccia) |
+| Game Boy | WWF Superstars (Gameboy) : cartouche + étui cartouche + boîtier de jeu repro + notice | 49.00 EUR | Bom | high | Possible reproduction | [Open on Vinted](https://www.vinted.pt/items/11310435662-wwf-superstars-gameboy-cartouche-etui-cartouche-boitier-de-jeu-repro-notice) |
+| GBA | The Urbz Sims in the City juego Game Boy Advance | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310432264-the-urbz-sims-in-the-city-juego-game-boy-advance) |
+| GBA | Sonic Advance 2 juego Game Boy Advance | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310385367-sonic-advance-2-juego-game-boy-advance) |
+| GBA | Kirby Nightmare in Dream Land Game Boy Advance | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310369745-kirby-nightmare-in-dream-land-game-boy-advance) |
+| GBA | Golden Sun juego Game Boy Advance castellano | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310364065-golden-sun-juego-game-boy-advance-castellano) |
+| GBA | El Rey Leon juego Game Boy Advance | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310363168-el-rey-leon-juego-game-boy-advance) |
+| GBC | Game boy color | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310499441-game-boy-color) |
+| Wii | Nintendo Wii + WiiFit | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310322545-nintendo-wii-wiifit) |
+| NES | Nintendo Nes pal A versione Mattel | 55.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310328384-nintendo-nes-pal-a-versione-mattel) |
+| Wii | Nintendo Wii Nera | 55.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310383053-nintendo-wii-nera) |
 | N64 | Jeu Nintendo 64 Pokémon Snap | 55.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11309760815-jeu-nintendo-64-pokemon-snap) |
+| GBA | Zelda The Minish Cap GBA – Cartouche originale | 55.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310273129-zelda-the-minish-cap-gba-cartouche-originale) |
+| Switch | Jeu Super Mario 3D All-Stars – Nintendo Switch | 57.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309988105-jeu-super-mario-3d-all-stars-nintendo-switch) |
+| Switch | Joycons Nintendo switch 2 | 58.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310470640-joycons-nintendo-switch-2) |
 | N64 | Pokémon snap Nintendo 64 n64 | 59.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309259151-pokemon-snap-nintendo-64-n64) |
-| Switch | super mario 3d all stars nintendo switch | 59.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11301297154) |
-| SNES | Donkey Kong Country Super Nintendo | 59.95 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11304216194) |
-| N64 | Duke Nukem 3D Nintendo 64 Complet | 59.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308989276-duke-nukem-3d-nintendo-64-complet) |
-| NES | Donkey kong 3 Nintendo Nes | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309382643-donkey-kong-3-nintendo-nes) |
+| GBA | Los Simpsons Road Rage juego Game Boy Advance | 59.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310391655-los-simpsons-road-rage-juego-game-boy-advance) |
+| Game Boy | Motocross Maniacs Gameboy classic complete | 59.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310447232-motocross-maniacs-gameboy-classic-complete) |
 | NES | Chip'n dale 2 Nintendo Nes | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309368109-chipn-dale-2-nintendo-nes) |
-| Switch | Jeu Super Mario 3D All-Stars – Nintendo Switch | 60.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309988105-jeu-super-mario-3d-all-stars-nintendo-switch) |
+| NES | Donkey kong 3 Nintendo Nes | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309382643-donkey-kong-3-nintendo-nes) |
+| N64 | Réplique N64 collector | 60.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310350688-replique-n64-collector) |
 | N64 | Réplique de boîte N64 Zelda Ocarina of Time | 60.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11309665233-replique-de-boite-n64-zelda-ocarina-of-time) |
-| GBA SP | Nintendo Game Boy Advance SP Tribal (modelo AGS-001) | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309793358-nintendo-game-boy-advance-sp-tribal-modelo-ags-001) |
 | Wii | Wii complète + carte Sd 64 gb | 65.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310204072-wii-complete-carte-sd-64-gb) |
 | GBC | Nintendo Game Boy Color Atomic Purple CGB-001 originale (Start non funzionante) | 65.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309973170-nintendo-game-boy-color-atomic-purple-cgb-001-originale-start-non-funzionante) |
+| Switch | Wonder Boy Returns Remix striclty limited run games Nintendo Switch | 69.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310360992-wonder-boy-returns-remix-striclty-limited-run-games-nintendo-switch) |
 | NES | Super Mario Bros Nintendo nes . original asd rare | 70.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309865281-super-mario-bros-nintendo-nes-original-asd-rare) |
-| Switch | Nintendo switch 1 | 70.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310235655-nintendo-switch-1) |
-| N64 | Jeu Nintendo 64 | 70.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11308883153-jeu-nintendo-64) |
+| Switch | super meat boy forever - limited edition nintendo switch games run 2 | 70.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310249540-super-meat-boy-forever-limited-edition-nintendo-switch-games-run-2) |
 | GameCube | Nintendo GameCube Game Boy Player | 70.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310141387-nintendo-gamecube-game-boy-player) |
 | N64 | Nintendo N64 | 75.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309776620-nintendo-n64) |
-| GBA | Game Boy Advance + regalo ⭐ Nintendo ⭐ morada⭐ muy buen estado | 75.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309936440-game-boy-advance-regalo-nintendo-morada-muy-buen-estado) |
-| GBA | star wars the empire strikes back limited nintendo game boy games - run color gba | 79.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310127293-star-wars-the-empire-strikes-back-limited-nintendo-game-boy-games-run-color-gba) |
-| GameCube | Pokémon Colosseum - Nintendo Gamecube GC | 84.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11284639063) |
+| DS | Nintendo DS – 5 giochi + Dr. Mario + accessori | 80.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310345694-nintendo-ds-5-giochi-dr-mario-accessori) |
+| DS | Nintendo DS Lite nero completo di scatola, caricabatterie e pennino – funzionante | 80.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310314302-nintendo-ds-lite-nero-completo-di-scatola-caricabatterie-e-pennino-funzionante) |
 | NES | Nintendo nes | 85.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308736026-nintendo-nes) |
 | N64 | Kirby 64 The Crystal Shards - Nintendo 64 - PAL | 85.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310029524-kirby-64-the-crystal-shards-nintendo-64-pal) |
+| GBA | Pokémon Version Vert Feuille GBA – Cartouche originale française | 85.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310250264-pokemon-version-vert-feuille-gba-cartouche-originale-francaise) |
 | N64 | Nintendo 64 - Mario Party 3 - Cartouche + notice sans boîte | 88.00 EUR | Bom | high | May be loose/incomplete | [Open on Vinted](https://www.vinted.pt/items/11309850953-nintendo-64-mario-party-3-cartouche-notice-sans-boite) |
+| Game Boy | WWF Superstars + Robocop (Gameboy) : cartouches + étuis cartouche + boîtiers de jeu repro + notices | 88.00 EUR | Bom | high | Possible reproduction | [Open on Vinted](https://www.vinted.pt/items/11310439678-wwf-superstars-robocop-gameboy-cartouches-etuis-cartouche-boitiers-de-jeu-repro-notices) |
+| 3DS | Nintendo 2DS Bianco/Rosso + custodia, caricabatterie e 2 giochi 3DS | 89.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310430411-nintendo-2ds-biancorosso-custodia-caricabatterie-e-2-giochi-3ds) |
+| GBA | Shark Tale juego Game Boy Advance | 89.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310381970-shark-tale-juego-game-boy-advance) |
+| GBA | Game and Watch Gallery Advance juego Game Boy Advance | 89.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310376523-game-and-watch-gallery-advance-juego-game-boy-advance) |
 | NES | Nes rgb con zapper y cables. Funciona perfectamente | 90.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308552057-nes-rgb-con-zapper-y-cables-funciona-perfectamente) |
+| Wii | wii nera | 95.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310367974-wii-nera) |
+| GBA | Pokémon Version Émeraude GBA – Cartouche originale française | 95.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310260749-pokemon-version-emeraude-gba-cartouche-originale-francaise) |
 | NES | Super Mario Bros Nintendo Nes España | 96.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309255497-super-mario-bros-nintendo-nes-espana) |
 | N64 | Diddy Kong Racing nintendo 64 | 99.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310163856-diddy-kong-racing-nintendo-64) |
 | NES | The newzealand story nintendo nes | 99.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309967388-the-newzealand-story-nintendo-nes) |
-| SNES | kirby's Ghost trap - super nintendo | 99.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11281651913) |
+| GBA | Wario Land 4 juego Game Boy Advance | 99.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310439305-wario-land-4-juego-game-boy-advance) |
+| GBA | Pokemon Edicion Zafiro Game Boy Advance castellano | 99.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310391033-pokemon-edicion-zafiro-game-boy-advance-castellano) |
+| GBA | Kirby y el Laberinto de los Espejos Game Boy Advance | 99.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310380106-kirby-y-el-laberinto-de-los-espejos-game-boy-advance) |
 | Switch | Nintendo switch v1 "no DRIFT forever" | 99.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310183104-nintendo-switch-v1-no-drift-forever) |
 | NES | Giochi nintendo nes pal a e 3 custodie | 100.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309383172-giochi-nintendo-nes-pal-a-e-3-custodie) |
+| GameCube | Nintendo GameCube Indigo + Bongo officiel Donkey Konga | 100.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310464045-nintendo-gamecube-indigo-bongo-officiel-donkey-konga) |
+| Game Boy | game boy | 100.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310403091-game-boy) |
+| Switch | Nintendo switch Senza Dock e caricatore | 105.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310365699-nintendo-switch-senza-dock-e-caricatore) |
+| NES | 8 NES games | 109.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310439321-8-nes-games) |
+| Switch | 🎮 Nintendo Switch noire + housse Mario Kart | 110.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310500909-nintendo-switch-noire-housse-mario-kart) |
+| GameCube | Nintendo game cube | 110.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310291686-nintendo-game-cube) |
+| NES | Nes Gun Smoke | 120.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309247466-nes-gun-smoke) |
+| N64 | Cale polystyrène Nintendo 64 | 120.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308259438-cale-polystyrene-nintendo-64) |
+| Switch | nientendo di switch | 125.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310387682-nientendo-di-switch) |
+| GBC | The Legend of Zelda: Link's Awakening DX - Game Boy Color (CIB / Completo) | 129.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310254847-the-legend-of-zelda-links-awakening-dx-game-boy-color-cib-completo) |
+| N64 | Zelda ocarina of time n64 | 130.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309585114-zelda-ocarina-of-time-n64) |
+| 3DS | Nintendo 3DS - noire + accessoires | 135.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310359645-nintendo-3ds-noire-accessoires) |
+| Switch | Nintendo Switch Lite Blu + 3 Giochi + MicroSD 64GB + Custodia | 145.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310084145-nintendo-switch-lite-blu-3-giochi-microsd-64gb-custodia) |
+| Switch | Nintendo Switch V2 Néon (HAC-001-01) + dock officiel + chargeur | 145.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310221573-nintendo-switch-v2-neon-hac-001-01-dock-officiel-chargeur) |
+| 3DS | Nintendo 3DS met nieuw hoesje, 64 GB games en thema's Hello Kitty | 149.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308677354-nintendo-3ds-met-nieuw-hoesje-64-gb-games-en-themas-hello-kitty) |
+| N64 | Juego Nintendo 64 | 149.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308983225-juego-nintendo-64) |
+| 3DS | 3ds XL 🪄 64 GB sd | 150.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308070932-3ds-xl-64-gb-sd) |
+| GBA | Final fantasy dawn of souls gba neuf sous blister | 150.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310457257-final-fantasy-dawn-of-souls-gba-neuf-sous-blister) |
+| 3DS | Nintendo 3DS XL Con Mod | 155.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310319012-nintendo-3ds-xl-con-mod) |
+| Wii | Nintendo wii boxed compleet zo goed als nieuw | 155.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11310225318-nintendo-wii-boxed-compleet-zo-goed-als-nieuw) |
+| 3DS | Nintendo 3DS XL Rosso/Nero + Adventure Time + Custodia Super Mario + Caricatore | 157.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310337584-nintendo-3ds-xl-rossonero-adventure-time-custodia-super-mario-caricatore) |
+| Switch | Nintendo Switch V2 Come Nuova Completa Con Tutti Gli Accessori | 159.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309885237-nintendo-switch-v2-come-nuova-completa-con-tutti-gli-accessori) |
+| Switch | Nintendo Switch V2 Edizione Fortnite Completa Con Scatola | 159.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309864763-nintendo-switch-v2-edizione-fortnite-completa-con-scatola) |
+| Switch | Nintendo Switch V1 Unpatched Modificabile Completa Come Nuova | 159.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11309847984-nintendo-switch-v1-unpatched-modificabile-completa-come-nuova) |
+| NES | Nintendo nes game | 160.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11310089238-nintendo-nes-game) |
+| 3DS | 💛 Nintendo 3DS XL | 160.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11308179112-nintendo-3ds-xl) |
 
 ## Counts by target
 
-- 3DS: 24
-- DS: 18
-- DS bundle: 2
-- Game Boy: 20
-- Game Boy bundle: 4
-- GameCube: 7
+- 3DS: 17
+- 3DS bundle: 2
+- DS: 7
+- DS bundle: 1
+- Game Boy: 21
+- Game Boy bundle: 2
+- GameCube: 6
 - GameCube bundle: 1
-- GBA: 19
-- GBA bundle: 4
-- GBA SP: 2
-- GBA SP bundle: 1
-- GBC: 5
-- Master System: 66
-- Master System bundle: 2
-- Mega Drive: 15
-- N64: 40
+- GBA: 36
+- GBA bundle: 2
+- GBC: 10
+- GBC bundle: 1
+- Master System: 67
+- Master System bundle: 3
+- Mega Drive: 16
+- N64: 34
 - N64 bundle: 7
-- NES: 30
+- NES: 26
 - PS1: 1
-- PS2: 5
-- SNES: 10
-- SNES bundle: 2
-- Switch: 43
+- PS2: 3
+- SNES: 9
+- SNES bundle: 1
+- Switch: 51
 - Switch bundle: 6
-- Wii: 26
-- Wii bundle: 4
-- Wii U: 1
+- Wii: 9
+- Wii bundle: 1
