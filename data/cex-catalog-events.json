@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-24T19:42:58.793Z",
-    "catalogGeneratedAt": "2026-12-24T19:42:57.613Z",
+    "generatedAt": "2026-12-24T21:44:53.122Z",
+    "catalogGeneratedAt": "2026-12-24T21:44:51.658Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5115,
     "trackedProductCount": 16543,
-    "eventCount": 7,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 5,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,76 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|045496393564",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "045496393564",
-      "boxName": "Resident Evil 4",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496393564"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|3348542162150",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3348542162150",
-      "boxName": "Die Hard Vendetta",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542162150"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|3417242274828",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3417242274828",
-      "boxName": "Top Gun Combat Zone",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3417242274828"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|3546430103487",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3546430103487",
-      "boxName": "Godzilla - Destroy All Monsters!",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430103487"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|3546430105320",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3546430105320",
-      "boxName": "Enter The Matrix",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430105320"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3307210189639",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3307210189639",
-      "boxName": "Champions Return to Arms",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210189639"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5603625258334",
-      "at": "2026-12-24T19:42:58.793Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5603625258334",
-      "boxName": "My Baby 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625258334"
-    }
-  ]
+  "events": []
 }
