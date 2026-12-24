@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T05:31:23.795Z",
-    "sourceGeneratedAt": "2026-12-24T05:31:22.852Z",
+    "generatedAt": "2026-12-24T07:25:43.788Z",
+    "sourceGeneratedAt": "2026-12-24T07:25:42.301Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 419,
+    "evaluatedCount": 408,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51517199606",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51534894990",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -39,12 +39,12 @@
   },
   "items": [
     {
-      "source": "olx",
-      "id": "IDJhUDe",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-wappy-dog-IDJhUDe.html",
-      "title": "Jogos Nintendo DS Wappy Dog",
-      "platform": "DS",
-      "askPrice": 5,
+      "source": "vinted",
+      "id": "11307946735",
+      "url": "https://www.vinted.pt/items/11307946735-rayman-legends-definitive-edition-nintendo-switch",
+      "title": "Rayman Legends Definitive Edition – Nintendo Switch",
+      "platform": "Switch",
+      "askPrice": 12,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -56,20 +56,20 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 18,
-        "cashEur": 6,
-        "voucherEur": 8
+        "sellEur": 25,
+        "cashEur": 12,
+        "voucherEur": 15
       },
-      "conservativeReferenceEur": 18,
+      "conservativeReferenceEur": 25,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2778,
+      "askReferenceRatio": 0.48,
       "absoluteSpreadEur": 13,
-      "score": 78,
+      "score": 65,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
+        "Ask is 48% of the conservative reference (13.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
+        "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
         "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
@@ -78,13 +78,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "olx:IDJhUDe",
+        "key": "vinted:11307946735",
         "deltas": [
-          "new-listing"
+          "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-24T05:31:22.852Z",
+        "notifiedAt": "2026-12-24T07:25:42.301Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

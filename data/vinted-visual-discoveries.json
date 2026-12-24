@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T23:23:26.176Z",
-    "sourceReviewGeneratedAt": "2026-12-23T23:22:46.110Z",
-    "sourceCandidatesGeneratedAt": "2026-12-23T23:21:25.136Z",
+    "generatedAt": "2026-12-24T07:25:04.483Z",
+    "sourceReviewGeneratedAt": "2026-12-24T07:24:25.834Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T07:21:31.176Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 10,
-    "visualInputCount": 11,
+    "freshCandidateInputCount": 169,
+    "visualInputCount": 170,
     "enabled": true,
-    "eligibleCount": 11,
+    "eligibleCount": 170,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 10,
+      "gamecube": 22,
+      "ps1-ps2": 132,
+      "bundle": 16,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 4,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 18,
+      "ps1-ps2": 131,
+      "bundle": 15,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 5,
+    "deferredByBudget": 164,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,15 +81,15 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "10944995990",
-      "title": "🎮Lot 2 jeux Gamecube🎮",
+      "listingId": "10917703191",
+      "title": "Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible",
       "price": "8.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10944995990-videogamelot-2-jeux-gamecubevideogame",
+      "url": "https://www.vinted.pt/items/10917703191-lot-de-2-jeux-nintendo-gc-gamecube-game-cube-les-sims-et-indestructrible",
       "components": [
         {
-          "label": "Need for Speed: Most Wanted",
+          "label": "Les Indestructibles",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -101,7 +101,7 @@
           ]
         },
         {
-          "label": "Need for Speed: Underground",
+          "label": "Les Sims: Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -119,7 +119,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Need for Speed: Most Wanted",
+            "title": "Les Indestructibles",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -133,7 +133,7 @@
             ]
           },
           {
-            "title": "Need for Speed: Underground",
+            "title": "Les Sims: Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -177,24 +177,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b865bf79bd50ed5b83e5692a5728b3eb83f310a92b928cdd26f96bfc7c04aa87"
+      "visualInputFingerprint": "03674fe9c64166c06d698caffe1171edbd12e802939c6194683dd1d37ce306d7"
     },
     {
       "source": "vinted",
-      "listingId": "11306741881",
-      "title": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
-      "price": "1.50",
+      "listingId": "11307095375",
+      "title": "Lot 2 manettes Wii blanche",
+      "price": "26.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11306741881-pack-de-4-boitiers-de-rangement-pour-jeux-nintendo-ds",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11307095375-lot-2-manettes-wii-blanche",
       "components": [
         {
-          "label": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
+          "label": "Wii Remote white (2 controllers with charging dock and wrist straps)",
           "type": "accessory",
-          "platform": "DS",
+          "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -207,14 +207,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pack de 4 boîtiers de rangement pour jeux Nintendo DS",
-            "platform": "DS",
+            "title": "Wii Remote white (2 controllers with charging dock and wrist straps)",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -223,30 +223,31 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1.5,
+        "effectiveListingPrice": 26,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.5,
+          "bundleUnitPrice": 26,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.6667
+          "identifiedValueDensity": 0.0385
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1.5,
+            "listingWideAskingPrice": 26,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -254,26 +255,38 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "DS",
-        "category": "ds",
-        "label": "DS",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "fd91f9f8dfc802d2ae346a5ee98a5843f8331c2f79285d636721e7ce783cf08e"
+      "visualInputFingerprint": "9ebecc37e08430bd8bc49d73f929dd36f0466bfaf670f3749d30020c077a6640"
     },
     {
       "source": "vinted",
-      "listingId": "11306758706",
-      "title": "Pack d'accessoires noirs pour Nintendo 3DS",
-      "price": "5.00",
+      "listingId": "11301552693",
+      "title": "Pack Console Nintendo GameCube violette + manette + carte mémoire + Les Sims (Prêt à jouer)",
+      "price": "99.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11306758706-pack-daccessoires-noirs-pour-nintendo-3ds",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11301552693-pack-console-nintendo-gamecube-violette-manette-carte-memoire-les-sims-pret-a-jouer",
       "components": [
         {
-          "label": "Game Traveller Essentials Pack for Nintendo 3DS",
+          "label": "Nintendo GameCube Controller",
           "type": "accessory",
-          "platform": "3DS",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -281,16 +294,54 @@
           "sourceImageIndexes": [
             0
           ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Indigo",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims: Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Traveller Essentials Pack for Nintendo 3DS",
-            "platform": "3DS",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Memory Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -301,25 +352,51 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Indigo",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims: Permis de Sortir",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 99,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 24.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0404
         },
         "evidence": {
           "positive": {
@@ -328,36 +405,72 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "76b10090bb877c4c48cd540674b51d9b521fa3cec883c50f0b1eeb3d793227a0"
+      "visualInputFingerprint": "d3fb0fd4a4a5744b71b39706eb5c11caa2053c433b83e11e173a0b6f9729bea4"
     },
     {
       "source": "vinted",
-      "listingId": "11306781333",
-      "title": "Lot de 6 jeux Nintendo DS",
-      "price": "30.00",
+      "listingId": "11304559398",
+      "title": "Console nintendo gamecube violette et jeux",
+      "price": "130.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11306781333-lot-de-6-jeux-nintendo-ds",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11304559398-console-nintendo-gamecube-violette-et-jeux",
       "components": [
         {
-          "label": "Izuna 2: The Unemployed Ninja Returns",
-          "type": "game",
-          "platform": "DS",
+          "label": "Nintendo GameCube Controller (Indigo)",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller (White)",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cables",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Third Party Memory Card 16x",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -365,60 +478,36 @@
           ]
         },
         {
-          "label": "Lego Batman 2: DC Super Heroes",
-          "type": "game",
-          "platform": "DS",
+          "label": "Nintendo GameCube Console (Indigo)",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Lego Pirates of the Caribbean: The Video Game",
+          "label": "Gang De Requins (Shark Tale)",
           "type": "game",
-          "platform": "DS",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Lego Star Wars: The Complete Saga",
+          "label": "Sonic Heroes",
           "type": "game",
-          "platform": "DS",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic at the Olympic Winter Games",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros.",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -431,8 +520,50 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Izuna 2: The Unemployed Ninja Returns",
-            "platform": "DS",
+            "title": "Nintendo GameCube Controller (Indigo)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller (White)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cables",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Third Party Memory Card 16x",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -445,90 +576,62 @@
             ]
           },
           {
-            "title": "Lego Batman 2: DC Super Heroes",
-            "platform": "DS",
+            "title": "Nintendo GameCube Console (Indigo)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Lego Pirates of the Caribbean: The Video Game",
-            "platform": "DS",
+            "title": "Gang De Requins (Shark Tale)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Lego Star Wars: The Complete Saga",
-            "platform": "DS",
+            "title": "Sonic Heroes",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic at the Olympic Winter Games",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros.",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 7,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 130,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 7,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 18.57,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0538
         },
         "evidence": {
           "positive": {
@@ -537,44 +640,61 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 130,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ea4ce2eea58dce1d81facf3746d60dd3846e74af9e17e5897dfcf6d3f2ffe044"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d82c6c20f68ed23fd4a00c3346e152417421db264cb4c456466a4123ea688165"
     },
     {
       "source": "vinted",
-      "listingId": "11306785447",
-      "title": "Lot de jeux 3ds",
-      "price": "30.00",
+      "listingId": "11306154223",
+      "title": "Conjunto de Consolas PS2 e PS3 + Jogos",
+      "price": "155.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11306785447-lot-de-jeux-3ds",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11306154223-conjunto-de-consolas-ps2-e-ps3-jogos",
       "components": [
         {
-          "label": "Disney Cars 2",
-          "type": "game",
-          "platform": "DS",
+          "label": "DualShock 3 Controller",
+          "type": "accessory",
+          "platform": "PS3",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.9,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "New Super Mario Bros. 2",
-          "type": "game",
-          "platform": "3DS",
+          "label": "DualShock 4 Controller",
+          "type": "accessory",
+          "platform": "PS4",
           "edition": null,
-          "region": "EUR",
+          "region": null,
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 3 Slim",
+          "type": "console",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -587,22 +707,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Disney Cars 2",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros. 2",
-            "platform": "3DS",
+            "title": "DualShock 3 Controller",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -613,31 +719,59 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "DualShock 4 Controller",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 3 Slim",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 155,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 51.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0194
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 155,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -645,7 +779,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4bfb9d5a919b4213360a6b5a5253dda42c90f47159d717f7d042d923079978ed"
+      "visualInputFingerprint": "5d5122a143d1bf21058c75730e25634137c0d3d1d4ec6fde5bc12f24befa0196"
     }
   ]
 }
