@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T13:23:40.252Z",
-    "sourceGeneratedAt": "2026-12-24T13:23:39.008Z",
+    "generatedAt": "2026-12-24T14:24:39.324Z",
+    "sourceGeneratedAt": "2026-12-24T14:24:37.720Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 423,
+    "evaluatedCount": 429,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51593511754",
+      "runId": "51603430349",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,14 +40,14 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11309337179",
-      "url": "https://www.vinted.pt/items/11309337179-asterix-et-obelix-gameboy",
-      "title": "Astérix et Obélix Gameboy",
-      "platform": "Game Boy",
-      "askPrice": 10,
-      "condition": "Unknown",
+      "id": "11308370781",
+      "url": "https://www.vinted.pt/items/11308370781-pokemon-trading-card-game-game-boy-color",
+      "title": "Pokémon Trading Card Game - Game Boy Color",
+      "platform": "GBC",
+      "askPrice": 9,
+      "condition": "Loose",
       "listingText": {
-        "completeness": null,
+        "completeness": "Loose",
         "authenticity": "unstated",
         "descriptionRead": true
       },
@@ -56,34 +56,32 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 22,
-        "cashEur": 9,
-        "voucherEur": 12
+        "sellEur": 20,
+        "cashEur": 4,
+        "voucherEur": 7
       },
-      "conservativeReferenceEur": 22,
+      "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4545,
-      "absoluteSpreadEur": 12,
-      "score": 60,
+      "askReferenceRatio": 0.45,
+      "absoluteSpreadEur": 11,
+      "score": 65,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 45.5% of the conservative reference (12.00 EUR spread).",
+        "Ask is 45% of the conservative reference (11.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
       ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
+      "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11309337179",
+        "key": "vinted:11308370781",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-24T13:23:39.008Z",
+        "notifiedAt": "2026-12-24T14:24:37.720Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

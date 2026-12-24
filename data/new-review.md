@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T13:22:41.385Z
+Generated: 2026-12-24T14:23:22.821Z
 Detail provider: direct-browser
-New candidates received: 145
+New candidates received: 170
 Carried from previous queue: 299
-Review queue considered: 444
-Uncached candidates before retention: 438
+Review queue considered: 469
+Uncached candidates before retention: 466
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Evicted by queue retention: 166 (0 stale + 166 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR | 9.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR - Lot de 2 jeux de football pour Nintendo GameCube. - FIFA Football 2005 - Coupe du Monde FIFA 2002 Les deux jeux sont co… | — | [Open on Vinted](https://www.vinted.pt/items/11219085914-lot-2-jeux-nintendo-gamecube-fifa-2005-coupe-du-monde-fifa-2002-complets-fr) |
+| GameCube | Lot 3 jeux gamecube | 9.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube - Lot de 3 jeux pour console nintendo gamecube Fifa 2003 Nba live 2003 Nba 2k3 | — | [Open on Vinted](https://www.vinted.pt/items/11051203109-lot-3-jeux-gamecube) |
 
 ## Deferred
 
-- Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
@@ -257,6 +256,7 @@ Terminal detail failures evicted: 0
 - Jeu Gamecube Need for speed poursuite infernale 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey Konga GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Harry Potter: Coupe du Monde de Quidditch - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 – Nintendo GameCube – Losse disc — remains in bounded persistent queue; detail budget exhausted for this run
 - King Arthur nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Metroid Prime – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,13 +324,10 @@ Terminal detail failures evicted: 0
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube - Console + 2 manettes + 10 jeux+ cables + Bongo DK + carte mémoire — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Gamecube with Game — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 Manettes switch Nintendo — Obvious non-game/accessory/packaging listing
-- Support Vertical Wii — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- custodia nintendo switch originale — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Pack Accessoires Hello Kitty Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Chargeur Officiel Nintendo DS DSi 3DS secteur — Obvious non-game/accessory/packaging listing
+- Chargeur officiel Nintendo DS dSi 3DS secteur — Obvious non-game/accessory/packaging listing
