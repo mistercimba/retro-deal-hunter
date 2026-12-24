@@ -1,47 +1,57 @@
 # New OLX retro candidates
 
-Generated: 2026-12-24T02:24:04.278Z
-Candidates: 38
+Generated: 2026-12-24T05:24:21.142Z
+Candidates: 48
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | GameCube | Jogos da Nintendo Gamecube | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-da-nintendo-gamecube-IDIceqx.html) |
-| Single | PS1 | Euro Demos playstation ps1 one ps2 ps3 jogos Discs 26\35\100 etc | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/euro-demos-playstation-ps1-one-ps2-ps3-jogos-discs-26-35-100-etc-IDHnPFO.html) |
-| Bundle | PS2 | Vários Jogos PS2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDJ8tV7.html) |
-| Single | PS2 | Jogos Playstation 2 - PS2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-IDJ8tVt.html) |
-| Bundle | PS2 | Vários jogos PS2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDJ8tWE.html) |
-| Bundle | Master System | Master System jogos para venda X 5 | 26,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/master-system-jogos-para-venda-x-5-IDJCgpd.html) |
-| Single | SNES | Jogos nintendo snes nes jaguar game boy | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-snes-nes-jaguar-game-boy-IDIX6rx.html) |
-| Single | Game Boy | Jogos Nintendo Gameboy gb | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-gameboy-gb-IDHuCpl.html) |
-| Single | GBC | Jogos para Nintendo Game Boy color GBC | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-game-boy-color-gbc-IDGAsSu.html) |
-| Single | GBA | Jogo E.T. The Extra-Terrestrial - Game Boy Advance \| Original (AGB-AETP-EUR) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-e-t-the-extra-terrestrial-game-boy-advance-original-agb-aetp-eur-IDJrd1P.html) |
-| Bundle | GBC | Cartucho 2000 em 1 para Game Boy Color Advance SP 4GB NOVO | 24,99 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/cartucho-2000-em-1-para-game-boy-color-advance-sp-4gb-novo-IDIX6Bz.html) |
-| Single | 3DS | Jogos Nintendo 2DS /3DS | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-2ds-3ds-IDHgLsE.html) |
-| Single | 3DS | Nintendo 3DS Jogos | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-3ds-jogos-IDIjEIm.html) |
-| Single | 3DS | Vendo jogos Nintendo 3DS / 2DS / DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vendo-jogos-nintendo-3ds-2ds-ds-IDI4jV7.html) |
-| Single | Wii | Novidades Jogos Nintendo Wii | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/novidades-jogos-nintendo-wii-IDISoRf.html) |
-| Bundle | Wii U | Jogos Originais e Completos Nintendo Wii/Wii U (Versão PT) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-originais-e-completos-nintendo-wii-wii-u-verso-pt-IDHlfK4.html) |
-| Single | Wii | portal para jogar Skylander - jogos Wii e Wii-u | 13,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/portal-para-jogar-skylander-jogos-wii-e-wii-u-IDHFUQW.html) |
-| Bundle | Wii | jogos WII e WII-U | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-e-wii-u-IDEE6E2.html) |
-| Single | Wii | Jogo Nintendo Wii Mario & Sonic nos Jogos Olimpicos Londres 2012 | 27,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-wii-mario-sonic-nos-jogos-olimpicos-londres-2012-IDJuhwA.html) |
-| Single | Switch | Caixa de jogos da Nintendo Switch | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/caixa-de-jogos-da-nintendo-switch-IDJCtzp.html) |
-| Bundle | Switch | Vários jogos Nintendo Switch | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJtAJL.html) |
-| Bundle | GameCube | conjunto jogos nintendo gamecube 4 | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/conjunto-jogos-nintendo-gamecube-4-IDJpP0X.html) |
-| Bundle | Wii | Pack Nintendo Wii completo pronto a jogar com 4 jogos | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-nintendo-wii-completo-pronto-a-jogar-com-4-jogos-IDJAPct.html) |
+| Single | GameCube | Jogo StarFox Adventures (Nintendo GameCube) | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-starfox-adventures-nintendo-gamecube-IDJCPnG.html) |
+| Single | PS2 | Jogos PS2 Play Station 2 | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-play-station-2-IDJaMvm.html) |
+| Single | PS2 | Jogos ps2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-IDDXsGc.html) |
+| Single | PS2 | Jogos Playstation 2 / PS2 | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-IDIuxcl.html) |
+| Single | PS2 | Jogos GameBoy Advance, PSP, PS2, PS3, PC | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-gameboy-advance-psp-ps2-ps3-pc-IDIHnr3.html) |
+| Single | DS | Jogo para a consola Nintendo DS Le Code de la Route | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-le-code-de-la-route-IDJCP47.html) |
+| Single | 3DS | Jogos Nintendo DS/2DS/3DS - Ler Descrição! | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-2ds-3ds-ler-descrio-IDJrD7v.html) |
+| Single | DS | Jogo para a consola Nintendo DS Worms Open Warfare 2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-worms-open-warfare-2-IDJCP1x.html) |
+| Single | DS | Jogo para a consola Nintendo DS Runaway The Dream of the Turtle | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-runaway-the-dream-of-the-turtle-IDJCKDn.html) |
+| Single | DS | Jogo para a consola Nintendo DS Sudoku The Puzzle Game Collection | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-sudoku-the-puzzle-game-collection-IDJCLad.html) |
+| Single | DS | Jogo para a consola Nintendo DS Picross 3D | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-picross-3d-IDJCOYh.html) |
+| Single | 3DS | Jogos Para Nintendo 3DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-3ds-IDJkYBl.html) |
+| Single | DS | Jogo para a consola Nintendo DS EA Sports Football Academy | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-ea-sports-football-academy-IDJCOSP.html) |
+| Bundle | 3DS | Jogos Nintendo 3DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-3ds-IDJCPgI.html) |
+| Single | DS | Jogo para a consola Nintendo DS Browser com cartão de expansão de memória | 16,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-browser-com-carto-de-expanso-de-memria-IDJCLlu.html) |
+| Single | DS | Jogo de consola Nintendo DS PicPic (selado) | 22,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-de-consola-nintendo-ds-picpic-selado-IDJCKzs.html) |
+| Single | DS | Jogo para a consola Nintendo DS Phantasy Star 0 | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-a-consola-nintendo-ds-phantasy-star-0-IDJCP6E.html) |
+| Single | Wii U | Jogos Playstation4,Playstation3,Ps4,Ps3,Wii U,Wii (ORIGINAIS/COMPLETOS) | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation4-playstation3-ps4-ps3-wii-u-wii-originais-completos-IDJvuko.html) |
+| Single | Wii | Jogos Nintendo Wii | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-IDJCJq7.html) |
+| Single | Wii | Jogos Nintendo Wii-U | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-IDJCJxg.html) |
+| Single | Wii U | Jogos Wii Nintendo Wii (Originais Wii/Wii U) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-nintendo-wii-originais-wii-wii-u-IDJq8DN.html) |
+| Bundle | Wii U | Jogos Originais Nintendo Wii/Wii U Super Mario & Sonic (Versão PT) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-originais-nintendo-wii-wii-u-super-mario-sonic-verso-pt-IDHmtbj.html) |
+| Single | Switch | Jogos Nintendo switch | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-IDIc1n7.html) |
 | Bundle | Wii | Conjunto nintendo wii vermelho | 39,98 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/conjunto-nintendo-wii-vermelho-IDJ7eMf.html) |
-| Single | PS1 | Jogos PS1 . | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-IDHKnfe.html) |
-| Single | Saturn | Sega Saturn (Jogos) | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sega-saturn-jogos-IDIMflY.html) |
-| Single | PS1 | JOGOS PLAYSTATION 1 / PS1 (COMPLETOS) \|\| Preços na Descrição \|\| Ler Descrição↓ | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-ps1-completos-preos-na-descrio-ler-descrio-IDF7l08.html) |
-| Bundle | Saturn | Jogos Sega Saturn | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-sega-saturn-IDIH5dZ.html) |
-| Single | PS1 | Jogos Playstation 1 | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-IDInuX4.html) |
-| Single | Dreamcast | Sega Dreamcast Jogos | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sega-dreamcast-jogos-IDIay3s.html) |
-| Single | Saturn | Sega Saturn Jogos | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sega-saturn-jogos-IDIaxVZ.html) |
-| Single | Saturn | Sega Saturn (Jogos) | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sega-saturn-jogos-IDIMfnh.html) |
-| Bundle | Game Boy | Jogos de game boy | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-de-game-boy-IDIPPhk.html) |
-| Single | Wii | jogos WII e WII-U | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-e-wii-u-IDGjlMs.html) |
-| Single | 3DS | Jogos para Nintendo DS E 3DS | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-ds-e-3ds-IDIhuDQ.html) |
-| Single | Wii | Nintendo Wii Jogos | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-wii-jogos-IDIlE2b.html) |
-| Single | Wii U | Jogos Wii Nintendo Wii/Wii U (Originais,Completos) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-nintendo-wii-wii-u-originais-completos-IDJq8sJ.html) |
-| Bundle | Wii U | Jogos para Wii e Wii U | 10,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-wii-e-wii-u-IDHcQKl.html) |
+| Bundle | Wii | Jogos wii para fazer exercícios, dança e familiares de diversão | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-para-fazer-exerccios-dana-e-familiares-de-diverso-IDHQH7O.html) |
+| Bundle | GBA | Jogos Game Boy Advance | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-game-boy-advance-IDJ5EPC.html) |
+| Single | PS2 | Jogos PlayStation 2 PS2 5€ unidade | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-5-unidade-IDH36rc.html) |
+| Bundle | PS2 | Jogos Ps2/Ps3 - Usado | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-ps3-usado-IDIFeae.html) |
+| Single | PS2 | Jogos PlayStation 2 (PS2) | 5,00 EUR (Descrição indica preços desde 5 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-IDEBcGf.html) |
+| Single | Mega Drive | Jogos Mega Drive de 5 até 7€ | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-mega-drive-de-5-at-7-IDGLP6u.html) |
+| Bundle | PS2 | Diversos Jogos para Play-Station 2 (PS2) [Vendem-se em separado] | 11,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/diversos-jogos-para-play-station-2-ps2-vendem-se-em-separado-IDHE4tF.html) |
+| Single | 3DS | Capas e manuais jogos Nintendo Ds e 3DS | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/capas-e-manuais-jogos-nintendo-ds-e-3ds-IDHxE0x.html) |
+| Single | DS | Jogos Nintendo DS Wappy Dog | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-wappy-dog-IDJhUDe.html) |
+| Single | DS | Jogos Nintendo DS - Disney Ratatouille - Food Frenzy | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-disney-ratatouille-food-frenzy-IDIMC0p.html) |
+| Bundle | 3DS | Jogos Nintendo DS & 3DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-3ds-IDJnHw4.html) |
+| Single | Wii U | Jogos Nintendo Wii ou Wii U | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-ou-wii-u-IDIdSK5.html) |
+| Single | Wii U | Jogos Wii Nintendo Wii/Wii U (Originais/Completos) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-nintendo-wii-wii-u-originais-completos-IDJtGt4.html) |
+| Single | Wii U | Jogos Originais Wii Just Dance/Super Mario/Sonic - Nintendo Wii/Wii U | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-originais-wii-just-dance-super-mario-sonic-nintendo-wii-wii-u-IDHqmEp.html) |
+| Single | Wii | Jogos Nintendo wii | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-IDInIqC.html) |
+| Single | Wii | Jogos Olímpicos de Inverno Mario & Sonic Nintendo Wii | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-olmpicos-de-inverno-mario-sonic-nintendo-wii-IDJfs1i.html) |
+| Single | Switch | Porta jogos nintendo switch e switch2 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/porta-jogos-nintendo-switch-e-switch2-IDJ8MtP.html) |
+| Bundle | PS1 | Jogos PlayStation 1 vários | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-vrios-IDFnDax.html) |
+| Bundle | PS1 | Jogos PS1 Vintage | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-vintage-IDInHXf.html) |
+| Single | Dreamcast | jogos sega dreamcast | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-sega-dreamcast-IDJvELd.html) |
+| Bundle | Game Boy | Jogos Game Boy Batman / Hércules / Godzilla | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-game-boy-batman-hrcules-godzilla-IDIJZLT.html) |
+| Bundle | DS | Vários jogos nintendo DS | 2,50 EUR (Descrição indica 2.5 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-ds-IDJzFSt.html) |
+| Single | Wii U | Jogos Nintendo Wii U | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-IDJ2buh.html) |
+| Bundle | Game Boy | Jogos Game Boy originais | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-game-boy-originais-IDJaUDm.html) |
