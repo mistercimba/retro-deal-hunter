@@ -1,32 +1,29 @@
 # New OLX retro candidates
 
-Generated: 2026-12-24T14:27:07.609Z
-Candidates: 23
+Generated: 2026-12-24T17:27:22.433Z
+Candidates: 20
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | GameCube | Jogos para Gamecube | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-gamecube-IDJE6ZL.html) |
-| Bundle | PS2 | Vários jogos PS2 | 2,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDJfNYH.html) |
-| Single | PS2 | Jogos originais PS2 Sony PlayStation 2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-originais-ps2-sony-playstation-2-IDIsIBR.html) |
-| Bundle | PS2 | Vários Jogos PS2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDIb46d.html) |
-| Bundle | PS1 | Jogos ps1 ps2 com entrega | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-ps2-com-entrega-IDGHU7L.html) |
-| Bundle | PS2 | Jogos PS2 Brothers in Arms / WWE / 007 | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-brothers-in-arms-wwe-007-IDIofZc.html) |
-| Bundle | PS2 | Jogos PS2 vários | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-vrios-IDyjd1x.html) |
-| Bundle | PS2 | Jogos PS2 diversos | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-diversos-IDGNu9M.html) |
-| Single | PS1 | Jogos Playstation 1 - Ps1 , Psx, Ps One | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-ps1-psx-ps-one-IDBZn2h.html) |
-| Single | PS2 | Jogos Nintendo Wii U e PlayStation 2 | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-e-playstation-2-IDGOpY0.html) |
-| Bundle | 3DS | Jogos para Nintendo 3DS / DS | 1,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-3ds-ds-IDIov9u.html) |
-| Single | 3DS | Jogos Nintendo DS e Nintendo 3DS | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-e-nintendo-3ds-IDJEgCG.html) |
-| Bundle | DS | Varios jogos nintendo ds | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/varios-jogos-nintendo-ds-IDHhvb4.html) |
-| Bundle | DS | Jogos Nintendo DS - Excelente Estado | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-excelente-estado-IDIlTQ8.html) |
-| Bundle | Wii | Jogos Nintendo Wii \| Wii Sports + Wii Play + FIFA 2010 | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-wii-sports-wii-play-fifa-2010-IDJlXV0.html) |
-| Bundle | Switch | Jogos para Nintendo Switch 1 e 2 | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-switch-1-e-2-IDJxsCA.html) |
-| Bundle | Switch | Jogos Nintendo Switch 2 e Ps5 \| c/Fatura Worten | 29,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-2-e-ps5-c-fatura-worten-IDJEuTH.html) |
-| Single | Switch | Jogos de Nintendo Switch | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-de-nintendo-switch-IDJEfDr.html) |
+| Single | GameCube | Jogo Nintendo Gamecube Need for Speed Hot Pursuit 2 | 23,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-gamecube-need-for-speed-hot-pursuit-2-IDJEHkL.html) |
+| Single | GameCube | Jogo Nintendo Gamecube Crash Bandicoot The Wrath of Cortex | 28,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-gamecube-crash-bandicoot-the-wrath-of-cortex-IDJEHsi.html) |
+| Bundle | PS2 | Jogos PlayStation 2 , filme VHS, DVDs | 1,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-filme-vhs-dvds-IDHBST2.html) |
+| Bundle | PS1 | Vários jogos PlayStation 1 | 1,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-playstation-1-IDJFiRD.html) |
+| Bundle | PS2 | Vários Jogos de Ps2, Ps3, Ps4 | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-de-ps2-ps3-ps4-IDJmQJY.html) |
+| Single | PS2 | Jogos PS2 económicos | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-econmicos-IDGqW25.html) |
+| Single | PS2 | [Venda] Jogos Ps2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/venda-jogos-ps2-IDFTg3x.html) |
+| Single | Master System | Jogos Master System | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-master-system-IDJEN5p.html) |
+| Single | PS2 | Jogos para playstation 2 | 6,00 EUR (Descrição indica 6 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-playstation-2-IDFUozv.html) |
+| Bundle | SNES | Jogos SNES - FZero, Super Mario World, Tiny Toon Busts Loose | 1,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-snes-fzero-super-mario-world-tiny-toon-busts-loose-IDJEP6E.html) |
+| Single | DS | Jogos Nintendo DS | 5,00 EUR (Descrição indica 5 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDGbfO4.html) |
+| Bundle | DS | Jogos para Nintendo DS/DSi | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-ds-dsi-IDFUYCm.html) |
+| Bundle | DS | Jogos Nintendo DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDJEBmO.html) |
+| Single | 3DS | Jogos Nintendo 3DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-3ds-IDJEMjP.html) |
+| Bundle | DS | Jogos Pokémon Nintendo DS Originais (Mystery Dungeon + Ranger) EUR | 19,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-pokmon-nintendo-ds-originais-mystery-dungeon-ranger-eur-IDJES6N.html) |
 | Bundle | PS2 | 4 Jogos de PS2 (Playstation 2) | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/4-jogos-de-ps2-playstation-2-IDJbxIg.html) |
-| Bundle | Saturn | Vários jogos sega saturn | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-sega-saturn-IDIFyif.html) |
-| Single | GBA | Jogos Game Boy Advance Dragon Ball | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-game-boy-advance-dragon-ball-IDJmbEL.html) |
-| Single | Wii | Jogos Wii Golden eye 007 e Futebol Fun Party | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-golden-eye-007-e-futebol-fun-party-IDH8Ilq.html) |
-| Bundle | Switch | Jogos ps4 e PS3 usados e nintendo switch novos bolsas novas | 10,00 EUR (Descrição indica 20 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps4-e-ps3-usados-e-nintendo-switch-novos-bolsas-novas-IDJ4t4a.html) |
+| Single | PS1 | Jogos Ps1 varios | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-varios-IDJe76b.html) |
+| Single | PS1 | jogos ps1 (3 com caixa) (2 sem caixa) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-3-com-caixa-2-sem-caixa-IDHvkjf.html) |
+| Bundle | Game Boy | Jogos GameBoy (sem caixa) | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-gameboy-sem-caixa-IDIU2gL.html) |
+| Bundle | PS1 | Jogos playstation 1 | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-IDJtrzu.html) |
