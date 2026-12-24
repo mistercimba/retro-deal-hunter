@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T05:45:12.712Z",
+  "generatedAt": "2026-12-24T09:45:00.424Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -32530,11 +32530,10 @@
       "sellPrice": 15,
       "cashPrice": 5,
       "exchangePrice": 7,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Lisboa Chiado"
@@ -626290,7 +626289,6 @@
         "Forum Viseu",
         "Glicínias Plaza",
         "La Vie Funchal",
-        "Lisboa Chiado",
         "Maia Shopping",
         "Olhao Algarve Outlet",
         "Rio Sul Shopping",
@@ -627910,7 +627908,6 @@
       "stores": [
         "Forum Coimbra",
         "Glicínias Plaza",
-        "Lisboa Chiado",
         "Parque Nascente",
         "Porto Alameda",
         "Telheiras"
@@ -646894,7 +646891,6 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
-        "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Serra Shopping",
         "Telheiras",
@@ -735771,26 +735767,26 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-24T01:51:36.658Z",
+    "previousGeneratedAt": "2026-12-24T05:45:12.712Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 6,
-    "changedProductCount": 6,
+    "availabilityChangedCount": 4,
+    "changedProductCount": 4,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "DS|96427015055"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "DS|045496467494",
-      "DS|045496469290",
-      "PS2|711719616757",
-      "Wii|3307211686182",
-      "Wii|3307215586921",
-      "Wii|3307215647080"
+      "DS|96427015055",
+      "Switch|045496424183",
+      "Switch|045496512446",
+      "Switch|4020628716943"
     ]
   }
 }
