@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T22:22:36.911Z
+Generated: 2026-12-24T23:22:50.980Z
 Detail provider: direct-browser
-New candidates received: 44
+New candidates received: 82
 Carried from previous queue: 299
-Review queue considered: 343
-Uncached candidates before retention: 343
+Review queue considered: 381
+Uncached candidates before retention: 379
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 43 (0 stale + 43 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 79 (0 stale + 79 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot accessoires et notice - Nintendo Gamecube | 12.00 EUR | — | GameCube explicit/inferred in search listing | Lot accessoires et notice - Nintendo Gamecube - Lot gamecube comprenant: Notice de la console Micro officiel 2 rallonges pour manette | — | [Open on Vinted](https://www.vinted.pt/items/11137721937-lot-accessoires-et-notice-nintendo-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -127,8 +124,8 @@ Terminal detail failures evicted: 0
 - Bouton Reset Nintendo GameCube Original — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Les sims permis de sortir Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -288,11 +285,11 @@ Terminal detail failures evicted: 0
 - Super Mario Sunshine – Nintendo GameCube – PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario kart double dash. Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario sunshine GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pochette officielle pour gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Power Tennis Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Piscine Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario kart double dash. Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 11 boîtes + notices Nintendo GameCube sans cd — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +320,15 @@ Terminal detail failures evicted: 0
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle of black wii sports accesories — remains in bounded persistent queue; detail budget exhausted for this run
-- Boîte protection jeu Gameboy Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- pack de empuñaduras 3 en 1 mandos Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 3 jeux Nintendo game cube — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Lot accessoires Nintendo wiiU — Obvious non-game/accessory/packaging listing
+- Chargeur secteur GBA pour Nintendo gameboy advance sp — Obvious non-game/accessory/packaging listing
