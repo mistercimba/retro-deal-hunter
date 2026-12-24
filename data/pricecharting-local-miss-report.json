@@ -1,20 +1,20 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-22T20:05:06.019Z",
+    "generatedAt": "2026-12-24T12:50:49.582Z",
     "matcherVersion": "pc-local-7",
     "cleanupVersion": "cex-cleanup-2",
-    "cexCatalogGeneratedAt": "2026-12-22T20:04:12.265Z",
+    "cexCatalogGeneratedAt": "2026-12-24T12:49:18.411Z",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
-    "inputFingerprint": "63a668964916d7b0aee00c715fcef0166820b60e8994e6e9919e11e6bc5116e7",
-    "totalGameCount": 16536,
+    "inputFingerprint": "7586c4eae574db3a960f3e41d0e56125131c8d94d162bc0de692535e995b0677",
+    "totalGameCount": 16537,
     "matchedCount": 10628,
-    "missCount": 5908,
+    "missCount": 5909,
     "reasonCounts": {
       "LOCAL_MATCH_FAILED": 5236,
       "NOT_IN_LOCAL_CATALOG": 623,
-      "PRICE_DATA_MISSING": 47,
+      "PRICE_DATA_MISSING": 48,
       "AMBIGUOUS_LOCAL_MATCH": 2
     },
     "patternCounts": {
@@ -216,9 +216,9 @@
         }
       },
       "Switch": {
-        "missCount": 413,
+        "missCount": 414,
         "reasons": {
-          "PRICE_DATA_MISSING": 12,
+          "PRICE_DATA_MISSING": 13,
           "NOT_IN_LOCAL_CATALOG": 38,
           "LOCAL_MATCH_FAILED": 363
         },
@@ -137453,6 +137453,19 @@
       "reason": "PRICE_DATA_MISSING",
       "lookupTitle": "Giraffe and Annika",
       "matchedTitle": "Giraffe And Annika",
+      "pattern": null,
+      "bestSuggestionTitle": null,
+      "bestSuggestionScore": null,
+      "bestSuggestionScoreBand": null,
+      "suggestions": []
+    },
+    {
+      "boxId": "5060690797883",
+      "boxName": "K-Pop Idol Stories: Road To Debut",
+      "platform": "Switch",
+      "reason": "PRICE_DATA_MISSING",
+      "lookupTitle": "K-Pop Idol Stories: Road To Debut",
+      "matchedTitle": "K-Pop Idol Stories: Road To Debut",
       "pattern": null,
       "bestSuggestionTitle": null,
       "bestSuggestionScore": null,
