@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T15:23:25.197Z
+Generated: 2026-12-24T16:23:18.514Z
 Detail provider: direct-browser
-New candidates received: 190
+New candidates received: 128
 Carried from previous queue: 299
-Review queue considered: 489
-Uncached candidates before retention: 487
+Review queue considered: 427
+Uncached candidates before retention: 418
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 187 (0 stale + 187 over capacity)
+Evicted by queue retention: 118 (0 stale + 118 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 9
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot GameCube FIFA 06 + FIFA 07 | 9.90 EUR | — | GameCube explicit/inferred in search listing | Lot GameCube FIFA 06 + FIFA 07 - Je vends ce lot de 2 jeux FIFA sur GameCube : FIFA 06 et FIFA 07. Versions PAL FR 🇫🇷 Avec notices Boîtiers en état moyen Envoi rapide et soigné 📦 | — | [Open on Vinted](https://www.vinted.pt/items/11116146935-lot-gamecube-fifa-06-fifa-07) |
+| GameCube | Lot de 2 cartes mémoire gamecube | 10.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 cartes mémoire gamecube - 2 cartes mémoire gamecube Carte mémoire comprenant 59 blocs Nintendo gamecube Fonctionnelles | — | [Open on Vinted](https://www.vinted.pt/items/11164619394-lot-de-2-cartes-memoire-gamecube) |
 
 ## Deferred
 
-- Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,13 +319,21 @@ Terminal detail failures evicted: 0
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pitfall game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 GameCube complet + boîte notice Mario Party 5 — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 Nintendo Gamecube argentée — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube with Game — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Game Boy Player — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Nunchuk Wii officiel — Obvious non-game/accessory/packaging listing
-- Support Nintendo switch — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes Wii noires — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes Wii noires + 2 Joysticks — Obvious non-game/accessory/packaging listing
+- Accessoires switch — Obvious non-game/accessory/packaging listing
+- Stand supporto Gameboy Classic — Obvious non-game/accessory/packaging listing
+- Custodia nintendo switch 2 — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
+- Nunchuk rouge & Coque/Housse en silicone rouge wii — Obvious non-game/accessory/packaging listing
+- custodia nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia GameBoy Color Pokemon — Obvious non-game/accessory/packaging listing
