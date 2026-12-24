@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T18:23:58.257Z",
-    "sourceReviewGeneratedAt": "2026-12-24T18:23:20.509Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T18:21:28.780Z",
+    "generatedAt": "2026-12-24T19:23:33.420Z",
+    "sourceReviewGeneratedAt": "2026-12-24T19:22:55.232Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T19:21:26.029Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 17,
-    "visualInputCount": 17,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 7,
+    "visualInputCount": 8,
     "enabled": true,
-    "eligibleCount": 17,
+    "eligibleCount": 8,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 0,
-      "bundle": 12,
+      "gamecube": 1,
+      "ps1-ps2": 1,
+      "bundle": 6,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 0,
-      "bundle": 1,
+      "gamecube": 1,
+      "ps1-ps2": 1,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 11,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 11,
+    "deferredByBudget": 2,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,270 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 6
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11310335554",
-      "title": "Lot de Consoles Nintendo Wii",
-      "price": "150.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11310335554-lot-de-consoles-nintendo-wii",
-      "components": [
-        {
-          "label": "Nintendo Wii Wheel and Remotes",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Black Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Red Limited Edition Console with Box",
-          "type": "console",
-          "platform": "Wii",
-          "edition": "Limited Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii White Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii Wheel and Remotes",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Black Console",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Red Limited Edition Console with Box",
-            "platform": "Wii",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii White Console",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 150,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 37.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0267
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 150,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "05b2cf8547bf058cd8e45c81b18b9dadf55db76690194474ad4dfa0c5806712c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310559789",
-      "title": "Kit condensateur pour réparation lecteur GameCube",
-      "price": "5.00",
+      "listingId": "11144435035",
+      "title": "Jeu console Nintendo gamecube nba street v 3",
+      "price": "11.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310559789-kit-condensateur-pour-reparation-lecteur-gamecube",
+      "url": "https://www.vinted.pt/items/11144435035-jeu-console-nintendo-gamecube-nba-street-v-3",
       "components": [
         {
-          "label": "GameCube capacitor repair kit",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "GameCube capacitor repair kit",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "4901cc72f22ee4b69d875047384fbb847e63e0a66d905cca0b647d440b854c77"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310622080",
-      "title": "Super Mario Sunshine – Nintendo GameCube – Version française – Le Choix des Joueurs – Sans notice",
-      "price": "22.90",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310622080-super-mario-sunshine-nintendo-gamecube-version-francaise-le-choix-des-joueurs-sans-notice",
-      "components": [
-        {
-          "label": "Super Mario Sunshine",
+          "label": "NBA Street V3",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
+          "edition": null,
           "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -348,39 +107,36 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Super Mario Sunshine",
+            "title": "NBA Street V3",
             "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22.9,
+        "effectiveListingPrice": 11,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 22.9,
+          "bundleUnitPrice": 11,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0437
+          "identifiedValueDensity": 0.0909
         },
         "evidence": {
           "positive": {
@@ -389,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22.9,
+            "listingWideAskingPrice": 11,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -397,24 +153,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "643c1e1715c62a9d3324669ba680412bb98ca4fb4eddc9f8cc19f35834c40402"
+      "visualInputFingerprint": "cc1b2a51858b58bde406ff7a98c9e7e40de4f5968fbbca515624b8e06335fa48"
     },
     {
       "source": "vinted",
-      "listingId": "11310709149",
-      "title": "Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies",
-      "price": "30.00",
+      "listingId": "11310785568",
+      "title": "Phantasy Star Collection - Game Boy Advance (GBA, EUR)",
+      "price": "25.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310709149-nintendo-gamecube-game-the-adventures-of-jimmy-neutron-boy-genius-attack-of-the-twonkies",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11310785568-phantasy-star-collection-game-boy-advance-gba-eur",
       "components": [
         {
-          "label": "The Adventures of Jimmy Neutron Boy Genius: Attack of the Twonkies",
+          "label": "Phantasy Star Collection",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -427,14 +183,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Adventures of Jimmy Neutron Boy Genius: Attack of the Twonkies",
-            "platform": "GameCube",
+            "title": "Phantasy Star Collection",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -452,13 +208,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -467,7 +223,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -475,21 +231,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b00de079d59596877e48f708ac2cafcd1c6afe3b10de1bcf3db9c223fff51aba"
+      "visualInputFingerprint": "14c3c5e33afa3564a6c897ef823bb253499f185b8e3bc66f56dacbfb2fbccfce"
     },
     {
       "source": "vinted",
-      "listingId": "11310673046",
-      "title": "Game cube con donkey Konga e accessori",
-      "price": "120.00",
+      "listingId": "11310926633",
+      "title": "Lot Switch Pokémon PowerA – Manette argentée + Étui neuf",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310673046-game-cube-con-donkey-konga-e-accessori",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11310926633-lot-switch-pokemon-powera-manette-argentee-etui-neuf",
       "components": [
         {
-          "label": "Donkey Konga Bongo Controller",
+          "label": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -499,23 +255,11 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "PowerA Protection Case for Nintendo Switch - Pokémon",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Donkey Konga",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -529,8 +273,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Donkey Konga Bongo Controller",
-            "platform": "GameCube",
+            "title": "PowerA Enhanced Wired Controller for Nintendo Switch - Pokémon Silver",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -543,127 +287,8 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Donkey Konga",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ed409cb37338c91ed75a60a0f84a7fcd75c139a63092bf768cfbda69bfcbbdb8"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310528215",
-      "title": "Game Boy Player GameCube con caja y disco",
-      "price": "199.00",
-      "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11310528215-game-boy-player-gamecube-con-caja-y-disco",
-      "components": [
-        {
-          "label": "Game Boy Player",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Game Boy Player Startup Disc",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Game Boy Player",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Game Boy Player Startup Disc",
-            "platform": "GameCube",
+            "title": "PowerA Protection Case for Nintendo Switch - Pokémon",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -683,13 +308,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 199,
+        "effectiveListingPrice": 35,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 99.5,
+          "bundleUnitPrice": 17.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0101
+          "identifiedValueDensity": 0.0571
         },
         "evidence": {
           "positive": {
@@ -698,7 +323,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -706,12 +331,167 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "0d01ca902c9438e4b4ae5c8a89ec8e1ec144cd22b9633573975669e608ec95e9"
+      "visualInputFingerprint": "af1864f968f8923c1ea562c51564ef6811d51efd4bbb0d70fcc9fbfa04ac0e05"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310847107",
+      "title": "Lote ,super Nintendo y juegos pal ,ESP",
+      "price": "195.00",
+      "currency": "EUR",
+      "platform": "SNES",
+      "url": "https://www.vinted.pt/items/11310847107-lote-super-nintendo-y-juegos-pal-esp",
+      "components": [
+        {
+          "label": "Super Nintendo Entertainment System",
+          "type": "console",
+          "platform": "SNES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Super Nintendo Entertainment System",
+            "platform": "SNES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 195,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 195,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0051
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 195,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "503bf7ab4bcfa1c1c951cfae0425fda34d4c36558cb196c51c5823e32c724655"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310921955",
+      "title": "Jaquette Grand Theft Auto PS1",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11310921955-jaquette-grand-theft-auto-ps1",
+      "components": [
+        {
+          "label": "Grand Theft Auto",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Grand Theft Auto",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2e2f4648c1f9c28ca81368994e12f64409e387ebae96eef84891fcfbb0c81754"
     }
   ]
 }
