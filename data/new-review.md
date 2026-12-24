@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T12:24:03.867Z
+Generated: 2026-12-24T13:22:41.385Z
 Detail provider: direct-browser
-New candidates received: 287
+New candidates received: 145
 Carried from previous queue: 299
-Review queue considered: 586
-Uncached candidates before retention: 583
+Review queue considered: 444
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 283 (0 stale + 283 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR | 9.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR - Lot de 2 jeux de football pour Nintendo GameCube. - FIFA Football 2005 - Coupe du Monde FIFA 2002 Les deux jeux sont co… | — | [Open on Vinted](https://www.vinted.pt/items/11219085914-lot-2-jeux-nintendo-gamecube-fifa-2005-coupe-du-monde-fifa-2002-complets-fr) |
 
 ## Deferred
 
-- Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -220,6 +221,7 @@ No queued candidates have item details available yet.
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
+- Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,14 +324,13 @@ No queued candidates have item details available yet.
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎄 Ps2 slim e Fat kit — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot jaquette et notice game cube et ds — Vinted public item returned HTTP 404; removed from persistent queue
+- Nintendo Gamecube - Console + 2 manettes + 10 jeux+ cables + Bongo DK + carte mémoire — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accessoires Nintendo 64 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 2 — Obvious non-game/accessory/packaging listing
-- Support stand présentoir GameBoy fat — Obvious non-game/accessory/packaging listing
+- Lot de 2 Manettes switch Nintendo — Obvious non-game/accessory/packaging listing
+- Support Vertical Wii — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- custodia nintendo switch originale — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
