@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-24T13:45:03.171Z",
-    "catalogGeneratedAt": "2026-12-24T13:45:01.995Z",
+    "generatedAt": "2026-12-24T17:45:01.491Z",
+    "catalogGeneratedAt": "2026-12-24T17:44:59.892Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5120,
+    "currentOnlineCount": 5112,
     "trackedProductCount": 16543,
-    "eventCount": 3,
+    "eventCount": 14,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 3,
+      "RESTOCK": 3,
+      "OUT_OF_STOCK": 11,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,33 +24,143 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5016488141390",
-      "at": "2026-12-24T13:45:03.171Z",
+      "key": "DS|5030917057373",
+      "at": "2026-12-24T17:45:01.491Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5016488141390",
-      "boxName": "Five Nights at Freddy's: Help Wanted 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488141390"
+      "platform": "DS",
+      "boxId": "5030917057373",
+      "boxName": "Call Of Duty - World At War",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917057373"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5060102954941",
-      "at": "2026-12-24T13:45:03.171Z",
+      "key": "GBC|SGBCG042C",
+      "at": "2026-12-24T17:45:01.491Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060102954941",
-      "boxName": "Harvest Moon Light Of Hope",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102954941"
+      "platform": "GBC",
+      "boxId": "SGBCG042C",
+      "boxName": "Batman Chaos In Gotham, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG042C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GBC|SGBCG210C",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG210C",
+      "boxName": "Looney Tunes Collector: Martian Revenge, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG210C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5032921016582",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5032921016582",
+      "boxName": "Time Splitters",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5032921016582"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5061005352858",
-      "at": "2026-12-24T13:45:03.171Z",
+      "key": "PS2|5037930071379",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5037930071379",
+      "boxName": "SpyHunter 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930071379"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3665962000153",
+      "at": "2026-12-24T17:45:01.491Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "5061005352858",
-      "boxName": "Matchbox Driving Adventures",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5061005352858"
+      "boxId": "3665962000153",
+      "boxName": "Hunting Simulator 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3665962000153"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4020628740948",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628740948",
+      "boxName": "Goat Simulator: The Goaty",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628740948"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4020628756598",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628756598",
+      "boxName": "This War of Mine Complete Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628756598"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5026555067492",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5026555067492",
+      "boxName": "NBA 2k Playgrounds 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555067492"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5056208817556",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056208817556",
+      "boxName": "You Suck at Parking (Sem DLC)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056208817556"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5056635620675",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635620675",
+      "boxName": "Star Wars: Dark Forces Remaster",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635620675"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060540770172",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060540770172",
+      "boxName": "Fate/Extella Link",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060540770172"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|8057168507591",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "8057168507591",
+      "boxName": "Hot Wheels Unleashed 2 - Turbocharged",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8057168507591"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|3307215591192",
+      "at": "2026-12-24T17:45:01.491Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3307215591192",
+      "boxName": "Just Dance Kids",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307215591192"
     }
   ]
 }
