@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:44:57.668Z",
+  "generatedAt": "2026-12-24T01:51:38.788Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
-      "generatedAt": "2026-12-24T01:44:56.041Z",
-      "lastSuccessfulRefresh": "2026-12-24T01:44:56.041Z",
-      "ageHours": 0.000452,
+      "generatedAt": "2026-12-24T01:51:36.658Z",
+      "lastSuccessfulRefresh": "2026-12-24T01:51:36.658Z",
+      "ageHours": 0.000592,
       "freshnessState": "fresh",
       "freshnessLimitHours": 4,
       "productCount": 16536,
@@ -28,23 +28,23 @@
       },
       "changeCounts": {
         "addedOnline": 0,
-        "removedOnline": 1,
+        "removedOnline": 0,
         "sellPriceChanged": 0,
         "cashPriceChanged": 0,
         "voucherPriceChanged": 0,
-        "availabilityChanged": 65,
-        "changedProducts": 65
+        "availabilityChanged": 0,
+        "changedProducts": 0
       },
       "latestEventScan": {
-        "generatedAt": "2026-12-24T01:44:57.256Z",
+        "generatedAt": "2026-12-24T01:51:38.275Z",
         "freshnessState": "live-confirmed",
         "bootstrap": false,
-        "eventCount": 1,
+        "eventCount": 0,
         "dealAlertCount": 0,
         "countsByType": {
           "NEW_ONLINE": 0,
           "RESTOCK": 0,
-          "OUT_OF_STOCK": 1,
+          "OUT_OF_STOCK": 0,
           "SELL_PRICE_DROP": 0,
           "CASH_PRICE_INCREASE": 0,
           "VOUCHER_PRICE_INCREASE": 0
@@ -72,7 +72,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 508.415463,
+      "ageHours": 508.526886,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
