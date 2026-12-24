@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T17:37:09.959Z",
-    "sourceGeneratedAt": "2026-12-24T17:37:08.777Z",
+    "generatedAt": "2026-12-24T18:24:19.881Z",
+    "sourceGeneratedAt": "2026-12-24T18:24:18.627Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 433,
+    "evaluatedCount": 437,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51633728858",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51642690651",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 4,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,6 +38,216 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11310513375",
+      "url": "https://www.vinted.pt/items/11310513375-donkey-kong-country-2-sur-gba",
+      "title": "Donkey Kong Country 2 sur GBA",
+      "platform": "GBA",
+      "askPrice": 10,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 13,
+        "voucherEur": 17
+      },
+      "conservativeReferenceEur": 30,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.3333,
+      "absoluteSpreadEur": 20,
+      "score": 79,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 33.3% of the conservative reference (20.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11310513375",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-24T18:24:18.627Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11310725659",
+      "url": "https://www.vinted.pt/items/11310725659-super-smash-bros-n64",
+      "title": "super smash bros n64",
+      "platform": "N64",
+      "askPrice": 29,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 60,
+        "cashEur": 33,
+        "voucherEur": 40
+      },
+      "conservativeReferenceEur": 60,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4833,
+      "absoluteSpreadEur": 31,
+      "score": 70,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 48.3% of the conservative reference (31.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11310725659",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-24T18:24:18.627Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11310607316",
+      "url": "https://www.vinted.pt/items/11310607316-super-mario-land-nintendo-game-boy",
+      "title": "super mario land - nintendo game boy",
+      "platform": "Game Boy",
+      "askPrice": 10,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "original",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 22,
+        "cashEur": 9,
+        "voucherEur": 12
+      },
+      "conservativeReferenceEur": 22,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4545,
+      "absoluteSpreadEur": 12,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 45.5% of the conservative reference (12.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11310607316",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-24T18:24:18.627Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11310658680",
+      "url": "https://www.vinted.pt/items/11310658680-super-mario-bros-nes",
+      "title": "Super Mario Bros NES",
+      "platform": "NES",
+      "askPrice": 14,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 13,
+        "voucherEur": 17
+      },
+      "conservativeReferenceEur": 30,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4667,
+      "absoluteSpreadEur": 16,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 46.7% of the conservative reference (16.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11310658680",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-24T18:24:18.627Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -346,218 +556,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T12:21:24.515Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11271953734",
-      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
-      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
-      "platform": "GBA",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 52,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1921,
-      "absoluteSpreadEur": 42.01,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11271953734",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-20T12:21:24.152Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11180253649",
-      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11180253649",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11201283382",
-      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
-      "title": "Zelda Link's Awakening DX – GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11201283382",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-14T07:21:38.404Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11277164444",
-      "url": "https://www.vinted.pt/items/11277164444-the-legend-of-zelda-links-awakening-dx-game-boy-color-ingles",
-      "title": "The Legend of Zelda Link's Awakening DX – Game Boy Color – Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 41.14
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 41.14,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2671,
-      "absoluteSpreadEur": 30.15,
-      "score": 93,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.7% of the conservative reference (30.15 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11277164444",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-21T12:21:32.696Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

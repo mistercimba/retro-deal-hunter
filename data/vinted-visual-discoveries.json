@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T17:24:13.447Z",
-    "sourceReviewGeneratedAt": "2026-12-24T17:23:07.908Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T17:21:28.775Z",
+    "generatedAt": "2026-12-24T18:23:58.257Z",
+    "sourceReviewGeneratedAt": "2026-12-24T18:23:20.509Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T18:21:28.780Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 14,
-    "visualInputCount": 15,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 17,
     "enabled": true,
-    "eligibleCount": 15,
+    "eligibleCount": 17,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
@@ -17,7 +17,7 @@
       "zelda-other": 0,
       "gamecube": 5,
       "ps1-ps2": 0,
-      "bundle": 10,
+      "bundle": 12,
       "other": 0
     },
     "selectedByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 9,
+      "bundle": 11,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 9,
+    "deferredByBudget": 11,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,49 +73,37 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 6
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11310241883",
-      "title": "PACK Nintendo:Switch lite bleu+chargeur+3jeux.très bon état.Prix négociable.",
-      "price": "149.99",
+      "listingId": "11310335554",
+      "title": "Lot de Consoles Nintendo Wii",
+      "price": "150.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11310241883-pack-nintendoswitch-lite-bleuchargeur3jeuxtres-bon-etatprix-negociable",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11310335554-lot-de-consoles-nintendo-wii",
       "components": [
         {
-          "label": "AC Adapter",
+          "label": "Nintendo Wii Wheel and Remotes",
           "type": "accessory",
-          "platform": "Switch",
+          "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.85,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo Switch Lite",
+          "label": "Nintendo Wii Black Console",
           "type": "console",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Minecraft",
-          "type": "game",
-          "platform": "Switch",
+          "platform": "Wii",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -125,9 +113,21 @@
           ]
         },
         {
-          "label": "Pokémon Violet",
-          "type": "game",
-          "platform": "Switch",
+          "label": "Nintendo Wii Red Limited Edition Console with Box",
+          "type": "console",
+          "platform": "Wii",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii White Console",
+          "type": "console",
+          "platform": "Wii",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -143,36 +143,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "AC Adapter",
-            "platform": "Switch",
+            "title": "Nintendo Wii Wheel and Remotes",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.85",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo Switch Lite",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Minecraft",
-            "platform": "Switch",
+            "title": "Nintendo Wii Black Console",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -185,8 +171,23 @@
             ]
           },
           {
-            "title": "Pokémon Violet",
-            "platform": "Switch",
+            "title": "Nintendo Wii Red Limited Edition Console with Box",
+            "platform": "Wii",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii White Console",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -206,7 +207,7 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 149.99,
+        "effectiveListingPrice": 150,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
@@ -216,12 +217,12 @@
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 149.99,
+            "listingWideAskingPrice": 150,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -229,28 +230,111 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "6177b708e7edfb169176f2cc97a9e2b9ae91b9d399032fc6e794407500387d1b"
+      "visualInputFingerprint": "05b2cf8547bf058cd8e45c81b18b9dadf55db76690194474ad4dfa0c5806712c"
     },
     {
       "source": "vinted",
-      "listingId": "11310386678",
-      "title": "Dk donkey konga bongo Nintendo GameCube",
-      "price": "24.00",
+      "listingId": "11310559789",
+      "title": "Kit condensateur pour réparation lecteur GameCube",
+      "price": "5.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310386678-dk-donkey-konga-bongo-nintendo-gamecube",
+      "url": "https://www.vinted.pt/items/11310559789-kit-condensateur-pour-reparation-lecteur-gamecube",
       "components": [
         {
-          "label": "Donkey Konga Bongo Controller",
+          "label": "GameCube capacitor repair kit",
           "type": "accessory",
           "platform": "GameCube",
           "edition": null,
           "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "GameCube capacitor repair kit",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4901cc72f22ee4b69d875047384fbb847e63e0a66d905cca0b647d440b854c77"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310622080",
+      "title": "Super Mario Sunshine – Nintendo GameCube – Version française – Le Choix des Joueurs – Sans notice",
+      "price": "22.90",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11310622080-super-mario-sunshine-nintendo-gamecube-version-francaise-le-choix-des-joueurs-sans-notice",
+      "components": [
+        {
+          "label": "Super Mario Sunshine",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Le Choix des Joueurs",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -264,7 +348,86 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Donkey Konga Bongo Controller",
+            "title": "Super Mario Sunshine",
+            "platform": "GameCube",
+            "edition": "Le Choix des Joueurs",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 22.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0437
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 22.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "643c1e1715c62a9d3324669ba680412bb98ca4fb4eddc9f8cc19f35834c40402"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310709149",
+      "title": "Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11310709149-nintendo-gamecube-game-the-adventures-of-jimmy-neutron-boy-genius-attack-of-the-twonkies",
+      "components": [
+        {
+          "label": "The Adventures of Jimmy Neutron Boy Genius: Attack of the Twonkies",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Adventures of Jimmy Neutron Boy Genius: Attack of the Twonkies",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -289,13 +452,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0417
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -304,7 +467,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -312,36 +475,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ec0d79644267ccf36d7821c783d53bf25b19a7fb05ba7458d1de9a3c9161da66"
+      "visualInputFingerprint": "b00de079d59596877e48f708ac2cafcd1c6afe3b10de1bcf3db9c223fff51aba"
     },
     {
       "source": "vinted",
-      "listingId": "11310291686",
-      "title": "Nintendo game cube",
-      "price": "110.00",
+      "listingId": "11310673046",
+      "title": "Game cube con donkey Konga e accessori",
+      "price": "120.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310291686-nintendo-game-cube",
+      "url": "https://www.vinted.pt/items/11310673046-game-cube-con-donkey-konga-e-accessori",
       "components": [
         {
-          "label": "Nintendo GameCube Controller (Spice Orange)",
+          "label": "Donkey Konga Bongo Controller",
           "type": "accessory",
           "platform": "GameCube",
-          "edition": "Spice Orange",
+          "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo GameCube Console (Spice Orange)",
+          "label": "Nintendo GameCube Console",
           "type": "console",
           "platform": "GameCube",
-          "edition": "Spice Orange",
+          "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Donkey Konga",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -354,9 +529,127 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller (Spice Orange)",
+            "title": "Donkey Konga Bongo Controller",
             "platform": "GameCube",
-            "edition": "Spice Orange",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Donkey Konga",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 120,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 40,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 120,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ed409cb37338c91ed75a60a0f84a7fcd75c139a63092bf768cfbda69bfcbbdb8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11310528215",
+      "title": "Game Boy Player GameCube con caja y disco",
+      "price": "199.00",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11310528215-game-boy-player-gamecube-con-caja-y-disco",
+      "components": [
+        {
+          "label": "Game Boy Player",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Game Boy Player Startup Disc",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Player",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -369,15 +662,14 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Console (Spice Orange)",
+            "title": "Game Boy Player Startup Disc",
             "platform": "GameCube",
-            "edition": "Spice Orange",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -391,13 +683,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 110,
+        "effectiveListingPrice": 199,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 55,
+          "bundleUnitPrice": 99.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
+          "identifiedValueDensity": 0.0101
         },
         "evidence": {
           "positive": {
@@ -406,7 +698,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 199,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -414,96 +706,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
         "source": "visual"
       },
-      "visualInputFingerprint": "dbfa70e84cf907ef3190b9ae9ad1360ff5ec57dd673c2ff75feed8d22b5a4a1e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11310451969",
-      "title": "Gamecube édition tales of symphonia",
-      "price": "195.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11310451969-gamecube-edition-tales-of-symphonia",
-      "components": [
-        {
-          "label": "Nintendo GameCube Tales of Symphonia Edition",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Tales of Symphonia Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Tales of Symphonia Edition",
-            "platform": "GameCube",
-            "edition": "Tales of Symphonia Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 195,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 195,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0051
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 195,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a6f073727e29c60ce1d4099f785738b72be74d589d9d34f419e3ebecadaafd77"
+      "visualInputFingerprint": "0d01ca902c9438e4b4ae5c8a89ec8e1ec144cd22b9633573975669e608ec95e9"
     }
   ]
 }

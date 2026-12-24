@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T17:23:07.908Z
+Generated: 2026-12-24T18:23:20.509Z
 Detail provider: direct-browser
-New candidates received: 145
+New candidates received: 168
 Carried from previous queue: 299
-Review queue considered: 444
-Uncached candidates before retention: 438
+Review queue considered: 467
+Uncached candidates before retention: 464
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 164 (0 stale + 164 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 2 jeux gamecube : need for speed underground + ssx on tour | 10.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux gamecube : need for speed underground + ssx on tour - Fonctionnent tous les 2 Faites un lot pour avoir 10% de réduction automatique | — | [Open on Vinted](https://www.vinted.pt/items/11094591210-lot-de-2-jeux-gamecube-need-for-speed-underground-ssx-on-tour) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 4 jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -151,6 +148,7 @@ Terminal detail failures evicted: 0
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo gamecube bleach version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - SSX3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -264,6 +262,7 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tomb Raider Legend GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine - Nintendo GameCube - Le Choix des Joueurs — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Mario Sunshine – Nintendo GameCube – Version française – Le Choix des Joueurs – Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Donald couak attak Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario power tennis Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Shrek Super Party jeu Nintendo GameCube disque seul n°1449 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -295,6 +294,7 @@ Terminal detail failures evicted: 0
 - Mario Power Tennis Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Piscine Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario kart double dash. Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 11 boîtes + notices Nintendo GameCube sans cd — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube - Dead to Rights - PAL - Occasion — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,14 +323,13 @@ Terminal detail failures evicted: 0
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Game Boy Player — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 4 jeux de gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Suporte para Controle Nintendo Switch Resident Evil – Base Decorativa Gamer Umbrella Corporation — Obvious non-game/accessory/packaging listing
-- Accessoire switch — Obvious non-game/accessory/packaging listing
-- Custodia BIGBEN rossa per Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Chargeur secteur USB-C Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Custodia da viaggio Nintendo switch — Obvious non-game/accessory/packaging listing
-- Soporte mando switch pro — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes sans fil compatibles Nintendo Switch (Noir / Bleu / Rouge) — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
