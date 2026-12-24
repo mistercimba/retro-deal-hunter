@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T11:23:36.773Z
+Generated: 2026-12-24T12:24:03.867Z
 Detail provider: direct-browser
-New candidates received: 192
+New candidates received: 287
 Carried from previous queue: 299
-Review queue considered: 491
-Uncached candidates before retention: 491
+Review queue considered: 586
+Uncached candidates before retention: 583
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 191 (0 stale + 191 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 283 (0 stale + 283 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux gamecube Hs | 8.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube Hs - Vend un lot de 3 jeux gamecube non fonctionnel voir photos | — | [Open on Vinted](https://www.vinted.pt/items/10555260760-lot-3-jeux-gamecube-hs) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,14 @@ Terminal detail failures evicted: 0
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyond good & evil (gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎄 Ps2 slim e Fat kit — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot jaquette et notice game cube et ds — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Accessoires Nintendo 64 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch 2 — Obvious non-game/accessory/packaging listing
+- Support stand présentoir GameBoy fat — Obvious non-game/accessory/packaging listing

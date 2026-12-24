@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-24T11:34:26.891Z
+Generated: 2026-12-24T12:25:49.491Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 4; selected 4; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 11; selected 11; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -36,6 +36,10 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos de game boy](https://www.olx.pt/d/anuncio/jogos-de-game-boy-IDIPPhk.html) | Bundles, High Priority | 2026-10-06T03:22:00.493Z | 2026-12-24T02:28:09.520Z | 1895.103 | 370 | — | detail-queue-capacity |
 | [Jogo StarFox Adventures (Nintendo GameCube)](https://www.olx.pt/d/anuncio/jogo-starfox-adventures-nintendo-gamecube-IDJCPnG.html) | GameCube, High Priority | 2026-10-08T03:01:16.515Z | 2026-12-24T05:28:13.200Z | 1850.449 | 367 | Pass | detail-queue-capacity |
 | [Consola retro ao estilo do Game Boy](https://www.olx.pt/d/anuncio/consola-retro-ao-estilo-do-game-boy-IDJD7gV.html) | Bundles, High Priority | 2026-10-09T17:34:29.916Z | 2026-12-24T08:31:57.301Z | 1814.958 | 365 | — | detail-queue-capacity |
+| [Jogos PlayStation, XBox, Wii, PSP, etc](https://www.olx.pt/d/anuncio/jogos-playstation-xbox-wii-psp-etc-IDGVtc7.html) | Bundles, High Priority | 2026-10-11T16:48:36.171Z | 2026-12-24T11:30:33.204Z | 1770.699 | 362 | — | detail-queue-capacity |
+| [Caixas Jogos Nintendo DS](https://www.olx.pt/d/anuncio/caixas-jogos-nintendo-ds-IDJlh1e.html) | Bundles, High Priority | 2026-10-12T02:41:12.833Z | 2026-12-24T11:30:33.204Z | 1760.822 | 361 | — | detail-queue-capacity |
+| [Jogos Ps2 Vintage Originais](https://www.olx.pt/d/anuncio/jogos-ps2-vintage-originais-IDIqwpJ.html) | PS1/PS2, Bundles, High Priority | 2026-10-13T18:32:38.491Z | 2026-12-24T11:30:33.204Z | 1720.965 | 358 | — | detail-queue-capacity |
+| [Jogos Nintendo Switch Novos e Selados](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-novos-e-selados-IDJE2CR.html) | Bundles, High Priority | 2026-10-14T15:59:45.004Z | 2026-12-24T11:30:33.204Z | 1699.513 | 356 | — | detail-queue-capacity |
 | [Carregador PS2 Playstation 2 AC 8.5v Consola PS2 70000 cabo NOVO](https://www.olx.pt/d/anuncio/carregador-ps2-playstation-2-ac-8-5v-consola-ps2-70000-cabo-novo-IDJdHsx.html) | PS1/PS2, Bundles, High Priority | 2026-09-30T11:24:06.132Z | 2026-12-11T08:31:29.270Z | 1725.123 | 282 | Pass | detail-queue-capacity |
 | [Nintendo switch jogos Pack](https://www.olx.pt/d/anuncio/nintendo-switch-jogos-pack-IDJ9j0u.html) | Bundles, High Priority | 2026-09-14T17:35:31.932Z | 2026-11-13T17:30:45.340Z | 1439.92 | 229 | — | detail-queue-capacity |
 | [Lote de jogos nintendo Switch](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-switch-IDJGBs7.html) | Bundles, High Priority | 2026-11-04T23:24:32.328Z | 2026-12-14T23:30:36.230Z | 960.101 | 208 | — | detail-queue-capacity |
@@ -570,33 +574,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 4
-- **Current post-deploy instrumented rows:** 4
-- **Persisted snapshot/history rows considered:** 1370
-- **Known timing timelines (historical + rigorous):** 984
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1380
+- **Known timing timelines (historical + rigorous):** 990
 - **Excluded pre-deploy timing timelines:** 70
-- **Unique post-deploy instrumented timelines:** 914
+- **Unique post-deploy instrumented timelines:** 920
 - **Complete T0 → T4 timelines:** 115 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 914 | 115 | 26.8% | 141.195 | 1920.092 |
-| High Priority | 785 | 85 | 29.4% | 76.936 | 81.199 |
+| All eligible | 920 | 115 | 26.9% | 265.892 | 1920.092 |
+| High Priority | 791 | 85 | 29.5% | 78.009 | 81.199 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 219 | 71 | 58.9% | 6.144 | 12.167 |
 | GameCube | 7 | 1 | 42.9% | 1850.449 | 1850.502 |
-| PS1/PS2 | 280 | 0 | 17.5% | 108.091 | 2220.96 |
-| Bundles | 528 | 16 | 21.0% | 75.075 | 144.226 |
+| PS1/PS2 | 283 | 0 | 18.0% | 126.216 | 2220.96 |
+| Bundles | 534 | 16 | 21.2% | 78.009 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 4
-- **selected_total:** 4
+- **eligible_total:** 11
+- **selected_total:** 11
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 4
-- **fresh_unattempted_selected:** 4
+- **fresh_unattempted_total:** 9
+- **fresh_unattempted_selected:** 9
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -610,24 +614,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 0
+- **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 2
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** 0
+- **retry_selected_total:** 2
+- **retry_selected_share:** 0.1818
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 4 | 0.04 | 0.04 | 0.05 | 0.05 |
-| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 11 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 11 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 115 | 3.17 | 21.14 | 90.14 | 2130.18 |
 | discovery_to_shortlist_watch_or_better | 23 | 6.14 | 24.2 | 45.14 | 2130.18 |
-| t0_to_t1_detail_selection | 914 | 6.12 | 48 | 141.19 | 2374.91 |
-| t1_to_t2_detail_fetch | 914 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 920 | 6.12 | 48.05 | 265.89 | 2374.91 |
+| t1_to_t2_detail_fetch | 920 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 115 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 115 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 405 | 6.23 | 74.11 | 1920.09 | 2375 |
