@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T14:24:20.018Z",
-    "sourceReviewGeneratedAt": "2026-12-24T14:23:22.821Z",
-    "sourceCandidatesGeneratedAt": "2026-12-24T14:21:33.135Z",
+    "generatedAt": "2026-12-24T15:24:03.224Z",
+    "sourceReviewGeneratedAt": "2026-12-24T15:23:25.197Z",
+    "sourceCandidatesGeneratedAt": "2026-12-24T15:21:35.017Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 16,
-    "visualInputCount": 17,
+    "freshCandidateInputCount": 12,
+    "visualInputCount": 13,
     "enabled": true,
-    "eligibleCount": 17,
+    "eligibleCount": 13,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 14,
+      "bundle": 11,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 3,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 11,
+      "bundle": 7,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 11,
+    "deferredByBudget": 7,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 1,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,127 +73,45 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 5,
+    "itemCount": 6,
     "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11309457167",
-      "title": "Lot Nintendo Wii blanche + 3 manettes + 7 jeux + Balance Board",
-      "price": "90.00",
+      "listingId": "11116146935",
+      "title": "Lot GameCube FIFA 06 + FIFA 07",
+      "price": "9.90",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11309457167-lot-nintendo-wii-blanche-3-manettes-7-jeux-balance-board",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11116146935-lot-gamecube-fifa-06-fifa-07",
       "components": [
         {
-          "label": "Wii Remote Controller",
-          "type": "accessory",
-          "platform": "Wii",
+          "label": "FIFA 06",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": "White",
-          "region": null,
+          "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1,
+            2
           ]
         },
         {
-          "label": "Just Dance 2014",
+          "label": "FIFA 07",
           "type": "game",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Just Dance 3",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Just Dance 4",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Twilight Princess",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Fit Plus",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Party",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Sports Resort",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1,
+            2
           ]
         }
       ],
@@ -203,147 +121,50 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Remote Controller",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Console",
-            "platform": "Wii",
-            "edition": "White",
+            "title": "FIFA 06",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1,
+              2
             ]
           },
           {
-            "title": "Just Dance 2014",
-            "platform": "Wii",
+            "title": "FIFA 07",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Just Dance 3",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Just Dance 4",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Twilight Princess",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Fit Plus",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Party",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Sports Resort",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1,
+              2
             ]
           }
         ],
-        "parsedComponentCount": 9,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 9.9,
         "signals": {
-          "totalUnits": 9,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 4.95,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.202
         },
         "evidence": {
           "positive": {
@@ -352,9 +173,87 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 9.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "13e38c0130d3e9d59aec70645275f84bfe26328c11159fd6a3f480e1d11e2eca"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11309733645",
+      "title": "Lot Stations de Charge manettes Wii / Wii U",
+      "price": "2.71",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11309733645-lot-stations-de-charge-manettes-wii-wii-u",
+      "components": [
+        {
+          "label": "Wii Controller Charging Station",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Controller Charging Station",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 2.71,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.71,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.369
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 2.71,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -365,19 +264,19 @@
         "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "9472e6bc7a48a8cb8a0992282a05167c12a5ba1aac832c3c56b76ee40be22b91"
+      "visualInputFingerprint": "e0a9fc57256dcba42bb1318571c39ce1b63240454444dde47d14372e825f9a5a"
     },
     {
       "source": "vinted",
-      "listingId": "11309398355",
-      "title": "Lote Nintendo Switch",
-      "price": "145.99",
+      "listingId": "11309724374",
+      "title": "Lot Nintendo Switch + accessoires",
+      "price": "145.00",
       "currency": "EUR",
       "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11309398355-lote-nintendo-switch",
+      "url": "https://www.vinted.pt/items/11309724374-lot-nintendo-switch-accessoires",
       "components": [
         {
-          "label": "Blackfire Mouse Grips Twin Pack",
+          "label": "Joy-Con Grip",
           "type": "accessory",
           "platform": "Switch",
           "edition": null,
@@ -389,36 +288,12 @@
           ]
         },
         {
-          "label": "Controller",
+          "label": "Pro Controller",
           "type": "accessory",
           "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "HDMI Cable",
-          "type": "accessory",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Power Supply",
-          "type": "accessory",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -455,7 +330,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Blackfire Mouse Grips Twin Pack",
+            "title": "Joy-Con Grip",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -469,42 +344,14 @@
             ]
           },
           {
-            "title": "Controller",
+            "title": "Pro Controller",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "HDMI Cable",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Power Supply",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -539,29 +386,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 145.99,
+        "effectiveListingPrice": 145,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24.33,
+          "bundleUnitPrice": 36.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0411
+          "identifiedValueDensity": 0.0276
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 145.99,
+            "listingWideAskingPrice": 145,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -574,130 +421,24 @@
         "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "117533757103e9a3327ea245737d9a2bc9147f00dbba3bee122fe9ad1f63152b"
+      "visualInputFingerprint": "c87923a8b41fd8652bd162a2c4cf320119a064e9b4a99ed2a3b191a2f69f3c28"
     },
     {
       "source": "vinted",
-      "listingId": "11309453327",
-      "title": "Console Wii U Mario & Luigi Premium pack con Scatola Nintendo Retrogames",
-      "price": "149.98",
+      "listingId": "11309707393",
+      "title": "Nintendo Wii U Premium pack Nuova",
+      "price": "178.00",
       "currency": "EUR",
       "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11309453327-console-wii-u-mario-luigi-premium-pack-con-scatola-nintendo-retrogames",
+      "url": "https://www.vinted.pt/items/11309707393-nintendo-wii-u-premium-pack-nuova",
       "components": [
         {
-          "label": "Nintendo Wii U Mario & Luigi Premium Pack",
+          "label": "Nintendo Wii U Mario Kart 8 Premium Pack",
           "type": "console",
           "platform": "Wii U",
-          "edition": "Mario & Luigi Premium Pack",
+          "edition": "Mario Kart 8 Premium Pack",
           "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros. U + New Super Luigi U",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii U Mario & Luigi Premium Pack",
-            "platform": "Wii U",
-            "edition": "Mario & Luigi Premium Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros. U + New Super Luigi U",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 149.98,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 74.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0133
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 149.98,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "3679e6bd285c1496a69f3a9c1ef43a7c50b80723c758bbff2a8977bfb2a4abdf"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11309487097",
-      "title": "Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex",
-      "price": "19.90",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11309487097-jeu-nintendo-gamecube-crash-bandicoot-la-vengeance-de-cortex",
-      "components": [
-        {
-          "label": "Crash Bandicoot: La Vengeance de Cortex",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -710,15 +451,15 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Crash Bandicoot: La Vengeance de Cortex",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
+            "title": "Nintendo Wii U Mario Kart 8 Premium Pack",
+            "platform": "Wii U",
+            "edition": "Mario Kart 8 Premium Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -736,13 +477,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19.9,
+        "effectiveListingPrice": 178,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 19.9,
+          "bundleUnitPrice": 178,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0503
+          "identifiedValueDensity": 0.0056
         },
         "evidence": {
           "positive": {
@@ -751,30 +492,35 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.9,
+            "listingWideAskingPrice": 178,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3d63c8d455530cecf5422f956acbbe98bbdc1b80e3107a6202475d2694bcb62b"
+      "visualPlatformCorrection": {
+        "platform": "Wii U",
+        "category": "wii-u",
+        "label": "Wii U",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "9bdd33e487fea464fb3452d9013c30aa7d37eaca82881122fbc635838c278c45"
     },
     {
       "source": "vinted",
-      "listingId": "11309501802",
-      "title": "Nintendo Gamecube with Game",
-      "price": "100.00",
+      "listingId": "11309709766",
+      "title": "Gros lot Nintendo switch oled avec 11 jeux excellent état",
+      "price": "380.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11309501802-nintendo-gamecube-with-game",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11309709766-gros-lot-nintendo-switch-oled-avec-11-jeux-excellent-etat",
       "components": [
         {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
+          "label": "Nintendo Switch OLED Model",
+          "type": "console",
+          "platform": "Switch",
+          "edition": "OLED Model",
           "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -783,9 +529,9 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Power Supply and AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "The Legend of Zelda: Tears of the Kingdom",
+          "type": "game",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -795,21 +541,45 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "Spyro Reignited Trilogy",
+          "type": "game",
+          "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Super Mario Strikers",
+          "label": "Super Mario 3D All-Stars",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario 3D World + Bowser's Fury",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Yoshi's Crafted World",
+          "type": "game",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -825,8 +595,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
+            "title": "Nintendo Switch OLED Model",
+            "platform": "Switch",
+            "edition": "OLED Model",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -839,8 +610,8 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Power Supply and AV Cable",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Tears of the Kingdom",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -853,22 +624,50 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "title": "Spyro Reignited Trilogy",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Super Mario Strikers",
-            "platform": "GameCube",
+            "title": "Super Mario 3D All-Stars",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario 3D World + Bowser's Fury",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Yoshi's Crafted World",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -881,20 +680,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 100,
+        "effectiveListingPrice": 380,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 63.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.0158
         },
         "evidence": {
           "positive": {
@@ -903,9 +702,92 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
+            "listingWideAskingPrice": 380,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c8b3794f17521dba0daec08530ceb5acbe7c25ca6b6771fe34efd3f7df97ce8a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11309790874",
+      "title": "Bouton Reset Nintendo GameCube Original",
+      "price": "3.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11309790874-bouton-reset-nintendo-gamecube-original",
+      "components": [
+        {
+          "label": "Nintendo GameCube Reset Button",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Reset Button",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -916,7 +798,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "1a7bf06f22d76c3341ee30054db52acc4c3e16ceda5d7e6f3b0983ab56aad4fa"
+      "visualInputFingerprint": "f5e2b6a4db31b0ba93e7edd833821e794bf5d9ee91187f47471ad6579163b055"
     }
   ]
 }
