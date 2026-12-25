@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T16:24:16.166Z",
-    "sourceReviewGeneratedAt": "2026-12-25T16:23:11.864Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T16:21:29.381Z",
+    "generatedAt": "2026-12-25T17:23:52.308Z",
+    "sourceReviewGeneratedAt": "2026-12-25T17:22:59.613Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T17:21:28.216Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 140,
-    "visualInputCount": 141,
+    "freshCandidateInputCount": 120,
+    "visualInputCount": 121,
     "enabled": true,
-    "eligibleCount": 141,
+    "eligibleCount": 121,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 11,
-      "ps1-ps2": 121,
-      "bundle": 9,
+      "gamecube": 20,
+      "ps1-ps2": 98,
+      "bundle": 3,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
+      "gamecube": 4,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 10,
-      "ps1-ps2": 117,
-      "bundle": 8,
+      "gamecube": 16,
+      "ps1-ps2": 97,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 135,
+    "deferredByBudget": 115,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,43 +73,55 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
+    "itemCount": 5,
     "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11314398369",
-      "title": "One Piece Gameboy Color Lot 🇯🇵",
-      "price": "20.00",
+      "listingId": "11280386826",
+      "title": "Lot de 3 jeux Gamecube",
+      "price": "16.00",
       "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11314398369-one-piece-gameboy-color-lot",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
       "components": [
         {
-          "label": "One Piece: Maboroshi no Grand Line Bouken! GBC",
+          "label": "FIFA Street",
           "type": "game",
-          "platform": "GBC",
+          "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "One Piece: Yume no Luffy Kaizokudan Tanjou! GBC",
+          "label": "SSX 3",
           "type": "game",
-          "platform": "GBC",
+          "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Tony Hawk's American Wasteland",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
@@ -119,48 +131,62 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "One Piece: Maboroshi no Grand Line Bouken! GBC",
-            "platform": "GBC",
+            "title": "FIFA Street",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "One Piece: Yume no Luffy Kaizokudan Tanjou! GBC",
-            "platform": "GBC",
+            "title": "SSX 3",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
+            ]
+          },
+          {
+            "title": "Tony Hawk's American Wasteland",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 16,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 5.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.1875
         },
         "evidence": {
           "positive": {
@@ -169,164 +195,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GBC",
-        "category": "gbc",
-        "label": "GBC",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "50af84e8c924a2a087a2680a0383c509e3d9809ca9020051b08bf7e0d67f0ca9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11314360011",
-      "title": "Lot 4 spellen Tomb Raider PS1",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11314360011-lot-4-spellen-tomb-raider-ps1",
-      "components": [
-        {
-          "label": "Tomb Raider",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider Chronicles",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider II",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III: Adventures of Lara Croft",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Tomb Raider",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider Chronicles",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider II",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III: Adventures of Lara Croft",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 11.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0889
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -334,121 +203,303 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b15a7f3c677486b8400255e5bf776b4ca74cad124a3686257a6769ec902cbdba"
+      "visualInputFingerprint": "70b55f32fa7b64f97c19c7ae7ba2a6b1ba942ac6a29beee86bacf89a722ebc61"
     },
     {
       "source": "vinted",
-      "listingId": "11314382840",
-      "title": "Lot chevaliers de baphomet et boucliers de quetzalcoatl ps1",
+      "listingId": "11314955517",
+      "title": "Lot jeux game cube",
+      "price": "38.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11314955517-lot-jeux-game-cube",
+      "components": [
+        {
+          "label": "Dragon Ball Z: Budokai",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Soulcalibur II",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Worms 3D",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dragon Ball Z: Budokai",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Soulcalibur II",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Worms 3D",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 38,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0789
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 38,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6bf370133c5c0acb2b2881f2c3e457976415ea0317b125ee0c4446846b3c7e45"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11315002933",
+      "title": "Megaman Anniversary Collection Gamecube US",
+      "price": "65.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11315002933-megaman-anniversary-collection-gamecube-us",
+      "components": [
+        {
+          "label": "Mega Man Anniversary Collection",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 65,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 65,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0154
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 65,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "aedfe8d830cf8b60f97b59d4751f31bf9c3bce67d89b54c6ac1bc736221d447d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11314844855",
+      "title": "Mega Man Anniversary Collection Nintendo GameCube ntsc usa Complet Capcom neuf sous scellé",
+      "price": "249.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11314844855-mega-man-anniversary-collection-nintendo-gamecube-ntsc-usa-complet-capcom-neuf-sous-scelle",
+      "components": [
+        {
+          "label": "Mega Man Anniversary Collection",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 249,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 249,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.004
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 249,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "75b74c3d02af6e900f116b16b2df5d2b2e8637acc9b70b31feaa770b572d6a64"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11314920612",
+      "title": "Lote de 3 juegos de Master System, con caja e instrucciones",
       "price": "60.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11314382840-lot-chevaliers-de-baphomet-et-boucliers-de-quetzalcoatl-ps1",
+      "platform": "Master System",
+      "url": "https://www.vinted.pt/items/11314920612-lote-de-3-juegos-de-master-system-con-caja-e-instrucciones",
       "components": [
         {
-          "label": "Les Boucliers de Quetzalcoatl: Les Chevaliers de Baphomet II",
+          "label": "Arcade Smash Hits",
           "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Chevaliers de Baphomet",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Les Boucliers de Quetzalcoatl: Les Chevaliers de Baphomet II",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Chevaliers de Baphomet",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 60,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7845e76467f790f0d284b059ef35bcc8810532afbea72a174fbf858258f5d990"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11314341842",
-      "title": "Lot time crisis ps1 2 jeux et gun",
-      "price": "75.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11314341842-lot-time-crisis-ps1-2-jeux-et-gun",
-      "components": [
-        {
-          "label": "Namco GunCon",
-          "type": "accessory",
-          "platform": "PlayStation",
+          "platform": "Master System",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -458,11 +509,11 @@
           ]
         },
         {
-          "label": "Time Crisis",
+          "label": "Asterix",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "Master System",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -470,11 +521,11 @@
           ]
         },
         {
-          "label": "Time Crisis: Project Titan",
+          "label": "Global Defense",
           "type": "game",
-          "platform": "PlayStation",
-          "edition": "Platinum",
-          "region": "PAL",
+          "platform": "Master System",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -488,7 +539,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Namco GunCon",
+            "title": "Arcade Smash Hits",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -502,7 +553,7 @@
             ]
           },
           {
-            "title": "Time Crisis",
+            "title": "Asterix",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -516,9 +567,8 @@
             ]
           },
           {
-            "title": "Time Crisis: Project Titan",
+            "title": "Global Defense",
             "platform": null,
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -538,22 +588,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -561,7 +611,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "de432d68a0895104b2a94af49ed1887eb4ad36135f6784f734379022d673ab79"
+      "visualInputFingerprint": "eecc021aad7131053b16882d5959fbff2e169b314b12a7c8f994dc7f1bc35409"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T16:23:11.864Z",
+    "generatedAt": "2026-12-25T17:22:59.613Z",
     "country": "PT",
     "detailProvider": "direct-browser",
-    "inputCount": 167,
+    "inputCount": 133,
     "carriedInputCount": 299,
-    "queueInputCount": 466,
+    "queueInputCount": 432,
     "feedbackSuppressedCount": 0,
-    "eligibleCount": 466,
-    "queueBeforeRetentionCount": 466,
+    "eligibleCount": 432,
+    "queueBeforeRetentionCount": 432,
     "retainedForDetailCount": 300,
     "queueRetentionMaxItems": 300,
-    "queueEvictedCount": 166,
+    "queueEvictedCount": 132,
     "queueStaleEvictedCount": 0,
-    "queueCapEvictedCount": 166,
+    "queueCapEvictedCount": 132,
     "selectedCount": 1,
     "reviewedCount": 1,
     "enrichedNowCount": 1,
@@ -28,51 +28,51 @@
     "detailAttemptsUsed": 1,
     "reviewVersion": 1,
     "visualAnalysis": {
-      "generatedAt": "2026-12-25T16:24:16.166Z",
+      "generatedAt": "2026-12-25T17:23:52.308Z",
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 25000,
-      "sourceCandidatesGeneratedAt": "2026-12-25T16:21:29.381Z",
+      "sourceCandidatesGeneratedAt": "2026-12-25T17:21:28.216Z",
       "detailBackedInputCount": 1,
-      "freshCandidateInputCount": 140,
-      "visualInputCount": 141,
+      "freshCandidateInputCount": 120,
+      "visualInputCount": 121,
       "enabled": true,
-      "eligibleCount": 141,
+      "eligibleCount": 121,
       "selectedCount": 6,
       "cachedReuseCount": 0,
       "rankedByBucket": {
         "zelda-nes": 0,
         "zelda-other": 0,
-        "gamecube": 11,
-        "ps1-ps2": 121,
-        "bundle": 9,
+        "gamecube": 20,
+        "ps1-ps2": 98,
+        "bundle": 3,
         "other": 0
       },
       "selectedByBucket": {
         "zelda-nes": 0,
         "zelda-other": 0,
-        "gamecube": 1,
-        "ps1-ps2": 4,
+        "gamecube": 4,
+        "ps1-ps2": 1,
         "bundle": 1,
         "other": 0
       },
       "deferredByBucket": {
         "zelda-nes": 0,
         "zelda-other": 0,
-        "gamecube": 10,
-        "ps1-ps2": 117,
-        "bundle": 8,
+        "gamecube": 16,
+        "ps1-ps2": 97,
+        "bundle": 2,
         "other": 0
       },
-      "completedCount": 4,
+      "completedCount": 6,
       "failedCount": 0,
-      "deferredCount": 2,
+      "deferredCount": 0,
       "notConfiguredCount": 0,
-      "deferredByBudget": 135,
+      "deferredByBudget": 115,
       "maxListings": 6,
       "maxImages": 6,
       "provider": "gemini-vinted-visual-resilient",
       "providerStats": {
-        "apiRequests": 8,
+        "apiRequests": 7,
         "maxListings": 6,
         "model": "gemini-3.7-flash",
         "thinkingLevel": "low",
@@ -83,11 +83,11 @@
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
+        "primaryApiRequests": 1,
         "fallbackApiRequests": 6,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "maxTransientRetries": 2,
         "retryBaseMs": 1500,
         "fallbackOn429": true,
@@ -100,26 +100,26 @@
         "resilienceCircuitBreakerReason": null,
         "listingBudgetMs": 25000,
         "listingCalls": 6,
-        "listingTimeouts": 1
+        "listingTimeouts": 0
       },
-      "discoveryCount": 4,
+      "discoveryCount": 5,
       "promotedVisualOnlyReviewCount": 4
     }
   },
   "items": [
     {
       "candidate": {
-        "id": "11057018471",
-        "title": "Lot de 2 cartes mémoire Nintendo GameCube",
-        "price": "15.00",
+        "id": "11280386826",
+        "title": "Lot de 3 jeux Gamecube",
+        "price": "16.00",
         "currency": "EUR",
-        "brand": "Nintendo",
+        "brand": null,
         "size": null,
-        "condition": "Muito bom",
+        "condition": "Bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/01_00be2_e6gtvEkWo8binKjKk48UQW98/310x430/de954b00.webp?s=2f44334f1445a806592fda5f025827dba05bd00e",
-        "url": "https://www.vinted.pt/items/11057018471-lot-de-2-cartes-memoire-nintendo-gamecube",
+        "photoUrl": "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/310x430/b63cc48c.webp?s=d2dcc8c4d5dc21dc7e2176ae6d95493104f73228",
+        "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
         "seller": {
           "username": null,
           "rating": null,
@@ -144,36 +144,36 @@
           "warnings": [
             "Very low price: verify that this is the full game/lot"
           ],
-          "sourceIndex": 6
+          "sourceIndex": 2
         },
         "_reviewQueue": {
-          "deferredRuns": 387
+          "deferredRuns": 82
         }
       },
       "detail": {
-        "id": "11057018471",
-        "enrichedAt": "2026-12-25T16:23:11.862Z",
-        "title": "Lot de 2 cartes mémoire Nintendo GameCube",
-        "description": "Lot de 2 cartes mémoire Nintendo GameCube - Lot de 2 cartes mémoire Nintendo GameCube\n\nDeux cartes mémoire permettant de sauvegarder les parties sur Nintendo GameCube.\n\nUne carte violette transparente de 4 Mb – 59 blocs et une carte noire.\n\n#Nintendo #GameCube #MemoryCard #CarteMemoire #Retrogaming #Console #JeuxVideo #Gaming\n\nExpédition rapide et soignée\n\nLCDV",
-        "price": "15.00",
+        "id": "11280386826",
+        "enrichedAt": "2026-12-25T17:22:59.611Z",
+        "title": "Lot de 3 jeux Gamecube",
+        "description": "Lot de 3 jeux Gamecube - Lot de 3 jeux Gamecube\n-SSX3\n- Fifa Street\n- Tony Hawk’s",
+        "price": "16.00",
         "currency": "EUR",
         "totalItemPrice": null,
         "shippingPrice": null,
         "serviceFee": null,
-        "brand": "Nintendo",
+        "brand": null,
         "category": null,
         "size": null,
-        "condition": "Muito bom",
+        "condition": "Bom",
         "availability": null,
-        "url": "https://www.vinted.pt/items/11057018471-lot-de-2-cartes-memoire-nintendo-gamecube",
-        "imageUrl": "https://images1.vinted.net/t/01_00be2_e6gtvEkWo8binKjKk48UQW98/f800/de954b00.webp?s=d6ae22da2d18825c6ace029e433f4541bd3f897d",
+        "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
+        "imageUrl": "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/f800/b63cc48c.webp?s=7e891f432f72b5dd5808bd82a84e3f7ede059397",
         "photoUrls": [
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/01_00be2_e6gtvEkWo8binKjKk48UQW98/f800/de954b00.webp?s=d6ae22da2d18825c6ace029e433f4541bd3f897d",
-          "https://images1.vinted.net/t/06_007a9_zBSaCSvYdB1xmgZFnqJtnK4u/f800/345d2f72.webp?s=d25a8619ca57d0c63cd48a14f20b0e5e5bd68815",
-          "https://images1.vinted.net/t/01_00c2f_GLuiem4nfBhkWbsZXF2MKW3r/f800/634063a0.webp?s=ddf5b30f06c258b2324afeaee094a8b3acf5244b",
+          "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/f800/b63cc48c.webp?s=7e891f432f72b5dd5808bd82a84e3f7ede059397",
+          "https://images1.vinted.net/t/05_01675_Fi3GcTWaiHV2Jjdkd8ebbnHz/f800/7c68d117.webp?s=0030bbe01b7c0d643eb101c187e561629013e324",
+          "https://images1.vinted.net/t/03_01dc3_BBtxZeaL4rEjooXsWgE8sdK5/f800/13665022.webp?s=877da31002380bd6aa87255930d9f5400fc496e6",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/02_01af7_aHNYoJsbX7L87N7TRY8Xus45/f800/931b337e.webp?s=fdfb76e8e3011a62c13b994056d127b2965839fb",
+          "https://images1.vinted.net/t/02_01575_P4Ap99R9A2xgKRKp6teMeUCN/f800/f9014943.webp?s=5ce043d9ddb6c611305af6372f5caeb000680a91",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
@@ -193,37 +193,98 @@
       "platformCheck": "GameCube explicit/inferred in search listing",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lot de 2 cartes mémoire Nintendo GameCube",
+        "advertisedTitle": "Lot de 3 jeux Gamecube",
         "advertisedPlatform": "GameCube",
-        "advertisedPrice": "15.00",
+        "advertisedPrice": "16.00",
         "currency": "EUR",
-        "description": "Lot de 2 cartes mémoire Nintendo GameCube - Lot de 2 cartes mémoire Nintendo GameCube\n\nDeux cartes mémoire permettant de sauvegarder les parties sur Nintendo GameCube.\n\nUne carte violette transparente de 4 Mb – 59 blocs et une carte noire.\n\n#Nintendo #GameCube #MemoryCard #CarteMemoire #Retrogaming #Console #JeuxVideo #Gaming\n\nExpédition rapide et soignée\n\nLCDV",
+        "description": "Lot de 3 jeux Gamecube - Lot de 3 jeux Gamecube\n-SSX3\n- Fifa Street\n- Tony Hawk’s",
         "images": [
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/01_00be2_e6gtvEkWo8binKjKk48UQW98/f800/de954b00.webp?s=d6ae22da2d18825c6ace029e433f4541bd3f897d",
-          "https://images1.vinted.net/t/06_007a9_zBSaCSvYdB1xmgZFnqJtnK4u/f800/345d2f72.webp?s=d25a8619ca57d0c63cd48a14f20b0e5e5bd68815",
-          "https://images1.vinted.net/t/01_00c2f_GLuiem4nfBhkWbsZXF2MKW3r/f800/634063a0.webp?s=ddf5b30f06c258b2324afeaee094a8b3acf5244b",
+          "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/f800/b63cc48c.webp?s=7e891f432f72b5dd5808bd82a84e3f7ede059397",
+          "https://images1.vinted.net/t/05_01675_Fi3GcTWaiHV2Jjdkd8ebbnHz/f800/7c68d117.webp?s=0030bbe01b7c0d643eb101c187e561629013e324",
+          "https://images1.vinted.net/t/03_01dc3_BBtxZeaL4rEjooXsWgE8sdK5/f800/13665022.webp?s=877da31002380bd6aa87255930d9f5400fc496e6",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/02_01af7_aHNYoJsbX7L87N7TRY8Xus45/f800/931b337e.webp?s=fdfb76e8e3011a62c13b994056d127b2965839fb",
+          "https://images1.vinted.net/t/02_01575_P4Ap99R9A2xgKRKp6teMeUCN/f800/f9014943.webp?s=5ce043d9ddb6c611305af6372f5caeb000680a91",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.20-tvfo1f72cd.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.0b9c25uc5513t.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/privacy-options.31zplui0izilm.svg",
-          "https://images1.vinted.net/t/01_00be2_e6gtvEkWo8binKjKk48UQW98/310x430/de954b00.webp?s=2f44334f1445a806592fda5f025827dba05bd00e"
+          "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/310x430/b63cc48c.webp?s=d2dcc8c4d5dc21dc7e2176ae6d95493104f73228"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 3,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "SSX 3",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Street",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tony Hawk's American Wasteland",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Lot of 3 GameCube games",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -233,7 +294,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 2 cartes mémoire Nintendo GameCube",
+          "advertisedTitle": "Lot de 3 jeux Gamecube",
           "advertisedPlatform": "GameCube",
           "visualTitle": null,
           "visualPlatform": null,
@@ -244,61 +305,132 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "Vinted visual listing deadline exceeded after 25000ms"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "visualBundleParse": null,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "FIFA Street",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "SSX 3",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Tony Hawk's American Wasteland",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 16,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1875
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 16,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
       "skipAutomatedValuation": false,
       "visualPlatformCorrection": null
     },
     {
       "candidate": {
-        "id": "11314398369",
-        "title": "One Piece Gameboy Color Lot 🇯🇵",
-        "price": "20.00",
+        "id": "11314955517",
+        "title": "Lot jeux game cube",
+        "price": "38.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
-        "condition": "Muito bom",
+        "condition": "Satisfatório",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_0027f_byHvRy5VCcVytepbFmB5uWXE/310x430/a4e236fe.webp?s=75ffcddd9455d03e09459d293d11efa3540ab1c1",
-        "url": "https://www.vinted.pt/items/11314398369-one-piece-gameboy-color-lot",
+        "photoUrl": "https://images1.vinted.net/t/01_026cc_Y2ooZzWjYC4kVDFHGBCM61uy/310x430/0bc2bf76.webp?s=2caec684d5f9235240ce8fdf8a19298de14ba2a6",
+        "url": "https://www.vinted.pt/items/11314955517-lot-jeux-game-cube",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "GBA SP"
+          "GameCube"
         ],
         "triage": {
-          "category": "gbc",
-          "label": "GBC",
-          "platform": "GBC",
+          "category": "gamecube",
+          "label": "GameCube bundle",
+          "platform": "GameCube",
           "isBundle": true,
           "isConsoleLead": false,
           "score": 108,
           "confidence": "high",
           "reasons": [
-            "GBC is explicit in title",
-            "Bundle/lot signal in title",
-            "GBC is explicit in visual evidence"
+            "GameCube is explicit in title",
+            "Bundle/lot signal in title"
           ],
           "warnings": [],
-          "sourceIndex": 220
+          "sourceIndex": 7
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "One Piece Gameboy Color Lot 🇯🇵",
-        "advertisedPlatform": "GBC",
-        "advertisedPrice": "20.00",
+        "advertisedTitle": "Lot jeux game cube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "38.00",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/05_0027f_byHvRy5VCcVytepbFmB5uWXE/310x430/a4e236fe.webp?s=75ffcddd9455d03e09459d293d11efa3540ab1c1"
+          "https://images1.vinted.net/t/01_026cc_Y2ooZzWjYC4kVDFHGBCM61uy/310x430/0bc2bf76.webp?s=2caec684d5f9235240ce8fdf8a19298de14ba2a6"
         ],
         "textEvidence": {
           "bundle": true,
@@ -313,11 +445,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "One Piece: Maboroshi no Grand Line Bouken! GBC",
-            "platform": "GBC",
+            "label": "Soulcalibur II",
+            "platform": "GameCube",
             "edition": null,
-            "region": "NTSC-J",
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -328,10 +460,25 @@
           },
           {
             "type": "game",
-            "label": "One Piece: Yume no Luffy Kaizokudan Tanjou! GBC",
-            "platform": "GBC",
+            "label": "Worms 3D",
+            "platform": "GameCube",
             "edition": null,
-            "region": "NTSC-J",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Budokai",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -351,8 +498,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "One Piece Gameboy Color Lot 🇯🇵",
-          "advertisedPlatform": "GBC",
+          "advertisedTitle": "Lot jeux game cube",
+          "advertisedPlatform": "GameCube",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -368,8 +515,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "One Piece: Maboroshi no Grand Line Bouken! GBC",
-            "platform": "GBC",
+            "title": "Dragon Ball Z: Budokai",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -382,34 +529,48 @@
             ]
           },
           {
-            "title": "One Piece: Yume no Luffy Kaizokudan Tanjou! GBC",
-            "platform": "GBC",
+            "title": "Soulcalibur II",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Worms 3D",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 38,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 12.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.0789
         },
         "evidence": {
           "positive": {
@@ -418,7 +579,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 38,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -426,59 +587,355 @@
         }
       },
       "skipAutomatedValuation": false,
-      "visualPlatformCorrection": {
-        "platform": "GBC",
-        "category": "gbc",
-        "label": "GBC",
-        "source": "visual"
-      }
+      "visualPlatformCorrection": null
     },
     {
       "candidate": {
-        "id": "11314360011",
-        "title": "Lot 4 spellen Tomb Raider PS1",
-        "price": "45.00",
+        "id": "11315002933",
+        "title": "Megaman Anniversary Collection Gamecube US",
+        "price": "65.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
-        "condition": "Novo sem etiquetas",
+        "condition": "Bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/04_017ab_hNBRe7gYtQm8XLdQXUpBSua1/310x430/fddeddfb.webp?s=2b95064b269353d42a9b664443882687e1e5034e",
-        "url": "https://www.vinted.pt/items/11314360011-lot-4-spellen-tomb-raider-ps1",
+        "photoUrl": "https://images1.vinted.net/t/05_00167_GMgCNcn5yegWXa8iJHiNRDhB/310x430/5a70450e.webp?s=99ea479a47e18b8a719bc06bbe0e012a776adadf",
+        "url": "https://www.vinted.pt/items/11315002933-megaman-anniversary-collection-gamecube-us",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "PS1"
+          "GameCube"
         ],
         "triage": {
-          "category": "ps1",
-          "label": "PS1 bundle",
-          "platform": "PS1",
+          "category": "gamecube",
+          "label": "GameCube bundle",
+          "platform": "GameCube",
           "isBundle": true,
           "isConsoleLead": false,
           "score": 108,
           "confidence": "high",
           "reasons": [
-            "PS1 is explicit in title",
+            "GameCube is explicit in title",
             "Bundle/lot signal in title"
           ],
           "warnings": [],
-          "sourceIndex": 91
+          "sourceIndex": 1
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lot 4 spellen Tomb Raider PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "45.00",
+        "advertisedTitle": "Megaman Anniversary Collection Gamecube US",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "65.00",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/04_017ab_hNBRe7gYtQm8XLdQXUpBSua1/310x430/fddeddfb.webp?s=2b95064b269353d42a9b664443882687e1e5034e"
+          "https://images1.vinted.net/t/05_00167_GMgCNcn5yegWXa8iJHiNRDhB/310x430/5a70450e.webp?s=99ea479a47e18b8a719bc06bbe0e012a776adadf"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Mega Man Anniversary Collection",
+        "visualPlatform": "GameCube",
+        "visualEdition": null,
+        "visualRegion": "NTSC-U",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Megaman Anniversary Collection Gamecube US",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "Mega Man Anniversary Collection",
+          "visualPlatform": "GameCube",
+          "visualEdition": null,
+          "visualRegion": "NTSC-U",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 65,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 65,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0154
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 65,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11314844855",
+        "title": "Mega Man Anniversary Collection Nintendo GameCube ntsc usa Complet Capcom neuf sous scellé",
+        "price": "249.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Novo com etiquetas",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/05_02672_wqkd9USwDjxwzsxa1yzyGdzk/310x430/3b4032e3.webp?s=6debc164b408e8d18432358037cc640fae8f54be",
+        "url": "https://www.vinted.pt/items/11314844855-mega-man-anniversary-collection-nintendo-gamecube-ntsc-usa-complet-capcom-neuf-sous-scelle",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "GameCube"
+        ],
+        "triage": {
+          "category": "gamecube",
+          "label": "GameCube bundle",
+          "platform": "GameCube",
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 108,
+          "confidence": "high",
+          "reasons": [
+            "GameCube is explicit in title",
+            "Bundle/lot signal in title"
+          ],
+          "warnings": [],
+          "sourceIndex": 17
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Mega Man Anniversary Collection Nintendo GameCube ntsc usa Complet Capcom neuf sous scellé",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "249.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_02672_wqkd9USwDjxwzsxa1yzyGdzk/310x430/3b4032e3.webp?s=6debc164b408e8d18432358037cc640fae8f54be"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Mega Man Anniversary Collection",
+        "visualPlatform": "GameCube",
+        "visualEdition": null,
+        "visualRegion": "NTSC-U",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Mega Man Anniversary Collection Nintendo GameCube ntsc usa Complet Capcom neuf sous scellé",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "Mega Man Anniversary Collection",
+          "visualPlatform": "GameCube",
+          "visualEdition": null,
+          "visualRegion": "NTSC-U",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mega Man Anniversary Collection",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 249,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 249,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.004
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 249,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11314920612",
+        "title": "Lote de 3 juegos de Master System, con caja e instrucciones",
+        "price": "60.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Muito bom",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/01_0043c_SXTBDc6P3zvNUHDTkj2yv58w/310x430/180033a3.webp?s=6b42e470b6eeccdb88c6760c73568c79ec198522",
+        "url": "https://www.vinted.pt/items/11314920612-lote-de-3-juegos-de-master-system-con-caja-e-instrucciones",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "Sega Mega Drive",
+          "Sega Master System"
+        ],
+        "triage": {
+          "category": "master-system",
+          "label": "Master System bundle",
+          "platform": "Master System",
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 96,
+          "confidence": "high",
+          "reasons": [
+            "Master System is explicit in title",
+            "Bundle/lot signal in title"
+          ],
+          "warnings": [],
+          "sourceIndex": 216
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de 3 juegos de Master System, con caja e instrucciones",
+        "advertisedPlatform": "Master System",
+        "advertisedPrice": "60.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/01_0043c_SXTBDc6P3zvNUHDTkj2yv58w/310x430/180033a3.webp?s=6b42e470b6eeccdb88c6760c73568c79ec198522"
         ],
         "textEvidence": {
           "bundle": true,
@@ -493,11 +950,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Tomb Raider",
-            "platform": "PlayStation",
+            "label": "Asterix",
+            "platform": "Master System",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -508,11 +965,11 @@
           },
           {
             "type": "game",
-            "label": "Tomb Raider II",
-            "platform": "PlayStation",
+            "label": "Arcade Smash Hits",
+            "platform": "Master System",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -523,26 +980,11 @@
           },
           {
             "type": "game",
-            "label": "Tomb Raider III: Adventures of Lara Croft",
-            "platform": "PlayStation",
+            "label": "Global Defense",
+            "platform": "Master System",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomb Raider Chronicles",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -553,13 +995,13 @@
           },
           {
             "type": "item-count",
-            "label": "4 games lot",
+            "label": "3 games",
             "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 4,
+            "count": 3,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -576,8 +1018,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot 4 spellen Tomb Raider PS1",
-          "advertisedPlatform": "PS1",
+          "advertisedTitle": "Lote de 3 juegos de Master System, con caja e instrucciones",
+          "advertisedPlatform": "Master System",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -593,400 +1035,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tomb Raider",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider Chronicles",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider II",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III: Adventures of Lara Croft",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 11.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0889
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11314382840",
-        "title": "Lot chevaliers de baphomet et boucliers de quetzalcoatl ps1",
-        "price": "60.00",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Muito bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/01_02405_eXqk4nhjLmUitdGocJcAEfLY/310x430/edbd9617.webp?s=2dfad61e5c5815b8a1eae54fbfe5211646ede0aa",
-        "url": "https://www.vinted.pt/items/11314382840-lot-chevaliers-de-baphomet-et-boucliers-de-quetzalcoatl-ps1",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1"
-        ],
-        "triage": {
-          "category": "ps1",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 108,
-          "confidence": "high",
-          "reasons": [
-            "PS1 is explicit in title",
-            "Bundle/lot signal in title"
-          ],
-          "warnings": [],
-          "sourceIndex": 83
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot chevaliers de baphomet et boucliers de quetzalcoatl ps1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "60.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/01_02405_eXqk4nhjLmUitdGocJcAEfLY/310x430/edbd9617.webp?s=2dfad61e5c5815b8a1eae54fbfe5211646ede0aa"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Les Chevaliers de Baphomet",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Les Boucliers de Quetzalcoatl: Les Chevaliers de Baphomet II",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot chevaliers de baphomet et boucliers de quetzalcoatl ps1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Les Boucliers de Quetzalcoatl: Les Chevaliers de Baphomet II",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Chevaliers de Baphomet",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 60,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11314341842",
-        "title": "Lot time crisis ps1 2 jeux et gun",
-        "price": "75.00",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Muito bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/04_01787_RzCyU72Dwc2BXJxpWDvYPBbS/310x430/1cd2f110.webp?s=5beae7085527fd55a8e9e7c82fab77b191d52205",
-        "url": "https://www.vinted.pt/items/11314341842-lot-time-crisis-ps1-2-jeux-et-gun",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1"
-        ],
-        "triage": {
-          "category": "ps1",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 108,
-          "confidence": "high",
-          "reasons": [
-            "PS1 is explicit in title",
-            "Bundle/lot signal in title"
-          ],
-          "warnings": [],
-          "sourceIndex": 99
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot time crisis ps1 2 jeux et gun",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "75.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/04_01787_RzCyU72Dwc2BXJxpWDvYPBbS/310x430/1cd2f110.webp?s=5beae7085527fd55a8e9e7c82fab77b191d52205"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Time Crisis",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Time Crisis: Project Titan",
-            "platform": "PlayStation",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Namco GunCon",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot time crisis ps1 2 jeux et gun",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Namco GunCon",
+            "title": "Arcade Smash Hits",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -1000,7 +1049,7 @@
             ]
           },
           {
-            "title": "Time Crisis",
+            "title": "Asterix",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -1014,9 +1063,8 @@
             ]
           },
           {
-            "title": "Time Crisis: Project Titan",
+            "title": "Global Defense",
             "platform": null,
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -1036,22 +1084,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -1064,48 +1112,6 @@
   ],
   "skipped": [],
   "deferred": [
-    {
-      "id": "11280386826",
-      "title": "Lot de 3 jeux Gamecube",
-      "price": "16.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01a0d_kN7VU784cKCCW5wuAeCEUHDo/310x430/b63cc48c.webp?s=d2dcc8c4d5dc21dc7e2176ae6d95493104f73228",
-      "url": "https://www.vinted.pt/items/11280386826-lot-de-3-jeux-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Bundle Retro"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 140,
-        "confidence": "high",
-        "reasons": [
-          "Matched bundle/lot search",
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 2
-      },
-      "_reviewQueue": {
-        "deferredRuns": 81
-      }
-    },
     {
       "id": "11275317762",
       "title": "Lot de 2 jeux Nintendo game cube",
@@ -1145,7 +1151,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -1187,7 +1193,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 228
+        "deferredRuns": 229
       }
     },
     {
@@ -1229,7 +1235,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 281
+        "deferredRuns": 282
       }
     },
     {
@@ -1271,7 +1277,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 387
+        "deferredRuns": 388
       }
     },
     {
@@ -1313,7 +1319,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 119
+        "deferredRuns": 120
       }
     },
     {
@@ -1355,7 +1361,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 184
+        "deferredRuns": 185
       }
     },
     {
@@ -1397,7 +1403,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -1439,7 +1445,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 219
+        "deferredRuns": 220
       }
     },
     {
@@ -1481,7 +1487,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 250
+        "deferredRuns": 251
       }
     },
     {
@@ -1523,7 +1529,7 @@
         "sourceIndex": 58
       },
       "_reviewQueue": {
-        "deferredRuns": 256
+        "deferredRuns": 257
       }
     },
     {
@@ -1565,7 +1571,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -1607,7 +1613,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 318
+        "deferredRuns": 319
       }
     },
     {
@@ -1649,7 +1655,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 354
+        "deferredRuns": 355
       }
     },
     {
@@ -1691,7 +1697,7 @@
         "sourceIndex": 163
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -1733,7 +1739,7 @@
         "sourceIndex": 164
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -1775,7 +1781,7 @@
         "sourceIndex": 52
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -1817,7 +1823,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 71
+        "deferredRuns": 72
       }
     },
     {
@@ -1859,7 +1865,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -1899,7 +1905,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 148
+        "deferredRuns": 149
       }
     },
     {
@@ -1939,7 +1945,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -1979,7 +1985,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 153
+        "deferredRuns": 154
       }
     },
     {
@@ -2019,7 +2025,7 @@
         "sourceIndex": 40
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -2059,7 +2065,7 @@
         "sourceIndex": 49
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -2099,7 +2105,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 323
+        "deferredRuns": 324
       }
     },
     {
@@ -2139,7 +2145,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 323
+        "deferredRuns": 324
       }
     },
     {
@@ -2179,7 +2185,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 391
+        "deferredRuns": 392
       }
     },
     {
@@ -2221,7 +2227,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 241
+        "deferredRuns": 242
       }
     },
     {
@@ -2261,7 +2267,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 60
+        "deferredRuns": 61
       }
     },
     {
@@ -2303,7 +2309,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 220
+        "deferredRuns": 221
       }
     },
     {
@@ -2345,7 +2351,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 220
+        "deferredRuns": 221
       }
     },
     {
@@ -2385,7 +2391,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -2428,7 +2434,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 177
+        "deferredRuns": 178
       }
     },
     {
@@ -2468,7 +2474,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 85
+        "deferredRuns": 86
       }
     },
     {
@@ -2508,7 +2514,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -2548,7 +2554,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -2588,7 +2594,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 183
+        "deferredRuns": 184
       }
     },
     {
@@ -2628,7 +2634,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -2668,7 +2674,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 278
+        "deferredRuns": 279
       }
     },
     {
@@ -2708,7 +2714,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -2748,7 +2754,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 323
+        "deferredRuns": 324
       }
     },
     {
@@ -2788,7 +2794,7 @@
         "sourceIndex": 82
       },
       "_reviewQueue": {
-        "deferredRuns": 323
+        "deferredRuns": 324
       }
     },
     {
@@ -2830,7 +2836,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -2872,7 +2878,7 @@
         "sourceIndex": 92
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -2912,7 +2918,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -2954,7 +2960,7 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -2994,7 +3000,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 223
+        "deferredRuns": 224
       }
     },
     {
@@ -3034,7 +3040,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -3076,7 +3082,7 @@
         "sourceIndex": 153
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -3116,7 +3122,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -3156,7 +3162,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -3196,7 +3202,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 283
+        "deferredRuns": 284
       }
     },
     {
@@ -3236,7 +3242,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -3276,7 +3282,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -3316,7 +3322,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -3356,7 +3362,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -3396,7 +3402,7 @@
         "sourceIndex": 54
       },
       "_reviewQueue": {
-        "deferredRuns": 189
+        "deferredRuns": 190
       }
     },
     {
@@ -3436,7 +3442,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -3476,7 +3482,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -3516,7 +3522,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 219
+        "deferredRuns": 220
       }
     },
     {
@@ -3556,7 +3562,7 @@
         "sourceIndex": 29
       },
       "_reviewQueue": {
-        "deferredRuns": 223
+        "deferredRuns": 224
       }
     },
     {
@@ -3598,7 +3604,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 223
+        "deferredRuns": 224
       }
     },
     {
@@ -3638,7 +3644,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 253
+        "deferredRuns": 254
       }
     },
     {
@@ -3680,7 +3686,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 289
+        "deferredRuns": 290
       }
     },
     {
@@ -3720,7 +3726,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 351
+        "deferredRuns": 352
       }
     },
     {
@@ -3760,7 +3766,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 351
+        "deferredRuns": 352
       }
     },
     {
@@ -3802,7 +3808,7 @@
         "sourceIndex": 125
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -3844,7 +3850,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 173
+        "deferredRuns": 174
       }
     },
     {
@@ -3884,7 +3890,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 217
+        "deferredRuns": 218
       }
     },
     {
@@ -3926,7 +3932,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -3968,7 +3974,7 @@
         "sourceIndex": 69
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -4010,7 +4016,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 276
+        "deferredRuns": 277
       }
     },
     {
@@ -4052,7 +4058,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -4094,7 +4100,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -4136,7 +4142,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 307
+        "deferredRuns": 308
       }
     },
     {
@@ -4176,7 +4182,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 322
+        "deferredRuns": 323
       }
     },
     {
@@ -4216,7 +4222,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 390
+        "deferredRuns": 391
       }
     },
     {
@@ -4259,7 +4265,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -4301,7 +4307,7 @@
         "sourceIndex": 131
       },
       "_reviewQueue": {
-        "deferredRuns": 198
+        "deferredRuns": 199
       }
     },
     {
@@ -4342,7 +4348,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -4382,7 +4388,7 @@
         "sourceIndex": 91
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -4424,7 +4430,45 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 245
+        "deferredRuns": 246
+      }
+    },
+    {
+      "id": "11314904010",
+      "title": "FIFA 06 gamecube",
+      "price": "1.50",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0092c_hzQdSPDT9tRpe9ohq2ijFgL3/310x430/8f15cba4.webp?s=1a766b7ae3af9751e653983851fc7a5574b712da",
+      "url": "https://www.vinted.pt/items/11314904010-fifa-06-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 12
       }
     },
     {
@@ -4465,7 +4509,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -4506,7 +4550,7 @@
         "sourceIndex": 156
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -4547,7 +4591,7 @@
         "sourceIndex": 252
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -4588,7 +4632,7 @@
         "sourceIndex": 197
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -4629,7 +4673,7 @@
         "sourceIndex": 264
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -4669,7 +4713,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -4711,7 +4755,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 155
+        "deferredRuns": 156
       }
     },
     {
@@ -4752,7 +4796,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -4793,7 +4837,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -4834,7 +4878,7 @@
         "sourceIndex": 161
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -4875,7 +4919,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -4916,7 +4960,7 @@
         "sourceIndex": 165
       },
       "_reviewQueue": {
-        "deferredRuns": 47
+        "deferredRuns": 48
       }
     },
     {
@@ -4957,7 +5001,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 3
+        "deferredRuns": 4
       }
     },
     {
@@ -4998,7 +5042,7 @@
         "sourceIndex": 47
       },
       "_reviewQueue": {
-        "deferredRuns": 57
+        "deferredRuns": 58
       }
     },
     {
@@ -5039,7 +5083,7 @@
         "sourceIndex": 265
       },
       "_reviewQueue": {
-        "deferredRuns": 15
+        "deferredRuns": 16
       }
     },
     {
@@ -5080,7 +5124,7 @@
         "sourceIndex": 114
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -5121,7 +5165,7 @@
         "sourceIndex": 146
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -5162,7 +5206,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -5203,7 +5247,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -5244,7 +5288,7 @@
         "sourceIndex": 171
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -5285,7 +5329,7 @@
         "sourceIndex": 137
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -5326,7 +5370,7 @@
         "sourceIndex": 270
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -5367,7 +5411,7 @@
         "sourceIndex": 308
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -5407,7 +5451,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -5447,7 +5491,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 85
+        "deferredRuns": 86
       }
     },
     {
@@ -5487,7 +5531,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -5527,7 +5571,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 219
+        "deferredRuns": 220
       }
     },
     {
@@ -5569,7 +5613,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 220
+        "deferredRuns": 221
       }
     },
     {
@@ -5609,7 +5653,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 251
+        "deferredRuns": 252
       }
     },
     {
@@ -5649,7 +5693,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 355
+        "deferredRuns": 356
       }
     },
     {
@@ -5691,7 +5735,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 381
+        "deferredRuns": 382
       }
     },
     {
@@ -5732,7 +5776,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -5773,7 +5817,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -5814,7 +5858,7 @@
         "sourceIndex": 65
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -5855,7 +5899,7 @@
         "sourceIndex": 162
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -5896,7 +5940,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -5937,7 +5981,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -5979,7 +6023,7 @@
         "sourceIndex": 163
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -6020,7 +6064,7 @@
         "sourceIndex": 285
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -6060,7 +6104,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -6100,7 +6144,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -6140,7 +6184,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 274
+        "deferredRuns": 275
       }
     },
     {
@@ -6180,7 +6224,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 342
+        "deferredRuns": 343
       }
     },
     {
@@ -6222,7 +6266,7 @@
         "sourceIndex": 29
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -6263,7 +6307,7 @@
         "sourceIndex": 57
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -6303,7 +6347,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -6344,7 +6388,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -6385,7 +6429,7 @@
         "sourceIndex": 166
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -6426,7 +6470,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -6467,7 +6511,7 @@
         "sourceIndex": 146
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -6508,7 +6552,7 @@
         "sourceIndex": 165
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -6549,7 +6593,7 @@
         "sourceIndex": 271
       },
       "_reviewQueue": {
-        "deferredRuns": 57
+        "deferredRuns": 58
       }
     },
     {
@@ -6590,7 +6634,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -6631,7 +6675,7 @@
         "sourceIndex": 67
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -6672,7 +6716,7 @@
         "sourceIndex": 321
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -6713,7 +6757,7 @@
         "sourceIndex": 196
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -6754,7 +6798,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -6795,7 +6839,7 @@
         "sourceIndex": 136
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -6836,7 +6880,7 @@
         "sourceIndex": 271
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -6877,7 +6921,7 @@
         "sourceIndex": 282
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -6918,7 +6962,7 @@
         "sourceIndex": 286
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -6957,6 +7001,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 7
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -6997,7 +7044,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -7038,7 +7085,7 @@
         "sourceIndex": 113
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -7079,7 +7126,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -7120,7 +7167,7 @@
         "sourceIndex": 290
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -7161,7 +7208,7 @@
         "sourceIndex": 314
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -7202,7 +7249,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -7243,7 +7290,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -7284,7 +7331,7 @@
         "sourceIndex": 167
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -7325,7 +7372,7 @@
         "sourceIndex": 173
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -7366,7 +7413,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -7407,7 +7454,7 @@
         "sourceIndex": 151
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -7448,7 +7495,7 @@
         "sourceIndex": 153
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -7489,7 +7536,7 @@
         "sourceIndex": 319
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -7528,6 +7575,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 8
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -7568,7 +7618,7 @@
         "sourceIndex": 98
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -7610,7 +7660,7 @@
         "sourceIndex": 105
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -7651,7 +7701,7 @@
         "sourceIndex": 107
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -7692,7 +7742,7 @@
         "sourceIndex": 109
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -7733,7 +7783,7 @@
         "sourceIndex": 112
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -7774,7 +7824,7 @@
         "sourceIndex": 101
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -7815,7 +7865,7 @@
         "sourceIndex": 116
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -7856,7 +7906,7 @@
         "sourceIndex": 145
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -7897,7 +7947,7 @@
         "sourceIndex": 161
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -7938,7 +7988,7 @@
         "sourceIndex": 194
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -7979,7 +8029,7 @@
         "sourceIndex": 169
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -8020,7 +8070,7 @@
         "sourceIndex": 276
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -8061,7 +8111,7 @@
         "sourceIndex": 277
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -8101,7 +8151,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 60
+        "deferredRuns": 61
       }
     },
     {
@@ -8141,7 +8191,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -8183,7 +8233,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 118
+        "deferredRuns": 119
       }
     },
     {
@@ -8223,7 +8273,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 179
+        "deferredRuns": 180
       }
     },
     {
@@ -8263,7 +8313,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 219
+        "deferredRuns": 220
       }
     },
     {
@@ -8303,7 +8353,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 323
+        "deferredRuns": 324
       }
     },
     {
@@ -8344,7 +8394,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -8383,6 +8433,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 3
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -8421,6 +8474,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 4
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -8459,6 +8515,47 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 6
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
+      }
+    },
+    {
+      "id": "11304573292",
+      "title": "Tom Clancy's Rainbow Six 3 GameCube",
+      "price": "10.89",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01de5_Wyce48jCMnL6XJB71wZJJwQb/310x430/f94d3e21.webp?s=889b71c96f2b60a4a8e17c11ac7d5307f8147cd1",
+      "url": "https://www.vinted.pt/items/11304573292",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 26
       }
     },
     {
@@ -8499,7 +8596,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -8540,7 +8637,7 @@
         "sourceIndex": 140
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -8581,7 +8678,7 @@
         "sourceIndex": 122
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -8622,7 +8719,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -8662,7 +8759,7 @@
         "sourceIndex": 294
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -8702,7 +8799,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -8742,7 +8839,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -8782,7 +8879,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 243
+        "deferredRuns": 244
       }
     },
     {
@@ -8822,7 +8919,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 307
+        "deferredRuns": 308
       }
     },
     {
@@ -8862,7 +8959,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 342
+        "deferredRuns": 343
       }
     },
     {
@@ -8902,7 +8999,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -8944,7 +9041,7 @@
         "sourceIndex": 157
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -8985,7 +9082,7 @@
         "sourceIndex": 164
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -9026,7 +9123,7 @@
         "sourceIndex": 117
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -9067,7 +9164,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -9108,7 +9205,7 @@
         "sourceIndex": 119
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -9149,7 +9246,7 @@
         "sourceIndex": 246
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -9190,7 +9287,159 @@
         "sourceIndex": 284
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
+      }
+    },
+    {
+      "id": "11314975934",
+      "title": "Charlie et la chocolaterie Gamecube",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0160b_1CKMAaJ4tKPvW8RdA2pciE7s/310x430/d6d40510.webp?s=ac371fc65a5f670e4e8a74e933379c22d7675ee8",
+      "url": "https://www.vinted.pt/items/11314975934-charlie-et-la-chocolaterie-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 4
+      }
+    },
+    {
+      "id": "11314951791",
+      "title": "Jeu Naruto 3 Gamecube",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_0010a_EznPGkK8ikBaRLGRc8aFfuYs/310x430/8901a2c3.webp?s=de6ed3db9f9833612203b276551f235205d756da",
+      "url": "https://www.vinted.pt/items/11314951791-jeu-naruto-3-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 8
+      }
+    },
+    {
+      "id": "11314941214",
+      "title": "Prince of Persia two thrones Gamecube HOL complet",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0127a_6KXHjnpD5keLtM3UprXHDDeC/310x430/8407d1b6.webp?s=bca0528683dae7047255f1bddc4714ee187557e9",
+      "url": "https://www.vinted.pt/items/11314941214-prince-of-persia-two-thrones-gamecube-hol-complet",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 9
+      }
+    },
+    {
+      "id": "11314819605",
+      "title": "MX Superfly Gamecube Complet",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02225_KXY4XgyZcgFmLFbS5S19oncT/310x430/489880da.webp?s=d6b796addbe5ea1d73fdd322543900ce62a3d1e3",
+      "url": "https://www.vinted.pt/items/11314819605-mx-superfly-gamecube-complet",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 18
       }
     },
     {
@@ -9231,7 +9480,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -9273,7 +9522,7 @@
         "sourceIndex": 119
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -9314,7 +9563,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -9355,7 +9604,7 @@
         "sourceIndex": 124
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -9396,7 +9645,7 @@
         "sourceIndex": 242
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -9437,7 +9686,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -9478,7 +9727,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 7
+        "deferredRuns": 8
       }
     },
     {
@@ -9519,7 +9768,7 @@
         "sourceIndex": 376
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -9560,7 +9809,7 @@
         "sourceIndex": 173
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -9600,7 +9849,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -9641,7 +9890,7 @@
         "sourceIndex": 62
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -9683,7 +9932,7 @@
         "sourceIndex": 112
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -9724,7 +9973,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -9765,7 +10014,7 @@
         "sourceIndex": 318
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -9806,7 +10055,7 @@
         "sourceIndex": 152
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -9847,7 +10096,7 @@
         "sourceIndex": 212
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -9888,7 +10137,7 @@
         "sourceIndex": 281
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -9929,7 +10178,7 @@
         "sourceIndex": 316
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -9970,7 +10219,7 @@
         "sourceIndex": 49
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -10011,7 +10260,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -10052,7 +10301,7 @@
         "sourceIndex": 99
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -10093,7 +10342,7 @@
         "sourceIndex": 100
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -10134,7 +10383,7 @@
         "sourceIndex": 103
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -10175,7 +10424,7 @@
         "sourceIndex": 309
       },
       "_reviewQueue": {
-        "deferredRuns": 34
+        "deferredRuns": 35
       }
     },
     {
@@ -10216,7 +10465,7 @@
         "sourceIndex": 144
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -10257,7 +10506,7 @@
         "sourceIndex": 165
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -10298,7 +10547,7 @@
         "sourceIndex": 166
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -10338,7 +10587,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 60
+        "deferredRuns": 61
       }
     },
     {
@@ -10378,7 +10627,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -10418,7 +10667,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -10459,7 +10708,83 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
+      }
+    },
+    {
+      "id": "11314927567",
+      "title": "Jeu Naruto 4 Gamecube",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_01350_jsv1ngUFtWYKQkhCNCBui7n6/310x430/19c0414b.webp?s=cfd738e9bf4fdd02762ff9b1d940828186f582e8",
+      "url": "https://www.vinted.pt/items/11314927567-jeu-naruto-4-gamecube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 10
+      }
+    },
+    {
+      "id": "11314866879",
+      "title": "SX Superstar Nintendo Gamecube Allemand",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_024ed_ScidxG6mRCCMyavxPq9AFRPX/310x430/710c0c13.webp?s=86d11e7e020bd9b8aee2628f67ff6aab9b870d26",
+      "url": "https://www.vinted.pt/items/11314866879-sx-superstar-nintendo-gamecube-allemand",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 15
       }
     },
     {
@@ -10500,7 +10825,7 @@
         "sourceIndex": 151
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -10541,7 +10866,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -10581,7 +10906,7 @@
         "sourceIndex": 183
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -10622,7 +10947,7 @@
         "sourceIndex": 155
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -10662,7 +10987,7 @@
         "sourceIndex": 135
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -10702,7 +11027,7 @@
         "sourceIndex": 113
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -10743,7 +11068,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -10784,7 +11109,7 @@
         "sourceIndex": 135
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -10825,7 +11150,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 3
+        "deferredRuns": 4
       }
     },
     {
@@ -10866,7 +11191,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -10907,7 +11232,7 @@
         "sourceIndex": 169
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -10948,7 +11273,7 @@
         "sourceIndex": 221
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -10989,7 +11314,7 @@
         "sourceIndex": 193
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -11030,7 +11355,7 @@
         "sourceIndex": 267
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -11070,7 +11395,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 75
+        "deferredRuns": 76
       }
     },
     {
@@ -11111,7 +11436,7 @@
         "sourceIndex": 172
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -11152,7 +11477,7 @@
         "sourceIndex": 167
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -11193,7 +11518,44 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
+      }
+    },
+    {
+      "id": "11314955517",
+      "title": "Lot jeux game cube",
+      "price": "38.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_026cc_Y2ooZzWjYC4kVDFHGBCM61uy/310x430/0bc2bf76.webp?s=2caec684d5f9235240ce8fdf8a19298de14ba2a6",
+      "url": "https://www.vinted.pt/items/11314955517-lot-jeux-game-cube",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "Bundle/lot signal in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 7
       }
     },
     {
@@ -11234,7 +11596,7 @@
         "sourceIndex": 192
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -11276,7 +11638,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 6
+        "deferredRuns": 7
       }
     },
     {
@@ -11318,7 +11680,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 6
+        "deferredRuns": 7
       }
     },
     {
@@ -11359,7 +11721,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -11400,7 +11762,7 @@
         "sourceIndex": 155
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -11441,7 +11803,7 @@
         "sourceIndex": 154
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -11480,7 +11842,7 @@
         "sourceIndex": 29
       },
       "_reviewQueue": {
-        "deferredRuns": 12
+        "deferredRuns": 13
       }
     },
     {
@@ -11519,7 +11881,7 @@
         "sourceIndex": 141
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -11558,7 +11920,7 @@
         "sourceIndex": 145
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -11597,7 +11959,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -11636,7 +11998,7 @@
         "sourceIndex": 278
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -11675,7 +12037,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -11714,7 +12076,7 @@
         "sourceIndex": 60
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -11754,7 +12116,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 175
+        "deferredRuns": 176
       }
     },
     {
@@ -11793,7 +12155,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -11832,7 +12194,7 @@
         "sourceIndex": 167
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -11871,7 +12233,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -11910,7 +12272,43 @@
         "sourceIndex": 149
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
+      }
+    },
+    {
+      "id": "11314917804",
+      "title": "Évolution Skate Boarding Game cube complet",
+      "price": "22.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00d19_R6J1Bphs55Dss7aeDaMPqpj1/310x430/bf3b755d.webp?s=033a34143ce31eb0d8283bd13cf27c5e21f845da",
+      "url": "https://www.vinted.pt/items/11314917804-evolution-skate-boarding-game-cube-complet",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GameCube"
+      ],
+      "triage": {
+        "category": "gamecube",
+        "label": "GameCube",
+        "platform": "GameCube",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GameCube is explicit in title",
+          "GameCube is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 11
       }
     },
     {
@@ -11949,7 +12347,7 @@
         "sourceIndex": 259
       },
       "_reviewQueue": {
-        "deferredRuns": 15
+        "deferredRuns": 16
       }
     },
     {
@@ -11988,7 +12386,7 @@
         "sourceIndex": 155
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -12027,7 +12425,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -12066,7 +12464,7 @@
         "sourceIndex": 167
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -12108,7 +12506,7 @@
         "sourceIndex": 151
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -12147,7 +12545,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -12186,7 +12584,7 @@
         "sourceIndex": 105
       },
       "_reviewQueue": {
-        "deferredRuns": 16
+        "deferredRuns": 17
       }
     },
     {
@@ -12225,7 +12623,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -12266,7 +12664,7 @@
         "sourceIndex": 110
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -12307,7 +12705,7 @@
         "sourceIndex": 111
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -12346,7 +12744,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12385,7 +12783,7 @@
         "sourceIndex": 97
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -12424,7 +12822,7 @@
         "sourceIndex": 248
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -12463,7 +12861,7 @@
         "sourceIndex": 320
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -12502,7 +12900,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -12541,7 +12939,7 @@
         "sourceIndex": 110
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -12580,7 +12978,7 @@
         "sourceIndex": 396
       },
       "_reviewQueue": {
-        "deferredRuns": 43
+        "deferredRuns": 44
       }
     },
     {
@@ -12619,7 +13017,7 @@
         "sourceIndex": 174
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -12658,7 +13056,7 @@
         "sourceIndex": 162
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -12697,7 +13095,7 @@
         "sourceIndex": 170
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -12738,7 +13136,7 @@
         "sourceIndex": 156
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -12777,7 +13175,7 @@
         "sourceIndex": 117
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -12816,7 +13214,7 @@
         "sourceIndex": 295
       },
       "_reviewQueue": {
-        "deferredRuns": 55
+        "deferredRuns": 56
       }
     },
     {
@@ -12855,355 +13253,10 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 4
-      }
-    },
-    {
-      "id": "11312546682",
-      "title": "Nintendo GameCube Mario smach Football",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_01210_KRSPkG6xmZ8EYoNkEQgcUsBB/310x430/72dd0ba7.webp?s=7b6dbc70fef420d517523fd45a019c2320d9ad13",
-      "url": "https://www.vinted.pt/items/11312546682-nintendo-gamecube-mario-smach-football",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 54
-      },
-      "_reviewQueue": {
-        "deferredRuns": 4
-      }
-    },
-    {
-      "id": "11313932638",
-      "title": "Tetris worlds Nintendo gamecube",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00a8c_z9r84vLmZw4Rr4anVWsR4utq/310x430/969b4a75.webp?s=01e60de3dbe86b748c51473feef5d432e95e732e",
-      "url": "https://www.vinted.pt/items/11313932638-tetris-worlds-nintendo-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 7
-      },
-      "_reviewQueue": {
-        "deferredRuns": 2
-      }
-    },
-    {
-      "id": "11314283601",
-      "title": "Final fantasy crystal chronicles Nintendo gamecube",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_0180e_7L6zPTWqBJvNqxBwgMjS8KUq/310x430/0c95792a.webp?s=e71b4392ecd9b72a0074c09c962c53b1d454c034",
-      "url": "https://www.vinted.pt/items/11314283601-final-fantasy-crystal-chronicles-nintendo-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 3
-      },
-      "_reviewQueue": {
-        "deferredRuns": 1
-      }
-    },
-    {
-      "id": "11314081459",
-      "title": "Jeu gamecube pal/fr NBA street vol 2",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_020fa_mjATgFbhTy3atcaZ5Z4Xy3u8/310x430/ff86219f.webp?s=2d9ae6b9a91ae2a2d4da33dac5fc467cef897630",
-      "url": "https://www.vinted.pt/items/11314081459-jeu-gamecube-palfr-nba-street-vol-2",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 25
-      },
-      "_reviewQueue": {
-        "deferredRuns": 1
-      }
-    },
-    {
-      "id": "11314642769",
-      "title": "GameCube - Spider-Man",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01a49_D2w9GiqfPUfdheK8zNcHtx7j/310x430/d7df3d59.webp?s=bb495711a904bf123f9d01c3ba106c444ad36cd5",
-      "url": "https://www.vinted.pt/items/11314642769-gamecube-spider-man",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 0
-      }
-    },
-    {
-      "id": "11314506716",
-      "title": "Jeu Nintendo Gamecube - 007",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01555_YKtfTzqEvpGE4NZrtRvc1wZS/310x430/f59b613f.webp?s=7be806cfb278f141d247d11ab5d2709e6130e0cb",
-      "url": "https://www.vinted.pt/items/11314506716-jeu-nintendo-gamecube-007",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 11
-      }
-    },
-    {
-      "id": "11311942864",
-      "title": "DK Bongo Gamecube",
-      "price": "26.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_010c0_WWz6VNaoD9Y4djUPnvchBYmk/310x430/04fbaaa0.webp?s=a7f97ff5ede18ddd45ce967746d31c8dfe572d35",
-      "url": "https://www.vinted.pt/items/11311942864-dk-bongo-gamecube",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 58
-      },
-      "_reviewQueue": {
-        "deferredRuns": 4
-      }
-    },
-    {
-      "id": "11295681522",
-      "title": "Rayman 3 sur Gamecube complet - FR / ES",
-      "price": "27.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_009ac_QCP3g5hkenPtrKAyPNhaXwdu/310x430/1b3c50f2.webp?s=3db2cbb1cdc57a5c627963893cf742a281cb6bd3",
-      "url": "https://www.vinted.pt/items/11295681522-rayman-3-sur-gamecube-complet-fr-es",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 157
-      },
-      "_reviewQueue": {
-        "deferredRuns": 52
-      }
-    },
-    {
-      "id": "11295641499",
-      "title": "Mario Kart Double Dash disco + Custodia e manuale Super Mario Sunshine GameCube gioco vintage",
-      "price": "28.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_004b9_SLraMb79zvdiRHSRWMHnTysV/310x430/5787c737.webp?s=1a98065647a29986bca7eb5cee311c2fc0301dbf",
-      "url": "https://www.vinted.pt/items/11295641499-mario-kart-double-dash-disco-custodia-e-manuale-super-mario-sunshine-gamecube-gioco-vintage",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GameCube"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 162
-      },
-      "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 5
       }
     }
   ],
   "errors": [],
-  "generationId": "2533ec9d-c65d-4103-830c-5c5485cdfe15"
+  "generationId": "d21ea102-997a-4859-a046-899ba7886d06"
 }
