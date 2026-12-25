@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T13:24:06.884Z",
-    "sourceReviewGeneratedAt": "2026-12-25T13:22:45.065Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T13:21:27.882Z",
+    "generatedAt": "2026-12-25T14:24:16.360Z",
+    "sourceReviewGeneratedAt": "2026-12-25T14:23:21.683Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T14:21:37.056Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 86,
-    "visualInputCount": 87,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 142,
+    "visualInputCount": 142,
     "enabled": true,
-    "eligibleCount": 87,
+    "eligibleCount": 142,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 11,
-      "ps1-ps2": 72,
-      "bundle": 4,
+      "ps1-ps2": 123,
+      "bundle": 8,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 3,
+      "gamecube": 3,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 9,
-      "ps1-ps2": 69,
-      "bundle": 3,
+      "gamecube": 8,
+      "ps1-ps2": 121,
+      "bundle": 7,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 81,
+    "deferredByBudget": 136,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,57 +56,89 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11313634098",
-      "title": "console nintendo gamecube grise avec jeu phantasy star online episode 1 et 2",
-      "price": "70.00",
+      "listingId": "11313797242",
+      "title": "Lot divers notices ps1",
+      "price": "3.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11313797242-lot-divers-notices-ps1",
+      "components": [],
+      "risks": [
+        {
+          "type": "packaging-only",
+          "label": "PS1 Manuals and Inserts Lot",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "140ba06030f00e8a0030e030a685120413eb20fdfccca14da3fc54f614314772"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11313802444",
+      "title": "2 cartes mémoires GameCube",
+      "price": "10.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11313634098-console-nintendo-gamecube-grise-avec-jeu-phantasy-star-online-episode-1-et-2",
+      "url": "https://www.vinted.pt/items/11313802444-2-cartes-memoires-gamecube",
       "components": [
         {
-          "label": "Nintendo GameCube Console (Platinum)",
-          "type": "console",
+          "label": "Gamester 8MB GameCube Memory Card",
+          "type": "accessory",
           "platform": "GameCube",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Phantasy Star Online Episode I & II",
-          "type": "game",
+          "label": "Logic3 GameCube Memory Card",
+          "type": "accessory",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -119,29 +151,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console (Platinum)",
+            "title": "Gamester 8MB GameCube Memory Card",
             "platform": "GameCube",
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Phantasy Star Online Episode I & II",
+            "title": "Logic3 GameCube Memory Card",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -155,13 +186,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 35,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -170,7 +201,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -183,34 +214,22 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "db375dff9ca76cbed5fe5ce9b943a9c0609c67c36e65eb3b496a486c6deb584d"
+      "visualInputFingerprint": "c277b3c1013c584089b15debe397b7bfc1fbdcc7865b25078e32969f6e3514a7"
     },
     {
       "source": "vinted",
-      "listingId": "11313651331",
-      "title": "Lot Forbidden Siren 1 & 2 - PlayStation 2 (PS2) - Complets PAL FR",
-      "price": "160.00",
+      "listingId": "11298901915",
+      "title": "Splinter Cell Exclusive Collection – PS2",
+      "price": "39.99",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11313651331-lot-forbidden-siren-1-2-playstation-2-ps2-complets-pal-fr",
+      "url": "https://www.vinted.pt/items/11298901915",
       "components": [
         {
-          "label": "Forbidden Siren",
+          "label": "Tom Clancy's Splinter Cell Trilogy: Exclusive Collection",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Forbidden Siren 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "edition": "Exclusive Collection",
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -221,26 +240,13 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Forbidden Siren",
+            "title": "Tom Clancy's Splinter Cell Trilogy: Exclusive Collection",
             "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Forbidden Siren 2",
-            "platform": "PS2",
+            "edition": "Exclusive Collection",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -253,20 +259,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 160,
+        "effectiveListingPrice": 39.99,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 80,
+          "bundleUnitPrice": 39.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -275,15 +285,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 160,
+            "listingWideAskingPrice": 39.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d8f1f903e529ac304a83e9e17d8eb58d27fd62ac8e446a463fdaaed62035158e"
+      "visualInputFingerprint": "86dabe8843f95fb83f8cabd834c59e9ed5ac64835e10cbca48583b5ebe5f92a7"
     }
   ]
 }
