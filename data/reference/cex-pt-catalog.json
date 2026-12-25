@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T13:44:55.026Z",
+  "generatedAt": "2026-12-25T17:45:00.239Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -130887,11 +130887,10 @@
       "sellPrice": 48,
       "cashPrice": 21,
       "exchangePrice": 27,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Algarve"
@@ -470467,15 +470466,10 @@
       "sellPrice": 42,
       "cashPrice": 10,
       "exchangePrice": 15,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Alegro Sintra"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
     },
     {
@@ -533783,11 +533777,10 @@
       "sellPrice": 32,
       "cashPrice": 14,
       "exchangePrice": 18,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Madeira Shopping"
@@ -631452,7 +631445,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Aveiro",
         "Barra Shopping",
         "Centro Vasco Da Gama",
@@ -642153,7 +642145,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Centro Vasco Da Gama",
         "La Vie Funchal",
         "Loures Shopping"
@@ -642784,7 +642775,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Centro Vasco Da Gama",
         "Estacao Viana",
         "Forum Algarve",
@@ -655291,7 +655281,6 @@
       "stores": [
         "Alegro Sintra",
         "Avenida Sao Joao Da Madeira",
-        "Barra Shopping",
         "Barreiro B Planet",
         "Braga Avenida Central",
         "Centro Vasco Da Gama",
@@ -735417,19 +735406,31 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-25T12:37:08.650Z",
+    "previousGeneratedAt": "2026-12-25T13:44:55.026Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 3,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 7,
+    "changedProductCount": 7,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "Game Boy|SGBOS308C",
+      "PS2|5030942049190",
+      "SNES|045496830489C"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "Game Boy|SGBOS308C",
+      "PS2|5030942049190",
+      "SNES|045496830489C",
+      "Switch|0045496423254",
+      "Switch|045496420642",
+      "Switch|045496424343",
+      "Switch|5030932123831"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T13:44:55.026Z",
+    "generatedAt": "2026-12-25T17:45:00.239Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5111,
+    "cexInStockCount": 5108,
     "cexReferenceCatalogCount": 16537,
     "cexCategoryStats": [
       {
@@ -346,29 +346,41 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-25T13:44:55.026Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T17:45:00.239Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-25T12:37:08.650Z",
+      "previousGeneratedAt": "2026-12-25T13:44:55.026Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 3,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 7,
+      "changedProductCount": 7,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "Game Boy|SGBOS308C",
+        "PS2|5030942049190",
+        "SNES|045496830489C"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "Game Boy|SGBOS308C",
+        "PS2|5030942049190",
+        "SNES|045496830489C",
+        "Switch|0045496423254",
+        "Switch|045496420642",
+        "Switch|045496424343",
+        "Switch|5030932123831"
+      ]
     },
-    "pricechartingLookups": 5111,
+    "pricechartingLookups": 5108,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3814,
-    "pricechartingLocalMatchCount": 3838,
-    "pricechartingLocalMissCount": 1273,
+    "pricechartingUsableCount": 3813,
+    "pricechartingLocalMatchCount": 3837,
+    "pricechartingLocalMissCount": 1271,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,104 +388,35 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-25T13:41:06.986Z",
+    "fxFetchedAt": "2026-12-25T17:41:08.351Z",
     "buyCount": 0,
-    "watchCount": 1,
+    "watchCount": 0,
     "alertCount": 0,
     "cexErrorCount": 0,
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 514,
-      "suppressionCount": 99,
-      "suppressedCount": 99,
+      "observationCount": 508,
+      "suppressionCount": 100,
+      "suppressedCount": 100,
       "suppressedNoComparableCount": 99,
-      "suppressedCheaperMarketplaceCount": 0,
+      "suppressedCheaperMarketplaceCount": 1,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-25T13:21:27.882Z",
-        "2026-12-25T13:21:29.533Z"
+        "2026-12-25T17:21:28.216Z",
+        "2026-12-25T17:21:29.882Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-25T11:26:36.497Z"
+        "2026-12-25T17:26:36.553Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
     }
   },
   "alerts": [],
-  "opportunities": [
-    {
-      "boxId": "5060138439672",
-      "boxName": "Yakuza 2",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 38,
-      "cashPrice": 17,
-      "exchangePrice": 22,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
-        "Forum Montijo",
-        "Almada Forum"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138439672",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Yakuza 2",
-        "lookupTitle": "Yakuza 2",
-        "title": "Yakuza 2",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/yakuza-2",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 39.92,
-        "cibUsd": 81.79,
-        "newUsd": 135.41,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 37.33,
-      "cibEur": 76.48,
-      "referenceEur": 76.48,
-      "referenceCondition": "CIB",
-      "gapEur": 38.48,
-      "discountPct": 50.3,
-      "looseGapEur": -0.67,
-      "looseDiscountPct": -1.8,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total"
-      ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 70,
-      "marketplaceMedian": 70,
-      "marketplaceP25": 70,
-      "priceChartingVsMarketRatio": 1.09,
-      "marketReferenceConfidence": "observed",
-      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
-      "marketplaceCoverageStatus": "verified",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": false,
-      "marketplaceActionable": true,
-      "comparableListingIds": [
-        "11313684833"
-      ],
-      "cheaperComparableListings": []
-    }
-  ],
+  "opportunities": [],
   "topDiscrepancies": [
     {
       "boxId": "SLEGPS2S997B",
@@ -2333,22 +2276,21 @@
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total"
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 70,
-      "marketplaceMedian": 70,
-      "marketplaceP25": 70,
-      "priceChartingVsMarketRatio": 1.09,
-      "marketReferenceConfidence": "observed",
-      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
-      "marketplaceCoverageStatus": "verified",
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
       "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": false,
-      "marketplaceActionable": true,
-      "comparableListingIds": [
-        "11313684833"
-      ],
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
       "cheaperComparableListings": []
     },
     {
@@ -2913,21 +2855,32 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 65,
+      "marketplaceMedian": 65,
+      "marketplaceP25": 65,
+      "priceChartingVsMarketRatio": 1.57,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11314071911"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11314071911",
+          "title": "Doshin the giant Nintendo gamecube",
+          "price": 65,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
+        }
+      ]
     },
     {
       "boxId": "SPS1G631B",
@@ -5193,21 +5146,22 @@
       "volumeAnnual": null,
       "verdict": "PASS",
       "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "gap depende de CIB; CeX não garante manual/completude total"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
+      "activeComparableCount": 1,
+      "marketplaceFloor": 230,
+      "marketplaceMedian": 230,
+      "marketplaceP25": 230,
+      "priceChartingVsMarketRatio": 0.79,
+      "marketReferenceConfidence": "observed",
+      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
+      "marketplaceCoverageStatus": "verified",
       "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
+      "blockAutomatedPromotion": false,
+      "marketplaceActionable": true,
+      "comparableListingIds": [
+        "11314246343"
+      ],
       "cheaperComparableListings": []
     },
     {
@@ -8632,11 +8586,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
@@ -9474,6 +9423,11 @@
     {
       "boxId": "4020628694920",
       "boxName": "Big Rumble Boxing - Creed Champions",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4012927087121",
+      "boxName": "Metal Gear Solid: Master Collection Vol. 2",
       "platform": "Switch"
     }
   ],
@@ -13953,6 +13907,73 @@
       "cheaperComparableListings": []
     },
     {
+      "boxId": "5060138439672",
+      "boxName": "Yakuza 2",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 38,
+      "cashPrice": 17,
+      "exchangePrice": 22,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Oeiras Parque",
+        "Avenida Sao Joao Da Madeira",
+        "Forum Montijo",
+        "Almada Forum"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138439672",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Yakuza 2",
+        "lookupTitle": "Yakuza 2",
+        "title": "Yakuza 2",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/yakuza-2",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 39.92,
+        "cibUsd": 81.79,
+        "newUsd": 135.41,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 37.33,
+      "cibEur": 76.48,
+      "referenceEur": 76.48,
+      "referenceCondition": "CIB",
+      "gapEur": 38.48,
+      "discountPct": 50.3,
+      "looseGapEur": -0.67,
+      "looseDiscountPct": -1.8,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
       "boxId": "8436016711616",
       "boxName": "Beholgar",
       "platform": "Switch",
@@ -14258,21 +14279,32 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 65,
+      "marketplaceMedian": 65,
+      "marketplaceP25": 65,
+      "priceChartingVsMarketRatio": 1.57,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11314071911"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11314071911",
+          "title": "Doshin the giant Nintendo gamecube",
+          "price": 65,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
+        }
+      ]
     },
     {
       "boxId": "5061078711040",
@@ -15914,5 +15946,18 @@
       "cheaperComparableListings": []
     }
   ],
-  "marketplaceAlternatives": []
+  "marketplaceAlternatives": [
+    {
+      "cexBoxId": "SLEGGCS077B",
+      "cexTarget": "Doshin The Giant, + Manual, Caixa",
+      "platform": "GameCube",
+      "cexPrice": 70,
+      "source": "vinted",
+      "id": "11314071911",
+      "title": "Doshin the giant Nintendo gamecube",
+      "price": 65,
+      "currency": "EUR",
+      "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
+    }
+  ]
 }
