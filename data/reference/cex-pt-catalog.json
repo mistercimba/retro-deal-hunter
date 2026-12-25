@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T21:44:51.658Z",
+  "generatedAt": "2026-12-25T01:44:57.926Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -607811,15 +607811,10 @@
       "sellPrice": 4,
       "cashPrice": 0.9,
       "exchangePrice": 1.5,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Alegro Sintra"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=8436566142045"
     },
     {
@@ -637856,6 +637851,7 @@
       ],
       "stores": [
         "Aveiro",
+        "Barra Shopping",
         "Centro Vasco Da Gama",
         "Forum Coimbra",
         "Forum Madeira",
@@ -642346,15 +642342,10 @@
       "sellPrice": 18,
       "cashPrice": 8,
       "exchangePrice": 10,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Braga Avenida Central"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4260650743597"
     },
     {
@@ -735432,19 +735423,26 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-24T19:42:57.613Z",
+    "previousGeneratedAt": "2026-12-24T21:44:51.658Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 3,
+    "changedProductCount": 3,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "Switch|4260650743597",
+      "Switch|8436566142045"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "Switch|0045496429614",
+      "Switch|4260650743597",
+      "Switch|8436566142045"
+    ]
   }
 }

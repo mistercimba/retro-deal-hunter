@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-24T21:44:53.122Z",
-    "catalogGeneratedAt": "2026-12-24T21:44:51.658Z",
+    "generatedAt": "2026-12-25T01:44:59.474Z",
+    "catalogGeneratedAt": "2026-12-25T01:44:57.926Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5115,
+    "currentOnlineCount": 5113,
     "trackedProductCount": 16543,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4260650743597",
+      "at": "2026-12-25T01:44:59.474Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4260650743597",
+      "boxName": "Pocky & Rocky Reshined",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4260650743597"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|8436566142045",
+      "at": "2026-12-25T01:44:59.474Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "8436566142045",
+      "boxName": "Do Not Feed The Monkeys",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8436566142045"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T21:44:51.658Z",
+    "generatedAt": "2026-12-25T01:44:57.926Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5115,
+    "cexInStockCount": 5113,
     "cexReferenceCatalogCount": 16537,
     "cexCategoryStats": [
       {
@@ -346,29 +346,36 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-24T21:44:51.658Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T01:44:57.926Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-24T19:42:57.613Z",
+      "previousGeneratedAt": "2026-12-24T21:44:51.658Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 2,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 3,
+      "changedProductCount": 3,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "Switch|4260650743597",
+        "Switch|8436566142045"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "Switch|0045496429614",
+        "Switch|4260650743597",
+        "Switch|8436566142045"
+      ]
     },
-    "pricechartingLookups": 5115,
+    "pricechartingLookups": 5113,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3818,
-    "pricechartingLocalMatchCount": 3842,
-    "pricechartingLocalMissCount": 1273,
+    "pricechartingUsableCount": 3817,
+    "pricechartingLocalMatchCount": 3841,
+    "pricechartingLocalMissCount": 1272,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,7 +383,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-24T21:41:01.711Z",
+    "fxFetchedAt": "2026-12-25T01:41:02.643Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +391,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 560,
+      "observationCount": 625,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -393,11 +400,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-24T21:21:14.248Z",
-        "2026-12-24T21:21:15.711Z"
+        "2026-12-24T23:21:30.347Z",
+        "2026-12-24T23:21:32.357Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-24T20:26:43.434Z"
+        "2026-12-24T23:26:05.711Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -5462,70 +5469,6 @@
       "cheaperComparableListings": []
     },
     {
-      "boxId": "8436566142045",
-      "boxName": "Do Not Feed The Monkeys",
-      "platform": "Switch",
-      "categoryName": "Switch Jogos",
-      "sellPrice": 4,
-      "cashPrice": 0.9,
-      "exchangePrice": 1.5,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Alegro Sintra"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8436566142045",
-      "pricecharting": {
-        "platform": "Switch",
-        "queryTitle": "Do Not Feed The Monkeys",
-        "lookupTitle": "Do Not Feed The Monkeys",
-        "title": "Do Not Feed The Monkeys",
-        "url": "https://www.pricecharting.com/game/pal-nintendo-switch/do-not-feed-the-monkeys",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": null,
-        "cibUsd": 25.7,
-        "newUsd": 33,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": null,
-      "cibEur": 24.03,
-      "referenceEur": 24.03,
-      "referenceCondition": "CIB",
-      "gapEur": 20.03,
-      "discountPct": 83.4,
-      "looseGapEur": null,
-      "looseDiscountPct": null,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
       "boxId": "810023038528",
       "boxName": "Legend of Nayuta, The: Boundless Trails (Sem DLC)",
       "platform": "Switch",
@@ -6879,6 +6822,79 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "5026555306713",
+      "boxName": "Grand Theft Auto: Vice City Stories",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 25,
+      "cashPrice": 6,
+      "exchangePrice": 9,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Braga Avenida Central",
+        "Estacao Viana",
+        "Alegro Sintra",
+        "Guimaraes Shopping",
+        "Almada Forum",
+        "Avenida Sao Joao Da Madeira",
+        "Forum Madeira",
+        "Aqua Portimao Shopping Centre",
+        "Glicínias Plaza",
+        "Vila Nova de Gaia Republica"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555306713",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Grand Theft Auto: Vice City Stories",
+        "lookupTitle": "Grand Theft Auto: Vice City Stories",
+        "title": "Grand Theft Auto Vice City Stories",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/grand-theft-auto-vice-city-stories",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 28.68,
+        "cibUsd": 44.84,
+        "newUsd": 95.9,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 26.82,
+      "cibEur": 41.93,
+      "referenceEur": 41.93,
+      "referenceCondition": "CIB",
+      "gapEur": 16.93,
+      "discountPct": 40.4,
+      "looseGapEur": 1.82,
+      "looseDiscountPct": 6.8,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
         "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
       "activeComparableCount": 0,
@@ -8843,11 +8859,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "4260650743597",
-      "boxName": "Pocky & Rocky Reshined",
-      "platform": "Switch"
-    },
-    {
       "boxId": "4020628639525",
       "boxName": "Let's Sing 2023 (Solo Jogo)",
       "platform": "Switch"
@@ -9395,6 +9406,11 @@
     {
       "boxId": "4020628694920",
       "boxName": "Big Rumble Boxing - Creed Champions",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4012927087121",
+      "boxName": "Metal Gear Solid: Master Collection Vol. 2",
       "platform": "Switch"
     }
   ],
