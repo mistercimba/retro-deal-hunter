@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-25T11:24:33.246Z
+Generated: 2026-12-25T11:35:23.208Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 5; selected 5; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 22; selected 22; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -96,6 +96,12 @@ Reconciled: eligible true; selected true; deferred true
 | [V-Rally 4, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/v-rally-4-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gd.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
 | [MX vs ATV all out, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mx-vs-atv-all-out-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gz.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
 | [Monster Energy Supercross, PS4 PlayStation 4 ( aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/monster-energy-supercross-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Ha.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
+| [Call of Duty modern warfare, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/call-of-duty-modern-warfare-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJKlCn.html) | PS1/PS2, High Priority | 2026-12-03T08:25:05.093Z | 2026-12-25T11:31:10.516Z | 531.102 | 175 | Pass | detail-queue-capacity |
+| [MX vs ATV supercross encore, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mx-vs-atv-supercross-encore-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJKlCP.html) | PS1/PS2, High Priority | 2026-12-03T08:25:05.093Z | 2026-12-25T11:31:10.516Z | 531.102 | 175 | Pass | detail-queue-capacity |
+| [F1 2021, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3](https://www.olx.pt/d/anuncio/f1-2021-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJKlDi.html) | PS1/PS2, High Priority | 2026-12-03T08:25:05.093Z | 2026-12-25T11:31:10.516Z | 531.102 | 175 | Pass | detail-queue-capacity |
+| [MXGP 3, PS4 PlayStation 4 ( aceito retoma de jogos PS1 PS2 e PS3 do meu interesse](https://www.olx.pt/d/anuncio/mxgp-3-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-do-meu-interesse-IDJKlEl.html) | PS1/PS2, High Priority | 2026-12-03T08:25:05.093Z | 2026-12-25T11:31:10.516Z | 531.102 | 175 | Pass | detail-queue-capacity |
+| [6 Manuais jogos Playstation 2 PS2](https://www.olx.pt/d/anuncio/6-manuais-jogos-playstation-2-ps2-IDJbNb2.html) | PS1/PS2, High Priority | 2026-12-03T11:25:05.073Z | 2026-12-25T11:31:10.516Z | 528.102 | 174 | Pass | detail-queue-capacity |
+| [[Playstation 2] Diversos Jogos](https://www.olx.pt/d/anuncio/playstation-2-diversos-jogos-IDJ1RcN.html) | PS1/PS2, High Priority | 2026-12-06T14:25:40.220Z | 2026-12-25T11:31:10.516Z | 453.092 | 150 | Pass | detail-queue-capacity |
 | [5 Jogos Wii.](https://www.olx.pt/d/anuncio/5-jogos-wii-IDJDTMz.html) | Bundles, High Priority | 2026-10-12T20:26:55.292Z | 2026-11-11T23:30:28.322Z | 723.059 | 104 | Pass | detail-queue-capacity |
 | [Vendo Nintendo Wii + 2 Comandos+ 2 jogos](https://www.olx.pt/d/anuncio/vendo-nintendo-wii-2-comandos-2-jogos-IDJCElX.html) | Bundles, High Priority | 2026-10-07T02:43:58.880Z | 2026-11-06T03:49:30.523Z | 721.092 | 91 | — | detail-queue-capacity |
 | [Lote jogos carros ps2 com volante](https://www.olx.pt/d/anuncio/lote-jogos-carros-ps2-com-volante-IDJ8h57.html) | PS1/PS2, Bundles, High Priority | 2026-09-15T09:35:24.292Z | 2026-09-30T23:29:15.626Z | 373.898 | 88 | — | detail-queue-capacity |
@@ -382,9 +388,9 @@ Reconciled: eligible true; selected true; deferred true
 | [The Legend of Zelda: Link's Awakening](https://www.olx.pt/d/anuncio/the-legend-of-zelda-links-awakening-IDJHXeK.html) | Zelda, High Priority | 2026-11-12T17:24:31.435Z | 2026-11-12T23:33:11.187Z | 6.144 | 1 | Pass | detail-queue-capacity |
 | [Zelda Ocarina of Time Switch 2](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-switch-2-IDJHV9I.html) | Zelda, High Priority | 2026-11-12T17:24:31.435Z | 2026-11-12T23:33:11.187Z | 6.144 | 1 | Pass | detail-queue-capacity |
 | [Lote de Comandos PS2](https://www.olx.pt/d/anuncio/lote-de-comandos-ps2-IDJHVCK.html) | PS1/PS2, Bundles, High Priority | 2026-11-12T17:24:31.435Z | 2026-11-12T23:33:11.187Z | 6.144 | 1 | Pass | detail-queue-capacity |
-| [Lote 4 Jogos PS2 WWE SmackDown / vs Raw (Apenas Discos)](https://www.olx.pt/d/anuncio/lote-4-jogos-ps2-wwe-smackdown-vs-raw-apenas-discos-IDJFjxs.html) | PS1/PS2, Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | — | detail-queue-capacity |
 | [Jogo The Legend of Zelda totk](https://www.olx.pt/d/anuncio/jogo-the-legend-of-zelda-totk-IDJFnXz.html) | Zelda, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | Pass | detail-queue-capacity |
 | [Lote de jogos Nintendo DS](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-ds-IDJFmCr.html) | Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | Pass | detail-queue-capacity |
+| [Lote 4 Jogos PS2 WWE SmackDown / vs Raw (Apenas Discos)](https://www.olx.pt/d/anuncio/lote-4-jogos-ps2-wwe-smackdown-vs-raw-apenas-discos-IDJFjxs.html) | PS1/PS2, Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | — | detail-queue-capacity |
 | [Zelda tears of the kingdom](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJFrwf.html) | Zelda, High Priority | 2026-10-25T23:24:00.032Z | 2026-10-26T05:32:32.089Z | 6.142 | 1 | Pass | detail-queue-capacity |
 | [2 Jogos de Ténis para a Super Nintendo (SNES)](https://www.olx.pt/d/anuncio/2-jogos-de-tnis-para-a-super-nintendo-snes-IDFFc4e.html) | Bundles, High Priority | 2026-09-24T11:24:03.343Z | 2026-09-24T17:32:16.629Z | 6.137 | 1 | — | detail-queue-capacity |
 | [5 Jogos Hockey NHL e Golf Super Nintendo SNES](https://www.olx.pt/d/anuncio/5-jogos-hockey-nhl-e-golf-super-nintendo-snes-IDISyw0.html) | Bundles, High Priority | 2026-09-24T11:24:03.343Z | 2026-09-24T17:32:16.629Z | 6.137 | 1 | — | detail-queue-capacity |
@@ -627,33 +633,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 10
+- **Current post-deploy instrumented rows:** 10
 - **Persisted snapshot/history rows considered:** 1459
-- **Known timing timelines (historical + rigorous):** 1065
+- **Known timing timelines (historical + rigorous):** 1075
 - **Excluded pre-deploy timing timelines:** 70
-- **Unique post-deploy instrumented timelines:** 995
+- **Unique post-deploy instrumented timelines:** 1005
 - **Complete T0 → T4 timelines:** 117 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 995 | 117 | 25.1% | 1293.106 | 1859.535 |
-| High Priority | 847 | 85 | 27.9% | 597.105 | 597.16 |
+| All eligible | 1005 | 117 | 24.9% | 1245.111 | 1850.502 |
+| High Priority | 853 | 85 | 27.7% | 597.105 | 597.16 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 220 | 71 | 58.6% | 6.144 | 12.167 |
 | GameCube | 10 | 1 | 30.0% | 1530.14 | 1850.502 |
-| PS1/PS2 | 322 | 0 | 16.5% | 1098.096 | 2218.929 |
+| PS1/PS2 | 328 | 0 | 16.2% | 1098.096 | 2196.121 |
 | Bundles | 573 | 16 | 20.2% | 378.1 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 22
+- **selected_total:** 22
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 19
+- **fresh_unattempted_selected:** 19
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -670,24 +676,24 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** 0
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.1364
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 5 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 21 | 0.05 | 0.06 | 0.06 | 0.06 |
+| queue_to_first_valuation_attempt | 22 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 117 | 3.29 | 24.64 | 213.19 | 2130.18 |
 | discovery_to_shortlist_watch_or_better | 23 | 6.14 | 24.2 | 45.14 | 2130.18 |
-| t0_to_t1_detail_selection | 995 | 6.13 | 66.11 | 1293.11 | 2374.91 |
-| t1_to_t2_detail_fetch | 995 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1005 | 6.13 | 68.04 | 1245.11 | 2374.91 |
+| t1_to_t2_detail_fetch | 1005 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 117 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 117 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 441 | 12.13 | 90.14 | 1859.54 | 2375 |
+| t0_to_t4_time_to_deal | 451 | 12.19 | 210.41 | 1850.5 | 2375 |
 
 ## PriceCharting backlog / debt
 
