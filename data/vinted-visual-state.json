@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T18:23:57.974Z",
+  "updatedAt": "2026-12-25T19:23:55.039Z",
   "items": {
     "4164907390": {
       "fingerprint": "75c43305bab2f7af2a07b64fd3ccad6e4f133a073d82d80ce739ee775ea7edf6",
@@ -105,6 +105,925 @@
       },
       "visualBundleParse": null,
       "blockingAutomatedValuation": true
+    },
+    "11315507020": {
+      "fingerprint": "635e12f7e66ef16da0f315d9c18dc5c2ffdd3a95de69d2501c4d304d70ada022",
+      "analyzedAt": "2026-12-25T19:23:55.037Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PlayStation 1 jeu de sang froid complet et neuf avec carte mémoire et étui collection gamer Noël.",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "44.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/02_02430_EX8GNgrTC3kkUZzFwrexjmvK/310x430/5b5d3a27.webp?s=ae7350384d77953d896a76a23826e9b09d9a780b"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "De Sang Froid",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Memory Card",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "De Sang Froid",
+        "visualPlatform": "PlayStation",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PlayStation 1 jeu de sang froid complet et neuf avec carte mémoire et étui collection gamer Noël.",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "De Sang Froid",
+          "visualPlatform": "PlayStation",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11315436445": {
+      "fingerprint": "9d402dab8071a2ecbdb98f5b3f4f5d4f60b693dae73cdc3534c65570586b1079",
+      "analyzedAt": "2026-12-25T19:23:48.058Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot démo ps1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "12.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/03_024d9_iV3F4XsTYk39WjCuM3916Djw/310x430/1852dce9.webp?s=479fa59ecb433ccbad071ca129018b96f39a99c3"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "PlayStation Le CD Demo Disc 23",
+            "platform": "PS1",
+            "edition": null,
+            "region": "FR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PlayStation Le CD Demo Disc",
+            "platform": "PS1",
+            "edition": null,
+            "region": "FR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PlayStation Le CD Demo Disc 16",
+            "platform": "PS1",
+            "edition": null,
+            "region": "FR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PlayStation Le CD Demo Disc 15",
+            "platform": "PS1",
+            "edition": null,
+            "region": "FR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "4 demo discs",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot démo ps1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation Le CD Demo Disc",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation Le CD Demo Disc 15",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation Le CD Demo Disc 16",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation Le CD Demo Disc 23",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11315563080": {
+      "fingerprint": "e3be229a7fe0d069bfc59e31a443ada567ae73bc78ed48ea048b60a579930c07",
+      "analyzedAt": "2026-12-25T19:23:40.486Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 2 Manettes sans fils avec leurs récepteurs pour Nintendo Gamecube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "150.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/02_010fc_rajdy1dK9jUh6LTaE2KHwE46/310x430/1048c343.webp?s=0e2eddd11ffe76041b24c5716fffe489eea2be51"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Nintendo GameCube WaveBird Wireless Controller with Receiver",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo GameCube WaveBird Wireless Controller with Receiver",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Lot of 2 WaveBird controllers and receivers",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 2 Manettes sans fils avec leurs récepteurs pour Nintendo Gamecube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": false
+    },
+    "11315637354": {
+      "fingerprint": "922f4f070f64bdba0fc0464acd589dbc873c0c254d1ebc0d7c18637db5e01002",
+      "analyzedAt": "2026-12-25T19:23:33.240Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Console Nintendo Wii modello RVL-001, solo Console più gioco Mario e Sonic Olympic Winter Games",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": "20.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_01646_nRUirzS6sgRcCqUmMJ7w83NE/310x430/884e3099.webp?s=2186b2383b604f885083866f4c40990af44c2da1"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Wii Console",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario & Sonic at the Olympic Winter Games",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Console Nintendo Wii modello RVL-001, solo Console più gioco Mario e Sonic Olympic Winter Games",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario & Sonic at the Olympic Winter Games",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11315426146": {
+      "fingerprint": "b2093df152f6ffa550198bfe6c70f31f99ee86cb496fe171ece10f3d6fd9b8e7",
+      "analyzedAt": "2026-12-25T19:23:28.167Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot ps1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "240.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/01_01e42_MXUpE6Qv392qbnqe1BvJ8qwu/310x430/02bed294.webp?s=fcd8f4641f4d6fa7e62caa42343f5eab761c4f48"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "PlayStation console",
+            "platform": "PS1",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Resident Evil 2",
+            "platform": "PS1",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wipeout",
+            "platform": "PS1",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot ps1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation console",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Resident Evil 2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wipeout",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 240,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 80,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 240,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11163074514": {
+      "fingerprint": "bdb9eb241faac4a138da5c2fc397819766ca62e7838cb5dccff7c087288ef40e",
+      "analyzedAt": "2026-12-25T19:23:20.842Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack dos mandos Bigben compatible Game cube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "17.00",
+        "currency": "EUR",
+        "description": "Pack dos mandos Bigben compatible Game cube - Lote de dos mandos Bigben compatibles con Game Cube , en color azul y negro.\n\nSe encuentran en relativamente buen estado, ideal para restaurar o coleccionar, ya que no funcionan. Si entiendes del tema son fáciles de arreglar. NO FUNCIONAN.\n\n#nintendo #retro #gamecube",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/02_02697_pGngsXY6Qo2hsbJ6S5uRUEJ2/f800/f08db608.webp?s=6bc1b7335497a332da219331d83e2cfb350fb100",
+          "https://images1.vinted.net/t/05_01e0e_HnSgXeg29xixF53wMs5koWCK/f800/9b040769.webp?s=77f3fbe81650653922622b6caca15df025bce3f0",
+          "https://images1.vinted.net/t/05_0089a_zt2tNRj7Ze4EDCUErPhCAk2F/f800/22cf4e78.webp?s=1df93e1b108c7569eb9ebe26a345ed6a9a2837ce",
+          "https://images1.vinted.net/t/05_00ad9_qj77XqtoruKtEXQRjH6Ub3r6/f800/24cf6b98.webp?s=8cc1379551ad7c7d0884e2ec83f9ed295d026731",
+          "https://images1.vinted.net/t/01_0264b_35qV1ztdraTda5dD2pkmeVz1/f800/8552aab6.webp?s=47f38401cb99cd0f564be76129a1981509068527",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/06_00679_eYQ6TxkaZ28qg7vks58JqcXw/f800/851fe9f2.webp?s=6075eb646026ca5c09d7e1313c32ab1ac35772bf",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.20-tvfo1f72cd.svg",
+          "https://images1.vinted.net/t/02_02697_pGngsXY6Qo2hsbJ6S5uRUEJ2/310x430/f08db608.webp?s=21da765edafcb05235b2951a7750ffd2e1c2030e"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Bigben Controller for GameCube (Black)",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Bigben Controller for GameCube (Blue)",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Two controllers total in lot",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack dos mandos Bigben compatible Game cube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pack dos mandos Bigben compatible Game cube - Lote de dos mandos Bigben compatibles con Game Cube , en color azul y negro.",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Se encuentran en relativamente buen estado, ideal para restaurar o coleccionar, ya que no funcionan. Si entiendes del tema son fáciles de arreglar. NO FUNCIONAN.",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "#nintendo #retro #gamecube",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Bigben Controller for GameCube (Black)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Bigben Controller for GameCube (Blue)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 17,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2941
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 17,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
     },
     "11315231733": {
       "fingerprint": "50a3ae3c9cca4bfddffc4c30d0763dc644e4a32ec038451df3128ffe28050f2f",
@@ -155516,146 +156435,6 @@
       },
       "blockingAutomatedValuation": false
     },
-    "11163074514": {
-      "fingerprint": "95f139cfd71e1aeb290fadb1f85a7067b96f04c1e47a2fe7ad378e489efb5d67",
-      "analyzedAt": "2026-12-12T07:23:07.064Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack dos mandos Bigben compatible Game cube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "17.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_02697_pGngsXY6Qo2hsbJ6S5uRUEJ2/310x430/f08db608.webp?s=21da765edafcb05235b2951a7750ffd2e1c2030e"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "Bigben Interactive GameCube Controller (Black)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Bigben Interactive GameCube Controller (Purple)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack dos mandos Bigben compatible Game cube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bigben Interactive GameCube Controller (Black)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Bigben Interactive GameCube Controller (Purple)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 17,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 8.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1176
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 17,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
     "11172919891": {
       "fingerprint": "e2ce9d48e06049c41cab8d8d01e6adc69d28471c12a6d73ed1695342d406d204",
       "analyzedAt": "2026-12-12T07:23:04.173Z",
@@ -250752,649 +251531,6 @@
             "listingWideAskingPrice": 33,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11074950310": {
-      "fingerprint": "14e6c829a7856199a64c71117654a3cb42ccc60e5496d376116dbde0431afc32",
-      "analyzedAt": "2026-12-03T19:23:57.391Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo GameCube + 48 games",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "110.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_01817_moBmYiiRRG5ccpCKhUnJ9fuS/310x430/db75b6cd.webp?s=54dd66c6e24cefc78597dd5e813b9ce7a5012f2c"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Power Supply and AV Cables",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo GameCube + 48 games",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply and AV Cables",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 110,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 36.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0273
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11075082948": {
-      "fingerprint": "3444eefeaba901b436c32d4feb90ddb50092cc1938a4e94219b1cc22f465311c",
-      "analyzedAt": "2026-12-03T19:23:38.370Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": "29.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/04_011b3_QYNqfURjaAu3dDnxVfHWLqeJ/310x430/0889c39e.webp?s=0544eb74894a9178172733546916b3f13b9661c4"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Nes Classic 150 Games",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": true,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "blockingAutomatedValuation": true
-    },
-    "11074431054": {
-      "fingerprint": "97d546bae14e71b5fc66907692ee8eb9d220ab4b529474c8c55d7d496a368e38",
-      "analyzedAt": "2026-12-03T18:23:02.996Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo GameCube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "50.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/04_00ccd_LGtgXhpupded1zUZ3o86Erb8/310x430/be700f73.webp?s=09f7ee0887cc6741584905ef73020566223500fd"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Nintendo GameCube Console",
-        "visualPlatform": "GameCube",
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo GameCube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": "Nintendo GameCube Console",
-          "visualPlatform": "GameCube",
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 50,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10952228068": {
-      "fingerprint": "e6fedcacda56a92c48e07b019f0defa0a08e68b92554b12049666d6967fccaff",
-      "analyzedAt": "2026-12-03T18:22:50.425Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jeux collection  Zelda game cube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "90.00",
-        "currency": "EUR",
-        "description": "Jeux collection  Zelda game cube - Je vends des jeux The Legend of Zelda sur GameCube, parfait pour les fans de la saga et les collectionneurs\nIls sont en très bon état, complets, fournis avec leurs notices\n\n- The Legend of Zelda Twilight princess complet : 140€\n- The Legend of Zelda The Windwaker (édition limitée deux disques) complet : 150€\n- The Legend of Zelda The Windwaker complet : 90€",
-        "images": [
-          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/01_0174f_gPJYPSHnvyDMCYs8cYQJFpJC/f800/69f1c79f.webp?s=dfdd1587af823236a509fbd4ab4bdfb97a5c0a75",
-          "https://images1.vinted.net/t/05_01d1a_AMz7xPNM6PhT9GhxwDovzA3N/f800/9b5c5f6e.webp?s=2ce2ec73a64a33866c71b7a79919c8d75940d790",
-          "https://images1.vinted.net/t/03_01a5d_8qwxKbSaTGTTH1Ji2D7os4jG/f800/69acdbb2.webp?s=74f5f395225cd0bc4d4d0d191e3283f9c7c93c2b",
-          "https://images1.vinted.net/t/05_025ae_VRiu9DXsmK3uhRtHx9VX1frA/f800/1b22c685.webp?s=f52552714462f39090ec404ac1ae2ac84b2a9075",
-          "https://images1.vinted.net/t/03_011ed_ahnQd2jYVzgdR7JNBKzjNpJ2/f800/1807c5f2.webp?s=a8fabeb061f7943798ee9df40e6e06eefcd75eff",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/02_005ac_z4xd6Zp7cAyUNYXYKpcGnjHG/f800/3760834e.webp?s=20a56633a501568b23c78cc82641dfe6a6105afd",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://images1.vinted.net/t/01_0174f_gPJYPSHnvyDMCYs8cYQJFpJC/310x430/69f1c79f.webp?s=276069cd8693f3373ca313ea61ed28e5b74b1745"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Twilight Princess",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jeux collection  Zelda game cube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Twilight Princess",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "per-item",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [
-          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 90,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": [
-            "component-specific-price"
-          ]
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "11074193581": {
-      "fingerprint": "1dcae5a8451643248798e11dea347fb8d6123c349129859ae7bcbb2f8e3a453b",
-      "analyzedAt": "2026-12-03T18:22:41.893Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda - NES avec boîte",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "125.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/06_0021a_PLfHSM5sbaWn6M5dQSsFFB28/310x430/83f2a7d1.webp?s=b33a8fbd761dde63daf9455366a4e8e3b91d3a94"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda",
-            "platform": "NES",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda",
-        "visualPlatform": "NES",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.95,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda - NES avec boîte",
-          "advertisedPlatform": "NES",
-          "visualTitle": "The Legend of Zelda",
-          "visualPlatform": "NES",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.95,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 125,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 125,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.008
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 125,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
           "negative": []
         }

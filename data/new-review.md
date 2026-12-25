@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T18:22:54.728Z
+Generated: 2026-12-25T19:23:16.061Z
 Detail provider: direct-browser
-New candidates received: 164
+New candidates received: 145
 Carried from previous queue: 299
-Review queue considered: 463
-Uncached candidates before retention: 462
+Review queue considered: 444
+Uncached candidates before retention: 443
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 162 (0 stale + 162 over capacity)
+Evicted by queue retention: 143 (0 stale + 143 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 2 jeux Nintendo game cube | 16.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux Nintendo game cube - Lot de 2 jeux Nintendo game cube les cd sont en tres bon etat | — | [Open on Vinted](https://www.vinted.pt/items/11275317762-lot-de-2-jeux-nintendo-game-cube) |
+| GameCube | Pack dos mandos Bigben compatible Game cube | 17.00 EUR | — | GameCube explicit/inferred in search listing | Pack dos mandos Bigben compatible Game cube - Lote de dos mandos Bigben compatibles con Game Cube , en color azul y negro. Se encuentran en relativamente buen estado, ideal para restaurar o coleccion… | — | [Open on Vinted](https://www.vinted.pt/items/11163074514-pack-dos-mandos-bigben-compatible-game-cube) |
 
 ## Deferred
 
-- Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -110,6 +109,7 @@ Terminal detail failures evicted: 0
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Bouton Reset Nintendo GameCube Original — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube FIFA Football 2004 Player's Choice complet notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Sim 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -121,6 +121,7 @@ Terminal detail failures evicted: 0
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,6 +315,7 @@ Terminal detail failures evicted: 0
 - Jeux gamecube sonic dx adventure — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube soulcalibur — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube mario smash football — remains in bounded persistent queue; detail budget exhausted for this run
+- Disney’s Party – Nintendo GameCube – Version française PAL – Complet avec boîte et notice – 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro Machines – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,8 +325,6 @@ Terminal detail failures evicted: 0
 - Évolution Skate Boarding Game cube complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine – Nintendo GameCube – Version française – Le Choix des Joueurs – Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Donald couak attak Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario power tennis Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Shrek Super Party jeu Nintendo GameCube disque seul n°1449 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
