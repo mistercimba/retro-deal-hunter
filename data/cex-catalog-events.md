@@ -1,11 +1,11 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-25T19:32:32.576Z
+Generated: 2026-12-25T21:44:49.739Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-25T19:32:30.728Z
+Catalog: 2026-12-25T21:44:48.391Z
 Bootstrap: no
-Current online: 5107
+Current online: 5106
 Tracked products: 16543
 Events: 1
 Deal alerts: 0
@@ -25,5 +25,5 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Plants vs Zombies: Battle for Neighborville Complete Edition | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030932123831) |
+| OUT_OF_STOCK | Grand Theft Auto: The Trilogy - Definitive Edition | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496429065) |
 
