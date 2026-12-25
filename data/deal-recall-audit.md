@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-25T08:24:07.433Z
+Generated: 2026-12-25T08:34:12.324Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 5; selected 5; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 8; selected 8; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -87,6 +87,10 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote de jogos nintendo Switch](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-switch-IDJGBs7.html) | Bundles, High Priority | 2026-11-04T23:24:32.328Z | 2026-12-14T23:30:36.230Z | 960.101 | 208 | — | detail-queue-capacity |
 | [PS2 - campainhas Buzz](https://www.olx.pt/d/anuncio/ps2-buzz-jogos-e-campainhas-IDJFq23.html) | PS1/PS2, High Priority | 2026-11-25T11:24:22.664Z | 2026-12-25T05:27:25.087Z | 714.051 | 208 | Pass | detail-queue-capacity |
 | [Comando original Sony dualshock 3 PS3 PlayStation 3 + 1 jogo à escolha (aceito retoma de jogos PS1 e PS2 do meu interesse)](https://www.olx.pt/d/anuncio/comando-original-sony-dualshock-3-ps3-playstation-3-1-jogo-escolha-aceito-retoma-de-jogos-ps1-e-ps2-do-meu-interesse-IDJqEZD.html) | PS1/PS2, High Priority | 2026-11-03T17:27:08.891Z | 2026-12-14T05:29:49.780Z | 972.045 | 207 | Pass | detail-queue-capacity |
+| [Mortal Kombat X, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mortal-kombat-x-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Ft.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
+| [V-Rally 4, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/v-rally-4-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gd.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
+| [MX vs ATV all out, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mx-vs-atv-all-out-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gz.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
+| [Monster Energy Supercross, PS4 PlayStation 4 ( aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/monster-energy-supercross-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Ha.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
 | [5 Jogos Wii.](https://www.olx.pt/d/anuncio/5-jogos-wii-IDJDTMz.html) | Bundles, High Priority | 2026-10-12T20:26:55.292Z | 2026-11-11T23:30:28.322Z | 723.059 | 104 | Pass | detail-queue-capacity |
 | [Vendo Nintendo Wii + 2 Comandos+ 2 jogos](https://www.olx.pt/d/anuncio/vendo-nintendo-wii-2-comandos-2-jogos-IDJCElX.html) | Bundles, High Priority | 2026-10-07T02:43:58.880Z | 2026-11-06T03:49:30.523Z | 721.092 | 91 | — | detail-queue-capacity |
 | [Lote jogos carros ps2 com volante](https://www.olx.pt/d/anuncio/lote-jogos-carros-ps2-com-volante-IDJ8h57.html) | PS1/PS2, Bundles, High Priority | 2026-09-15T09:35:24.292Z | 2026-09-30T23:29:15.626Z | 373.898 | 88 | — | detail-queue-capacity |
@@ -617,33 +621,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 7
+- **Current post-deploy instrumented rows:** 7
 - **Persisted snapshot/history rows considered:** 1446
-- **Known timing timelines (historical + rigorous):** 1053
+- **Known timing timelines (historical + rigorous):** 1059
 - **Excluded pre-deploy timing timelines:** 70
-- **Unique post-deploy instrumented timelines:** 983
+- **Unique post-deploy instrumented timelines:** 989
 - **Complete T0 → T4 timelines:** 117 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 983 | 117 | 25.4% | 1335.109 | 1859.535 |
-| High Priority | 837 | 85 | 28.2% | 289.51 | 213.188 |
+| All eligible | 989 | 117 | 25.3% | 1335.109 | 1859.535 |
+| High Priority | 841 | 85 | 28.1% | 331.247 | 597.16 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 219 | 71 | 58.9% | 6.144 | 12.167 |
 | GameCube | 10 | 1 | 30.0% | 1530.14 | 1850.502 |
-| PS1/PS2 | 313 | 0 | 16.9% | 1146.1 | 2218.929 |
+| PS1/PS2 | 317 | 0 | 16.7% | 1146.1 | 2218.929 |
 | Bundles | 567 | 16 | 20.5% | 294.758 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 8
+- **selected_total:** 8
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 8
+- **fresh_unattempted_selected:** 8
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -657,27 +661,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 5
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 1
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 5 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 8 | 0.02 | 0.02 | 0.03 | 0.03 |
+| queue_to_first_valuation_attempt | 8 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 117 | 3.29 | 24.64 | 213.19 | 2130.18 |
 | discovery_to_shortlist_watch_or_better | 23 | 6.14 | 24.2 | 45.14 | 2130.18 |
-| t0_to_t1_detail_selection | 983 | 6.13 | 63.08 | 1335.11 | 2374.91 |
-| t1_to_t2_detail_fetch | 983 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 989 | 6.13 | 63.97 | 1335.11 | 2374.91 |
+| t1_to_t2_detail_fetch | 989 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 117 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 117 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 435 | 8.08 | 84.17 | 1859.54 | 2375 |
+| t0_to_t4_time_to_deal | 441 | 12.13 | 90.14 | 1859.54 | 2375 |
 
 ## PriceCharting backlog / debt
 
