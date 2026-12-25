@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T17:45:00.239Z",
+    "generatedAt": "2026-12-25T19:32:30.728Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5108,
+    "cexInStockCount": 5107,
     "cexReferenceCatalogCount": 16537,
     "cexCategoryStats": [
       {
@@ -346,40 +346,37 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-25T17:45:00.239Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T19:32:30.728Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-25T13:44:55.026Z",
+      "previousGeneratedAt": "2026-12-25T17:45:00.239Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 3,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 7,
-      "changedProductCount": 7,
+      "availabilityChangedCount": 6,
+      "changedProductCount": 6,
       "addedOnlineKeys": [],
       "removedOnlineKeys": [
-        "Game Boy|SGBOS308C",
-        "PS2|5030942049190",
-        "SNES|045496830489C"
+        "Switch|5030932123831"
       ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "Game Boy|SGBOS308C",
-        "PS2|5030942049190",
-        "SNES|045496830489C",
-        "Switch|0045496423254",
-        "Switch|045496420642",
-        "Switch|045496424343",
-        "Switch|5030932123831"
+        "Game Boy|SGBOS410C",
+        "PS2|711719610892",
+        "PS2|711719648093",
+        "Switch|045496425975",
+        "Switch|5030932123831",
+        "Switch|5051892207072"
       ]
     },
-    "pricechartingLookups": 5108,
+    "pricechartingLookups": 5107,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3813,
-    "pricechartingLocalMatchCount": 3837,
+    "pricechartingUsableCount": 3812,
+    "pricechartingLocalMatchCount": 3836,
     "pricechartingLocalMissCount": 1271,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
@@ -388,7 +385,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-25T17:41:08.351Z",
+    "fxFetchedAt": "2026-12-25T19:28:41.123Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -396,17 +393,17 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 508,
+      "observationCount": 745,
       "suppressionCount": 100,
       "suppressedCount": 100,
-      "suppressedNoComparableCount": 99,
-      "suppressedCheaperMarketplaceCount": 1,
+      "suppressedNoComparableCount": 100,
+      "suppressedCheaperMarketplaceCount": 0,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-25T17:21:28.216Z",
-        "2026-12-25T17:21:29.882Z"
+        "2026-12-25T19:21:32.020Z",
+        "2026-12-25T19:21:33.936Z"
       ],
       "olxSnapshotGeneratedAt": [
         "2026-12-25T17:26:36.553Z"
@@ -2855,32 +2852,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 65,
-      "marketplaceMedian": 65,
-      "marketplaceP25": 65,
-      "priceChartingVsMarketRatio": 1.57,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11314071911"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11314071911",
-          "title": "Doshin the giant Nintendo gamecube",
-          "price": 65,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "SPS1G631B",
@@ -5146,22 +5132,21 @@
       "volumeAnnual": null,
       "verdict": "PASS",
       "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total"
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 230,
-      "marketplaceMedian": 230,
-      "marketplaceP25": 230,
-      "priceChartingVsMarketRatio": 0.79,
-      "marketReferenceConfidence": "observed",
-      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
-      "marketplaceCoverageStatus": "verified",
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
       "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": false,
-      "marketplaceActionable": true,
-      "comparableListingIds": [
-        "11314246343"
-      ],
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
       "cheaperComparableListings": []
     },
     {
@@ -14279,32 +14264,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 65,
-      "marketplaceMedian": 65,
-      "marketplaceP25": 65,
-      "priceChartingVsMarketRatio": 1.57,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11314071911"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11314071911",
-          "title": "Doshin the giant Nintendo gamecube",
-          "price": 65,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "5061078711040",
@@ -15946,18 +15920,5 @@
       "cheaperComparableListings": []
     }
   ],
-  "marketplaceAlternatives": [
-    {
-      "cexBoxId": "SLEGGCS077B",
-      "cexTarget": "Doshin The Giant, + Manual, Caixa",
-      "platform": "GameCube",
-      "cexPrice": 70,
-      "source": "vinted",
-      "id": "11314071911",
-      "title": "Doshin the giant Nintendo gamecube",
-      "price": 65,
-      "currency": "EUR",
-      "url": "https://www.vinted.pt/items/11314071911-doshin-the-giant-nintendo-gamecube"
-    }
-  ]
+  "marketplaceAlternatives": []
 }
