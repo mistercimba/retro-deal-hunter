@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T12:24:01.336Z",
-    "sourceReviewGeneratedAt": "2026-12-25T12:23:23.167Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T12:21:27.783Z",
+    "generatedAt": "2026-12-25T13:24:06.884Z",
+    "sourceReviewGeneratedAt": "2026-12-25T13:22:45.065Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T13:21:27.882Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 141,
-    "visualInputCount": 142,
+    "freshCandidateInputCount": 86,
+    "visualInputCount": 87,
     "enabled": true,
-    "eligibleCount": 142,
+    "eligibleCount": 87,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 36,
-      "ps1-ps2": 94,
-      "bundle": 12,
+      "gamecube": 11,
+      "ps1-ps2": 72,
+      "bundle": 4,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 1,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 32,
-      "ps1-ps2": 93,
-      "bundle": 11,
+      "gamecube": 9,
+      "ps1-ps2": 69,
+      "bundle": 3,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 136,
+    "deferredByBudget": 81,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,115 +73,39 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 2
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11144404302",
-      "title": "Jeu console Nintendo gamecube micro machines",
-      "price": "15.00",
+      "listingId": "11313634098",
+      "title": "console nintendo gamecube grise avec jeu phantasy star online episode 1 et 2",
+      "price": "70.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11144404302-jeu-console-nintendo-gamecube-micro-machines",
+      "url": "https://www.vinted.pt/items/11313634098-console-nintendo-gamecube-grise-avec-jeu-phantasy-star-online-episode-1-et-2",
       "components": [
         {
-          "label": "Micro Machines",
-          "type": "game",
+          "label": "Nintendo GameCube Console (Platinum)",
+          "type": "console",
           "platform": "GameCube",
-          "edition": null,
+          "edition": "Platinum",
           "region": "PAL",
-          "confidence": 1,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Micro Machines",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "1",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b093fcf1d442cfa6b73c5eebd6d46c82a5208bbc393e8af6e0efa9917d5e52b0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11313174206",
-      "title": "Lot de 2 manettes gamecube",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11313174206-lot-de-2-manettes-gamecube",
-      "components": [
-        {
-          "label": "BigBen GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
+          "label": "Phantasy Star Online Episode I & II",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -195,21 +119,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "BigBen GameCube Controller",
+            "title": "Nintendo GameCube Console (Platinum)",
             "platform": "GameCube",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo GameCube Controller",
+            "title": "Phantasy Star Online Episode I & II",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -230,13 +155,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -245,7 +170,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -258,287 +183,21 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "17cdfb0be4a0f71d9a9b6b2cc718f97c5248d499d74f6e2cb3ddaeddfd778b1e"
+      "visualInputFingerprint": "db375dff9ca76cbed5fe5ce9b943a9c0609c67c36e65eb3b496a486c6deb584d"
     },
     {
       "source": "vinted",
-      "listingId": "11312959383",
-      "title": "Final fantasy collection games ps1 psp e super famicom",
-      "price": "65.00",
+      "listingId": "11313651331",
+      "title": "Lot Forbidden Siren 1 & 2 - PlayStation 2 (PS2) - Complets PAL FR",
+      "price": "160.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11312959383-final-fantasy-collection-games-ps1-psp-e-super-famicom",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11313651331-lot-forbidden-siren-1-2-playstation-2-ps2-complets-pal-fr",
       "components": [
         {
-          "label": "Crisis Core: Final Fantasy VII",
+          "label": "Forbidden Siren",
           "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dissidia 012 Final Fantasy",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Quest VII",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy IX",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy V",
-          "type": "game",
-          "platform": "Super Famicom",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy VII",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy VIII",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Crisis Core: Final Fantasy VII",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dissidia 012 Final Fantasy",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Quest VII",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy IX",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy V",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy VII",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy VIII",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 7,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 65,
-        "signals": {
-          "totalUnits": 7,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 9.29,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1077
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b622b15deef844e59b5fde031897d7550efdc98bec50dc3455c0e96e772c31e0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11311803658",
-      "title": "Gamecube noir avec 1 manettes et 3 jeux et carte mémoire",
-      "price": "110.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11311803658-gamecube-noir-avec-1-manettes-et-3-jeux-et-carte-memoire",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console (Black)",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Fantastic 4",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -548,21 +207,9 @@
           ]
         },
         {
-          "label": "Peter Jackson's King Kong",
+          "label": "Forbidden Siren 2",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shrek 2",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -578,50 +225,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console (Black)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Fantastic 4",
-            "platform": "GameCube",
+            "title": "Forbidden Siren",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -634,22 +239,8 @@
             ]
           },
           {
-            "title": "Peter Jackson's King Kong",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shrek 2",
-            "platform": "GameCube",
+            "title": "Forbidden Siren 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -662,20 +253,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 110,
+        "effectiveListingPrice": 160,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18.33,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0545
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
@@ -684,182 +275,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 160,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fd07ba33fcaec101198967492f5b93b1eccd143eac3485975fb0cc3a8071c0fe"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11312541549",
-      "title": "Mega Man Anniversary Collection Nintendo GameCube ntsc usa Complet Capcom neuf sous scellé",
-      "price": "249.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11312541549-mega-man-anniversary-collection-nintendo-gamecube-ntsc-usa-complet-capcom-neuf-sous-scelle",
-      "components": [
-        {
-          "label": "Mega Man Anniversary Collection",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mega Man Anniversary Collection",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 249,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 249,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.004
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 249,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "aa869da83ffc0ccba098c0b326a38946ec4bc231f5d302e43ddc22a61c0b6a41"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11313391503",
-      "title": "Jogo PSP - Sega Mega Drive Collection (PSP Essentials) Completo",
-      "price": "5.00",
-      "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11313391503-jogo-psp-sega-mega-drive-collection-psp-essentials-completo",
-      "components": [
-        {
-          "label": "Sega Mega Drive Collection",
-          "type": "game",
-          "platform": "PSP",
-          "edition": "PSP Essentials",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sega Mega Drive Collection",
-            "platform": null,
-            "edition": "PSP Essentials",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "b18fc2d381667cb65e74b1ce2ea1d729f0fd2ab5858ac628063117efda9a847b"
+      "visualInputFingerprint": "d8f1f903e529ac304a83e9e17d8eb58d27fd62ac8e446a463fdaaed62035158e"
     }
   ]
 }

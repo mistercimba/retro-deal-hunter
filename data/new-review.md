@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T12:23:23.167Z
+Generated: 2026-12-25T13:22:45.065Z
 Detail provider: direct-browser
-New candidates received: 201
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 500
-Uncached candidates before retention: 497
+Review queue considered: 400
+Uncached candidates before retention: 400
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 197 (0 stale + 197 over capacity)
+Evicted by queue retention: 100 (0 stale + 100 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu console Nintendo gamecube micro machines | 15.00 EUR | — | GameCube explicit/inferred in search listing | Jeu console Nintendo gamecube micro machines - Jeu console Nintendo gamecube Micro machines Test ok Boîtier ok Notice ok | — | [Open on Vinted](https://www.vinted.pt/items/11144404302-jeu-console-nintendo-gamecube-micro-machines) |
+| GameCube | Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) - Vends lot de deux manettes filaires compatibles avec la console Nintendo GameCube (et Nintendo Wii équipée des p… | — | [Open on Vinted](https://www.vinted.pt/items/11143005901-lot-de-2-manettes-filaires-compatibles-nintendo-gamecube-mad-catz-microcon-bleue) |
 
 ## Deferred
 
-- Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -123,7 +122,9 @@ Terminal detail failures evicted: 0
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Les sims permis de sortir Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter La chambre des secrets Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -140,7 +141,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -252,6 +252,7 @@ Terminal detail failures evicted: 0
 - Mega Man Anniversary Collection – Nintendo GameCube – NTSC — remains in bounded persistent queue; detail budget exhausted for this run
 - Eggo Mania GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia Les Deux Royaumes Francais Complet - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia Les Deux Royaumes Francais Complet - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Rainbow Six Lockdown CIB Ubisoft PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Gamecube Need for speed poursuite infernale 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - BeyBlade Vforce Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -307,12 +308,13 @@ Terminal detail failures evicted: 0
 - Super Mario Sunshine – Nintendo GameCube – PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario kart double dash. Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario sunshine GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pochette officielle pour gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Power Tennis Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Piscine Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Game: The Adventures of Jimmy Neutron Boy Genius Attack of the Twonkies — remains in bounded persistent queue; detail budget exhausted for this run
+- Resident Evil - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - console nintendo gamecube grise + jeu — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 11 boîtes + notices Nintendo GameCube sans cd — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube - Dead to Rights - PAL - Occasion — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +325,3 @@ Terminal detail failures evicted: 0
 - Juego Resident Evil Zero GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey Kong jungle Beat Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - BioHazard - Nintendo GameCube - Jap/NTSC-J 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
-- Baten Kaitos Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Star Wars Bounty Hunter - Version Française Complète — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 2 manettes gamecube — Obvious non-game/accessory/packaging listing
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Custodia originale Sega Mega Drive 2 PAL — Obvious non-game/accessory/packaging listing
