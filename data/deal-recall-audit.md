@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-25T22:24:03.540Z
+Generated: 2026-12-25T23:23:31.828Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 10; selected 10; deferred 0
+Queue selection: eligible 19; selected 19; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -669,11 +669,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 10
-- **selected_total:** 10
+- **eligible_total:** 19
+- **selected_total:** 19
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 4
-- **fresh_unattempted_selected:** 4
+- **fresh_unattempted_total:** 6
+- **fresh_unattempted_selected:** 6
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -687,20 +687,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 7
+- **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 12
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 0.6
+- **retry_selected_total:** 13
+- **retry_selected_share:** 0.6842
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 5 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 10 | 0 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 18 | 0 | 0 | 0 | 0.01 |
+| queue_to_first_valuation_attempt | 19 | 0 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 120 | 3.29 | 24.96 | 213.19 | 2130.18 |
 | discovery_to_shortlist_watch_or_better | 24 | 6.14 | 24.2 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1038 | 6.14 | 75.09 | 1164.1 | 2374.91 |

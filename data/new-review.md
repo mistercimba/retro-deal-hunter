@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T22:22:58.353Z
+Generated: 2026-12-25T23:22:32.637Z
 Detail provider: direct-browser
-New candidates received: 103
+New candidates received: 74
 Carried from previous queue: 299
-Review queue considered: 402
-Uncached candidates before retention: 401
+Review queue considered: 373
+Uncached candidates before retention: 373
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 73 (0 stale + 73 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | lot gamecube | 19.00 EUR | — | GameCube explicit/inferred in search listing | lot gamecube - Lot de 5 jeux Nintendo GameCube – HS Lot composé de 5 jeux GameCube : * Zelda : Ocarina of Time * Sonic Heroes * The Urbz : Sims in the City * Hunter: The Reckoning * Le Seigneur des A… | — | [Open on Vinted](https://www.vinted.pt/items/11257078323-lot-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +322,8 @@ Terminal detail failures evicted: 0
 - Virtua Striker 3 Version 2002 - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 50 jeux ps1 graver — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Lot de 2 manettes officielles Nintendo GameCube – Non testées — Obvious non-game/accessory/packaging listing
+- 2 cartes mémoire pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
