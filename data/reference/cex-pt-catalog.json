@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T05:44:49.659Z",
+  "generatedAt": "2026-12-25T09:47:10.188Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -427025,11 +427025,10 @@
       "sellPrice": 50,
       "cashPrice": 22,
       "exchangePrice": 29,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Porto Alameda"
@@ -427072,11 +427071,10 @@
       "sellPrice": 25,
       "cashPrice": 6,
       "exchangePrice": 9,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Aqua Portimao Shopping Centre"
@@ -735422,21 +735420,25 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-25T01:49:34.051Z",
+    "previousGeneratedAt": "2026-12-25T05:44:49.659Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 1,
-    "changedProductCount": 1,
+    "availabilityChangedCount": 2,
+    "changedProductCount": 2,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|5030942029727",
+      "PS2|SLEGPS2S419C"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "PS2|711719672975"
+      "PS2|5030942029727",
+      "PS2|SLEGPS2S419C"
     ]
   }
 }

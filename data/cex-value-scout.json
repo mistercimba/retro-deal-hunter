@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T05:44:49.659Z",
+    "generatedAt": "2026-12-25T09:47:10.188Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5113,
+    "cexInStockCount": 5111,
     "cexReferenceCatalogCount": 16537,
     "cexCategoryStats": [
       {
@@ -346,30 +346,34 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-25T05:44:49.659Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T09:47:10.188Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-25T01:49:34.051Z",
+      "previousGeneratedAt": "2026-12-25T05:44:49.659Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 2,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 1,
-      "changedProductCount": 1,
+      "availabilityChangedCount": 2,
+      "changedProductCount": 2,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5030942029727",
+        "PS2|SLEGPS2S419C"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "PS2|711719672975"
+        "PS2|5030942029727",
+        "PS2|SLEGPS2S419C"
       ]
     },
-    "pricechartingLookups": 5113,
+    "pricechartingLookups": 5111,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3817,
-    "pricechartingLocalMatchCount": 3841,
+    "pricechartingUsableCount": 3815,
+    "pricechartingLocalMatchCount": 3839,
     "pricechartingLocalMissCount": 1272,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
@@ -378,7 +382,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-25T05:40:59.808Z",
+    "fxFetchedAt": "2026-12-25T09:43:18.547Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -386,7 +390,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 614,
+      "observationCount": 454,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -395,11 +399,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-24T23:21:30.347Z",
-        "2026-12-24T23:21:32.357Z"
+        "2026-12-25T09:21:32.078Z",
+        "2026-12-25T09:21:34.099Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-25T05:24:02.737Z"
+        "2026-12-25T08:26:36.811Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -3703,70 +3707,6 @@
       "cheaperComparableListings": []
     },
     {
-      "boxId": "SLEGPS2S419C",
-      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Raridades",
-      "sellPrice": 50,
-      "cashPrice": 22,
-      "exchangePrice": 29,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Porto Alameda"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Def Jam - Fight for NY, Sem Manual, Caixa",
-        "lookupTitle": "Def Jam - Fight for NY",
-        "title": "Def Jam Fight for NY",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/def-jam-fight-for-ny",
-        "matchConfidence": "high",
-        "matchedBy": "cex-condition-title",
-        "looseUsd": 53.85,
-        "cibUsd": 81.49,
-        "newUsd": 154.38,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 50.35,
-      "cibEur": 76.19,
-      "referenceEur": 76.19,
-      "referenceCondition": "CIB",
-      "gapEur": 26.19,
-      "discountPct": 34.4,
-      "looseGapEur": 0.35,
-      "looseDiscountPct": 0.7,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
       "boxId": "SPS1G330AB",
       "boxName": "RayStorm, + Manual, Caixa",
       "platform": "PS1",
@@ -6905,6 +6845,70 @@
       "marketplaceActionable": false,
       "comparableListingIds": [],
       "cheaperComparableListings": []
+    },
+    {
+      "boxId": "SLEGPS2S726C",
+      "boxName": "Ghost Vibration, Sem Manual, Caixa",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "sellPrice": 60,
+      "cashPrice": 27,
+      "exchangePrice": 34,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Forum Castelo Branco"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S726C",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Ghost Vibration, Sem Manual, Caixa",
+        "lookupTitle": "Ghost Vibration",
+        "title": "Ghost Vibration",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/ghost-vibration",
+        "matchConfidence": "high",
+        "matchedBy": "cex-condition-title",
+        "looseUsd": 40.54,
+        "cibUsd": 82.18,
+        "newUsd": 437.78,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 37.91,
+      "cibEur": 76.84,
+      "referenceEur": 76.84,
+      "referenceCondition": "CIB",
+      "gapEur": 16.84,
+      "discountPct": 21.9,
+      "looseGapEur": -22.09,
+      "looseDiscountPct": -58.3,
+      "volumeAnnual": null,
+      "verdict": "PASS",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     }
   ],
   "localMisses": [
@@ -7834,11 +7838,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3307210250032",
-      "boxName": "Pirates Of The Caribbean, Legend Of Jack",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719674887",
       "boxName": "SingStar Pop Hits 40 Principales",
       "platform": "PS2"
@@ -7961,6 +7960,11 @@
     {
       "boxId": "4005209100656",
       "boxName": "Bratz The Movie (U)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3307210250032",
+      "boxName": "Pirates Of The Caribbean, Legend Of Jack",
       "platform": "PS2"
     },
     {
@@ -14731,70 +14735,6 @@
       "cheaperComparableListings": []
     },
     {
-      "boxId": "SLEGPS2S419C",
-      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Raridades",
-      "sellPrice": 50,
-      "cashPrice": 22,
-      "exchangePrice": 29,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Porto Alameda"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Def Jam - Fight for NY, Sem Manual, Caixa",
-        "lookupTitle": "Def Jam - Fight for NY",
-        "title": "Def Jam Fight for NY",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/def-jam-fight-for-ny",
-        "matchConfidence": "high",
-        "matchedBy": "cex-condition-title",
-        "looseUsd": 53.85,
-        "cibUsd": 81.49,
-        "newUsd": 154.38,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 50.35,
-      "cibEur": 76.19,
-      "referenceEur": 76.19,
-      "referenceCondition": "CIB",
-      "gapEur": 26.19,
-      "discountPct": 34.4,
-      "looseGapEur": 0.35,
-      "looseDiscountPct": 0.7,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
       "boxId": "SPS1G330AB",
       "boxName": "RayStorm, + Manual, Caixa",
       "platform": "PS1",
@@ -15892,6 +15832,70 @@
       "discountPct": 32.6,
       "looseGapEur": -7.95,
       "looseDiscountPct": -23.3,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "711719653073",
+      "boxName": "Shinobido: Way Of The Ninja",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 42,
+      "cashPrice": 10,
+      "exchangePrice": 15,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Serra Shopping"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719653073",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Shinobido: Way Of The Ninja",
+        "lookupTitle": "Shinobido: Way Of The Ninja",
+        "title": "Shinobido: Way of the Ninja",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/shinobido-way-of-the-ninja",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 34.14,
+        "cibUsd": 66.56,
+        "newUsd": 121.83,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 31.92,
+      "cibEur": 62.23,
+      "referenceEur": 62.23,
+      "referenceCondition": "CIB",
+      "gapEur": 20.23,
+      "discountPct": 32.5,
+      "looseGapEur": -10.08,
+      "looseDiscountPct": -31.6,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [

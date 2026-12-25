@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-25T05:44:50.820Z",
-    "catalogGeneratedAt": "2026-12-25T05:44:49.659Z",
+    "generatedAt": "2026-12-25T09:47:11.664Z",
+    "catalogGeneratedAt": "2026-12-25T09:47:10.188Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5113,
+    "currentOnlineCount": 5111,
     "trackedProductCount": 16543,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5030942029727",
+      "at": "2026-12-25T09:47:11.664Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942029727",
+      "boxName": "Def Jam Vendetta",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942029727"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S419C",
+      "at": "2026-12-25T09:47:11.664Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S419C",
+      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C"
+    }
+  ]
 }
