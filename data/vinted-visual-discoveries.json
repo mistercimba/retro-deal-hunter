@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T21:23:57.422Z",
-    "sourceReviewGeneratedAt": "2026-12-25T21:23:01.938Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T21:21:26.539Z",
+    "generatedAt": "2026-12-25T22:23:36.248Z",
+    "sourceReviewGeneratedAt": "2026-12-25T22:22:58.353Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T22:21:28.873Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 109,
-    "visualInputCount": 110,
+    "freshCandidateInputCount": 95,
+    "visualInputCount": 96,
     "enabled": true,
-    "eligibleCount": 110,
+    "eligibleCount": 96,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 14,
-      "ps1-ps2": 93,
-      "bundle": 3,
+      "gamecube": 4,
+      "ps1-ps2": 92,
+      "bundle": 0,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 2,
-      "ps1-ps2": 3,
-      "bundle": 1,
+      "ps1-ps2": 4,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 12,
-      "ps1-ps2": 90,
-      "bundle": 2,
+      "gamecube": 2,
+      "ps1-ps2": 88,
+      "bundle": 0,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 104,
+    "deferredByBudget": 90,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11316431421",
-      "title": "Lotto 2 giochi ps2 pal ita/inglese: dragon ball z budokai tenkaichi 2 + sonic gems collection",
-      "price": "14.00",
+      "listingId": "11316581235",
+      "title": "Lot Spider-Man + Call of Duty World at War PS2 versions françaises",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11316431421-lotto-2-giochi-ps2-pal-itainglese-dragon-ball-z-budokai-tenkaichi-2-sonic-gems-collection",
+      "url": "https://www.vinted.pt/items/11316581235-lot-spider-man-call-of-duty-world-at-war-ps2-versions-francaises",
       "components": [
         {
-          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
+          "label": "Call of Duty World at War Final Fronts",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,11 @@
           ]
         },
         {
-          "label": "Sonic Gems Collection",
+          "label": "Spider-Man",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
+          "edition": "Platinum",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,7 +119,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+            "title": "Call of Duty World at War Final Fronts",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -133,8 +133,9 @@
             ]
           },
           {
-            "title": "Sonic Gems Collection",
+            "title": "Spider-Man",
             "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -154,13 +155,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1429
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -169,7 +170,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,22 +178,22 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5646cf06dcf49a74c65d6570c7cc6ca9ac4675a5bb12da1bac1c9e43a2ba11a0"
+      "visualInputFingerprint": "9b98f5f6f9bd09a5aaf015ba5478d670d66ac9d1a90ffcc8fedc181bd9c6be18"
     },
     {
       "source": "vinted",
-      "listingId": "11316288262",
-      "title": "Lot divers gamecube",
+      "listingId": "11316572523",
+      "title": "Lot Final Fantasy XII + Metal Gear Solid 2 PS2",
       "price": "25.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11316288262-lot-divers-gamecube",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11316572523-lot-final-fantasy-xii-metal-gear-solid-2-ps2",
       "components": [
         {
-          "label": "International Superstar Soccer 2",
+          "label": "Final Fantasy XII",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
+          "platform": "PS2",
+          "edition": "Platinum",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -201,33 +202,9 @@
           ]
         },
         {
-          "label": "MX Superfly",
+          "label": "Metal Gear Solid 2: Sons of Liberty",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Disc",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Rainbow Six 3",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -243,8 +220,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "International Superstar Soccer 2",
-            "platform": "GameCube",
+            "title": "Final Fantasy XII",
+            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -257,36 +235,8 @@
             ]
           },
           {
-            "title": "MX Superfly",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Disc",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Rainbow Six 3",
-            "platform": "GameCube",
+            "title": "Metal Gear Solid 2: Sons of Liberty",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -299,7 +249,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -308,11 +258,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.25,
+          "bundleUnitPrice": 12.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.16
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
@@ -328,206 +278,35 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "881f2c006d21212effc379e5fa751206a2e305bbef773268c721ce6a94a2e954"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6d69cd171ae7c95df009761cb974a074ef42adee34a63f0e44f2fb8d9b2c3d63"
     },
     {
       "source": "vinted",
-      "listingId": "11316260930",
-      "title": "Lot Star Wars Battlefront 1 + 2 PS2 complet version française + DVD offert",
-      "price": "30.00",
+      "listingId": "11316539966",
+      "title": "Lot jeux ps2",
+      "price": "35.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11316260930-lot-star-wars-battlefront-1-2-ps2-complet-version-francaise-dvd-offert",
+      "url": "https://www.vinted.pt/items/11316539966-lot-jeux-ps2",
       "components": [
         {
-          "label": "Star Wars Battlefront",
+          "label": "Adibou et les Voleurs d'Energie",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "FR",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Star Wars Battlefront II",
+          "label": "EyeToy Play",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "FR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Star Wars Battlefront",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Battlefront II",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a6ebcd3db4e745effa7a52288d4b5cd88f79d8ada568073add6dfadba78c9a77"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11314470545",
-      "title": "Sony PlayStation 1 console en jeu de société 108 carte PS1 gris boite métal pour voyage",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11314470545-sony-playstation-1-console-en-jeu-de-societe-108-carte-ps1-gris-boite-metal-pour-voyage",
-      "components": [
-        {
-          "label": "PlayStation Metal Tin Box with Playing Cards",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation Metal Tin Box with Playing Cards",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cc4d7749916a624f17c5b86f79cfeefbe4a198e7ab8b64357a29f1f63cfc460e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11316366589",
-      "title": "lote de juegos switch",
-      "price": "120.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11316366589-lote-de-juegos-switch",
-      "components": [
-        {
-          "label": "Big Helmet Heroes",
-          "type": "game",
-          "platform": "Switch",
-          "edition": "Crafted Edition",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -536,9 +315,9 @@
           ]
         },
         {
-          "label": "Fashion Dreamer",
+          "label": "EyeToy Play 3",
           "type": "game",
-          "platform": "Switch",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -548,9 +327,9 @@
           ]
         },
         {
-          "label": "Leyendas Pokémon Arceus",
+          "label": "L'Age de Glace 2",
           "type": "game",
-          "platform": "Switch",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -560,9 +339,9 @@
           ]
         },
         {
-          "label": "Pokémon Púrpura",
+          "label": "Le Monde de Narnia: Chapitre 1 - Le Lion, la Sorcière blanche et l'Armoire magique",
           "type": "game",
-          "platform": "Switch",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -572,9 +351,9 @@
           ]
         },
         {
-          "label": "Zorro The Chronicles",
+          "label": "Shrek le Troisième",
           "type": "game",
-          "platform": "Switch",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -590,9 +369,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Big Helmet Heroes",
-            "platform": "Switch",
-            "edition": "Crafted Edition",
+            "title": "Adibou et les Voleurs d'Energie",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -605,8 +383,8 @@
             ]
           },
           {
-            "title": "Fashion Dreamer",
-            "platform": "Switch",
+            "title": "EyeToy Play",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -619,8 +397,8 @@
             ]
           },
           {
-            "title": "Leyendas Pokémon Arceus",
-            "platform": "Switch",
+            "title": "EyeToy Play 3",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -633,8 +411,8 @@
             ]
           },
           {
-            "title": "Pokémon Púrpura",
-            "platform": "Switch",
+            "title": "L'Age de Glace 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -647,8 +425,22 @@
             ]
           },
           {
-            "title": "Zorro The Chronicles",
-            "platform": "Switch",
+            "title": "Le Monde de Narnia: Chapitre 1 - Le Lion, la Sorcière blanche et l'Armoire magique",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek le Troisième",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -661,29 +453,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 120,
+        "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24,
+          "bundleUnitPrice": 5.83,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0417
+          "identifiedValueDensity": 0.1714
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -691,7 +483,133 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "879d7516d21b33e7a5e759d57899e56486d9b5d29b7664ea1c16f5ffea962e01"
+      "visualInputFingerprint": "75903a37c29026dc7419b68864556c8f9e33e2f18a61cfd87d39c08fd0dc243c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11316553024",
+      "title": "Lot Crash Bandicoot PS2",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11316553024-lot-crash-bandicoot-ps2",
+      "components": [
+        {
+          "label": "Crash Nitro Kart",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Crash of the Titans",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Crash Twinsanity",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Crash Nitro Kart",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Crash of the Titans",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Crash Twinsanity",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 13.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.075
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "cd4e445e8f14a2cb72b84457ccfefea1edb932cd620abd01c773ebaa5e4d999e"
     }
   ]
 }

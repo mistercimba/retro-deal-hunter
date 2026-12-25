@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T21:23:01.938Z
+Generated: 2026-12-25T22:22:58.353Z
 Detail provider: direct-browser
-New candidates received: 123
+New candidates received: 103
 Carried from previous queue: 299
-Review queue considered: 422
-Uncached candidates before retention: 422
+Review queue considered: 402
+Uncached candidates before retention: 401
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 122 (0 stale + 122 over capacity)
+Evicted by queue retention: 101 (0 stale + 101 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | 🇨🇵 lot de 3 jeux gamecube | 18.00 EUR | — | GameCube explicit/inferred in search listing | 🇨🇵 lot de 3 jeux gamecube - ⛔ bien lire svp ⛔ Je refuse les casiers pour l'expédition Les jeux ont drès micro rayures Cars, taxi 3 et r:racing Regardez bien les photos | — | [Open on Vinted](https://www.vinted.pt/items/11055727451-cp-lot-de-3-jeux-gamecube) |
+| GameCube | lot gamecube | 19.00 EUR | — | GameCube explicit/inferred in search listing | lot gamecube - Lot de 5 jeux Nintendo GameCube – HS Lot composé de 5 jeux GameCube : * Zelda : Ocarina of Time * Sonic Heroes * The Urbz : Sims in the City * Hunter: The Reckoning * Le Seigneur des A… | — | [Open on Vinted](https://www.vinted.pt/items/11257078323-lot-gamecube) |
 
 ## Deferred
 
-- lot gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,9 +302,9 @@ Terminal detail failures evicted: 0
 - Cocoto Kart Racer – Nintendo GameCube – Occasion — remains in bounded persistent queue; detail budget exhausted for this run
 - Paper Mario RPG - Nintendo GameCube Japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex — remains in bounded persistent queue; detail budget exhausted for this run
 - Shrek 2 Nintendo GameCube pal 🇮🇹 gioco in inglese new sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 giochi sealed della serie Medal of Honor Nintendo GameCube pal new vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Power Tennis – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Golf Toadstool Tour GameCube PAL ITA completo e funzionante — remains in bounded persistent queue; detail budget exhausted for this run
 - King Arthur nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +322,10 @@ Terminal detail failures evicted: 0
 - Jeux gamecube mario smash football — remains in bounded persistent queue; detail budget exhausted for this run
 - Disney’s Party – Nintendo GameCube – Version française PAL – Complet avec boîte et notice – 2003 — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Virtua Striker 3 Version 2002 - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot de 2 manettes officielles Nintendo GameCube – Non testées — Obvious non-game/accessory/packaging listing
