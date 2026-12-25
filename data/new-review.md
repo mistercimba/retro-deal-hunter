@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T15:23:02.214Z
+Generated: 2026-12-25T16:23:11.864Z
 Detail provider: direct-browser
-New candidates received: 142
+New candidates received: 167
 Carried from previous queue: 299
-Review queue considered: 441
-Uncached candidates before retention: 440
+Review queue considered: 466
+Uncached candidates before retention: 466
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 140 (0 stale + 140 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 166 (0 stale + 166 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot de 2 cartes mémoire Nintendo GameCube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 cartes mémoire Nintendo GameCube - Lot de 2 cartes mémoire Nintendo GameCube Deux cartes mémoire permettant de sauvegarder les parties sur Nintendo GameCube. Une carte violette transparente … | — | [Open on Vinted](https://www.vinted.pt/items/11057018471-lot-de-2-cartes-memoire-nintendo-gamecube) |
 
 ## Deferred
 
-- Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -168,6 +169,7 @@ No queued candidates have item details available yet.
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Star wars rogue leader game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -181,6 +183,7 @@ No queued candidates have item details available yet.
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Lord of the Rings: The Return of the King – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning sur Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sing it gamecube neuf sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 - Need For Speed UnderGround Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -201,6 +204,9 @@ No queued candidates have item details available yet.
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Yu-Gi-Oh! The Falsebound Kingdom - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Men in black 2 game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte mémoire game cube 16x — remains in bounded persistent queue; detail budget exhausted for this run
+- Gun game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ultimate Spider-Man : Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,11 +280,11 @@ No queued candidates have item details available yet.
 - Mario Power Tennis – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - King Arthur nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 – Nintendo GameCube – Losse disc — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇪🇸 Tarjeta Memoria Animal Crossing GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Metroid Prime – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Adaptateur secteur Game Cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario party 4 sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars II Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇪🇸 Tarjeta Memoria Animal Crossing GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spyro enter the dragonfly GameCube FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,20 +320,8 @@ No queued candidates have item details available yet.
 - Tetris worlds Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Final fantasy crystal chronicles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube pal/fr NBA street vol 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- GameCube - Spider-Man — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo Gamecube - 007 — remains in bounded persistent queue; detail budget exhausted for this run
 - DK Bongo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 sur Gamecube complet - FR / ES — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash disco + Custodia e manuale Super Mario Sunshine GameCube gioco vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Rayman 3: Hoodlum Havoc Nintendo GameCube Pal Fra-Esp — remains in bounded persistent queue; detail budget exhausted for this run
-- juego Metroid Prime GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo GameCube : Mario Party 4 PAL FR Le Choix des Joueurs — remains in bounded persistent queue; detail budget exhausted for this run
-- Tales of symphonia Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario Sunshine – Nintendo GameCube – PAL — remains in bounded persistent queue; detail budget exhausted for this run
-- carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 3 jeux Nintendo game cube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Soporte Horizontal PS2 SCPH-10110 — Obvious non-game/accessory/packaging listing
