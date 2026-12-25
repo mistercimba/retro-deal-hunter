@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-24T23:22:50.980Z
+Generated: 2026-12-25T07:22:57.083Z
 Detail provider: direct-browser
-New candidates received: 82
+New candidates received: 223
 Carried from previous queue: 299
-Review queue considered: 381
-Uncached candidates before retention: 379
+Review queue considered: 522
+Uncached candidates before retention: 518
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 79 (0 stale + 79 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 218 (0 stale + 218 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie - lot de pièces de coque Nintendo GameCube violette (Indigo) modèle DOL-001, accompagné de sa visserie complète. Idéal pour les… | — | [Open on Vinted](https://www.vinted.pt/items/11279812550-lot-pieces-coque-nintendo-gamecube-violette-indigo-dol-001-visserie) |
 
 ## Deferred
 
-- Lot pièces coque Nintendo GameCube violette (Indigo) DOL-001 + visserie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,14 +322,13 @@ No queued candidates have item details available yet.
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Ninja Captains 20 Games complet Pal Eur Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle of black wii sports accesories — remains in bounded persistent queue; detail budget exhausted for this run
-- pack de empuñaduras 3 en 1 mandos Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 3 jeux Nintendo game cube — Vinted public item returned HTTP 404; removed from persistent queue
+- Mad Tracks Nintendo Wii + Volante Bigben Interactive - Bundle PAL — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot accessoires Nintendo wiiU — Obvious non-game/accessory/packaging listing
-- Chargeur secteur GBA pour Nintendo gameboy advance sp — Obvious non-game/accessory/packaging listing
+- Manette filaire Nintendo switch lot de 3 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch Super Mario — Obvious non-game/accessory/packaging listing
+- Nunchuk rouge & Coque/Housse en silicone rouge wii — Obvious non-game/accessory/packaging listing
+- Wiimote Nintendo Originale Wii U — Obvious non-game/accessory/packaging listing
