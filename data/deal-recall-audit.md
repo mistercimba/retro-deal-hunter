@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-25T23:23:31.828Z
+Generated: 2026-12-25T23:34:29.512Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 19; selected 19; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 10; selected 10; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -243,6 +243,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual](https://www.olx.pt/d/anuncio/lote-3-jogos-nintendo-wii-wii-party-wii-sports-game-party-completos-com-manual-IDJAhBl.html) | Bundles, High Priority | 2026-09-30T11:24:06.132Z | 2026-10-04T02:59:15.619Z | 87.586 | 11 | — | detail-queue-capacity |
 | [Consola Playstation 2,com 1 comando e 11 jogos](https://www.olx.pt/d/anuncio/consola-playstation-2-com-1-comando-e-11-jogos-IDJJE02.html) | PS1/PS2, Bundles, High Priority | 2026-11-27T11:24:30.146Z | 2026-11-30T05:32:08.502Z | 66.127 | 11 | — | detail-queue-capacity |
 | [Consola PlayStation 2 (PS2 Fat) + Comando Original + 7 Jogos + Cabos](https://www.olx.pt/d/anuncio/consola-playstation-2-ps2-fat-comando-original-7-jogos-cabos-IDJIuIK.html) | PS1/PS2, Bundles, High Priority | 2026-11-18T23:24:28.791Z | 2026-11-21T17:32:04.606Z | 66.127 | 11 | — | detail-queue-capacity |
+| [Caixas de jogos PS2 PSP](https://www.olx.pt/d/anuncio/caixas-de-jogos-ps2-psp-IDFAS5c.html) | PS1/PS2, High Priority | 2026-12-24T14:27:07.609Z | 2026-12-25T23:30:12.319Z | 33.051 | 11 | Pass | detail-queue-capacity |
 | [Sega Mega Drive II + Comando Original + Mega Games 6 + Cabos](https://www.olx.pt/d/anuncio/sega-mega-drive-ii-comando-original-mega-games-6-consola-retro-IDJC0pl.html) | Bundles, High Priority | 2026-10-02T11:24:02.744Z | 2026-10-08T03:09:25.264Z | 135.756 | 10 | — | detail-queue-capacity |
 | [Nintendo Switch com jogo Zelda e acessórios](https://www.olx.pt/d/anuncio/nintendo-switch-com-jogo-zelda-e-acessrios-IDJBp7T.html) | Zelda, Bundles, High Priority | 2026-09-24T23:24:04.233Z | 2026-09-27T11:31:55.382Z | 60.131 | 10 | — | detail-queue-capacity |
 | [Pack inteiro de consola Wii + 2 comandos + 1 comando clássico pro + 2 acessórios nunchuk](https://www.olx.pt/d/anuncio/pack-inteiro-de-consola-wii-2-comandos-1-comando-clssico-pro-2-acessrios-nunchuk-IDJB28L.html) | Bundles, High Priority | 2026-09-22T11:24:23.704Z | 2026-09-24T23:31:58.798Z | 60.126 | 10 | — | detail-queue-capacity |
@@ -647,33 +648,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1504
-- **Known timing timelines (historical + rigorous):** 1108
+- **Known timing timelines (historical + rigorous):** 1109
 - **Excluded pre-deploy timing timelines:** 70
-- **Unique post-deploy instrumented timelines:** 1038
+- **Unique post-deploy instrumented timelines:** 1039
 - **Complete T0 → T4 timelines:** 120 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1038 | 120 | 24.6% | 1164.098 | 1850.502 |
-| High Priority | 871 | 85 | 27.6% | 597.105 | 531.172 |
+| All eligible | 1039 | 120 | 24.5% | 1164.098 | 1850.502 |
+| High Priority | 872 | 85 | 27.5% | 597.105 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 220 | 71 | 58.6% | 6.144 | 12.167 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
-| PS1/PS2 | 344 | 0 | 16.6% | 1038.101 | 2196.121 |
+| PS1/PS2 | 345 | 0 | 16.5% | 1038.101 | 2196.121 |
 | Bundles | 587 | 16 | 20.4% | 453.092 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 19
-- **selected_total:** 19
+- **eligible_total:** 10
+- **selected_total:** 10
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 6
-- **fresh_unattempted_selected:** 6
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -687,27 +688,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 6
+- **bundle_deferred:** 5
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 12
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 13
-- **retry_selected_share:** 0.6842
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.5
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 18 | 0 | 0 | 0 | 0.01 |
-| queue_to_first_valuation_attempt | 19 | 0 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 10 | 0 | 0.05 | 0.05 | 0.06 |
+| queue_to_first_valuation_attempt | 10 | 0 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 120 | 3.29 | 24.96 | 213.19 | 2130.18 |
 | discovery_to_shortlist_watch_or_better | 24 | 6.14 | 24.2 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1038 | 6.14 | 75.09 | 1164.1 | 2374.91 |
-| t1_to_t2_detail_fetch | 1038 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1039 | 6.14 | 75.09 | 1164.1 | 2374.91 |
+| t1_to_t2_detail_fetch | 1039 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 120 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 120 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 470 | 15.67 | 228.19 | 1850.5 | 2375 |
+| t0_to_t4_time_to_deal | 471 | 21.14 | 228.19 | 1850.5 | 2375 |
 
 ## PriceCharting backlog / debt
 
