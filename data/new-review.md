@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T19:23:16.061Z
+Generated: 2026-12-25T20:23:11.109Z
 Detail provider: direct-browser
-New candidates received: 145
+New candidates received: 152
 Carried from previous queue: 299
-Review queue considered: 444
-Uncached candidates before retention: 443
+Review queue considered: 451
+Uncached candidates before retention: 451
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 143 (0 stale + 143 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 151 (0 stale + 151 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Pack dos mandos Bigben compatible Game cube | 17.00 EUR | — | GameCube explicit/inferred in search listing | Pack dos mandos Bigben compatible Game cube - Lote de dos mandos Bigben compatibles con Game Cube , en color azul y negro. Se encuentran en relativamente buen estado, ideal para restaurar o coleccion… | — | [Open on Vinted](https://www.vinted.pt/items/11163074514-pack-dos-mandos-bigben-compatible-game-cube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -213,6 +210,7 @@ Terminal detail failures evicted: 0
 - Jeux gamecube 007 nightfire — remains in bounded persistent queue; detail budget exhausted for this run
 - Jrux gamecube mission impossible — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube top gun — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu gamecube naruto version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,6 +324,6 @@ Terminal detail failures evicted: 0
 - Super Mario Sunshine – Nintendo GameCube – Version française – Le Choix des Joueurs – Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Donald couak attak Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Lot de 3 jeux gamecube — Vinted public item returned HTTP 404; removed from persistent queue
