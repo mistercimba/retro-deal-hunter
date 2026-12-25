@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T09:47:10.188Z",
+    "generatedAt": "2026-12-25T12:37:08.650Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -346,35 +346,40 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-25T09:47:10.188Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T12:37:08.650Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-25T05:44:49.659Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 2,
+      "previousGeneratedAt": "2026-12-25T09:47:10.188Z",
+      "addedOnlineCount": 1,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 2,
-      "changedProductCount": 2,
-      "addedOnlineKeys": [],
+      "availabilityChangedCount": 6,
+      "changedProductCount": 6,
+      "addedOnlineKeys": [
+        "PS2|5030942049190"
+      ],
       "removedOnlineKeys": [
-        "PS2|5030942029727",
-        "PS2|SLEGPS2S419C"
+        "GameCube|3546430105320"
       ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
+        "GameCube|3546430105320",
+        "PS2|3307210250032",
         "PS2|5030942029727",
-        "PS2|SLEGPS2S419C"
+        "PS2|5030942049190",
+        "Switch|0045496425869",
+        "Switch|0045496429843"
       ]
     },
     "pricechartingLookups": 5111,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3815,
-    "pricechartingLocalMatchCount": 3839,
-    "pricechartingLocalMissCount": 1272,
+    "pricechartingUsableCount": 3814,
+    "pricechartingLocalMatchCount": 3838,
+    "pricechartingLocalMissCount": 1273,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -382,7 +387,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-25T09:43:18.547Z",
+    "fxFetchedAt": "2026-12-25T12:33:20.173Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -390,7 +395,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 454,
+      "observationCount": 517,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -399,11 +404,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-25T09:21:32.078Z",
-        "2026-12-25T09:21:34.099Z"
+        "2026-12-25T12:21:27.783Z",
+        "2026-12-25T12:21:29.867Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-25T08:26:36.811Z"
+        "2026-12-25T11:26:36.497Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -8568,6 +8573,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "platform": "PS2"
+    },
+    {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
@@ -9405,11 +9415,6 @@
     {
       "boxId": "4020628694920",
       "boxName": "Big Rumble Boxing - Creed Champions",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4012927087121",
-      "boxName": "Metal Gear Solid: Master Collection Vol. 2",
       "platform": "Switch"
     }
   ],

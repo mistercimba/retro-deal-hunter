@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:47:10.188Z",
+  "generatedAt": "2026-12-25T12:37:08.650Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -158526,11 +158526,10 @@
       "sellPrice": 5,
       "cashPrice": 1.2,
       "exchangePrice": 1.9,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Algarve"
@@ -427072,13 +427071,9 @@
       "cashPrice": 6,
       "exchangePrice": 9,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Aqua Portimao Shopping Centre"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942029727"
     },
     {
@@ -470472,10 +470467,15 @@
       "sellPrice": 42,
       "cashPrice": 10,
       "exchangePrice": 15,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Alegro Sintra"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
     },
     {
@@ -476024,7 +476024,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Aqua Portimao Shopping Centre",
         "Forum Algarve",
         "Forum Castelo Branco",
         "Guimaraes Shopping",
@@ -666241,7 +666240,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Avenida Sao Joao Da Madeira",
         "Braga Parque",
         "Forum Coimbra",
@@ -666339,7 +666337,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Aqua Portimao Shopping Centre",
         "Estacao Viana",
         "Forum Castelo Branco",
         "Glicínias Plaza",
@@ -735420,25 +735417,30 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-25T05:44:49.659Z",
-    "addedOnlineCount": 0,
-    "removedOnlineCount": 2,
+    "previousGeneratedAt": "2026-12-25T09:47:10.188Z",
+    "addedOnlineCount": 1,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 2,
-    "changedProductCount": 2,
-    "addedOnlineKeys": [],
+    "availabilityChangedCount": 6,
+    "changedProductCount": 6,
+    "addedOnlineKeys": [
+      "PS2|5030942049190"
+    ],
     "removedOnlineKeys": [
-      "PS2|5030942029727",
-      "PS2|SLEGPS2S419C"
+      "GameCube|3546430105320"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
+      "GameCube|3546430105320",
+      "PS2|3307210250032",
       "PS2|5030942029727",
-      "PS2|SLEGPS2S419C"
+      "PS2|5030942049190",
+      "Switch|0045496425869",
+      "Switch|0045496429843"
     ]
   }
 }
