@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T08:22:41.537Z
+Generated: 2026-12-25T09:23:17.020Z
 Detail provider: direct-browser
-New candidates received: 110
+New candidates received: 155
 Carried from previous queue: 299
-Review queue considered: 409
-Uncached candidates before retention: 407
+Review queue considered: 454
+Uncached candidates before retention: 450
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 107 (0 stale + 107 over capacity)
+Evicted by queue retention: 150 (0 stale + 150 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 2 cartes mémoire Nintendo GameCube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 cartes mémoire Nintendo GameCube - Lot comprenant : - 1 carte mémoire noire translucide. - 1 carte mémoire violette Bigben – 4 MB. Idéal pour compléter une collection rétro ou accompagner un… | — | [Open on Vinted](https://www.vinted.pt/items/11277294413-lot-de-2-cartes-memoire-nintendo-gamecube) |
+| GameCube | Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 - Lot de 2 jeux de sport EA Sports pour Nintendo GameCube, version PAL française : - NHL 06 (hockey) - NBA Live 2005 (basket) ✅ Complets : boîtiers, disques… | — | [Open on Vinted](https://www.vinted.pt/items/11247770507-lot-2-jeux-gamecube-nhl-06-nba-live-2005) |
 
 ## Deferred
 
-- Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
@@ -215,6 +214,7 @@ Terminal detail failures evicted: 0
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,5 +328,7 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Chargeur Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
+- custodia mario kart world switch 2 — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing

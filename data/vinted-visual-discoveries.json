@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T08:24:00.129Z",
-    "sourceReviewGeneratedAt": "2026-12-25T08:22:41.537Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T08:21:27.110Z",
+    "generatedAt": "2026-12-25T09:25:48.029Z",
+    "sourceReviewGeneratedAt": "2026-12-25T09:23:17.020Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T09:21:32.078Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
@@ -15,17 +15,17 @@
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 8,
+      "bundle": 7,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 3,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 3,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 6
     },
     "itemCount": 0,
     "promotedVisualOnlyReviewCount": 0
