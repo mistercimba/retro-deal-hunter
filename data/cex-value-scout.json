@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T12:37:08.650Z",
+    "generatedAt": "2026-12-25T13:44:55.026Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -346,34 +346,23 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-25T12:37:08.650Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-25T13:44:55.026Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-25T09:47:10.188Z",
-      "addedOnlineCount": 1,
-      "removedOnlineCount": 1,
+      "previousGeneratedAt": "2026-12-25T12:37:08.650Z",
+      "addedOnlineCount": 0,
+      "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 6,
-      "changedProductCount": 6,
-      "addedOnlineKeys": [
-        "PS2|5030942049190"
-      ],
-      "removedOnlineKeys": [
-        "GameCube|3546430105320"
-      ],
+      "availabilityChangedCount": 0,
+      "changedProductCount": 0,
+      "addedOnlineKeys": [],
+      "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": [
-        "GameCube|3546430105320",
-        "PS2|3307210250032",
-        "PS2|5030942029727",
-        "PS2|5030942049190",
-        "Switch|0045496425869",
-        "Switch|0045496429843"
-      ]
+      "availabilityChangedKeys": []
     },
     "pricechartingLookups": 5111,
     "pricechartingHttpRequests": 0,
@@ -387,25 +376,25 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-25T12:33:20.173Z",
+    "fxFetchedAt": "2026-12-25T13:41:06.986Z",
     "buyCount": 0,
-    "watchCount": 0,
+    "watchCount": 1,
     "alertCount": 0,
     "cexErrorCount": 0,
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 517,
-      "suppressionCount": 100,
-      "suppressedCount": 100,
-      "suppressedNoComparableCount": 100,
+      "observationCount": 514,
+      "suppressionCount": 99,
+      "suppressedCount": 99,
+      "suppressedNoComparableCount": 99,
       "suppressedCheaperMarketplaceCount": 0,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-25T12:21:27.783Z",
-        "2026-12-25T12:21:29.867Z"
+        "2026-12-25T13:21:27.882Z",
+        "2026-12-25T13:21:29.533Z"
       ],
       "olxSnapshotGeneratedAt": [
         "2026-12-25T11:26:36.497Z"
@@ -415,7 +404,76 @@
     }
   },
   "alerts": [],
-  "opportunities": [],
+  "opportunities": [
+    {
+      "boxId": "5060138439672",
+      "boxName": "Yakuza 2",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 38,
+      "cashPrice": 17,
+      "exchangePrice": 22,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Oeiras Parque",
+        "Avenida Sao Joao Da Madeira",
+        "Forum Montijo",
+        "Almada Forum"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138439672",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Yakuza 2",
+        "lookupTitle": "Yakuza 2",
+        "title": "Yakuza 2",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/yakuza-2",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 39.92,
+        "cibUsd": 81.79,
+        "newUsd": 135.41,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 37.33,
+      "cibEur": 76.48,
+      "referenceEur": 76.48,
+      "referenceCondition": "CIB",
+      "gapEur": 38.48,
+      "discountPct": 50.3,
+      "looseGapEur": -0.67,
+      "looseDiscountPct": -1.8,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total"
+      ],
+      "activeComparableCount": 1,
+      "marketplaceFloor": 70,
+      "marketplaceMedian": 70,
+      "marketplaceP25": 70,
+      "priceChartingVsMarketRatio": 1.09,
+      "marketReferenceConfidence": "observed",
+      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
+      "marketplaceCoverageStatus": "verified",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": false,
+      "marketplaceActionable": true,
+      "comparableListingIds": [
+        "11313684833"
+      ],
+      "cheaperComparableListings": []
+    }
+  ],
   "topDiscrepancies": [
     {
       "boxId": "SLEGPS2S997B",
@@ -2275,21 +2333,22 @@
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "gap depende de CIB; CeX não garante manual/completude total"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
+      "activeComparableCount": 1,
+      "marketplaceFloor": 70,
+      "marketplaceMedian": 70,
+      "marketplaceP25": 70,
+      "priceChartingVsMarketRatio": 1.09,
+      "marketReferenceConfidence": "observed",
+      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
+      "marketplaceCoverageStatus": "verified",
       "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
+      "blockAutomatedPromotion": false,
+      "marketplaceActionable": true,
+      "comparableListingIds": [
+        "11313684833"
+      ],
       "cheaperComparableListings": []
     },
     {
@@ -13873,73 +13932,6 @@
       "discountPct": 46.4,
       "looseGapEur": -10.61,
       "looseDiscountPct": -30.9,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "5060138439672",
-      "boxName": "Yakuza 2",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 38,
-      "cashPrice": 17,
-      "exchangePrice": 22,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
-        "Forum Montijo",
-        "Almada Forum"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138439672",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Yakuza 2",
-        "lookupTitle": "Yakuza 2",
-        "title": "Yakuza 2",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/yakuza-2",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 39.92,
-        "cibUsd": 81.79,
-        "newUsd": 135.41,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 37.33,
-      "cibEur": 76.48,
-      "referenceEur": 76.48,
-      "referenceCondition": "CIB",
-      "gapEur": 38.48,
-      "discountPct": 50.3,
-      "looseGapEur": -0.67,
-      "looseDiscountPct": -1.8,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [

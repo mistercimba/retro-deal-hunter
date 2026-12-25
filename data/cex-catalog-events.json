@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-25T12:37:10.448Z",
-    "catalogGeneratedAt": "2026-12-25T12:37:08.650Z",
+    "generatedAt": "2026-12-25T13:44:56.623Z",
+    "catalogGeneratedAt": "2026-12-25T13:44:55.026Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5111,
     "trackedProductCount": 16543,
-    "eventCount": 2,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,26 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GameCube|3546430105320",
-      "at": "2026-12-25T12:37:10.448Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3546430105320",
-      "boxName": "Enter The Matrix",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430105320"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5030942049190",
-      "at": "2026-12-25T12:37:10.448Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
-    }
-  ]
+  "events": []
 }
