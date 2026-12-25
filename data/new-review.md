@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T10:22:57.467Z
+Generated: 2026-12-25T11:23:08.673Z
 Detail provider: direct-browser
-New candidates received: 208
+New candidates received: 287
 Carried from previous queue: 299
-Review queue considered: 507
-Uncached candidates before retention: 504
+Review queue considered: 586
+Uncached candidates before retention: 582
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 204 (0 stale + 204 over capacity)
+Evicted by queue retention: 282 (0 stale + 282 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeux Sims Gamecube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux Sims Gamecube - Jeux gamecube complets, Les Sims et Les Sims permis de sortir. Cd présentant des rayures mais fonctionnels. | — | [Open on Vinted](https://www.vinted.pt/items/11218075474-lot-jeux-sims-gamecube) |
+| GameCube | Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir - Lot de notices originales Nintendo GameCube (PAL FR). Contenu : notice de l’accessoire DK Bongos, notice Need… | — | [Open on Vinted](https://www.vinted.pt/items/11213964095-lot-notices-gamecube-dk-bongos-need-for-speed-most-wanted-les-sims-permis-de-sortir) |
 
 ## Deferred
 
-- Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -282,6 +281,7 @@ Terminal detail failures evicted: 0
 - Rayman 3 sur Gamecube complet - FR / ES — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash disco + Custodia e manuale Super Mario Sunshine GameCube gioco vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - juego Metroid Prime GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube : Mario Party 4 PAL FR Le Choix des Joueurs — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of symphonia Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Mario Sunshine – Nintendo GameCube – PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - carte mémoire 59 pokémon colosseum game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -305,6 +305,7 @@ Terminal detail failures evicted: 0
 - Mega Man Anniversary Collection GameCube NTSC complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos les ailes éternelles et l’océan perdu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Billy Hatcher and the Giant Egg – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 Nintendo Gamecube argentée — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 GameCube complet + boîte notice Mario Party 5 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pitfall game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Baten kaitos Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,18 +317,18 @@ Terminal detail failures evicted: 0
 - Super Smash Bros Melee gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Donkey kong 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart : Double Dash - gamecube Nintendo - C20 — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 Nintendo Gamecube argentée — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee, Nintendo GameCube (Version Française, Boîte + Jeu) — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ninja Captains 20 Games complet Pal Eur Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- 🌸 Lot accessoires Nintendo DS, DSi – Rose pailleté + 3 stylets neuf — remains in bounded persistent queue; detail budget exhausted for this run
-- Bundle of black wii sports accesories — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Jeux Nintendo DS — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux Nintendo Wii (Just Dance 2 + Skylanders Spyro's Adventure) — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch 1 — Obvious non-game/accessory/packaging listing
-- Wiimote Wii U Nintendo Originale, Nunchuck - Noir — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes sans fil Diswoe pour Switch,pc — Obvious non-game/accessory/packaging listing
+- Accessoires wii — Obvious non-game/accessory/packaging listing
+- Nunchuk Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Accessoires wii — Obvious non-game/accessory/packaging listing
