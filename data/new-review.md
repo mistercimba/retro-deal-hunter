@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-25T09:23:17.020Z
+Generated: 2026-12-25T10:22:57.467Z
 Detail provider: direct-browser
-New candidates received: 155
+New candidates received: 208
 Carried from previous queue: 299
-Review queue considered: 454
-Uncached candidates before retention: 450
+Review queue considered: 507
+Uncached candidates before retention: 504
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 150 (0 stale + 150 over capacity)
+Evicted by queue retention: 204 (0 stale + 204 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Gamecube NHL 06 + NBA Live 2005 - Lot de 2 jeux de sport EA Sports pour Nintendo GameCube, version PAL française : - NHL 06 (hockey) - NBA Live 2005 (basket) ✅ Complets : boîtiers, disques… | — | [Open on Vinted](https://www.vinted.pt/items/11247770507-lot-2-jeux-gamecube-nhl-06-nba-live-2005) |
+| GameCube | Lot jeux Sims Gamecube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux Sims Gamecube - Jeux gamecube complets, Les Sims et Les Sims permis de sortir. Cd présentant des rayures mais fonctionnels. | — | [Open on Vinted](https://www.vinted.pt/items/11218075474-lot-jeux-sims-gamecube) |
 
 ## Deferred
 
-- Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -116,11 +115,11 @@ Terminal detail failures evicted: 0
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Bouton Reset Nintendo GameCube Original — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube FIFA Football 2004 Player's Choice complet notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Sim 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
-- Bouton Reset Nintendo GameCube Original — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -248,6 +247,8 @@ Terminal detail failures evicted: 0
 - Donkey Konga GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Harry Potter: Coupe du Monde de Quidditch - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex — remains in bounded persistent queue; detail budget exhausted for this run
+- Shrek 2 Nintendo GameCube pal 🇮🇹 gioco in inglese new sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 giochi sealed della serie Medal of Honor Nintendo GameCube pal new vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - King Arthur nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 – Nintendo GameCube – Losse disc — remains in bounded persistent queue; detail budget exhausted for this run
 - Metroid Prime – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +323,11 @@ Terminal detail failures evicted: 0
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette Grand Theft Auto PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ninja Captains 20 Games complet Pal Eur Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
+- 🌸 Lot accessoires Nintendo DS, DSi – Rose pailleté + 3 stylets neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle of black wii sports accesories — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo 3DS lot de 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Mad Tracks Nintendo Wii + Volante Bigben Interactive - Bundle PAL — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
-- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
-- custodia mario kart world switch 2 — Obvious non-game/accessory/packaging listing
-- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Wiimote Wii U Nintendo Originale, Nunchuck - Noir — Obvious non-game/accessory/packaging listing

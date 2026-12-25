@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T09:25:48.029Z",
-    "sourceReviewGeneratedAt": "2026-12-25T09:23:17.020Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T09:21:32.078Z",
+    "generatedAt": "2026-12-25T10:24:44.881Z",
+    "sourceReviewGeneratedAt": "2026-12-25T10:22:57.467Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T10:21:27.924Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 8,
-    "visualInputCount": 9,
+    "freshCandidateInputCount": 12,
+    "visualInputCount": 13,
     "enabled": true,
-    "eligibleCount": 9,
+    "eligibleCount": 13,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 3,
       "ps1-ps2": 0,
-      "bundle": 7,
+      "bundle": 10,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 3,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,50 +33,151 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 3,
+      "bundle": 7,
       "other": 0
     },
-    "completedCount": 0,
-    "failedCount": 0,
-    "deferredCount": 6,
+    "completedCount": 1,
+    "failedCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 3,
+    "deferredByBudget": 7,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 3,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 6
+      "listingTimeouts": 3
     },
-    "itemCount": 0,
+    "itemCount": 1,
     "promotedVisualOnlyReviewCount": 0
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11218075474",
+      "title": "Lot jeux Sims Gamecube",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11218075474-lot-jeux-sims-gamecube",
+      "components": [
+        {
+          "label": "Les Sims",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Les Sims",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims Permis de Sortir",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6c347ad27daa782a4446ca64bf904b217622ee72ed9e7330808ee2ba718efed1"
+    }
+  ]
 }
