@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T20:23:55.024Z",
-    "sourceReviewGeneratedAt": "2026-12-25T20:23:11.109Z",
-    "sourceCandidatesGeneratedAt": "2026-12-25T20:21:32.715Z",
+    "generatedAt": "2026-12-25T21:23:57.422Z",
+    "sourceReviewGeneratedAt": "2026-12-25T21:23:01.938Z",
+    "sourceCandidatesGeneratedAt": "2026-12-25T21:21:26.539Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 108,
-    "visualInputCount": 108,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 109,
+    "visualInputCount": 110,
     "enabled": true,
-    "eligibleCount": 108,
+    "eligibleCount": 110,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 6,
-      "ps1-ps2": 100,
-      "bundle": 2,
+      "gamecube": 14,
+      "ps1-ps2": 93,
+      "bundle": 3,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 96,
-      "bundle": 1,
+      "gamecube": 12,
+      "ps1-ps2": 90,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 102,
+    "deferredByBudget": 104,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 6
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11315752180",
-      "title": "Lot jeux ps1 avec notice",
-      "price": "8.00",
+      "listingId": "11316431421",
+      "title": "Lotto 2 giochi ps2 pal ita/inglese: dragon ball z budokai tenkaichi 2 + sonic gems collection",
+      "price": "14.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11315752180-lot-jeux-ps1-avec-notice",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11316431421-lotto-2-giochi-ps2-pal-itainglese-dragon-ball-z-budokai-tenkaichi-2-sonic-gems-collection",
       "components": [
         {
-          "label": "Colin McRae Rally",
+          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,36 +101,12 @@
           ]
         },
         {
-          "label": "Moto Racer 2",
+          "label": "Sonic Gems Collection",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sled Storm",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "UEFA Champions League Season 1999/2000",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -143,8 +119,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Colin McRae Rally",
-            "platform": "PS1",
+            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -157,8 +133,8 @@
             ]
           },
           {
-            "title": "Moto Racer 2",
-            "platform": "PS1",
+            "title": "Sonic Gems Collection",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -169,30 +145,154 @@
             "sourceImageIndexes": [
               0
             ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 14,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 14,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5646cf06dcf49a74c65d6570c7cc6ca9ac4675a5bb12da1bac1c9e43a2ba11a0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11316288262",
+      "title": "Lot divers gamecube",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11316288262-lot-divers-gamecube",
+      "components": [
+        {
+          "label": "International Superstar Soccer 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MX Superfly",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Disc",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Rainbow Six 3",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
           {
-            "title": "Sled Storm",
-            "platform": "PS1",
+            "title": "International Superstar Soccer 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "UEFA Champions League Season 1999/2000",
-            "platform": "PS1",
+            "title": "MX Superfly",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Disc",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Rainbow Six 3",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -206,13 +306,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2,
+          "bundleUnitPrice": 6.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
+          "identifiedValueDensity": 0.16
         },
         "evidence": {
           "positive": {
@@ -221,31 +321,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "64b6034c2e5d28b3f4634b8feff5a1bb7fcc2b0394846e15b8ab1c3f12062041"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "881f2c006d21212effc379e5fa751206a2e305bbef773268c721ce6a94a2e954"
     },
     {
       "source": "vinted",
-      "listingId": "11315995988",
-      "title": "Lot de 2 jeux PS2",
-      "price": "13.00",
+      "listingId": "11316260930",
+      "title": "Lot Star Wars Battlefront 1 + 2 PS2 complet version française + DVD offert",
+      "price": "30.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11315995988-lot-de-2-jeux-ps2",
+      "url": "https://www.vinted.pt/items/11316260930-lot-star-wars-battlefront-1-2-ps2-complet-version-francaise-dvd-offert",
       "components": [
         {
-          "label": "Guitar Hero Encore: Rocks the 80s",
+          "label": "Star Wars Battlefront",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": "FR",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -253,11 +358,11 @@
           ]
         },
         {
-          "label": "Tony Hawk's Pro Skater 4",
+          "label": "Star Wars Battlefront II",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": "FR",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -271,7 +376,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Guitar Hero Encore: Rocks the 80s",
+            "title": "Star Wars Battlefront",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -285,7 +390,7 @@
             ]
           },
           {
-            "title": "Tony Hawk's Pro Skater 4",
+            "title": "Star Wars Battlefront II",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -306,13 +411,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 13,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.5,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1538
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -321,7 +426,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 13,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -329,24 +434,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9069e885fde648798f9f5cf5b1f9e49b387fc1002d5429afd04216161cdb542f"
+      "visualInputFingerprint": "a6ebcd3db4e745effa7a52288d4b5cd88f79d8ada568073add6dfadba78c9a77"
     },
     {
       "source": "vinted",
-      "listingId": "11316026518",
-      "title": "Lot de deux jeux Ps1 les chevaliers de baphomet et les boucliers de quetzalcoaltl",
-      "price": "35.00",
+      "listingId": "11314470545",
+      "title": "Sony PlayStation 1 console en jeu de société 108 carte PS1 gris boite métal pour voyage",
+      "price": "45.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11316026518-lot-de-deux-jeux-ps1-les-chevaliers-de-baphomet-et-les-boucliers-de-quetzalcoaltl",
+      "url": "https://www.vinted.pt/items/11314470545-sony-playstation-1-console-en-jeu-de-societe-108-carte-ps1-gris-boite-metal-pour-voyage",
       "components": [
         {
-          "label": "Les Chevaliers de Baphomet",
-          "type": "game",
+          "label": "PlayStation Metal Tin Box with Playing Cards",
+          "type": "accessory",
           "platform": "PlayStation",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -359,14 +464,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Chevaliers de Baphomet",
+            "title": "PlayStation Metal Tin Box with Playing Cards",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -384,13 +489,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 45,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 35,
+          "bundleUnitPrice": 45,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -399,7 +504,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -407,21 +512,33 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cfd5f56f01683ebbcccc56a9e042a04a3ef0b02bec89e6803fce38f4799002ba"
+      "visualInputFingerprint": "cc4d7749916a624f17c5b86f79cfeefbe4a198e7ab8b64357a29f1f63cfc460e"
     },
     {
       "source": "vinted",
-      "listingId": "11316107039",
-      "title": "Lot jeux ps2",
-      "price": "59.00",
+      "listingId": "11316366589",
+      "title": "lote de juegos switch",
+      "price": "120.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11316107039-lot-jeux-ps2",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11316366589-lote-de-juegos-switch",
       "components": [
         {
-          "label": "Crazy Frog Racer 2",
+          "label": "Big Helmet Heroes",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
+          "edition": "Crafted Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Fashion Dreamer",
+          "type": "game",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -431,9 +548,9 @@
           ]
         },
         {
-          "label": "Disney Tarzan Freeride",
+          "label": "Leyendas Pokémon Arceus",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -443,45 +560,9 @@
           ]
         },
         {
-          "label": "Dragon Ball Z Budokai",
+          "label": "Pokémon Púrpura",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy X",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 3 A-spec",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Guitar Hero III Legends of Rock",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -491,117 +572,9 @@
           ]
         },
         {
-          "label": "Kuri Kuri Mix",
+          "label": "Zorro The Chronicles",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Le Parrain",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed ProStreet",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Prince of Persia The Two Thrones",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic Heroes",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic Unleashed",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Teenage Mutant Ninja Turtles Mutant Melee",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tekken 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Downhill Jam",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tour de France",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -617,8 +590,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Crazy Frog Racer 2",
-            "platform": "PS2",
+            "title": "Big Helmet Heroes",
+            "platform": "Switch",
+            "edition": "Crafted Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -631,8 +605,8 @@
             ]
           },
           {
-            "title": "Disney Tarzan Freeride",
-            "platform": "PS2",
+            "title": "Fashion Dreamer",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -645,9 +619,8 @@
             ]
           },
           {
-            "title": "Dragon Ball Z Budokai",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Leyendas Pokémon Arceus",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -660,9 +633,8 @@
             ]
           },
           {
-            "title": "Final Fantasy X",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Pokémon Púrpura",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -675,165 +647,8 @@
             ]
           },
           {
-            "title": "Gran Turismo 3 A-spec",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Guitar Hero III Legends of Rock",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Kuri Kuri Mix",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Le Parrain",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed ProStreet",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prince of Persia The Two Thrones",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Heroes",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Unleashed",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Teenage Mutant Ninja Turtles Mutant Melee",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tekken 4",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Downhill Jam",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tour de France",
-            "platform": "PS2",
+            "title": "Zorro The Chronicles",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -846,29 +661,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 16,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 59,
+        "effectiveListingPrice": 120,
         "signals": {
-          "totalUnits": 16,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.69,
+          "bundleUnitPrice": 24,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2712
+          "identifiedValueDensity": 0.0417
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59,
+            "listingWideAskingPrice": 120,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -876,168 +691,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e899ea76d90a32246ad97f46782468aa265aeabdfaa68b2f1784db21b0a18d51"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11315874221",
-      "title": "Ps3 Sega Megadrive ultimate collection playstation 3",
-      "price": "8.00",
-      "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11315874221-ps3-sega-megadrive-ultimate-collection-playstation-3",
-      "components": [
-        {
-          "label": "Sega Mega Drive Ultimate Collection",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sega Mega Drive Ultimate Collection",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 8,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 8,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7bc0daa27a5ab5c760cd3726d017901ecf152f0f90cacccd081939c982df9be4"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11315815875",
-      "title": "Evolution Snowboarding Nintendo Gamecube ITA/GER",
-      "price": "120.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11315815875-evolution-snowboarding-nintendo-gamecube-itager",
-      "components": [
-        {
-          "label": "Evolution Snowboarding",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Evolution Snowboarding",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 120,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0083
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "40990661527901298633938b9fca5dcf2e1143372a451d6e8efbd423d3244344"
+      "visualInputFingerprint": "879d7516d21b33e7a5e759d57899e56486d9b5d29b7664ea1c16f5ffea962e01"
     }
   ]
 }
