@@ -1,6 +1,69 @@
 {
   "version": 1,
   "entries": {
+    "5d5bc3c6559c28bfe57816aef97571a43022de9cb80e113cbc3af0b5b12d2fd5": {
+      "createdAt": "2026-12-26T13:25:04.500Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Resident Evil 4",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "40f7abcfe296bf562f9c238fbfa7936a9409c9c4b23038f43ef5d307a754ef5d": {
+      "createdAt": "2026-12-26T13:24:58.379Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Phantasy Star Online Episode I & II",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "3f8eb8910e26c29d99fffb046e9c70d61c8a8fd052b37927f668e1c0f6e1a49b": {
+      "createdAt": "2026-12-26T13:24:49.029Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Phantasy Star Online: Episode I & II",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "22de4b36d7f42cac6482287aff4dea22c8d55edc4f4e01219ad507fee4c23f4d": {
       "createdAt": "2026-12-26T12:25:12.784Z",
       "model": "gemini-3.5-flash-lite",
@@ -86515,160 +86578,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "cfac75e92d04bc7506a874ab5e848b776c03c6a8118a49f81c5b766377658df3": {
-      "createdAt": "2026-12-05T09:23:02.064Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "packaging-only",
-          "label": "Zelda no Densetsu: Kamigami no Triforce box and tray",
-          "platform": "Super Famicom",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": true
-        },
-        {
-          "type": "repro-risk",
-          "label": "Reproduction / custom box",
-          "platform": "Super Famicom",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "4549e9b192ce3418664a82aa0ff9d936f6466933932ffc584d98fb605346c450": {
-      "createdAt": "2026-12-05T09:22:58.562Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Zelda II: The Adventure of Link",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "NES Dust Sleeve",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Total sale items count",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": 1,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "17b0bd34ca2af56e15c6b6b222b16e7384340559ac0bf8f456ea3391ab01f0bf": {
-      "createdAt": "2026-12-05T07:23:56.609Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: The Wind Waker",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: A Link Between Worlds",
-          "platform": "Nintendo 3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "3 items",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 3,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-26T12:25:12.784Z"
+  "updatedAt": "2026-12-26T13:25:04.500Z"
 }
