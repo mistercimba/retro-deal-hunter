@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T13:25:23.765Z",
-    "sourceGeneratedAt": "2026-12-26T13:25:22.377Z",
+    "generatedAt": "2026-12-26T14:24:04.991Z",
+    "sourceGeneratedAt": "2026-12-26T14:24:03.663Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 493,
+    "evaluatedCount": 497,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51953548225",
+      "runId": "51960324604",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 3,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,11 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11320278600",
-      "url": "https://www.vinted.pt/items/11320278600-volante-mario-mario-kart-8-deluxe-edition-para-nintendo-switch",
-      "title": "Volante Mario Mario Kart 8 Deluxe Edition para Nintendo Switch",
+      "id": "11320949260",
+      "url": "https://www.vinted.pt/items/11320949260-pokemon-arceus-switch",
+      "title": "Pokémon Arceus Switch",
       "platform": "Switch",
-      "askPrice": 10,
+      "askPrice": 19,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -53,21 +53,21 @@
       },
       "pricecharting": {
         "selectedCondition": "Loose",
-        "selectedReferenceEur": 25.95
+        "selectedReferenceEur": 34.03
       },
       "cex": {
-        "sellEur": 55,
-        "cashEur": 26,
-        "voucherEur": 33
+        "sellEur": 42,
+        "cashEur": 20,
+        "voucherEur": 25
       },
-      "conservativeReferenceEur": 25.95,
+      "conservativeReferenceEur": 34.03,
       "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.3854,
-      "absoluteSpreadEur": 15.95,
-      "score": 80,
+      "askReferenceRatio": 0.5583,
+      "absoluteSpreadEur": 15.03,
+      "score": 60,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 38.5% of the conservative reference (15.95 EUR spread).",
+        "Ask is 55.8% of the conservative reference (15.03 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
@@ -78,126 +78,17 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11320278600",
+        "key": "vinted:11320949260",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T13:25:22.377Z",
+        "notifiedAt": "2026-12-26T14:24:03.663Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
           "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11320294360",
-      "url": "https://www.vinted.pt/items/11320294360-volante-luigi-mario-kart-8-deluxe-edition-para-nintendo-switch-hori",
-      "title": "Volante Luigi Mario Kart 8 Deluxe Edition para Nintendo Switch - HORI",
-      "platform": "Switch",
-      "askPrice": 10,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 25.95
-      },
-      "cex": {
-        "sellEur": 55,
-        "cashEur": 26,
-        "voucherEur": 33
-      },
-      "conservativeReferenceEur": 25.95,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.3854,
-      "absoluteSpreadEur": 15.95,
-      "score": 80,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 38.5% of the conservative reference (15.95 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11320294360",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T13:25:22.377Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318536471",
-      "url": "https://www.vinted.pt/items/11318536471",
-      "title": "tomodachi life nintendo 3ds",
-      "platform": "3DS",
-      "askPrice": 11.9,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 22.15
-      },
-      "cex": {
-        "sellEur": 40,
-        "cashEur": 14,
-        "voucherEur": 19
-      },
-      "conservativeReferenceEur": 22.15,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.5372,
-      "absoluteSpreadEur": 10.25,
-      "score": 65,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 53.7% of the conservative reference (10.25 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318536471",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T13:25:22.377Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
           "specialHardware": false
         }
       }
@@ -563,6 +454,112 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-20T12:21:24.152Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11180253649",
+      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11180253649",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
