@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-26T23:23:59.969Z
+Generated: 2026-12-26T23:35:10.181Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 13; selected 13; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 25; selected 25; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -652,19 +652,19 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 15
+- **Current post-deploy instrumented rows:** 15
 - **Persisted snapshot/history rows considered:** 1533
-- **Known timing timelines (historical + rigorous):** 1136
+- **Known timing timelines (historical + rigorous):** 1151
 - **Excluded pre-deploy timing timelines:** 80
-- **Unique post-deploy instrumented timelines:** 1056
-- **Complete T0 → T4 timelines:** 123 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 1071
+- **Complete T0 → T4 timelines:** 128 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1056 | 123 | 24.6% | 1215.111 | 1859.535 |
+| All eligible | 1071 | 128 | 24.3% | 1335.109 | 1850.502 |
 | High Priority | 880 | 85 | 27.7% | 531.102 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 222 | 71 | 59.0% | 6.144 | 12.167 |
@@ -674,11 +674,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 13
-- **selected_total:** 13
+- **eligible_total:** 25
+- **selected_total:** 25
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 7
-- **fresh_unattempted_selected:** 7
+- **fresh_unattempted_total:** 25
+- **fresh_unattempted_selected:** 25
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -692,27 +692,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 0.4615
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 12 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 13 | 0 | 0.01 | 0.01 | 0.01 |
-| discovery_to_first_reference_found | 123 | 5.01 | 30.2 | 264.17 | 2446.82 |
+| discovery_to_queue | 25 | 0.06 | 0.06 | 0.07 | 0.07 |
+| queue_to_first_valuation_attempt | 25 | 0 | 0 | 0 | 0 |
+| discovery_to_first_reference_found | 128 | 6.12 | 36.17 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 25 | 6.14 | 24.2 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1056 | 6.14 | 75.07 | 1215.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1056 | 0.03 | 0.04 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 123 | 0.06 | 0.08 | 0.11 | 99.04 |
-| t3_to_t4_final_decision | 123 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 482 | 15.67 | 231.17 | 1859.54 | 2446.82 |
+| t0_to_t1_detail_selection | 1071 | 6.14 | 78.01 | 1335.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1071 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 128 | 0.05 | 0.08 | 0.11 | 99.04 |
+| t3_to_t4_final_decision | 128 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 497 | 24.33 | 351.16 | 1850.5 | 2446.82 |
 
 ## PriceCharting backlog / debt
 
