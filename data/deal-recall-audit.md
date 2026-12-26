@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-25T23:34:29.512Z
+Generated: 2026-12-26T02:31:38.199Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 10; selected 10; deferred 0
+Queue selection: eligible 16; selected 16; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -253,6 +253,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Conjunto Nintendo Wii::Consola, Jogos e acessórios](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-jogos-e-acessrios-IDJL6Ai.html) | Bundles, High Priority | 2026-12-10T23:25:19.722Z | 2026-12-12T05:29:20.143Z | 30.067 | 10 | — | detail-queue-capacity |
 | [Nintendo Switch com jogo Zelda e acessórios](https://www.olx.pt/d/anuncio/nintendo-switch-com-jogo-zelda-e-acessrios-IDJBp7T.html) | Zelda, Bundles, High Priority | 2026-12-23T20:27:13.580Z | 2026-12-25T02:27:31.558Z | 30.005 | 10 | Pass | detail-queue-capacity |
 | [23 jogos para a Playstation 2 (ps2)](https://www.olx.pt/d/anuncio/23-jogos-para-a-playstation-2-ps2-IDJBEhc.html) | PS1/PS2, Bundles, High Priority | 2026-09-30T23:23:58.095Z | 2026-10-04T02:59:15.619Z | 75.588 | 9 | — | detail-queue-capacity |
+| [vários Jogos PS2 Playstation 2](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-playstation-2-IDJJhDw.html) | PS1/PS2, Bundles, High Priority | 2026-12-24T20:26:43.434Z | 2026-12-25T23:30:12.319Z | 27.058 | 9 | — | detail-queue-capacity |
+| [Vendo jogos Psp e Game boy Advance](https://www.olx.pt/d/anuncio/vendo-jogos-psp-e-game-boy-advance-IDJLZ1F.html) | Bundles, High Priority | 2026-12-24T23:26:05.711Z | 2026-12-25T23:30:12.319Z | 24.069 | 8 | — | detail-queue-capacity |
 | [Pack Nintendo Wii Mini Vermelha Completa + 4 Jogos Just Dance](https://www.olx.pt/d/anuncio/pack-nintendo-wii-mini-vermelha-completa-4-jogos-just-dance-IDJLONo.html) | Bundles, High Priority | 2026-12-22T14:27:30.129Z | 2026-12-23T14:30:14.733Z | 24.046 | 8 | — | detail-queue-capacity |
 | [16 Jogos PS2 Originais – Venda Individual ou Lote](https://www.olx.pt/d/anuncio/16-jogos-ps2-originais-venda-individual-ou-lote-IDJI6Bu.html) | PS1/PS2, Bundles, High Priority | 2026-11-14T17:24:22.762Z | 2026-11-15T17:31:52.008Z | 24.125 | 4 | Pass | detail-queue-capacity |
 | [Jogos PS1 (lote ou separado)](https://www.olx.pt/d/anuncio/jogos-ps1-lote-ou-separado-IDJCqPv.html) | PS1/PS2, Bundles, High Priority | 2026-10-04T16:00:25.690Z | 2026-10-06T17:34:19.472Z | 49.565 | 3 | Pass | detail-queue-capacity |
@@ -648,33 +650,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1504
-- **Known timing timelines (historical + rigorous):** 1109
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
+- **Persisted snapshot/history rows considered:** 1507
+- **Known timing timelines (historical + rigorous):** 1113
 - **Excluded pre-deploy timing timelines:** 70
-- **Unique post-deploy instrumented timelines:** 1039
-- **Complete T0 → T4 timelines:** 120 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 1043
+- **Complete T0 → T4 timelines:** 122 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1039 | 120 | 24.5% | 1164.098 | 1850.502 |
-| High Priority | 872 | 85 | 27.5% | 597.105 | 531.172 |
+| All eligible | 1043 | 122 | 24.4% | 1158.096 | 1850.502 |
+| High Priority | 874 | 85 | 27.5% | 597.105 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 220 | 71 | 58.6% | 6.144 | 12.167 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
-| PS1/PS2 | 345 | 0 | 16.5% | 1038.101 | 2196.121 |
-| Bundles | 587 | 16 | 20.4% | 453.092 | 144.226 |
+| PS1/PS2 | 346 | 0 | 16.5% | 1038.101 | 2196.121 |
+| Bundles | 589 | 16 | 20.4% | 453.092 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 10
-- **selected_total:** 10
+- **eligible_total:** 16
+- **selected_total:** 16
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 3
+- **fresh_unattempted_selected:** 3
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -688,27 +690,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 5
+- **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 13
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 0.5
+- **retry_selected_total:** 13
+- **retry_selected_share:** 0.8125
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 10 | 0 | 0.05 | 0.05 | 0.06 |
-| queue_to_first_valuation_attempt | 10 | 0 | 0.01 | 0.01 | 0.01 |
-| discovery_to_first_reference_found | 120 | 3.29 | 24.96 | 213.19 | 2130.18 |
-| discovery_to_shortlist_watch_or_better | 24 | 6.14 | 24.2 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1039 | 6.14 | 75.09 | 1164.1 | 2374.91 |
-| t1_to_t2_detail_fetch | 1039 | 0.03 | 0.04 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 120 | 0.06 | 0.08 | 0.11 | 99.04 |
-| t3_to_t4_final_decision | 120 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 471 | 21.14 | 228.19 | 1850.5 | 2375 |
+| discovery_to_queue | 11 | 0 | 0.02 | 0.03 | 0.03 |
+| queue_to_first_valuation_attempt | 16 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_first_reference_found | 122 | 4.13 | 24.96 | 213.19 | 2130.18 |
+| discovery_to_shortlist_watch_or_better | 25 | 6.14 | 24.2 | 77.04 | 2130.18 |
+| t0_to_t1_detail_selection | 1043 | 6.14 | 75.07 | 1158.1 | 2374.91 |
+| t1_to_t2_detail_fetch | 1043 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 122 | 0.05 | 0.08 | 0.11 | 99.04 |
+| t3_to_t4_final_decision | 122 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 473 | 15.67 | 228.19 | 1850.5 | 2375 |
 
 ## PriceCharting backlog / debt
 
