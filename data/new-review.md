@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T17:23:10.770Z
+Generated: 2026-12-26T18:23:56.270Z
 Detail provider: direct-browser
-New candidates received: 219
+New candidates received: 283
 Carried from previous queue: 299
-Review queue considered: 518
-Uncached candidates before retention: 514
+Review queue considered: 582
+Uncached candidates before retention: 575
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 214 (0 stale + 214 over capacity)
+Evicted by queue retention: 275 (0 stale + 275 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 7
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- 2 jeux import japonais Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -162,6 +161,7 @@ No queued candidates have item details available yet.
 - Sans Disque – Prince of Persia Les Deux Royaumes GameCube – Boîte + Notice — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Cube tarjeta memoria 8mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,11 +326,14 @@ No queued candidates have item details available yet.
 
 ## Detail errors
 
-- Lot de notices gamecube — Vinted public item returned HTTP 404; removed from persistent queue
+- 2 jeux import japonais Gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch 1 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo DS - 3DS - 3DS XL — Obvious non-game/accessory/packaging listing
-- Wiimote Nintendo Wii noir motion plus — Obvious non-game/accessory/packaging listing
+- Support de charge Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Accessoires de wii — Obvious non-game/accessory/packaging listing
+- Nunchuk Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Suporte / Grip Original Nintendo Switch para Joy-Con — Obvious non-game/accessory/packaging listing
+- Support Joy-Con officiel Nintendo Switch noir — Obvious non-game/accessory/packaging listing
+- Support Grip officiel Nintendo Switch 2 (sans Joy-Con) — Obvious non-game/accessory/packaging listing
+- Custodia porta Nintendo 3DS originale nuova new sigillata cover scatola — Obvious non-game/accessory/packaging listing
