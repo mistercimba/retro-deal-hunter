@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T14:23:48.319Z",
-    "sourceReviewGeneratedAt": "2026-12-26T14:23:08.850Z",
-    "sourceCandidatesGeneratedAt": "2026-12-26T14:21:26.210Z",
+    "generatedAt": "2026-12-26T15:24:18.720Z",
+    "sourceReviewGeneratedAt": "2026-12-26T15:23:37.573Z",
+    "sourceCandidatesGeneratedAt": "2026-12-26T15:21:32.935Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 54,
-    "visualInputCount": 55,
+    "freshCandidateInputCount": 45,
+    "visualInputCount": 46,
     "enabled": true,
-    "eligibleCount": 55,
+    "eligibleCount": 46,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 27,
+      "gamecube": 18,
       "ps1-ps2": 0,
       "bundle": 28,
       "other": 0
@@ -31,7 +31,7 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 22,
+      "gamecube": 13,
       "ps1-ps2": 0,
       "bundle": 27,
       "other": 0
@@ -40,7 +40,7 @@
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 49,
+    "deferredByBudget": 40,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,25 +75,208 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
+    "itemCount": 6,
     "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11271688518",
-      "title": "Lot de 3 jeux Nintendo 3DS – Lego & Disney Pixar",
-      "price": "8.50",
+      "listingId": "11286598236",
+      "title": "lot Blindage bas  - Nintendo GameCube",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11271688518",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11286598236-lot-blindage-bas-nintendo-gamecube",
       "components": [
         {
-          "label": "Cars 2",
+          "label": "Nintendo GameCube Metal Shielding / Heatsink Shell",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Metal Shielding / Heatsink Shell",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1,
+              2
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ce0006bc8393e6ccfc88ed384c115ead24a1839f2e054817e8a06d6825b3dd03"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11321145631",
+      "title": "Lote de 2 Juegos Nintendo 3DS y DS",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11321145631-lote-de-2-juegos-nintendo-3ds-y-ds",
+      "components": [
+        {
+          "label": "Meet the Robinsons",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell 3D",
           "type": "game",
           "platform": "3DS",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Meet the Robinsons",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell 3D",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d63e62fb0378b76cab06ecf52349db570516f7cb2c0ecb0776f55212d94604d7"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11321182168",
+      "title": "FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets)",
+      "price": "12.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11321182168-fifa-2003-et-nhl-2003-jeux-gamecube-pal-et-complets",
+      "components": [
+        {
+          "label": "FIFA Football 2003",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,23 +284,11 @@
           ]
         },
         {
-          "label": "Lego City Undercover: The Chase Begins",
+          "label": "NHL 2003",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego Ninjago: Shadow of Ronin",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -131,8 +302,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Cars 2",
-            "platform": "3DS",
+            "title": "FIFA Football 2003",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -145,22 +316,8 @@
             ]
           },
           {
-            "title": "Lego City Undercover: The Chase Begins",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego Ninjago: Shadow of Ronin",
-            "platform": "3DS",
+            "title": "NHL 2003",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -173,20 +330,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8.5,
+        "effectiveListingPrice": 12,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.83,
+          "bundleUnitPrice": 6,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3529
+          "identifiedValueDensity": 0.1667
         },
         "evidence": {
           "positive": {
@@ -195,7 +352,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8.5,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -203,23 +360,175 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "841225ec96b195ddfb090f59bf42eb7a012d09527b7f1b4ab6a72310b5547861"
+      "visualInputFingerprint": "1ec05bb1a8121081b078da9256a99f07ec612f6968df809f35834682c6d17c55"
     },
     {
       "source": "vinted",
-      "listingId": "11320554295",
-      "title": "Need for Speed Underground 2 - Gamecube",
-      "price": "9.00",
+      "listingId": "11321234973",
+      "title": "Lot 4 jeux GameCube : Mario Kart Double Dash, Tales of Symphonia, Seigneur des Anneaux, Baudelaire",
+      "price": "70.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11320554295-need-for-speed-underground-2-gamecube",
+      "url": "https://www.vinted.pt/items/11321234973-lot-4-jeux-gamecube-mario-kart-double-dash-tales-of-symphonia-seigneur-des-anneaux-baudelaire",
       "components": [
         {
-          "label": "Need for Speed Underground 2",
+          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Player's Choice",
+          "edition": null,
           "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Désastreuses Aventures des Orphelins Baudelaire",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart: Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tales of Symphonia",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Le Seigneur des Anneaux : Le Retour du Roi",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Désastreuses Aventures des Orphelins Baudelaire",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart: Double Dash!!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tales of Symphonia",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 17.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0571
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "12336674b1e0735ae609bab319331dfca57bedff91d6153c61774648c2bb57fa"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11321143215",
+      "title": "Nintendo GameCube noire – Pack officiel Mario Kart Double Dash! Boîte d’origine",
+      "price": "299.99",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11321143215-nintendo-gamecube-noire-pack-officiel-mario-kart-double-dash-boite-dorigine",
+      "components": [
+        {
+          "label": "Nintendo GameCube Mario Kart Double Dash!! Pak",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Mario Kart Double Dash!! Pak",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -233,9 +542,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Need for Speed Underground 2",
+            "title": "Nintendo GameCube Mario Kart Double Dash!! Pak",
             "platform": "GameCube",
-            "edition": "Player's Choice",
+            "edition": "Mario Kart Double Dash!! Pak",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -259,13 +568,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9,
+        "effectiveListingPrice": 299.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9,
+          "bundleUnitPrice": 299.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1111
+          "identifiedValueDensity": 0.0033
         },
         "evidence": {
           "positive": {
@@ -274,27 +583,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9,
+            "listingWideAskingPrice": 299.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bd5a3890691cb1b4ca1acac7c05e1b7694e2fe1c89ec17fa60274d50e1902623"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "19ff092636afa19cc44b2358080735ab9306b6f98d4eea19a54cb5f030b239f5"
     },
     {
       "source": "vinted",
-      "listingId": "11301839423",
-      "title": "Rayman 3: Hoodlum Havoc – Nintendo GameCube",
-      "price": "14.99",
+      "listingId": "11313565865",
+      "title": "Wario game cube",
+      "price": "19.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11301839423",
+      "url": "https://www.vinted.pt/items/11313565865-wario-game-cube",
       "components": [
         {
-          "label": "Rayman 3: Hoodlum Havoc",
+          "label": "WarioWare, Inc.: Mega Party Game$!",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -312,7 +626,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Rayman 3: Hoodlum Havoc",
+            "title": "WarioWare, Inc.: Mega Party Game$!",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -337,13 +651,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14.99,
+        "effectiveListingPrice": 19,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 14.99,
+          "bundleUnitPrice": 19,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0526
         },
         "evidence": {
           "positive": {
@@ -352,7 +666,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.99,
+            "listingWideAskingPrice": 19,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -360,163 +674,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9ba732e47af02cc56687bb209fc59a77e88b2ebf3eb66539fd19a9c4ed95bcc9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11320534577",
-      "title": "Super Mario Sunshine Gamecube",
-      "price": "22.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11320534577-super-mario-sunshine-gamecube",
-      "components": [
-        {
-          "label": "Super Mario Sunshine",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Mario Sunshine",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 22,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 22,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0455
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bba9ba3b48140cb898342f5f7b78686e8bab7b70922464ac5ade4d3746dddd6a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11320547218",
-      "title": "Medal Of Honor Frontline (Novo/Selado) - Nintendo GameCube",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11320547218-medal-of-honor-frontline-novoselado-nintendo-gamecube",
-      "components": [
-        {
-          "label": "Medal of Honor Frontline",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Medal of Honor Frontline",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0cb478f812998465dc06982bf6298aa82323f253b5df7b69ba8a241e21c42b0b"
+      "visualInputFingerprint": "f2ad933f27412a68afad1de3e1dc8518efb2c482862c65ae6d850baddb503135"
     }
   ]
 }

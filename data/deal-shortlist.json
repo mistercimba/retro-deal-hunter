@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T14:33:22.661Z",
-    "sourceGeneratedAt": "2026-12-26T14:33:20.996Z",
+    "generatedAt": "2026-12-26T15:24:42.746Z",
+    "sourceGeneratedAt": "2026-12-26T15:24:41.397Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 537,
+    "evaluatedCount": 526,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "51960642634",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "51967300614",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -39,16 +39,16 @@
   },
   "items": [
     {
-      "source": "olx",
-      "id": "IDJiFxI",
-      "url": "https://www.olx.pt/d/anuncio/top-gear-rally-2-game-boy-color-gbc-IDJiFxI.html",
-      "title": "Top Gear Rally 2 – Game Boy Color (GBC)",
-      "platform": "GBC",
-      "askPrice": 10,
-      "condition": "Loose",
+      "source": "vinted",
+      "id": "11321509215",
+      "url": "https://www.vinted.pt/items/11321509215-fc27-para-nintendo-switch",
+      "title": "FC27 para Nintendo Switch",
+      "platform": "Switch",
+      "askPrice": 20,
+      "condition": "Unknown",
       "listingText": {
-        "completeness": "Loose",
-        "authenticity": "original",
+        "completeness": null,
+        "authenticity": "unstated",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -56,32 +56,35 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 20,
-        "cashEur": 4,
-        "voucherEur": 7
+        "sellEur": 45,
+        "cashEur": 21,
+        "voucherEur": 27
       },
-      "conservativeReferenceEur": 20,
+      "conservativeReferenceEur": 45,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 10,
-      "score": 61,
+      "askReferenceRatio": 0.4444,
+      "absoluteSpreadEur": 25,
+      "score": 65,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 50% of the conservative reference (10.00 EUR spread).",
+        "Ask is 44.4% of the conservative reference (25.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex."
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
       "notification": {
         "shouldNotify": true,
-        "key": "olx:IDJiFxI",
+        "key": "vinted:11321509215",
         "deltas": [
-          "new-listing"
+          "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T14:33:20.996Z",
+        "notifiedAt": "2026-12-26T15:24:41.397Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
