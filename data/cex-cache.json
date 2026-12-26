@@ -19579,9 +19579,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|top gun combat zones": {
-      "fetchedAt": "2026-12-21T15:23:29.430Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Top Gun Combat Zones",
       "platform": "GameCube",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
+      "catalogAgeMinutesAtSeed": 88.1,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "3417242274828",
@@ -19590,8 +19595,13 @@
         "sellPrice": 18,
         "cashPrice": 4,
         "exchangePrice": 6,
-        "availability": [],
-        "stores": [],
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Forum Algarve"
+        ],
         "score": 120,
         "titleScore": 0.75,
         "platformMatch": true,
@@ -19639,23 +19649,80 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "3417243023777",
-          "boxName": "Top Gun Combat Zones",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 6,
-          "cashPrice": 1.4,
-          "exchangePrice": 2,
+          "boxId": "SLEGGCS013B",
+          "boxName": "Baten Kaitos, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 60,
+          "cashPrice": 27,
+          "exchangePrice": 34,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Avenida Sao Joao Da Madeira",
+            "Forum Montijo"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013B"
+        },
+        {
+          "boxId": "SLEGGCS013A",
+          "boxName": "Baten Kaitos, Perfeito",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
             "Guimaraes Shopping"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -19695,7 +19762,123 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3417243023777"
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013A"
+        },
+        {
+          "boxId": "SLEGGCS013C",
+          "boxName": "Baten Kaitos, Sem Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013C"
+        },
+        {
+          "boxId": "5030917016103",
+          "boxName": "Bloody Roar Primal Fury",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 28,
+          "cashPrice": 6,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917016103"
         }
       ],
       "error": null,
@@ -58482,7 +58665,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|madden nfl 2005": {
-      "fetchedAt": "2026-12-20T12:24:19.732Z",
+      "fetchedAt": "2026-12-26T17:24:13.323Z",
       "query": "Madden NFL 2005",
       "platform": "GameCube",
       "confidence": "none",
@@ -79641,7 +79824,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|ssx 3": {
-      "fetchedAt": "2026-12-20T20:23:25.436Z",
+      "fetchedAt": "2026-12-26T17:24:11.349Z",
       "query": "SSX 3",
       "platform": "GameCube",
       "confidence": "none",
@@ -79660,18 +79843,16 @@
             "Disponível online"
           ],
           "stores": [
-            "Leiria Shopping",
             "Aveiro",
-            "Estacao Viana",
             "Guimaraes Shopping",
             "Forum Montijo",
             "La Vie Funchal",
             "Avenida Sao Joao Da Madeira",
-            "Forum Madeira",
-            "Centro Vasco Da Gama",
-            "Torres Vedras Arena Shopping",
-            "Madeira Shopping",
             "Loures Shopping",
+            "Madeira Shopping",
+            "Torres Vedras Arena Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Madeira",
             "Oeiras Parque"
           ],
           "score": 115,
@@ -79796,8 +79977,8 @@
             "Disponível online"
           ],
           "stores": [
-            "Ubbo",
-            "Lisboa Almirante"
+            "Lisboa Almirante",
+            "Ubbo"
           ],
           "score": 41.7,
           "titleScore": 0.667,
@@ -213960,8 +214141,8 @@
       "deferred": false
     },
     "m23|prod_cex_pt|3ds|game|yo kai watch 2 polpanime nintendo 3ds": {
-      "fetchedAt": "2026-12-23T15:24:06.579Z",
-      "query": "Yo-Kai Watch 2 Polpanime Nintendo 3DS",
+      "fetchedAt": "2026-12-26T17:24:08.968Z",
+      "query": "Yo-Kai Watch 2: Polpanime - Nintendo 3DS",
       "platform": "3DS",
       "confidence": "high",
       "match": {
@@ -213971,13 +214152,8 @@
         "sellPrice": 30,
         "cashPrice": 10,
         "exchangePrice": 14,
-        "availability": [
-          "Disponível em loja",
-          "Disponível online"
-        ],
-        "stores": [
-          "Alegro Sintra"
-        ],
+        "availability": [],
+        "stores": [],
         "score": 110,
         "titleScore": 0.8,
         "platformMatch": true,
@@ -214040,10 +214216,10 @@
             "Disponível online"
           ],
           "stores": [
-            "Serra Shopping",
-            "Braga Parque",
+            "Porto Alameda",
             "Almada Forum",
-            "Porto Alameda"
+            "Braga Parque",
+            "Serra Shopping"
           ],
           "score": 102.7,
           "titleScore": 0.727,
@@ -214170,23 +214346,22 @@
             "Disponível online"
           ],
           "stores": [
-            "Porto Alameda",
-            "Leiria Shopping",
-            "Vila Nova de Gaia Republica",
-            "Olhao Algarve Outlet",
-            "Alegro Sintra",
-            "Almada Forum",
-            "Forum Montijo",
-            "Ubbo",
-            "La Vie Funchal",
-            "Forum Madeira",
             "Loures Shopping",
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Ubbo",
+            "Forum Montijo",
+            "Almada Forum",
+            "Alegro Sintra",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Vila Nova de Gaia Republica",
             "Maia Shopping",
             "Braga Parque",
             "Torres Vedras Arena Shopping",
             "Serra Shopping",
-            "Forum Algarve",
             "Centro Vasco Da Gama",
+            "Leiria Shopping",
             "Oeiras Parque"
           ],
           "score": 80,
@@ -214236,24 +214411,52 @@
           "url": "https://pt.webuy.com/product-detail?id=045496472313"
         },
         {
-          "boxId": "6941812764350A",
-          "boxName": "Xiaomi Watch 2 - Preto, A",
-          "categoryName": "Smartwatches",
-          "sellPrice": 68,
-          "cashPrice": 30,
-          "exchangePrice": 39,
+          "boxId": "3307215969076",
+          "boxName": "Watch Dogs 2",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 3,
+          "exchangePrice": 4,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Telheiras"
+            "Forum Montijo",
+            "La Vie Funchal",
+            "Almada Forum",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "LA Vie Guarda",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Aveiro",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Porto Santa Catarina",
+            "Lisboa Chiado",
+            "Parque Nascente",
+            "Oeiras Parque",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Telheiras",
+            "Aqua Portimao Shopping Centre",
+            "Braga Parque",
+            "Maia Shopping",
+            "Madeira Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Rio Sul Shopping",
+            "Barreiro B Planet",
+            "Forum Viseu"
           ],
-          "score": 44.4,
-          "titleScore": 0.444,
+          "score": 50,
+          "titleScore": 0.5,
           "platformMatch": false,
-          "productKind": null,
-          "productKindMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -214263,8 +214466,12 @@
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -214291,7 +214498,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=6941812764350A"
+          "url": "https://pt.webuy.com/product-detail?id=3307215969076"
         }
       ],
       "error": null,
@@ -383274,13 +383481,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|top gear rally 2 game boy color gbc": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Top Gear Rally 2 – Game Boy Color (GBC)",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -383604,13 +383811,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|disney tarzan jogo game boy color": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Disney Tarzan | Jogo Game Boy Color",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -383914,13 +384121,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|jogo game boy color donkey kong country": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo Game Boy Color Donkey Kong Country",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -384221,13 +384428,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gba|game|jogo gameboy advance sonic advance": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo Gameboy Advance Sonic Advance",
       "platform": "GBA",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -384559,13 +384766,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|jogo gameboy color game and watch gallery 3": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo Gameboy color - game and watch gallery 3",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -384890,13 +385097,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gba|game|sonic 2 gameboy advance": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "SONIC 2 - Gameboy Advance",
       "platform": "GBA",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -385229,13 +385436,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|game and watch gallery 2 nintendo game boy color": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Game and Watch Gallery 2 Nintendo Game Boy Color",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -385559,13 +385766,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|jogo game boy color martian alert": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo Game Boy Color - Martian Alert!",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -385870,13 +386077,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|ogo game boy color disney s tarzan": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "ogo Game Boy Color - Disney's Tarzan",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -386180,13 +386387,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|sylvester and tweety game boy color": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Sylvester and Tweety - Game Boy Color",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -386489,13 +386696,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|jogo game boy color looney tunes collector revenge from mars": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo Game Boy Color - Looney Tunes Collector - Revenge From Mars",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -386805,13 +387012,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|harry potter game boy color": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Harry Potter - Game boy color",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
@@ -387112,13 +387319,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|jogo para game boy color dizzy s candy quest": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Jogo para - Game Boy Color (Dizzy´s Candy Quest)",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -387419,13 +387626,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|game boy color gift": {
-      "fetchedAt": "2026-12-26T16:24:13.225Z",
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
       "query": "Game Boy Color: Gift",
       "platform": "GBC",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
-      "catalogAgeMinutesAtSeed": 28.39,
+      "catalogAgeMinutesAtSeed": 88.1,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -390727,7 +390934,3796 @@
       "alternatives": [],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|lego marvel avengers": {
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
+      "query": "Lego Marvel Avengers",
+      "platform": "3DS",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
+      "catalogAgeMinutesAtSeed": 88.1,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5051892195096",
+        "boxName": "LEGO Marvel Avengers",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 12,
+        "cashPrice": 4,
+        "exchangePrice": 5,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Almada Forum",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Oeiras Parque",
+          "Rio Sul Shopping"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5051892195096"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5051892141086",
+          "boxName": "Lego Friends",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Leiria Shopping",
+            "Oeiras Parque",
+            "Porto Santa Catarina",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892141086"
+        },
+        {
+          "boxId": "5051892132992",
+          "boxName": "LEGO Marvel Super Heroes: Universe in Peril",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892132992"
+        },
+        {
+          "boxId": "5051892166270",
+          "boxName": "Lego: The Hobbit",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Alameda",
+            "Ubbo"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892166270"
+        },
+        {
+          "boxId": "5051892113960",
+          "boxName": "Lego Lord Of The Rings",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 10,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Algarve",
+            "Telheiras",
+            "Ubbo"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892113960"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|fifa football 2003": {
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
+      "query": "FIFA Football 2003",
+      "platform": "GameCube",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
+      "catalogAgeMinutesAtSeed": 88.1,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5030944032206",
+        "boxName": "Fifa 2003",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 5,
+        "cashPrice": 1.2,
+        "exchangePrice": 1.9,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Almada Forum"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2003"
+        ],
+        "resultNumbering": [
+          "2003"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030944032206"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030930034986",
+          "boxName": "Fifa 2004",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 30,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003"
+          ],
+          "resultNumbering": [
+            "2004"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030930034986"
+        },
+        {
+          "boxId": "045496963255",
+          "boxName": "Mario Smash Football",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 23.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496963255"
+        },
+        {
+          "boxId": "5030944029800",
+          "boxName": "007 Agent Under Fire",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra"
+          ],
+          "score": -10,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003"
+          ],
+          "resultNumbering": [
+            "007"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944029800"
+        },
+        {
+          "boxId": "5030942032413",
+          "boxName": "007 Nightfire",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Almirante",
+            "Ubbo"
+          ],
+          "score": -10,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003"
+          ],
+          "resultNumbering": [
+            "007"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030942032413"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|fifa football 2004": {
+      "fetchedAt": "2026-12-26T17:23:55.965Z",
+      "query": "FIFA Football 2004",
+      "platform": "GameCube",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-26T15:55:49.983Z",
+      "catalogAgeMinutesAtSeed": 88.1,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5030930034986",
+        "boxName": "Fifa 2004",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 6,
+        "cashPrice": 1.4,
+        "exchangePrice": 2,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Parque",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2004"
+        ],
+        "resultNumbering": [
+          "2004"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030930034986"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030944032206",
+          "boxName": "Fifa 2003",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum"
+          ],
+          "score": 30,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2004"
+          ],
+          "resultNumbering": [
+            "2003"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944032206"
+        },
+        {
+          "boxId": "045496963255",
+          "boxName": "Mario Smash Football",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 23.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2004"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496963255"
+        },
+        {
+          "boxId": "5030944029800",
+          "boxName": "007 Agent Under Fire",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra"
+          ],
+          "score": -10,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2004"
+          ],
+          "resultNumbering": [
+            "007"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944029800"
+        },
+        {
+          "boxId": "5030942032413",
+          "boxName": "007 Nightfire",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Almirante",
+            "Ubbo"
+          ],
+          "score": -10,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2004"
+          ],
+          "resultNumbering": [
+            "007"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030942032413"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|verlaagde prijs mario party 4 gamecube alleen disc doos memory card geen cover": {
+      "fetchedAt": "2026-12-26T17:24:09.368Z",
+      "query": "Verlaagde prijs Mario Party 4 (GameCube) - Alleen disc, doos & memory card (Geen cover)",
+      "platform": "GameCube",
+      "confidence": "low",
+      "match": {
+        "boxId": "045496960384",
+        "boxName": "Mario Party 4",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 28,
+        "cashPrice": 12,
+        "exchangePrice": 16,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "La Vie Funchal",
+          "Avenida Sao Joao Da Madeira",
+          "Forum Castelo Branco",
+          "Barra Shopping",
+          "Oeiras Parque",
+          "Aqua Portimao Shopping Centre"
+        ],
+        "score": 85,
+        "titleScore": 0.4,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "4"
+        ],
+        "resultNumbering": [
+          "4"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496960384"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SGCNVALUE4086",
+          "boxName": "Generico Gamecube Memory Card 4086 (3rd Party)",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGCNVALUE4086"
+        },
+        {
+          "boxId": "SGAMMEME004",
+          "boxName": "Generico Gamecube Memory Card 1019 (3rd Party)",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 22,
+          "cashPrice": 5,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGAMMEME004"
+        },
+        {
+          "boxId": "045496950026",
+          "boxName": "Gamecube Memory Card 59",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 56.7,
+          "titleScore": 0.267,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496950026"
+        },
+        {
+          "boxId": "045496950170GC",
+          "boxName": "Gamecube Memory Card 251",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 35,
+          "cashPrice": 8,
+          "exchangePrice": 13,
+          "availability": [],
+          "stores": [],
+          "score": 56.7,
+          "titleScore": 0.267,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496950170GC"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|lego chima le voyage de laval": {
+      "fetchedAt": "2026-12-26T17:24:09.771Z",
+      "query": "Lego Chima: Le Voyage de Laval",
+      "platform": "3DS",
+      "confidence": "low",
+      "match": {
+        "boxId": "5051892127561",
+        "boxName": "Lego Legends Of Chima - Javal's Journey",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 3,
+        "cashPrice": 0.4,
+        "exchangePrice": 0.9,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Centro Vasco Da Gama",
+          "Forum Coimbra",
+          "Almada Forum",
+          "Alegro Sintra"
+        ],
+        "score": 70,
+        "titleScore": 0.4,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5051892127561"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5051893143218",
+          "boxName": "Lego Legends Of Chima - Javal's Journey",
+          "categoryName": "DS Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051893143218"
+        },
+        {
+          "boxId": "5051892132244",
+          "boxName": "LEGO Legends of Chima: Laval's Journey",
+          "categoryName": "PS Vita Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping",
+            "Maia Shopping",
+            "Loures Shopping",
+            "Vila Real Nosso"
+          ],
+          "score": 30,
+          "titleScore": 0.6,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892132244"
+        },
+        {
+          "boxId": "3512289018494",
+          "boxName": "Le Tour De France",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 1.5,
+          "cashPrice": 0.2,
+          "exchangePrice": 0.4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Ubbo",
+            "Guimaraes Shopping",
+            "Olhao Algarve Outlet",
+            "Aveiro"
+          ],
+          "score": 25,
+          "titleScore": 0.25,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3512289018494"
+        },
+        {
+          "boxId": "3546430132012",
+          "boxName": "Monde De Titeuf, Le",
+          "categoryName": "DS Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 25,
+          "titleScore": 0.25,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430132012"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|family stadium 2003 gamecube 2003": {
+      "fetchedAt": "2026-12-26T17:24:10.171Z",
+      "query": "Family stadium 2003 gamecube 2003",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030944032206",
+          "boxName": "Fifa 2003",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum"
+          ],
+          "score": 30,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003",
+            "2003"
+          ],
+          "resultNumbering": [
+            "2003"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944032206"
+        },
+        {
+          "boxId": "5030934031486",
+          "boxName": "NHL 2003",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 3.5,
+          "cashPrice": 0.5,
+          "exchangePrice": 1,
+          "availability": [],
+          "stores": [],
+          "score": 30,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2003",
+            "2003"
+          ],
+          "resultNumbering": [
+            "2003"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030934031486"
+        },
+        {
+          "boxId": "045496950026",
+          "boxName": "Gamecube Memory Card 59",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496950026"
+        },
+        {
+          "boxId": "SLEGGCS344B",
+          "boxName": "Wario World, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Almirante"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS344B"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|tom clancy s splinter cell": {
+      "fetchedAt": "2026-12-26T17:24:10.558Z",
+      "query": "Tom Clancy's Splinter Cell",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "3307210140975",
+        "boxName": "Tom Clancys Splinter Cell",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 6,
+        "cashPrice": 1.4,
+        "exchangePrice": 2,
+        "availability": [],
+        "stores": [],
+        "score": 105,
+        "titleScore": 0.75,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210140975"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307210126290",
+          "boxName": "Tom Clancy's Splinter Cell",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Forum Madeira"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210126290"
+        },
+        {
+          "boxId": "3307215621790",
+          "boxName": "Tom Clancy's Splinter Cell Essentials",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Maia Shopping",
+            "Porto Santa Catarina",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Parque Nascente",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Forum Algarve",
+            "Telheiras",
+            "Aqua Portimao Shopping Centre",
+            "Barreiro B Planet"
+          ],
+          "score": 103.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "essentials"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": true,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [
+                "essentials"
+              ],
+              "premium": [],
+              "isStandard": false
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215621790"
+        },
+        {
+          "boxId": "3307219904943",
+          "boxName": "Tom Clancy's Splinter Cell - Trilogy",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 28,
+          "cashPrice": 9,
+          "exchangePrice": 13,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Maia Shopping",
+            "Vila Nova de Gaia Republica",
+            "Glicínias Plaza",
+            "Oeiras Parque"
+          ],
+          "score": 103.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307219904943"
+        },
+        {
+          "boxId": "3307215690130",
+          "boxName": "Tom Clancy's Splinter Cell: Blacklist (The 5th Freedom Edition) (P)",
+          "categoryName": "PC Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [],
+          "stores": [],
+          "score": 87.7,
+          "titleScore": 0.727,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215690130"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|lego le seigneur des anneaux": {
+      "fetchedAt": "2026-12-26T17:24:10.954Z",
+      "query": "Lego Le Seigneur des Anneaux",
+      "platform": "3DS",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "711719126140",
+          "boxName": "Buzz Le Plus Malin Des Francais",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [],
+          "stores": [],
+          "score": 36.4,
+          "titleScore": 0.364,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719126140"
+        },
+        {
+          "boxId": "5051892205412",
+          "boxName": "LEGO Worlds",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Braga Avenida Central",
+            "Lisboa Almirante",
+            "Aveiro",
+            "Vila Real Nosso",
+            "Olhao Algarve Outlet",
+            "Guimaraes Shopping",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Aqua Portimao Shopping Centre",
+            "Loures Shopping",
+            "Rio Sul Shopping",
+            "Barreiro B Planet",
+            "Lisboa Chiado",
+            "La Vie Funchal",
+            "LA Vie Guarda"
+          ],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892205412"
+        },
+        {
+          "boxId": "5051892210331",
+          "boxName": "Lego Worlds",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 20,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Oeiras Parque",
+            "Aveiro",
+            "Porto Alameda",
+            "Guimaraes Shopping",
+            "Ubbo",
+            "Forum Castelo Branco",
+            "Maia Shopping",
+            "Braga Parque",
+            "Barra Shopping"
+          ],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892210331"
+        },
+        {
+          "boxId": "5051893168730",
+          "boxName": "LEGO: O Hobbit",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barra Shopping",
+            "Madeira Shopping",
+            "Glicínias Plaza",
+            "Forum Algarve",
+            "Parque Nascente",
+            "Leiria Shopping",
+            "LA Vie Guarda",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Rio Sul Shopping",
+            "Almada Forum",
+            "Porto Santa Catarina",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Aveiro",
+            "Olhao Algarve Outlet",
+            "Guimaraes Shopping"
+          ],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051893168730"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|tom clancy s splinter cell chaos theory": {
+      "fetchedAt": "2026-12-26T17:24:11.747Z",
+      "query": "Tom Clancy's Splinter Cell Chaos Theory",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307210175243",
+          "boxName": "Splinter Cell - Chaos Theory",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso",
+            "Loures Shopping",
+            "Forum Castelo Branco",
+            "Maia Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Serra Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Estacao Viana",
+            "La Vie Funchal",
+            "Rio Sul Shopping",
+            "Forum Algarve",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210175243"
+        },
+        {
+          "boxId": "3307210220134",
+          "boxName": "Splinter Cell - Chaos Theory",
+          "categoryName": "PC Jogos",
+          "sellPrice": 0.75,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.01,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Coimbra",
+            "Maia Shopping"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210220134"
+        },
+        {
+          "boxId": "3307210175779",
+          "boxName": "Splinter Cell - Chaos Theory",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210175779"
+        },
+        {
+          "boxId": "3307210126290",
+          "boxName": "Tom Clancy's Splinter Cell",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Forum Madeira"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210126290"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|fifa football 2005": {
+      "fetchedAt": "2026-12-26T17:24:12.139Z",
+      "query": "FIFA Football 2005",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030934038652",
+          "boxName": "FIFA Football 2005",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Rio Sul Shopping",
+            "Ubbo",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Torres Vedras Arena Shopping",
+            "Serra Shopping",
+            "Forum Algarve",
+            "Barra Shopping",
+            "Coimbra",
+            "Alegro Sintra",
+            "Forum Montijo",
+            "Barreiro B Planet"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2005"
+          ],
+          "resultNumbering": [
+            "2005"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030934038652"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|tom clancy s splinter cell double agent": {
+      "fetchedAt": "2026-12-26T17:24:12.531Z",
+      "query": "Tom Clancy's Splinter Cell Double Agent",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307210242341",
+          "boxName": "Splinter Cell - Double Agent",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "La Vie Funchal",
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210242341"
+        },
+        {
+          "boxId": "3307210252173",
+          "boxName": "Splinter Cell - Double Agent",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Oeiras Parque",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Maia Shopping",
+            "Torres Vedras Arena Shopping",
+            "Forum Algarve",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Parque Nascente"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210252173"
+        },
+        {
+          "boxId": "3307210224521",
+          "boxName": "Splinter Cell: Double Agent",
+          "categoryName": "Xbox 360 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Vila Real Nosso",
+            "Almada Forum",
+            "Telheiras",
+            "Centro Vasco Da Gama"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210224521"
+        },
+        {
+          "boxId": "3307210220240",
+          "boxName": "Splinter Cell Double Agent",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Glicínias Plaza",
+            "Avenida Sao Joao Da Madeira",
+            "Guimaraes Shopping"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210220240"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|lego star wars le reveil de la force": {
+      "fetchedAt": "2026-12-26T17:24:12.936Z",
+      "query": "Lego Star Wars: Le Réveil de la Force",
+      "platform": "3DS",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5032921022279",
+          "boxName": "Lego Star Wars",
+          "categoryName": "PC Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Rio Sul Shopping",
+            "Porto Santa Catarina"
+          ],
+          "score": 75,
+          "titleScore": 0.6,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5032921022279"
+        },
+        {
+          "boxId": "5051892199520",
+          "boxName": "LEGO Star Wars The Force Awakens",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Oeiras Parque",
+            "Torres Vedras Arena Shopping",
+            "Forum Montijo"
+          ],
+          "score": 66.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892199520"
+        },
+        {
+          "boxId": "5051890324085",
+          "boxName": "LEGO Star Wars: The Skywalker Saga",
+          "categoryName": "Playstation5 Jogos",
+          "sellPrice": 20,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Vila Nova de Gaia Republica",
+            "Aveiro",
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Forum Montijo",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Lisboa Chiado",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Leiria Shopping",
+            "Forum Algarve",
+            "Madeira Shopping",
+            "Glicínias Plaza",
+            "Telheiras"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051890324085"
+        },
+        {
+          "boxId": "5051890323422",
+          "boxName": "LEGO Star Wars: The Skywalker Saga",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 25,
+          "cashPrice": 12,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Viseu",
+            "Ubbo",
+            "Maia Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Leiria Shopping"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051890323422"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|warioware inc mega party game": {
+      "fetchedAt": "2026-12-26T17:24:13.705Z",
+      "query": "WarioWare, Inc.: Mega Party Game$!",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SLEGGCS343C",
+          "boxName": "Wario Ware Inc. Mega Party Games, Sem Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343C"
+        },
+        {
+          "boxId": "SLEGGCS343B",
+          "boxName": "Wario Ware Inc. Mega Party Games, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 55,
+          "cashPrice": 24,
+          "exchangePrice": 31,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343B"
+        },
+        {
+          "boxId": "SLEGGCS343A",
+          "boxName": "Wario Ware Inc. Mega Party Games, Perfeito",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|tom clancy s splinter cell pandora tomorrow": {
+      "fetchedAt": "2026-12-26T17:24:14.092Z",
+      "query": "Tom Clancy's Splinter Cell Pandora Tomorrow",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "3307210191779",
+        "boxName": "Splinter Cell - Pandora Tomorrow",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 4,
+        "cashPrice": 0.6,
+        "exchangePrice": 1.2,
+        "availability": [],
+        "stores": [],
+        "score": 125,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210191779"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307210163097",
+          "boxName": "Splinter Cell - Pandora Tomorrow",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping",
+            "Glicínias Plaza",
+            "Barra Shopping",
+            "Forum Algarve",
+            "Telheiras",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Loures Shopping",
+            "Rio Sul Shopping",
+            "Olhao Algarve Outlet",
+            "Coimbra",
+            "Oeiras Parque"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210163097"
+        },
+        {
+          "boxId": "5603625157705",
+          "boxName": "Splinter Cell Pandora Tomorrow",
+          "categoryName": "PC Jogos",
+          "sellPrice": 1.5,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Madeira"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625157705"
+        },
+        {
+          "boxId": "3307210161208",
+          "boxName": "Splinter Cell Pandora Tomorrow",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Barreiro B Planet",
+            "Leiria Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Madeira Shopping",
+            "Forum Castelo Branco"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210161208"
+        },
+        {
+          "boxId": "3307210126290",
+          "boxName": "Tom Clancy's Splinter Cell",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Forum Madeira"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210126290"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "c78a36b3-6c1c-4000-b92a-4a1c51769020"
+  "generationId": "ffbdd035-f24c-4ebc-ade5-d735748b9a40"
 }
