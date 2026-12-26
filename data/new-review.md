@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T09:23:10.999Z
+Generated: 2026-12-26T10:23:34.673Z
 Detail provider: direct-browser
-New candidates received: 151
+New candidates received: 165
 Carried from previous queue: 299
-Review queue considered: 450
-Uncached candidates before retention: 446
+Review queue considered: 464
+Uncached candidates before retention: 461
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Evicted by queue retention: 161 (0 stale + 161 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -114,6 +113,8 @@ No queued candidates have item details available yet.
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- cache port serial 1 nintendo gamecube indigo — remains in bounded persistent queue; detail budget exhausted for this run
+- NBA Live 2005 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Les sims permis de sortir Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -131,8 +132,6 @@ No queued candidates have item details available yet.
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- cache port serial 1 nintendo gamecube indigo — remains in bounded persistent queue; detail budget exhausted for this run
-- NBA Live 2005 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Coupe du monde fifa 2002 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -166,12 +165,13 @@ No queued candidates have item details available yet.
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star wars rogue leader game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo Gamecube Shrek Super Slam — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Les indestructibles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Les indestructibles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret d'instructions et précautions Nintendo GameCube EUR-1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Enter The Matrix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -297,10 +297,10 @@ No queued candidates have item details available yet.
 - Cocoto Kart Racer – Nintendo GameCube – Occasion — remains in bounded persistent queue; detail budget exhausted for this run
 - Paper Mario RPG - Nintendo GameCube Japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Power Tennis – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Shrek 2 Nintendo GameCube pal 🇮🇹 gioco in inglese new sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 giochi sealed della serie Medal of Honor Nintendo GameCube pal new vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube Crash Bandicoot La Vengeance de Cortex — remains in bounded persistent queue; detail budget exhausted for this run
-- Mario Power Tennis – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Golf Toadstool Tour GameCube PAL ITA completo e funzionante — remains in bounded persistent queue; detail budget exhausted for this run
 - King Arthur nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 4 – Nintendo GameCube – Losse disc — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,9 +320,9 @@ No queued candidates have item details available yet.
 - Virtua Striker 3 Version 2002 - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube edición Mario Kart Double Dash!! Pak Platine — remains in bounded persistent queue; detail budget exhausted for this run
 - 50 jeux ps1 graver — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux vidéo Nintendo Ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Game boy avec 256 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte Nintendo ds avec 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
@@ -330,7 +330,6 @@ No queued candidates have item details available yet.
 
 ## Skipped before details
 
-- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 1 super mario — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch Princess Peach Showtime! — Obvious non-game/accessory/packaging listing
+- Custodia rigida da viaggio per Nintendo Switch OLED Come nuova — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Soporte GBC — Obvious non-game/accessory/packaging listing

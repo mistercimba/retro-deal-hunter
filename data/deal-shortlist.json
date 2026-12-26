@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T09:24:50.187Z",
-    "sourceGeneratedAt": "2026-12-26T09:24:48.514Z",
+    "generatedAt": "2026-12-26T10:25:11.455Z",
+    "sourceGeneratedAt": "2026-12-26T10:25:09.886Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 477,
+    "evaluatedCount": 484,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51927406596",
+      "runId": "51933869647",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 7,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,14 +40,14 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11318423339",
-      "url": "https://www.vinted.pt/items/11318423339-pokemon-heartgold-nintendo-ds",
-      "title": "Pokemon Heartgold Nintendo ds",
-      "platform": "DS",
-      "askPrice": 32.99,
-      "condition": "Unknown",
+      "id": "11318514129",
+      "url": "https://www.vinted.pt/items/11318514129-the-legend-of-zelda-four-swords-a-link-to-the-past-nintendo-game-boy-advance-sp",
+      "title": "the legend of zelda four swords + a link to the past nintendo game boy advance sp",
+      "platform": "GBA",
+      "askPrice": 27.9,
+      "condition": "Loose",
       "listingText": {
-        "completeness": null,
+        "completeness": "Loose",
         "authenticity": "unstated",
         "descriptionRead": true
       },
@@ -56,369 +56,38 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 170,
-        "cashEur": 76,
-        "voucherEur": 98
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
       },
-      "conservativeReferenceEur": 170,
+      "conservativeReferenceEur": 52,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1941,
-      "absoluteSpreadEur": 137.01,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 19.4% of the conservative reference (137.01 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318423339",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318415596",
-      "url": "https://www.vinted.pt/items/11318415596-pokemon-heartgold-nintendo-ds",
-      "title": "Pokemon Heartgold Nintendo ds",
-      "platform": "DS",
-      "askPrice": 33,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 170,
-        "cashEur": 76,
-        "voucherEur": 98
-      },
-      "conservativeReferenceEur": 170,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1941,
-      "absoluteSpreadEur": 137,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 19.4% of the conservative reference (137.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318415596",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318364814",
-      "url": "https://www.vinted.pt/items/11318364814-pokemon-soulsilver-nintendo-ds",
-      "title": "Pokemon Soulsilver Nintendo ds",
-      "platform": "DS",
-      "askPrice": 32.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 165,
-        "cashEur": 74,
-        "voucherEur": 95
-      },
-      "conservativeReferenceEur": 165,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1999,
-      "absoluteSpreadEur": 132.01,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 20% of the conservative reference (132.01 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318364814",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318425918",
-      "url": "https://www.vinted.pt/items/11318425918-pokemon-soulsilver-nintendo-ds",
-      "title": "Pokemon Soulsilver Nintendo ds",
-      "platform": "DS",
-      "askPrice": 32.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 165,
-        "cashEur": 74,
-        "voucherEur": 95
-      },
-      "conservativeReferenceEur": 165,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1999,
-      "absoluteSpreadEur": 132.01,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 20% of the conservative reference (132.01 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318425918",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318348142",
-      "url": "https://www.vinted.pt/items/11318348142-pokemon-soulsilver-nintendo-ds",
-      "title": "Pokemon Soulsilver Nintendo ds",
-      "platform": "DS",
-      "askPrice": 33,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 165,
-        "cashEur": 74,
-        "voucherEur": 95
-      },
-      "conservativeReferenceEur": 165,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2,
-      "absoluteSpreadEur": 132,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 20% of the conservative reference (132.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318348142",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318418505",
-      "url": "https://www.vinted.pt/items/11318418505-pokemon-soulsilver-nintendo-ds",
-      "title": "Pokemon Soulsilver Nintendo ds",
-      "platform": "DS",
-      "askPrice": 33,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 165,
-        "cashEur": 74,
-        "voucherEur": 95
-      },
-      "conservativeReferenceEur": 165,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2,
-      "absoluteSpreadEur": 132,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 20% of the conservative reference (132.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11318418505",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11318270035",
-      "url": "https://www.vinted.pt/items/11318270035-lucky-luke-game-boy",
-      "title": "Lucky luke game boy",
-      "platform": "Game Boy",
-      "askPrice": 8,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 25,
-        "cashEur": 11,
-        "voucherEur": 14
-      },
-      "conservativeReferenceEur": 25,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.32,
-      "absoluteSpreadEur": 17,
-      "score": 74,
+      "askReferenceRatio": 0.5365,
+      "absoluteSpreadEur": 24.1,
+      "score": 64,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 32% of the conservative reference (17.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
+        "Ask is 53.7% of the conservative reference (24.10 EUR spread).",
+        "other Zelda priority contributes 6 points.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
+        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
       ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
+      "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11318270035",
+        "key": "vinted:11318514129",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T09:24:48.514Z",
+        "notifiedAt": "2026-12-26T10:25:09.886Z",
         "buyerProfile": {
           "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
+          "reason": "games-alone-justify-alert",
+          "kind": "mixed-bundle",
           "specialHardware": false
         }
       }
@@ -572,6 +241,324 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-10T23:21:34.763Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11173593726",
+      "url": "https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance",
+      "title": "Zelda A Link to the Past Four Swords Game Boy Advance",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11173593726",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T13:21:29.275Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11179915696",
+      "url": "https://www.vinted.pt/items/11179915696-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11179915696",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-12T12:21:25.577Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201823958",
+      "url": "https://www.vinted.pt/items/11201823958-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past & Four Swords – GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201823958",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T12:21:24.515Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11271953734",
+      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
+      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11271953734",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-20T12:21:24.152Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11180253649",
+      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11180253649",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
