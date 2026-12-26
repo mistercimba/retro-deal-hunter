@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T07:24:00.352Z",
-    "sourceReviewGeneratedAt": "2026-12-26T07:23:22.387Z",
-    "sourceCandidatesGeneratedAt": "2026-12-26T07:21:33.660Z",
+    "generatedAt": "2026-12-26T08:24:31.256Z",
+    "sourceReviewGeneratedAt": "2026-12-26T08:22:57.748Z",
+    "sourceCandidatesGeneratedAt": "2026-12-26T08:21:33.284Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 31,
-    "visualInputCount": 32,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 6,
+    "visualInputCount": 6,
     "enabled": true,
-    "eligibleCount": 32,
+    "eligibleCount": 6,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 31,
+      "bundle": 6,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 6,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 26,
+      "bundle": 0,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 26,
+    "deferredByBudget": 0,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,206 +56,44 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 3,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 2
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11205907691",
-      "title": "Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR",
-      "price": "19.00",
+      "listingId": "11318207104",
+      "title": "Pack accessoires Nintendo ds",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11205907691-lot-3-jeux-nintendo-gamecube-spider-man-2-narnia-les-indestructibles-fr",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11318207104-pack-accessoires-nintendo-ds",
       "components": [
         {
-          "label": "Le Monde de Narnia : Chapitre 1 - Le Lion, la Sorcière Blanche et l'Armoire Magique",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Les Indestructibles",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Spider-Man 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Le Monde de Narnia : Chapitre 1 - Le Lion, la Sorcière Blanche et l'Armoire Magique",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Les Indestructibles",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Spider-Man 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 6.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1579
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3633c9a251bf517e3f25ec84b817914cfc20b467b27d177981e93c057a7c4b8e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11316509005",
-      "title": "lot de jeux game boy advance et ds",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11316509005-lot-de-jeux-game-boy-advance-et-ds",
-      "components": [
-        {
-          "label": "Chicken Little",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Bigben 3DS Natural Accessory Kit",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 07",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Philosopher's Stone",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -265,54 +103,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Chicken Little",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 07",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Philosopher's Stone",
-            "platform": "GBA",
+            "title": "Bigben 3DS Natural Accessory Kit",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -325,120 +121,23 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e9f5b32f995eaf935b1366b96c78978797e150574829e4b53cc19e0efd3462a7"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11316704063",
-      "title": "Lote 2 manuales originales Super Nintendo SNES",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "SNES",
-      "url": "https://www.vinted.pt/items/11316704063-lote-2-manuales-originales-super-nintendo-snes",
-      "components": [
-        {
-          "label": "Super Nintendo Controller Manual de Instrucciones",
-          "type": "accessory",
-          "platform": "SNES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Nintendo Entertainment System Manual de Instrucciones",
-          "type": "accessory",
-          "platform": "SNES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Nintendo Controller Manual de Instrucciones",
-            "platform": "SNES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Nintendo Entertainment System Manual de Instrucciones",
-            "platform": "SNES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
         ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 3,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -447,249 +146,30 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "SNES",
-        "category": "snes",
-        "label": "SNES",
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "c19adea3489e1ebb44e0fe20654d9214ffb1660b75931e8b6e66cf3b2235da45"
+      "visualInputFingerprint": "9c6676464eb7eebd550ef4deafa82bd9d1ba3b73ae5d913d439f0e039a7d8383"
     },
     {
       "source": "vinted",
-      "listingId": "11315122327",
-      "title": "Nintendo Ds Lite bundle, no mic",
-      "price": "85.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11315122327-nintendo-ds-lite-bundle-no-mic",
-      "components": [
-        {
-          "label": "Nintendo DS Princess Peach Tin/Case",
-          "type": "accessory",
-          "platform": "DS",
-          "edition": "Princess Peach Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Hello Kitty AC Adapter / Charger",
-          "type": "accessory",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo DS Lite Princess Peach Edition",
-          "type": "console",
-          "platform": "DS",
-          "edition": "Princess Peach Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Philosopher's Stone",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo DS Princess Peach Tin/Case",
-            "platform": "DS",
-            "edition": "Princess Peach Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Hello Kitty AC Adapter / Charger",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo DS Lite Princess Peach Edition",
-            "platform": "DS",
-            "edition": "Princess Peach Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Philosopher's Stone",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 85,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 21.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0471
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 85,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "DS",
-        "category": "ds",
-        "label": "DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "62304a25ffc43c836b231de5131905f0db58919f73468516875a0b1ffc522de8"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11316604347",
-      "title": "Lot nintendo switch",
-      "price": "110.00",
+      "listingId": "11318203022",
+      "title": "Pack Nintendo Switch + dock + Mario Kart 8 Deluxe + Pokémon Épée + manette",
+      "price": "145.00",
       "currency": "EUR",
       "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11316604347-lot-nintendo-switch",
+      "url": "https://www.vinted.pt/items/11318203022-pack-nintendo-switch-dock-mario-kart-8-deluxe-pokemon-epee-manette",
       "components": [
-        {
-          "label": "Joy-Con Grip",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Joy-Con Tennis Rackets",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch AC Adapter",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Dock",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Pro Controller",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
         {
           "label": "Nintendo Switch Console",
           "type": "console",
@@ -705,79 +185,9 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
-          {
-            "title": "Joy-Con Grip",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Joy-Con Tennis Rackets",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch AC Adapter",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Dock",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Pro Controller",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
           {
             "title": "Nintendo Switch Console",
             "platform": "Switch",
@@ -793,31 +203,34 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 110,
+        "effectiveListingPrice": 145,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18.33,
+          "bundleUnitPrice": 145,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0545
+          "identifiedValueDensity": 0.0069
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 145,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -828,7 +241,7 @@
         "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "e67a3f87139739ba4d4b4890a5688b9e02a44544a213786e8ddc64929cb854d9"
+      "visualInputFingerprint": "705071b6821c34f463885c91ba4fa54be6a8b57d3fa23e8a6609ef11e3dc4a79"
     }
   ]
 }

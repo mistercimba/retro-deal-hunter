@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T07:23:22.387Z
+Generated: 2026-12-26T08:22:57.748Z
 Detail provider: direct-browser
-New candidates received: 243
+New candidates received: 113
 Carried from previous queue: 299
-Review queue considered: 542
-Uncached candidates before retention: 539
+Review queue considered: 412
+Uncached candidates before retention: 408
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 239 (0 stale + 239 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 108 (0 stale + 108 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR | 19.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR - Lot de 3 jeux d'action et d'aventure pour Nintendo GameCube, adaptés de grands succès du cinéma. - Spider-Man 2 - Les I… | — | [Open on Vinted](https://www.vinted.pt/items/11205907691-lot-3-jeux-nintendo-gamecube-spider-man-2-narnia-les-indestructibles-fr) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -113,9 +110,9 @@ Terminal detail failures evicted: 0
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Kit condensateur pour réparation lecteur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +321,16 @@ Terminal detail failures evicted: 0
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 50 jeux ps1 graver — remains in bounded persistent queue; detail budget exhausted for this run
+- Game boy avec 256 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Protège + rangement jeux switch — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- 2 cartes mémoire pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot 2 manettes Nintendo wii — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes rouge Nintendo wii — Obvious non-game/accessory/packaging listing
-- Accessoire wii — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo ds — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo switch neuf — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo 3ds xl — Obvious non-game/accessory/packaging listing
+- Soporte Nintendo switch Mario bros — Obvious non-game/accessory/packaging listing

@@ -1,6 +1,90 @@
 {
   "version": 1,
   "entries": {
+    "458a2e84ec405d92ac9aaffea917045d7461c1f1618b1d9931880cc650527858": {
+      "createdAt": "2026-12-26T08:24:31.212Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Amstrad handheld console",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e23b1cdb79ab386811b034f237a30fccd2a37437784f737dc878c1678c1c17de": {
+      "createdAt": "2026-12-26T08:24:24.317Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Bigben 3DS Natural Accessory Kit",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "807480cb4024cdf3a001eca09cac27d77caab25e072fe904667a4a7566ef5217": {
+      "createdAt": "2026-12-26T08:24:17.337Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Switch Console",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "4db32437270b771f4fb8968a71a0c82c811ee10fd2a96577340056c05aa03935": {
+      "createdAt": "2026-12-26T08:24:09.648Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Resident Evil Generation Pack",
+          "platform": "Nintendo Switch",
+          "edition": "Generation Pack",
+          "region": null,
+          "confidence": 0.7,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "0478c223be07acd0f6f1df02ccd6d686764ee7c631bbedd2065aaca82ff05720": {
       "createdAt": "2026-12-26T07:24:00.320Z",
       "model": "gemini-3.5-flash-lite",
@@ -86434,136 +86518,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "a904840cb14517697fd376cab04ca104e1d0097a595adcab8009560f79f6937f": {
-      "createdAt": "2026-12-04T22:22:59.837Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "GameCube Japanese Game Protector Case",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "e566bf052c194a42e46184d280232c08572ffb9a4c48acd4d02bf94824d6505d": {
-      "createdAt": "2026-12-04T21:23:51.868Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "The Legend of Zelda Cartes et stratégies",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9e64b724367f92dbcd402e095d46e2718d1fb087504fb4fb11d91eeee74a8cf4": {
-      "createdAt": "2026-12-04T21:23:46.209Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo Wii Console Black",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Wii Sports Resort",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wii Remote Black",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "97a3e70cc956f982f683c00254e73c3ad5d2d0053516ba02414fe86f914240f9": {
-      "createdAt": "2026-12-04T21:23:40.654Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Volt",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Call of Duty: Black Ops III",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-26T07:24:00.320Z"
+  "updatedAt": "2026-12-26T08:24:31.212Z"
 }
