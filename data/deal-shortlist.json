@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T18:25:32.077Z",
-    "sourceGeneratedAt": "2026-12-26T18:25:30.284Z",
+    "generatedAt": "2026-12-26T19:25:07.442Z",
+    "sourceGeneratedAt": "2026-12-26T19:25:05.381Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 538,
+    "evaluatedCount": 544,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51988952719",
+      "runId": "51996186818",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 8,
+    "notificationCount": 4,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,176 +40,65 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11323319308",
-      "url": "https://www.vinted.pt/items/11323319308-yo-kai-watch-2-nintendo-3ds-pal-europe",
-      "title": "Yo-kai Watch 2, Nintendo 3ds PAL Europe",
+      "id": "11323972033",
+      "url": "https://www.vinted.pt/items/11323972033-fc-25-switch",
+      "title": "Fc 25 switch",
+      "platform": "Switch",
+      "askPrice": 8,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 7,
+        "voucherEur": 11
+      },
+      "conservativeReferenceEur": 30,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2667,
+      "absoluteSpreadEur": 22,
+      "score": 77,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 26.7% of the conservative reference (22.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11323972033",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-26T19:25:05.381Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11316155349",
+      "url": "https://www.vinted.pt/items/11316155349-luigis-mansion-2-nintendo-3ds",
+      "title": "Luigi's Mansion 2 - Nintendo 3DS",
       "platform": "3DS",
       "askPrice": 7.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 10,
-        "voucherEur": 14
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2663,
-      "absoluteSpreadEur": 22.01,
-      "score": 82,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.6% of the conservative reference (22.01 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323319308",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323159077",
-      "url": "https://www.vinted.pt/items/11323159077-yoshi-wooly-world-nintendo-3ds",
-      "title": "Yoshi wooly world Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 9,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 10,
-        "voucherEur": 14
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3,
-      "absoluteSpreadEur": 21,
-      "score": 82,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 30% of the conservative reference (21.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323159077",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11322888650",
-      "url": "https://www.vinted.pt/items/11322888650-super-mario-bros-nes",
-      "title": "Super mario bros nes",
-      "platform": "NES",
-      "askPrice": 12,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 13,
-        "voucherEur": 17
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4,
-      "absoluteSpreadEur": 18,
-      "score": 74,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 40% of the conservative reference (18.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11322888650",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "collectible-special-hardware",
-          "kind": "mixed-bundle",
-          "specialHardware": true
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323067251",
-      "url": "https://www.vinted.pt/items/11323067251-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi’s Mansion 2 Nintendo 3ds",
-      "platform": "3DS",
-      "askPrice": 7.9,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -227,12 +116,12 @@
       },
       "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.395,
-      "absoluteSpreadEur": 12.1,
+      "askReferenceRatio": 0.3995,
+      "absoluteSpreadEur": 12.01,
       "score": 69,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 39.5% of the conservative reference (12.10 EUR spread).",
+        "Ask is 40% of the conservative reference (12.01 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -242,13 +131,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11323067251",
+        "key": "vinted:11316155349",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
+        "notifiedAt": "2026-12-26T19:25:05.381Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -319,16 +208,69 @@
     },
     {
       "source": "vinted",
-      "id": "11323338707",
-      "url": "https://www.vinted.pt/items/11323338707-fc25-nintendo-switch",
-      "title": "FC25 Nintendo Switch",
-      "platform": "Switch",
+      "id": "11323775321",
+      "url": "https://www.vinted.pt/items/11323775321-cartouche-nintendo-3ds-tomodachi-life",
+      "title": "Cartouche Nintendo 3DS Tomodachi life",
+      "platform": "3DS",
       "askPrice": 12,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 22.15
+      },
+      "cex": {
+        "sellEur": 40,
+        "cashEur": 14,
+        "voucherEur": 19
+      },
+      "conservativeReferenceEur": 22.15,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.5418,
+      "absoluteSpreadEur": 10.15,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 54.2% of the conservative reference (10.15 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11323775321",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-26T19:25:05.381Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11323963505",
+      "url": "https://www.vinted.pt/items/11323963505-fc-25-switch",
+      "title": "fc 25 switch",
+      "platform": "Switch",
+      "askPrice": 15,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
         "authenticity": "unstated",
-        "descriptionRead": false
+        "descriptionRead": true
       },
       "pricecharting": {
         "selectedCondition": "Loose",
@@ -341,196 +283,33 @@
       },
       "conservativeReferenceEur": 30,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4,
-      "absoluteSpreadEur": 18,
-      "score": 69,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 40% of the conservative reference (18.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323338707",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323320348",
-      "url": "https://www.vinted.pt/items/11323320348-splatoon-3-nintendo-switch",
-      "title": "Splatoon 3 Nintendo Switch",
-      "platform": "Switch",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 35,
-        "cashEur": 16,
-        "voucherEur": 21
-      },
-      "conservativeReferenceEur": 35,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4286,
-      "absoluteSpreadEur": 20,
-      "score": 65,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 42.9% of the conservative reference (20.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323320348",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323272048",
-      "url": "https://www.vinted.pt/items/11323272048-fifa-23-nintendo-switch",
-      "title": "Fifa 23 Nintendo switch",
-      "platform": "Switch",
-      "askPrice": 8,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 18,
-        "cashEur": 4,
-        "voucherEur": 6
-      },
-      "conservativeReferenceEur": 18,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4444,
-      "absoluteSpreadEur": 10,
+      "askReferenceRatio": 0.5,
+      "absoluteSpreadEur": 15,
       "score": 60,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 44.4% of the conservative reference (10.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323272048",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323404632",
-      "url": "https://www.vinted.pt/items/11323404632-super-mario-bros-deluxe-nintendo-switch",
-      "title": "Super Mario Bros Deluxe Nintendo Switch",
-      "platform": "Switch",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 28.14
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 21,
-        "voucherEur": 27
-      },
-      "conservativeReferenceEur": 28.14,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.533,
-      "absoluteSpreadEur": 13.14,
-      "score": 60,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 53.3% of the conservative reference (13.14 EUR spread).",
+        "Ask is 50% of the conservative reference (15.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
       ],
       "warnings": [
         "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11323404632",
+        "key": "vinted:11323963505",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T18:25:30.284Z",
+        "notifiedAt": "2026-12-26T19:25:05.381Z",
         "buyerProfile": {
           "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
+          "reason": "games-alone-justify-alert",
+          "kind": "mixed-bundle",
           "specialHardware": false
         }
       }
@@ -631,6 +410,218 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-23T17:25:14.825Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11168942522",
+      "url": "https://www.vinted.pt/items/11168942522-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11168942522",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-10T23:21:34.763Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11173593726",
+      "url": "https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance",
+      "title": "Zelda A Link to the Past Four Swords Game Boy Advance",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11173593726",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T13:21:29.275Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11179915696",
+      "url": "https://www.vinted.pt/items/11179915696-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11179915696",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-12T12:21:25.577Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201823958",
+      "url": "https://www.vinted.pt/items/11201823958-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past & Four Swords – GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201823958",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T12:21:24.515Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

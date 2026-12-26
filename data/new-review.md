@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T18:23:56.270Z
+Generated: 2026-12-26T19:23:38.150Z
 Detail provider: direct-browser
-New candidates received: 283
+New candidates received: 189
 Carried from previous queue: 299
-Review queue considered: 582
-Uncached candidates before retention: 575
+Review queue considered: 488
+Uncached candidates before retention: 486
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 275 (0 stale + 275 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 186 (0 stale + 186 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 7
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground - Vends lot de 2 jeux originaux pour Nintendo GameCube en version PAL française (boîtes et jaquettes en français) : • Rocky (R… | — | [Open on Vinted](https://www.vinted.pt/items/11239706580-lot-2-jeux-nintendo-gamecube-pal-fr-rocky-need-for-speed-underground) |
 
 ## Deferred
 
-- Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -154,6 +155,7 @@ No queued candidates have item details available yet.
 - Rainbow six 3 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nba Courtside 2002 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard vendetta per game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Nintendo gamecube PlayStation sega — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube Les 4 Fantastiques — remains in bounded persistent queue; detail budget exhausted for this run
@@ -179,6 +181,7 @@ No queued candidates have item details available yet.
 - True Crime: Streets of LA Nintendo GameCube videojuego — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube hitman 2 silent assassin complet pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Wrestlemania X8 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Die Hard: Vendetta – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les indestructibles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,18 +325,8 @@ No queued candidates have item details available yet.
 - Jeu Game Cube Final Fantasy — remains in bounded persistent queue; detail budget exhausted for this run
 - Crash Bandicoot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les désastreuses aventures des orphelins beaudelaire jeu Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Beach Spikers Virtua Beach Volleyball GameCube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- 2 jeux import japonais Gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Support de charge Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Accessoires de wii — Obvious non-game/accessory/packaging listing
-- Nunchuk Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Suporte / Grip Original Nintendo Switch para Joy-Con — Obvious non-game/accessory/packaging listing
-- Support Joy-Con officiel Nintendo Switch noir — Obvious non-game/accessory/packaging listing
-- Support Grip officiel Nintendo Switch 2 (sans Joy-Con) — Obvious non-game/accessory/packaging listing
-- Custodia porta Nintendo 3DS originale nuova new sigillata cover scatola — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes noires Wii U Pro Controller — Obvious non-game/accessory/packaging listing
+- Action replay Wii — Obvious non-game/accessory/packaging listing
