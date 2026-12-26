@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T10:25:11.455Z",
-    "sourceGeneratedAt": "2026-12-26T10:25:09.886Z",
+    "generatedAt": "2026-12-26T11:24:16.393Z",
+    "sourceGeneratedAt": "2026-12-26T11:24:14.561Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 484,
+    "evaluatedCount": 482,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51933869647",
+      "runId": "51940343468",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,14 +40,14 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11318514129",
-      "url": "https://www.vinted.pt/items/11318514129-the-legend-of-zelda-four-swords-a-link-to-the-past-nintendo-game-boy-advance-sp",
-      "title": "the legend of zelda four swords + a link to the past nintendo game boy advance sp",
-      "platform": "GBA",
-      "askPrice": 27.9,
-      "condition": "Loose",
+      "id": "11319033955",
+      "url": "https://www.vinted.pt/items/11319033955-nintendo-gameboy-kirbys-dream-land-2",
+      "title": "Nintendo GameBoy - Kirby's dream land 2",
+      "platform": "Game Boy",
+      "askPrice": 15,
+      "condition": "Unknown",
       "listingText": {
-        "completeness": "Loose",
+        "completeness": null,
         "authenticity": "unstated",
         "descriptionRead": true
       },
@@ -56,38 +56,39 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
+        "sellEur": 70,
+        "cashEur": 38,
+        "voucherEur": 47
       },
-      "conservativeReferenceEur": 52,
+      "conservativeReferenceEur": 70,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5365,
-      "absoluteSpreadEur": 24.1,
-      "score": 64,
-      "class": "🔥 Strong Deal",
+      "askReferenceRatio": 0.2143,
+      "absoluteSpreadEur": 55,
+      "score": 82,
+      "class": "🔥 GRANDA BLAST",
       "reasons": [
-        "Ask is 53.7% of the conservative reference (24.10 EUR spread).",
-        "other Zelda priority contributes 6 points.",
+        "Ask is 21.4% of the conservative reference (55.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11318514129",
+        "key": "vinted:11319033955",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T10:25:09.886Z",
+        "notifiedAt": "2026-12-26T11:24:14.561Z",
         "buyerProfile": {
           "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
+          "reason": "games-or-non-hardware",
+          "kind": "game",
           "specialHardware": false
         }
       }

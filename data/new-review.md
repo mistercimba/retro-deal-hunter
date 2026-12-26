@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T10:23:34.673Z
+Generated: 2026-12-26T11:23:18.109Z
 Detail provider: direct-browser
-New candidates received: 165
+New candidates received: 178
 Carried from previous queue: 299
-Review queue considered: 464
-Uncached candidates before retention: 461
+Review queue considered: 477
+Uncached candidates before retention: 472
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 161 (0 stale + 161 over capacity)
+Evicted by queue retention: 172 (0 stale + 172 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 clips de blindage nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -158,13 +157,13 @@ No queued candidates have item details available yet.
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
+- Star wars rogue leader game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Catwoma Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
 - Fight Night Round 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Star wars rogue leader game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Gamecube Shrek Super Slam — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les indestructibles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -175,11 +174,14 @@ No queued candidates have item details available yet.
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret d'instructions et précautions Nintendo GameCube EUR-1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Enter The Matrix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Lord of the Rings: The Return of the King – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- The Lord of the Rings: The Return of the King – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Men in black 2 game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte mémoire game cube 16x — remains in bounded persistent queue; detail budget exhausted for this run
+- Gun game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Yu-Gi-Oh! The Falsebound Kingdom - GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning sur Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sing it gamecube neuf sous blister — remains in bounded persistent queue; detail budget exhausted for this run
@@ -200,9 +202,6 @@ No queued candidates have item details available yet.
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Men in black 2 game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Carte mémoire game cube 16x — remains in bounded persistent queue; detail budget exhausted for this run
-- Gun game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Driven Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube 007 nightfire — remains in bounded persistent queue; detail budget exhausted for this run
 - Jrux gamecube mission impossible — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,16 +319,19 @@ No queued candidates have item details available yet.
 - Virtua Striker 3 Version 2002 - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Retroid Pocket 5 Console Game Cube edition 256 GB Amoled 60Hz — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube edición Mario Kart Double Dash!! Pak Platine — remains in bounded persistent queue; detail budget exhausted for this run
 - 50 jeux ps1 graver — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte Nintendo ds avec 3 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- 2 cartes mémoire pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
+- 2 cartes mémoire Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia rigida da viaggio per Nintendo Switch OLED Come nuova — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch 1 — Obvious non-game/accessory/packaging listing
-- Soporte GBC — Obvious non-game/accessory/packaging listing
+- Lot de manette gamecube sans fil — Obvious non-game/accessory/packaging listing
+- chargeur officiel Nintendo DS Lite, référence USG-002 (EUR) — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo DS, caricatore, lego star wars 2, g.i.joe — Obvious non-game/accessory/packaging listing
+- Stand per Gameboy Dmg01 Nintendo — Obvious non-game/accessory/packaging listing
+- Custodia rigida portatutto nintendo switch — Obvious non-game/accessory/packaging listing
