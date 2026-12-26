@@ -1,11 +1,11 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-25T21:44:49.739Z
+Generated: 2026-12-26T01:42:49.999Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-25T21:44:48.391Z
+Catalog: 2026-12-26T01:42:48.740Z
 Bootstrap: no
-Current online: 5106
+Current online: 5105
 Tracked products: 16543
 Events: 1
 Deal alerts: 0
@@ -25,5 +25,5 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Grand Theft Auto: The Trilogy - Definitive Edition | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496429065) |
+| OUT_OF_STOCK | Pirates Of The Caribbean, Legend Of Jack | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210250032) |
 
