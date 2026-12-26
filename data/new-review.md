@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T22:22:56.162Z
+Generated: 2026-12-26T23:23:08.128Z
 Detail provider: direct-browser
-New candidates received: 117
+New candidates received: 140
 Carried from previous queue: 299
-Review queue considered: 416
-Uncached candidates before retention: 412
+Review queue considered: 439
+Uncached candidates before retention: 436
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 112 (0 stale + 112 over capacity)
+Evicted by queue retention: 136 (0 stale + 136 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) - Lot jeux vidéo | — | [Open on Vinted](https://www.vinted.pt/items/11205856659-lot-de-5-jeux-video-pc-et-nintendo-gamecube-retro) |
+| GameCube | Lot de 9 jeux Nintendo Gc gamecube game cube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 9 jeux Nintendo Gc gamecube game cube - Lot de 9 jeux Nintendo Gc Comme en photo | — | [Open on Vinted](https://www.vinted.pt/items/11127370101-lot-de-9-jeux-nintendo-gc-gamecube-game-cube) |
 
 ## Deferred
 
-- Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -245,6 +244,7 @@ Terminal detail failures evicted: 0
 - Jeu gamecube 007 nightFire — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter et la chambre des secrets Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Charlie's Angels Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Le monde de Narnia Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 cartes mémoire gamecube Nintendo 251 blocks d’origine noires — remains in bounded persistent queue; detail budget exhausted for this run
@@ -285,6 +285,7 @@ Terminal detail failures evicted: 0
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,11 +325,9 @@ Terminal detail failures evicted: 0
 - Les Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Spiderman 2 Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 manettes filaires compatibles Nintendo GameCube, marque Play On (éd.Toys R’Us) — Obvious non-game/accessory/packaging listing
-- Chargeur officiel Nintendo Switch (EUR) — Obvious non-game/accessory/packaging listing
-- Nunchuk officiel Nintendo Wii Blanc – En boîte Neuve — Obvious non-game/accessory/packaging listing
-- Accesorios Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia rigida Nintendo 3DS Atomic Giugiaro Design — Obvious non-game/accessory/packaging listing
+- Nunchuk Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Support volant wii — Obvious non-game/accessory/packaging listing
