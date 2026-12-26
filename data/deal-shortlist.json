@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T15:24:42.746Z",
-    "sourceGeneratedAt": "2026-12-26T15:24:41.397Z",
+    "generatedAt": "2026-12-26T16:24:45.758Z",
+    "sourceGeneratedAt": "2026-12-26T16:24:44.178Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 526,
+    "evaluatedCount": 524,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51967300614",
+      "runId": "51974436481",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 3,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,11 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11321509215",
-      "url": "https://www.vinted.pt/items/11321509215-fc27-para-nintendo-switch",
-      "title": "FC27 para Nintendo Switch",
+      "id": "11322087941",
+      "url": "https://www.vinted.pt/items/11322087941-lego-dc-super-villains-switch",
+      "title": "LEGO DC super villains Switch",
       "platform": "Switch",
-      "askPrice": 20,
+      "askPrice": 7,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -56,18 +56,18 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 45,
-        "cashEur": 21,
-        "voucherEur": 27
+        "sellEur": 20,
+        "cashEur": 9,
+        "voucherEur": 12
       },
-      "conservativeReferenceEur": 45,
+      "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4444,
-      "absoluteSpreadEur": 25,
-      "score": 65,
+      "askReferenceRatio": 0.35,
+      "absoluteSpreadEur": 13,
+      "score": 74,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 44.4% of the conservative reference (25.00 EUR spread).",
+        "Ask is 35% of the conservative reference (13.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
@@ -78,13 +78,120 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11321509215",
+        "key": "vinted:11322087941",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T15:24:41.397Z",
+        "notifiedAt": "2026-12-26T16:24:44.178Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11321556957",
+      "url": "https://www.vinted.pt/items/11321556957-jeu-nintendo-game-boy-super-mario-land-2-6-golden-coins",
+      "title": "Jeu Nintendo Game Boy - Super Mario Land 2: 6 Golden Coins",
+      "platform": "Game Boy",
+      "askPrice": 10,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "original",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 22,
+        "cashEur": 9,
+        "voucherEur": 12
+      },
+      "conservativeReferenceEur": 22,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4545,
+      "absoluteSpreadEur": 12,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 45.5% of the conservative reference (12.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11321556957",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-26T16:24:44.178Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-alone-justify-alert",
+          "kind": "mixed-bundle",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11322010225",
+      "url": "https://www.vinted.pt/items/11322010225-fc25-nintendo-switch",
+      "title": "FC25- Nintendo switch",
+      "platform": "Switch",
+      "askPrice": 15,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 7,
+        "voucherEur": 11
+      },
+      "conservativeReferenceEur": 30,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.5,
+      "absoluteSpreadEur": 15,
+      "score": 60,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 50% of the conservative reference (15.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11322010225",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-26T16:24:44.178Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -454,112 +561,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-20T12:21:24.152Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11180253649",
-      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11180253649",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11201283382",
-      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
-      "title": "Zelda Link's Awakening DX – GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11201283382",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
