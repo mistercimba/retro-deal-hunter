@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T21:23:05.877Z
+Generated: 2026-12-26T22:22:56.162Z
 Detail provider: direct-browser
-New candidates received: 162
+New candidates received: 117
 Carried from previous queue: 299
-Review queue considered: 461
-Uncached candidates before retention: 455
+Review queue considered: 416
+Uncached candidates before retention: 412
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Evicted by queue retention: 112 (0 stale + 112 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de cartes VIP grattées Nintendo Gamecube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de cartes VIP grattées Nintendo Gamecube - Je mets en vente ce lot de cartes VIP gamecube grattées. Resident Evil 4 Baten Kaitos Animal Crossing Super Mario DS Vente UNIQUEMENT en lot, merci ! Pl… | — | [Open on Vinted](https://www.vinted.pt/items/11236275588-lot-de-cartes-vip-grattees-nintendo-gamecube) |
+| GameCube | Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) - Lot jeux vidéo | — | [Open on Vinted](https://www.vinted.pt/items/11205856659-lot-de-5-jeux-video-pc-et-nintendo-gamecube-retro) |
 
 ## Deferred
 
-- Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -171,6 +170,7 @@ Terminal detail failures evicted: 0
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - GUN – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo Gamecube Shrek Super Slam — remains in bounded persistent queue; detail budget exhausted for this run
 - Star wars rogue leader game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Catwoma Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -178,7 +178,6 @@ Terminal detail failures evicted: 0
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo Gamecube Shrek Super Slam — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux vidéo gun Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dragon Ball Z Budokai 2 – Nintendo GameCube – Version PAL FR – Choix des Joueurs — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA Nintendo GameCube videojuego — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +303,7 @@ Terminal detail failures evicted: 0
 - Harry Potter en de Gevangene van Azkaban – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia: The Two Thrones – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Scorpion King: Rise of the Akkadian – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- La Somme de toutes Les Peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube – Super Smash Bros. DX – Version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube james bond 007 nightfire boite disque sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Winnie the Pooh GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,9 +328,7 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Accessoire wii u — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo 3ds xl hard crystal clear case — Obvious non-game/accessory/packaging listing
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
-- Chargeur pour Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
-- Pokémon Soleil - Boîte seule Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 2 — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes filaires compatibles Nintendo GameCube, marque Play On (éd.Toys R’Us) — Obvious non-game/accessory/packaging listing
+- Chargeur officiel Nintendo Switch (EUR) — Obvious non-game/accessory/packaging listing
+- Nunchuk officiel Nintendo Wii Blanc – En boîte Neuve — Obvious non-game/accessory/packaging listing
+- Accesorios Nintendo switch — Obvious non-game/accessory/packaging listing

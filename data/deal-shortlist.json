@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T21:23:57.155Z",
-    "sourceGeneratedAt": "2026-12-26T21:23:55.839Z",
+    "generatedAt": "2026-12-26T22:24:11.720Z",
+    "sourceGeneratedAt": "2026-12-26T22:24:10.100Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 542,
+    "evaluatedCount": 548,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52010328411",
+      "runId": "52017274064",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,120 +38,6 @@
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11324764467",
-      "url": "https://www.vinted.pt/items/11324764467-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi’s Mansion 2 Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 8,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 20,
-        "cashEur": 7,
-        "voucherEur": 9
-      },
-      "conservativeReferenceEur": 20,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4,
-      "absoluteSpreadEur": 12,
-      "score": 69,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 40% of the conservative reference (12.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11324764467",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T21:23:55.839Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "alias",
-            "region-unverified"
-          ],
-          "matchedName": "Luigi's Mansion 2",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 10,
-              "dealTargetEur": 8,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "alias",
-              "region-unverified"
-            ],
-            "matchedName": "Luigi's Mansion 2",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 10,
-                "dealTargetEur": 8,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
-      }
-    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -625,6 +511,115 @@
           "kind": "game",
           "specialHardware": false
         }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11312576938",
+      "url": "https://www.vinted.pt/items/11312576938-kirby-planet-robobot-nintendo-3ds",
+      "title": "Kirby Planet Robobot Nintendo 3ds",
+      "platform": "3DS",
+      "askPrice": 8.5,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 34.26
+      },
+      "cex": {
+        "sellEur": 45,
+        "cashEur": 15,
+        "voucherEur": 21
+      },
+      "conservativeReferenceEur": 34.26,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2481,
+      "absoluteSpreadEur": 25.76,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.8% of the conservative reference (25.76 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11312576938",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-25T09:26:08.948Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:kirby-planet-robobot",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Kirby: Planet Robobot",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 34,
+              "dealTargetEur": 27,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:kirby-planet-robobot",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Kirby: Planet Robobot",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 34,
+                "dealTargetEur": 27,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
       }
     }
   ]
