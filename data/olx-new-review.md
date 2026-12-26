@@ -1,26 +1,28 @@
 # New OLX retro candidates
 
-Generated: 2026-12-26T02:24:05.745Z
-Candidates: 17
+Generated: 2026-12-26T05:24:08.925Z
+Candidates: 19
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | PS2 | Jogos para a PS2 e PS3 | 4,00 EUR (Descrição indica 3 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-a-ps2-e-ps3-IDHrA4c.html) |
-| Single | PS2 | Jogos PS2 junto ou separado | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-junto-ou-separado-IDILQdg.html) |
-| Single | PS2 | Jogos Playstation 2 - Ler Descrição!! | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ler-descrio-IDHzR6P.html) |
-| Bundle | PS2 | Varios Jogos PS2 | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/varios-jogos-ps2-IDIVM3u.html) |
-| Bundle | PS2 | Vários Jogos PlayStation 2 (PS2) | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-playstation-2-ps2-IDJLZrc.html) |
-| Bundle | PS2 | Jogos consola PlayStation 2/3 originais | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-consola-playstation-2-3-originais-IDJ4Qst.html) |
-| Bundle | Game Boy | Cartucho Gameboy porta jogos switch 3D | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/cartucho-gameboy-porta-jogos-switch-3d-IDJqqH0.html) |
-| Bundle | Game Boy | Cartucho Gameboy porta jogos switch 3D | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/cartucho-gameboy-porta-jogos-switch-3d-IDJqqJl.html) |
-| Bundle | Game Boy | Cartucho Gameboy porta jogos switch 3D | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/cartucho-gameboy-porta-jogos-switch-3d-IDJqqJw.html) |
-| Bundle | DS | Jogos Nintendo DS - Smack Down Vs Raw 2009 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-smack-down-vs-raw-2009-IDIIDZH.html) |
-| Single | DS | Jogos Nintendo DS - Bakugan - Battle Trainer | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-bakugan-battle-trainer-IDIIFrT.html) |
-| Bundle | DS | Jogos Nintendo DS | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDGOxHY.html) |
-| Single | DS | Jogos Nintendo DS - Mario Kart DS .- | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-mario-kart-ds-IDIIA8h.html) |
-| Single | Switch | Jogos Ps3, Ps4 e Nintendo Switch 1 | 4,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps3-ps4-e-nintendo-switch-1-IDIVMBE.html) |
-| Single | Switch | Jogos Nintendo Switch Bendy And The Ink Machine | 19,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-bendy-and-the-ink-machine-IDJwN26.html) |
+| Bundle | PS2 | Jogos Playstation PS, PS2 e PS3 - 2€ | 2,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-ps-ps2-e-ps3-2-IDJeMYz.html) |
+| Bundle | PS2 | Jogos PS2 com manuais | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-com-manuais-IDGNN0I.html) |
+| Single | GBC | Army Men 2 para Nintendo Game Boy Color | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/army-men-2-para-nintendo-game-boy-color-IDJuBik.html) |
+| Single | GBC | F-1 World Grand Prix Game Boy Color | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/f-1-world-grand-prix-game-boy-color-IDJuBly.html) |
+| Bundle | DS | Jogos Nintendo DS | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDHoJgX.html) |
+| Single | DS | Jogos retro p/ GB \| GB Color \| GB Advance \| DS \| Game Gear \| PSP | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-retro-p-gb-gb-color-gb-advance-ds-game-gear-psp-IDHC7o8.html) |
 | Bundle | Wii | Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família | 39,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-9-jogos-wii-diverso-dana-e-desporto-em-famlia-IDJ1IfI.html) |
-| Bundle | Wii U | Jogos Nintendo Wii U | 5,00 EUR (Descrição indica 5 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-IDIgUlE.html) |
+| Bundle | Wii | Jogos Zelda Nintendo Wii | 39,99 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-zelda-nintendo-wii-IDJBxvp.html) |
+| Single | GBC | Game boy color autocolantes | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/game-boy-color-autocolantes-IDGRxVy.html) |
+| Bundle | GBA | Jogo Game Boy Advance 2 games in 1 Finding Nemo The Incredibles | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-game-boy-advance-2-games-in-1-finding-nemo-the-incredibles-IDIN5Sw.html) |
+| Single | GBC | Crazy Castle 3 (Bugs Bunny) (Game Boy Color) | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/crazy-castle-3-bugs-bunny-game-boy-color-IDITzog.html) |
+| Single | GBC | Tarzan (Game boy color) | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/tarzan-game-boy-color-IDITzpq.html) |
+| Single | GBC | Astérix: Search for Dogmatix [Nintendo GameBoy Color, 2000] Tested | 7,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/astrix-search-for-dogmatix-nintendo-gameboy-color-2000-tested-IDJ5xXp.html) |
+| Single | GBC | Caixa Rígida Game Boy Color Nintendo | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/caixa-rgida-game-boy-color-nintendo-IDJke01.html) |
+| Single | GBC | Tomb Raider [Nintendo Game Boy Color, 2001] Loose \| Authentic \| USA | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/tomb-raider-nintendo-game-boy-color-2001-loose-authentic-usa-IDJ4khU.html) |
+| Single | GBC | Jogo Monsters, Inc. - Nintendo Game Boy Color \| Original (CGB-B4QP-UKV) | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-monsters-inc-nintendo-game-boy-color-original-cgb-b4qp-ukv-IDJr8WK.html) |
+| Single | GBC | Jogo Game Boy Color This Jungle Book | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-game-boy-color-this-jungle-book-IDIGQA4.html) |
+| Single | GBC | Jogo Game Boy Color - Diva Starz | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-game-boy-color-diva-starz-IDIGQAw.html) |
+| Single | GBC | Tintin Prisoners of the Sun Game Boy Color | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/tintin-prisoners-of-the-sun-game-boy-color-IDJvpR7.html) |
