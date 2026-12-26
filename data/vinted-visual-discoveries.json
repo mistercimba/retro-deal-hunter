@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T19:24:34.785Z",
-    "sourceReviewGeneratedAt": "2026-12-26T19:23:38.150Z",
-    "sourceCandidatesGeneratedAt": "2026-12-26T19:21:36.386Z",
+    "generatedAt": "2026-12-26T20:24:31.559Z",
+    "sourceReviewGeneratedAt": "2026-12-26T20:23:54.097Z",
+    "sourceCandidatesGeneratedAt": "2026-12-26T20:21:40.423Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 22,
-    "visualInputCount": 23,
+    "freshCandidateInputCount": 31,
+    "visualInputCount": 32,
     "enabled": true,
-    "eligibleCount": 23,
+    "eligibleCount": 32,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 9,
-      "ps1-ps2": 0,
-      "bundle": 14,
+      "gamecube": 11,
+      "ps1-ps2": 1,
+      "bundle": 20,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 0,
+      "gamecube": 4,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
+      "gamecube": 7,
       "ps1-ps2": 0,
-      "bundle": 13,
+      "bundle": 19,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 17,
+    "deferredByBudget": 26,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,49 +73,178 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11320116993",
-      "title": "Lot jeux Nintendo gamecube PlayStation sega",
-      "price": "25.00",
+      "listingId": "11237820343",
+      "title": "Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11320116993-lot-jeux-nintendo-gamecube-playstation-sega",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11237820343-lot-de-4-jeux-nintendo-gamecube-les-sims-seigneur-des-anneaux",
       "components": [
         {
-          "label": "007: Quitte ou Double",
+          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Legaia 2: Duel Saga",
+          "label": "Les Sims",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Sega Mega Drive Ultimate Collection",
+          "label": "Les Sims 2",
           "type": "game",
-          "platform": "PS3",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Le Seigneur des Anneaux : Le Retour du Roi",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Sims Permis de Sortir",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3748723e46c43d99ddb5f6de75bb9ef7dfd8c9c940b247af9dfd64653eb9f1eb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11324155501",
+      "title": "Lot Zelda Ocarina of Time 3D + New Super Mario Bros 2 Nintendo 3DS",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11324155501-lot-zelda-ocarina-of-time-3d-new-super-mario-bros-2-nintendo-3ds",
+      "components": [
+        {
+          "label": "New Super Mario Bros. 2",
+          "type": "game",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -127,40 +256,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "007: Quitte ou Double",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Legaia 2: Duel Saga",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sega Mega Drive Ultimate Collection",
-            "platform": null,
+            "title": "New Super Mario Bros. 2",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -173,20 +274,103 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 30,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "24f9a35d739061ddb065f8aa8bd5e73078ba01de81bc20a31f6159acce8bb436"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11324069830",
+      "title": "Super Smash Bros. Melee sur Nintendo GameCube",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11324069830-super-smash-bros-melee-sur-nintendo-gamecube",
+      "components": [
+        {
+          "label": "Super Smash Bros. Melee",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Le Choix des Joueurs",
+          "region": "FR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
+            "edition": "Le Choix des Joueurs",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
         "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.33,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.12
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -197,618 +381,45 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "4ddcc54a5d1a62c654b7238f581e8186cc842fed9c603c30158ab702dd0a1178"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "28496130bc17b93e4e32223eebf1e287da07b1fb76d4906054e4949a6ed18450"
     },
     {
       "source": "vinted",
-      "listingId": "11323655494",
-      "title": "Lot complet Nintendo GameCube DOL-001 – entièrement nettoyée et dépoussiérée",
-      "price": "85.00",
+      "listingId": "11324047559",
+      "title": "The Legend of Zelda: Wind Waker sur Nintendo GameCube",
+      "price": "40.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11323655494-lot-complet-nintendo-gamecube-dol-001-entierement-nettoyee-et-depoussieree",
+      "url": "https://www.vinted.pt/items/11324047559-the-legend-of-zelda-wind-waker-sur-nintendo-gamecube",
       "components": [
         {
-          "label": "AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "AV Cable",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 85,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0588
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 85,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8e2d877e724ecc5cb54049ec5343aebfcaf19b6f69de3ef02cb756e7c56e23f5"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11319494702",
-      "title": "Lot Nintendo Wii noire réinitialisée + accessoires + 17 jeux (testé OK)",
-      "price": "120.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11319494702-lot-nintendo-wii-noire-reinitialisee-accessoires-17-jeux-teste-ok",
-      "components": [
-        {
-          "label": "Nintendo Wii Power Supply",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Remote",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Sensor Bar",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Wheel",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console Black",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii Power Supply",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Remote",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Sensor Bar",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Wheel",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Console Black",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 24,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0417
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "3af2c00a4c9b16724f500248d8fcf4efc426e9d7281b330337b8eadfec0b8c75"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11323441026",
-      "title": "Nintendo GameCube, Dragon Ball, carte, mémoire",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11323441026-nintendo-gamecube-dragon-ball-carte-memoire",
-      "components": [
-        {
-          "label": "Nintendo GameCube Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball Z: Budokai 2",
+          "label": "The Legend of Zelda: The Wind Waker",
           "type": "game",
           "platform": "GameCube",
-          "edition": null,
+          "edition": "Player's Choice",
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball Z: Budokai 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7101d286e7be3fe728c3ac82c6665a1547d3aa8210d0a5a26df28a8c88e8df49"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11323525038",
-      "title": "Game cube en boite avec jeux",
-      "price": "480.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11323525038-game-cube-en-boite-avec-jeux",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        },
-        {
-          "label": "Die Hard: Vendetta",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Street 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims: Permis de Sortir",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Madden 2004",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shrek 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tiger Woods PGA Tour 2005",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
+            "title": "The Legend of Zelda: The Wind Waker",
             "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -819,106 +430,26 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Die Hard: Vendetta",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA Street 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims: Permis de Sortir",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Madden 2004",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shrek 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tiger Woods PGA Tour 2005",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 8,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 480,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 8,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 60,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0167
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -927,20 +458,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 480,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "1d17062f3d748313930859d97c5cdc00b2f9466267fc1271a7a910af4c4e8ad4"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "dd23e80aa89191f9e3c7a46a20835f339fdbd9a798f711d7f7d94b9e7e4f903e"
     }
   ]
 }

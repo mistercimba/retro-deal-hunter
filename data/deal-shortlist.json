@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T19:25:07.442Z",
-    "sourceGeneratedAt": "2026-12-26T19:25:05.381Z",
+    "generatedAt": "2026-12-26T20:24:50.592Z",
+    "sourceGeneratedAt": "2026-12-26T20:24:49.041Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 544,
+    "evaluatedCount": 542,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "51996186818",
+      "runId": "52003304089",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 4,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,282 +38,6 @@
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11323972033",
-      "url": "https://www.vinted.pt/items/11323972033-fc-25-switch",
-      "title": "Fc 25 switch",
-      "platform": "Switch",
-      "askPrice": 8,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 7,
-        "voucherEur": 11
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2667,
-      "absoluteSpreadEur": 22,
-      "score": 77,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 26.7% of the conservative reference (22.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323972033",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T19:25:05.381Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11316155349",
-      "url": "https://www.vinted.pt/items/11316155349-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi's Mansion 2 - Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 7.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 20,
-        "cashEur": 7,
-        "voucherEur": 9
-      },
-      "conservativeReferenceEur": 20,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3995,
-      "absoluteSpreadEur": 12.01,
-      "score": 69,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 40% of the conservative reference (12.01 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11316155349",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T19:25:05.381Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "alias",
-            "region-unverified"
-          ],
-          "matchedName": "Luigi's Mansion 2",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 10,
-              "dealTargetEur": 8,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "alias",
-              "region-unverified"
-            ],
-            "matchedName": "Luigi's Mansion 2",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 10,
-                "dealTargetEur": 8,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323775321",
-      "url": "https://www.vinted.pt/items/11323775321-cartouche-nintendo-3ds-tomodachi-life",
-      "title": "Cartouche Nintendo 3DS Tomodachi life",
-      "platform": "3DS",
-      "askPrice": 12,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 22.15
-      },
-      "cex": {
-        "sellEur": 40,
-        "cashEur": 14,
-        "voucherEur": 19
-      },
-      "conservativeReferenceEur": 22.15,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.5418,
-      "absoluteSpreadEur": 10.15,
-      "score": 65,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 54.2% of the conservative reference (10.15 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323775321",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T19:25:05.381Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11323963505",
-      "url": "https://www.vinted.pt/items/11323963505-fc-25-switch",
-      "title": "fc 25 switch",
-      "platform": "Switch",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 7,
-        "voucherEur": 11
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 15,
-      "score": 60,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 50% of the conservative reference (15.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11323963505",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-26T19:25:05.381Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
-          "specialHardware": false
-        }
-      }
-    },
     {
       "source": "vinted",
       "id": "11277402824",
@@ -628,6 +352,274 @@
           "kind": "game",
           "specialHardware": false
         }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11271953734",
+      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
+      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11271953734",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-20T12:21:24.152Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11180253649",
+      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11180253649",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11312576938",
+      "url": "https://www.vinted.pt/items/11312576938-kirby-planet-robobot-nintendo-3ds",
+      "title": "Kirby Planet Robobot Nintendo 3ds",
+      "platform": "3DS",
+      "askPrice": 8.5,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 34.26
+      },
+      "cex": {
+        "sellEur": 45,
+        "cashEur": 15,
+        "voucherEur": 21
+      },
+      "conservativeReferenceEur": 34.26,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2481,
+      "absoluteSpreadEur": 25.76,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.8% of the conservative reference (25.76 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11312576938",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-25T09:26:08.948Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:kirby-planet-robobot",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Kirby: Planet Robobot",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 34,
+              "dealTargetEur": 27,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:kirby-planet-robobot",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Kirby: Planet Robobot",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 34,
+                "dealTargetEur": 27,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
       }
     }
   ]

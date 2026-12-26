@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-26T19:23:38.150Z
+Generated: 2026-12-26T20:23:54.097Z
 Detail provider: direct-browser
-New candidates received: 189
+New candidates received: 238
 Carried from previous queue: 299
-Review queue considered: 488
-Uncached candidates before retention: 486
+Review queue considered: 537
+Uncached candidates before retention: 535
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 186 (0 stale + 186 over capacity)
+Evicted by queue retention: 235 (0 stale + 235 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground - Vends lot de 2 jeux originaux pour Nintendo GameCube en version PAL française (boîtes et jaquettes en français) : • Rocky (R… | — | [Open on Vinted](https://www.vinted.pt/items/11239706580-lot-2-jeux-nintendo-gamecube-pal-fr-rocky-need-for-speed-underground) |
+| GameCube | Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux - Vends lot de 4 jeux Nintendo GameCube : * Les Sims : Permis de sortir * Les Sims * Les Sims 2 * Le Seigneur des Anneaux : Le Retour … | — | [Open on Vinted](https://www.vinted.pt/items/11237820343-lot-de-4-jeux-nintendo-gamecube-les-sims-seigneur-des-anneaux) |
 
 ## Deferred
 
-- Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -164,6 +163,7 @@ Terminal detail failures evicted: 0
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Cube tarjeta memoria 8mb — remains in bounded persistent queue; detail budget exhausted for this run
+- Urbz- Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -206,6 +206,7 @@ Terminal detail failures evicted: 0
 - Harry Potter WK Zwerkbal – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 007 Nightfire – Nintendo GameCube (Player’s Choice) — remains in bounded persistent queue; detail budget exhausted for this run
 - XIII – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Dragon Ball Z budokai nintendo gameCube (GameCube) — remains in bounded persistent queue; detail budget exhausted for this run
 - SpyHunter - Nintendo GameCube - Complete CIB [149] — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube naruto version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - Driven Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -277,6 +278,7 @@ Terminal detail failures evicted: 0
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,10 +325,8 @@ Terminal detail failures evicted: 0
 - GameCube spel : Soul Calibur — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube need for speed — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game Cube Final Fantasy — remains in bounded persistent queue; detail budget exhausted for this run
-- Crash Bandicoot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Les désastreuses aventures des orphelins beaudelaire jeu Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 2 manettes noires Wii U Pro Controller — Obvious non-game/accessory/packaging listing
-- Action replay Wii — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Blanches Noires White Black Wii Wii U — Obvious non-game/accessory/packaging listing
+- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
