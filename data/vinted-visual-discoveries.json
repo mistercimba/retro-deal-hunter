@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T15:24:18.600Z",
-    "sourceReviewGeneratedAt": "2026-12-27T15:23:36.915Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T15:21:27.022Z",
+    "generatedAt": "2026-12-27T16:24:34.561Z",
+    "sourceReviewGeneratedAt": "2026-12-27T16:23:30.583Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T16:21:34.365Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 28,
-    "visualInputCount": 29,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 18,
     "enabled": true,
-    "eligibleCount": 29,
+    "eligibleCount": 18,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 4,
       "ps1-ps2": 1,
-      "bundle": 27,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 4,
       "ps1-ps2": 1,
-      "bundle": 4,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 23,
+      "bundle": 12,
       "other": 0
     },
     "completedCount": 4,
     "failedCount": 0,
     "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 23,
+    "deferredByBudget": 12,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,7 +56,7 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 2,
@@ -73,32 +73,31 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
     "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11221712567",
-      "title": "Manette de jeu pour console game cube",
-      "price": "7.00",
+      "listingId": "11332482997",
+      "title": "Pack complet accessoires nintendo 3DS NEUF scelle bleu turquoise",
+      "price": "5.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11221712567-manette-de-jeu-pour-console-game-cube",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11332482997-pack-complet-accessoires-nintendo-3ds-neuf-scelle-bleu-turquoise",
       "components": [
         {
-          "label": "Score Game Controller for GameCube",
+          "label": "BigBen Nintendo 3DS Accessory Pack",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "3DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1,
-            2
+            0
           ]
         }
       ],
@@ -108,48 +107,46 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Score Game Controller for GameCube",
-            "platform": "GameCube",
+            "title": "BigBen Nintendo 3DS Accessory Pack",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1,
-              2
+              0
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "unknown",
+        "saleMode": "whole-lot",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
+          "No supported component delimiter was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7,
+        "effectiveListingPrice": 5,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1429
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7,
+            "listingWideAskingPrice": 5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -157,254 +154,88 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "6b10fd3df27fd43344a4160d28adaa882e1db61c63548de8a0e31600ce65db2a"
+      "visualInputFingerprint": "768e860f73284920138c418920280c87e8857a877249f23f4ddee7886f59060e"
     },
     {
       "source": "vinted",
-      "listingId": "11331578769",
-      "title": "Lot de 2 jeux gameboy color jap",
-      "price": "14.00",
-      "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11331578769-lot-de-2-jeux-gameboy-color-jap",
-      "components": [
-        {
-          "label": "Shin Megami Tensei: Devil Children",
-          "type": "game",
-          "platform": "GBC",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist",
-          "type": "game",
-          "platform": "GBC",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Shin Megami Tensei: Devil Children",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 14,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1429
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8ba005b0170747c16e49077308e3bd453f4a091700f3b41f5f6104382977b1d9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11331610482",
-      "title": "Lot de 3 jeux donkey kong ,zelda,mario picross nintendo gameboy jap",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11331610482-lot-de-3-jeux-donkey-kong-zeldamario-picross-nintendo-gameboy-jap",
-      "components": [
-        {
-          "label": "Donky Kong Land 3",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Link's Awakening",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario's Picross",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Donky Kong Land 3",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Link's Awakening",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario's Picross",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "964bbf47eb43cb3bfd95fbc7649b75c1925e857fa85534c7166ad85af00a28d4"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11332529807",
-      "title": "LFP Manager 2004 para Ps2",
-      "price": "1.95",
+      "listingId": "11333203026",
+      "title": "Lotto di 6 giochi Sony PS2",
+      "price": "19.99",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11332529807-lfp-manager-2004-para-ps2",
+      "url": "https://www.vinted.pt/items/11333203026-lotto-di-6-giochi-sony-ps2",
       "components": [
         {
-          "label": "LFP Manager 2004",
+          "label": "Disney Th!nk Fast",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Driven",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "EyeToy: Play Astro Zoo",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Formula One 2002",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harley-Davidson Motor Cycles Race To The Rally",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Project: Snowblind",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -414,11 +245,81 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "LFP Manager 2004",
+            "title": "Disney Th!nk Fast",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Driven",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EyeToy: Play Astro Zoo",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Formula One 2002",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harley-Davidson Motor Cycles Race To The Rally",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Project: Snowblind",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -432,6 +333,80 @@
             ]
           }
         ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 19.99,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3002
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 19.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "02752310c535569301e0691a3f9d06d84020ead8e491d2cf966b8ba252e59e26"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11332442980",
+      "title": "Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11332442980-star-fox-adventures-gamecube-version-japonaise-ntsc-j-rare-nintendo-2002-avec-etui-carton",
+      "components": [
+        {
+          "label": "Star Fox Adventures",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Star Fox Adventures",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
@@ -443,13 +418,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1.95,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.95,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5128
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -458,7 +433,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1.95,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -466,7 +441,216 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1729b675e4304f2308477213c80f1f6e7e853e5afa8e09541f1aa93993f4709f"
+      "visualInputFingerprint": "f7d01c6ea2cd40da5e9795b00be482ed15809e35ad41ab4fc39cd33f2ddb3afe"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11333250725",
+      "title": "Gamecube complet +jeu(megaman et d’autre)",
+      "price": "210.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11333250725-gamecube-complet-jeumegaman-et-dautre",
+      "components": [
+        {
+          "label": "Nintendo GameCube Cables",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Crash Nitro Kart",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Megaman X Command Mission",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic Mega Collection",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spider-Man 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Cables",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Crash Nitro Kart",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Megaman X Command Mission",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic Mega Collection",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spider-Man 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 210,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 35,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0286
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 210,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "58cbdb58dca644e57973f26c33ee87e9f13cb402cf42a766de161be10ba0ba69"
     }
   ]
 }

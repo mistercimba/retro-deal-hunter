@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T15:24:38.616Z",
-    "sourceGeneratedAt": "2026-12-27T15:24:36.812Z",
+    "generatedAt": "2026-12-27T16:24:49.465Z",
+    "sourceGeneratedAt": "2026-12-27T16:24:48.032Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 570,
+    "evaluatedCount": 578,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52129257942",
+      "runId": "52136728156",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 2,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,66 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11332549140",
-      "url": "https://www.vinted.pt/items/11332549140-pokemon-gold-version-game-boy-color",
-      "title": "Pokémon Gold Version (Game Boy Color)",
-      "platform": "GBC",
-      "askPrice": 20,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "original",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 55,
-        "cashEur": 30,
-        "voucherEur": 37
-      },
-      "conservativeReferenceEur": 55,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3636,
-      "absoluteSpreadEur": 35,
-      "score": 74,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 36.4% of the conservative reference (35.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11332549140",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T15:24:36.812Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11332533079",
-      "url": "https://www.vinted.pt/items/11332533079-lego-marvel-super-heroes-nintendo-switch",
-      "title": "Lego Marvel Super Heroes - Nintendo Switch",
-      "platform": "Switch",
-      "askPrice": 12,
+      "id": "11333114238",
+      "url": "https://www.vinted.pt/items/11333114238-pokemon-x-nintendo-3ds",
+      "title": "Pokemon x nintendo 3ds",
+      "platform": "3DS",
+      "askPrice": 15,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -108,21 +53,21 @@
       },
       "pricecharting": {
         "selectedCondition": "Loose",
-        "selectedReferenceEur": null
+        "selectedReferenceEur": 32.15
       },
       "cex": {
-        "sellEur": 28,
-        "cashEur": 13,
-        "voucherEur": 16
+        "sellEur": 50,
+        "cashEur": 17,
+        "voucherEur": 24
       },
-      "conservativeReferenceEur": 28,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4286,
-      "absoluteSpreadEur": 16,
-      "score": 65,
+      "conservativeReferenceEur": 32.15,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.4666,
+      "absoluteSpreadEur": 17.15,
+      "score": 71,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 42.9% of the conservative reference (16.00 EUR spread).",
+        "Ask is 46.7% of the conservative reference (17.15 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
@@ -133,13 +78,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11332533079",
+        "key": "vinted:11333114238",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T15:24:36.812Z",
+        "notifiedAt": "2026-12-27T16:24:48.032Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -624,6 +569,59 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11180253649",
+      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11180253649",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
       }
     }
   ]
