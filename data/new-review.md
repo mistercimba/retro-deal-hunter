@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T09:24:19.845Z
+Generated: 2026-12-27T10:23:06.292Z
 Detail provider: direct-browser
-New candidates received: 127
+New candidates received: 166
 Carried from previous queue: 299
-Review queue considered: 426
-Uncached candidates before retention: 425
+Review queue considered: 465
+Uncached candidates before retention: 464
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 125 (0 stale + 125 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 164 (0 stale + 164 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot de 2 jaquette Nintendo Game cube | 5.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jaquette Nintendo Game cube - Bon état | — | [Open on Vinted](https://www.vinted.pt/items/11172719457-lot-de-2-jaquette-nintendo-game-cube) |
 
 ## Deferred
 
-- Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Memory Cards GameCube (Oficial + 4Gamers) - Sin testear — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
@@ -45,9 +46,9 @@ No queued candidates have item details available yet.
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux de Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +324,8 @@ No queued candidates have item details available yet.
 - PS2 Lote de juegos y consola — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de cartes VIP grattées Nintendo Gamecube — Vinted public item returned HTTP 404; removed from persistent queue
+- 🎮 12 Jeux Playstation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 3 manettes ps1 non officielle — Obvious non-game/accessory/packaging listing
+- Stand porta giochi PS1 PlayStation 1 — Obvious non-game/accessory/packaging listing
