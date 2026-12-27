@@ -1,6 +1,267 @@
 {
   "version": 1,
   "entries": {
+    "a8b817a7e0b1acc5b1ee3691a1783f447f53f26af4aab55a3a04388435d91817": {
+      "createdAt": "2026-12-27T22:24:04.841Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Switch OLED Model",
+          "platform": "Nintendo Switch",
+          "edition": "OLED Model",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2b0778acef662dd84fede7d8f0a9307bde26869f6701fe5ebf43cbcae946b2fd": {
+      "createdAt": "2026-12-27T22:23:58.010Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo DS Lite",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo DS Lite Power Charger",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Top Spin 2",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dr Kawashima's Brain Training",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "More Brain Training",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "afe8943601778983cde890ddb57b197390a3d1f453f86ab9f0a0f2ee7290d5ea": {
+      "createdAt": "2026-12-27T22:23:50.456Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Game Traveller Essentials Pack for Nintendo 3DS",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "45a762ff396833aa640a4f9105da4e006765b5f1ed21cafb078802e335bf44a2": {
+      "createdAt": "2026-12-27T22:23:44.298Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Les Razmoket a Paris Le Film",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "007 Quitte ou Double",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 games with boxes and manuals",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "068735d1f7db4dff3d1164b130128ae4246f1ec153bec9e9c0b43c836fddaf07": {
+      "createdAt": "2026-12-27T22:23:36.410Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Mortal Kombat Legacy Kollection",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0b0b3ba113a606a83032ff8f464850185b1ef40e847c13a4806cc09497534c04": {
+      "createdAt": "2026-12-27T22:23:30.917Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "007: Nightfire",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Medal of Honor Frontline",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Spider-Man 2",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "3 GameCube games lot",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "fb3481e3a41eca0faa80f7e0bc83d97bc202fef265e6ae1064c1aa0e228848d8": {
       "createdAt": "2026-12-27T21:24:18.196Z",
       "model": "gemini-3.5-flash-lite",
@@ -85072,433 +85333,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "cc3678ba097bfb0e46eb3c0d926191f65b6530f259e46c604f6345e5c8fb5cd7": {
-      "createdAt": "2026-12-06T20:22:57.549Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo GameCube Console",
-          "platform": "GameCube",
-          "edition": "Indigo",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo GameCube Controller",
-          "platform": "GameCube",
-          "edition": "Indigo",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Dragon Ball Z: Budokai 2",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Sonic Mega Collection",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ]
-    },
-    "6a5f52a7b933dbd463ed4b1557cdbe0ba042eec66dc8918227bda8974b6d8145": {
-      "createdAt": "2026-12-06T20:22:36.936Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "The Legend of Zelda Ocarina of Time Pre-order Bonus Box",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "518cc96b6e960375e629bbd9042dfe12943547030c125de3b928497e6e645506": {
-      "createdAt": "2026-12-06T19:23:51.030Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Transformers: The Game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Transformers: Revenge of the Fallen",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "731d728ec738b20be12519535f5c6ee02383f9f76dd1fd43edd63e91bce03b81": {
-      "createdAt": "2026-12-06T19:23:47.356Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "PlayStation 2 Slim",
-          "platform": "PS2",
-          "edition": "Slim",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "DualShock 2 Controller",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Le Seigneur des Anneaux: Les Deux Tours",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Gran Turismo 3 A-Spec",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Pro Evolution Soccer 3",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Salt Lake 2002",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "SplashDown",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "3a80fc4728cc474e5f2c870c2c7e13ee39947846fc1d34e5cabd9ec9a9862cdf": {
-      "createdAt": "2026-12-06T19:23:38.415Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "New Super Mario Bros. U",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario Kart 8",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario 3D World",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Minecraft: Wii U Edition",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Call of Duty: Ghosts",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "ZombiU",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "c046f338509f3bd27c65e2913ddeb99190df04ad56243a73c993971867d69338": {
-      "createdAt": "2026-12-06T19:23:31.662Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Code Lyoko: Plongez Vers L'Infini",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney-Pixar WALL-E",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Killer7",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Smash Court Tennis Pro Tournament 2",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Tony Hawk's Underground",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "6 games",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": 6,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-27T21:24:18.196Z"
+  "updatedAt": "2026-12-27T22:24:04.841Z"
 }

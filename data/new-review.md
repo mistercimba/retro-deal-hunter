@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T21:23:29.797Z
+Generated: 2026-12-27T22:23:26.650Z
 Detail provider: direct-browser
-New candidates received: 192
+New candidates received: 162
 Carried from previous queue: 299
-Review queue considered: 491
-Uncached candidates before retention: 490
+Review queue considered: 461
+Uncached candidates before retention: 459
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 190 (0 stale + 190 over capacity)
+Evicted by queue retention: 159 (0 stale + 159 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu console Nintendo gamecube viewtiful Joe 2 | 25.00 EUR | — | GameCube explicit/inferred in search listing | Jeu console Nintendo gamecube viewtiful Joe 2 - Jeu pour console gamecube Nintendo Viewtiful Joe 2 Test ok Boîtier ok Pas de notice | — | [Open on Vinted](https://www.vinted.pt/items/11144390260-jeu-console-nintendo-gamecube-viewtiful-joe-2) |
+| GameCube | Lot jeux game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux game cube - Avec notice sauf spider man. Version pal mais pas jackette pas Française | — | [Open on Vinted](https://www.vinted.pt/items/11130413131-lot-jeux-game-cube) |
 
 ## Deferred
 
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,9 @@ Terminal detail failures evicted: 0
 - LFP Manager 2004 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette avant et arriere et notice metal gear solid ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lotto 3 videogiochi per ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack d'accessoires noirs pour Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accessoires Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur nintendo ds — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 3ds xl — Obvious non-game/accessory/packaging listing
