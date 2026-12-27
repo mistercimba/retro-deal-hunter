@@ -1901,14 +1901,17 @@
       "source": "vinted",
       "finalClassification": "🔥 Strong Deal",
       "decisionAt": "2026-12-27T20:25:20.346Z",
-      "status": "claimed",
+      "status": "acknowledged",
       "claimedAt": "2026-12-27T20:37:45.159Z",
       "runId": "52166017955",
       "runAttempt": 1,
       "deltas": [
         "condition-resolved",
         "first-deal"
-      ]
+      ],
+      "acknowledgedAt": "2026-12-27T20:37:47.481Z",
+      "httpStatus": 204,
+      "elapsedMs": 323
     },
     "0ffa5041eaaea02c5f1266d8f34da4109b5fb45c28cd41fab3a5442ccf63952d": {
       "intentKey": "0ffa5041eaaea02c5f1266d8f34da4109b5fb45c28cd41fab3a5442ccf63952d",
@@ -1916,13 +1919,16 @@
       "source": "vinted",
       "finalClassification": "🔥 Strong Deal",
       "decisionAt": "2026-12-27T20:25:20.346Z",
-      "status": "claimed",
+      "status": "acknowledged",
       "claimedAt": "2026-12-27T20:37:45.159Z",
       "runId": "52166017955",
       "runAttempt": 1,
       "deltas": [
         "first-deal"
-      ]
+      ],
+      "acknowledgedAt": "2026-12-27T20:37:47.481Z",
+      "httpStatus": 204,
+      "elapsedMs": 323
     }
   }
 }
