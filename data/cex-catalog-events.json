@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-27T01:04:06.979Z",
-    "catalogGeneratedAt": "2026-12-27T01:04:05.417Z",
+    "generatedAt": "2026-12-27T01:44:51.531Z",
+    "catalogGeneratedAt": "2026-12-27T01:44:50.262Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5116,
     "trackedProductCount": 16543,
-    "eventCount": 3,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,36 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "RESTOCK",
-      "key": "3DS|045496528997",
-      "at": "2026-12-27T01:04:06.979Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496528997",
-      "boxName": "Legend of Zelda: A Link Between Worlds",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496528997"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030942049190",
-      "at": "2026-12-27T01:04:06.979Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|045496428532",
-      "at": "2026-12-27T01:04:06.979Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "045496428532",
-      "boxName": "Metroid Dread Special Ed. w/Artbook & 5x Art Cards",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496428532"
-    }
-  ]
+  "events": []
 }
