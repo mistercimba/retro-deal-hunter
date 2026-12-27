@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T19:23:49.205Z",
-    "sourceReviewGeneratedAt": "2026-12-27T19:22:57.098Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T19:21:23.892Z",
+    "generatedAt": "2026-12-27T20:25:03.587Z",
+    "sourceReviewGeneratedAt": "2026-12-27T20:23:49.219Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T20:21:43.344Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 15,
-    "visualInputCount": 16,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 18,
     "enabled": true,
-    "eligibleCount": 16,
+    "eligibleCount": 18,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 1,
       "ps1-ps2": 1,
-      "bundle": 13,
+      "bundle": 16,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 1,
       "ps1-ps2": 1,
-      "bundle": 3,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 10,
+      "bundle": 12,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 10,
+    "deferredByBudget": 12,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,125 +73,36 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 2
     },
-    "itemCount": 5,
+    "itemCount": 4,
     "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11214710859",
-      "title": "Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices",
-      "price": "25.00",
+      "listingId": "11336329326",
+      "title": "Lot de 4 jeux Nintendo DS / 3DS",
+      "price": "7.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11214710859-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11336329326-lot-de-4-jeux-nintendo-ds-3ds",
       "components": [
         {
-          "label": "Dragon Ball Z: Budokai",
+          "label": "Léa Passion Bébés",
           "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Dragon Ball Z: Budokai 2",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Dragon Ball Z: Budokai",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Dragon Ball Z: Budokai 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1f0477a3155b476d50850f7865bb1d32f204867805a1fe2cae172d8c68c6e9c0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11335359517",
-      "title": "Nintendo 3DS Ice White – Super Mario 3D Land Pack completo con scatola e gioco",
-      "price": "215.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11335359517-nintendo-3ds-ice-white-super-mario-3d-land-pack-completo-con-scatola-e-gioco",
-      "components": [
         {
-          "label": "Nintendo 3DS AC Adapter",
-          "type": "accessory",
+          "label": "Léa Passion Collection",
+          "type": "game",
           "platform": "3DS",
           "edition": null,
           "region": null,
@@ -202,9 +113,9 @@
           ]
         },
         {
-          "label": "Nintendo 3DS Charging Cradle",
-          "type": "accessory",
-          "platform": "3DS",
+          "label": "Monster High 13 Souhaits",
+          "type": "game",
+          "platform": "DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -214,21 +125,9 @@
           ]
         },
         {
-          "label": "Nintendo 3DS Ice White",
-          "type": "console",
-          "platform": "3DS",
-          "edition": "Super Mario 3D Land Pack",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 3D Land",
+          "label": "Zoé Créatrice de Mode",
           "type": "game",
-          "platform": "3DS",
+          "platform": "DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -244,7 +143,21 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 3DS AC Adapter",
+            "title": "Léa Passion Bébés",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Léa Passion Collection",
             "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -258,8 +171,8 @@
             ]
           },
           {
-            "title": "Nintendo 3DS Charging Cradle",
-            "platform": "3DS",
+            "title": "Monster High 13 Souhaits",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -272,23 +185,8 @@
             ]
           },
           {
-            "title": "Nintendo 3DS Ice White",
-            "platform": "3DS",
-            "edition": "Super Mario 3D Land Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario 3D Land",
-            "platform": "3DS",
+            "title": "Zoé Créatrice de Mode",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -308,13 +206,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 215,
+        "effectiveListingPrice": 7,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 53.75,
+          "bundleUnitPrice": 1.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0186
+          "identifiedValueDensity": 0.5714
         },
         "evidence": {
           "positive": {
@@ -323,61 +221,68 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 215,
+            "listingWideAskingPrice": 7,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e92c68cb4b6a40172135db90b69b3089574c0afd6eefffb2b4cc9f2413d98127"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b794142e30663f7d1b71c8bb2a67eaea85dc8a29a0955125208b4719aea77322"
     },
     {
       "source": "vinted",
-      "listingId": "11335733477",
-      "title": "Game boy Mario pack et tetris en boite bon état 100% fonctionnelle",
-      "price": "280.00",
+      "listingId": "11336488803",
+      "title": "Lot de 4 jeux Nintendo DS – Winx, Littlest PetShop, Princesse on Ice et Charlotte aux fraises",
+      "price": "10.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11335733477-game-boy-mario-pack-et-tetris-en-boite-bon-etat-100-fonctionnelle",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11336488803-lot-de-4-jeux-nintendo-ds-winx-littlest-petshop-princesse-on-ice-et-charlotte-aux-fraises",
       "components": [
         {
-          "label": "Nintendo Game Boy",
-          "type": "console",
-          "platform": "Game Boy",
+          "label": "Charlotte aux fraises: Le Gâteau des quatre saisons",
+          "type": "game",
+          "platform": "DS",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Super Mario Land",
+          "label": "Littlest Pet Shop",
           "type": "game",
-          "platform": "Game Boy",
+          "platform": "DS",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Tetris",
+          "label": "Princess on Ice",
           "type": "game",
-          "platform": "Game Boy",
+          "platform": "DS",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Winx Club: Join the Club",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -390,62 +295,76 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Game Boy",
-            "platform": "Game Boy",
+            "title": "Charlotte aux fraises: Le Gâteau des quatre saisons",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Super Mario Land",
-            "platform": "Game Boy",
+            "title": "Littlest Pet Shop",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Tetris",
-            "platform": "Game Boy",
+            "title": "Princess on Ice",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Winx Club: Join the Club",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 280,
+        "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 93.33,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0107
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
@@ -454,36 +373,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 280,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fc4ad6a6ac5e488152b494f710fb2bd7a010f1bcf4feab280cd6bfd7c08b3ff7"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c581fe403360604ca5d4d6117c5770833485430cfddbc40d5b89814760624729"
     },
     {
       "source": "vinted",
-      "listingId": "11335858954",
-      "title": "Manette game cube non officiel",
-      "price": "3.00",
+      "listingId": "11336412312",
+      "title": "Lot 2 jeux Harry Potter Game Boy Color – École des Sorciers + Chambre des Secrets",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11335858954-manette-game-cube-non-officiel",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11336412312-lot-2-jeux-harry-potter-game-boy-color-ecole-des-sorciers-chambre-des-secrets",
       "components": [
         {
-          "label": "GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "Harry Potter and the Chamber of Secrets",
+          "type": "game",
+          "platform": "GBC",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -497,8 +411,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "GameCube Controller",
-            "platform": "GameCube",
+            "title": "Harry Potter and the Chamber of Secrets",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -522,13 +436,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
@@ -537,36 +451,91 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "5de628319fd25227509cd7b3b5ffc065e2990ccb3e797a458702e9bb7da4331a"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4a5030009deab660455e47d8f549a947487dff47aa921239490d16ad76b7eeb5"
     },
     {
       "source": "vinted",
-      "listingId": "11334768808",
-      "title": "Chrono Trigger Playstation 1 Ps1 Psx Japan Japanese",
-      "price": "24.00",
+      "listingId": "11336056058",
+      "title": "Lot 6 jeux Nintendo 3ds Mario & Luigi",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11334768808-chrono-trigger-playstation-1-ps1-psx-japan-japanese",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11336056058-lot-6-jeux-nintendo-3ds-mario-luigi",
       "components": [
         {
-          "label": "Chrono Trigger",
+          "label": "Luigi's Mansion 2",
           "type": "game",
-          "platform": "PS1",
+          "platform": "3DS",
           "edition": null,
-          "region": "NTSC-J",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart 7",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Party: Island Tour",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Sports Superstars",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "New Super Mario Bros. 2",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Smash Bros. for Nintendo 3DS",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -576,12 +545,82 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Chrono Trigger",
-            "platform": "PS1",
+            "title": "Luigi's Mansion 2",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart 7",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Party: Island Tour",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Sports Superstars",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros. 2",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Smash Bros. for Nintendo 3DS",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -594,24 +633,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 6,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24,
+          "bundleUnitPrice": 6.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0417
+          "identifiedValueDensity": 0.15
         },
         "evidence": {
           "positive": {
@@ -620,15 +655,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9295337154271cedf64f1c8893754c4ed4d7ce46c5ccdced84b7b8532046c782"
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "fd9305e9ce32ea8b9e822e9e46ebe2f837cc726d03a297c3fc0b1da04d3a1bcd"
     }
   ]
 }

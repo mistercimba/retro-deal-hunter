@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T19:22:57.098Z
+Generated: 2026-12-27T20:23:49.219Z
 Detail provider: direct-browser
-New candidates received: 271
+New candidates received: 213
 Carried from previous queue: 299
-Review queue considered: 570
-Uncached candidates before retention: 566
+Review queue considered: 512
+Uncached candidates before retention: 511
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 266 (0 stale + 266 over capacity)
+Evicted by queue retention: 211 (0 stale + 211 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices - Vends lot de 2 jeux originaux Nintendo GameCube (version PAL) : Dragon Ball Z: Budokai (édition Player's Choice / Le Choix des… | — | [Open on Vinted](https://www.vinted.pt/items/11214710859-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices) |
+| GameCube | Lot 6 jeux Gamecube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot 6 jeux Gamecube - Lot de 6 jeux vidéo pour Nintendo GameCube. Tous les jeux ont été testés et fonctionnent mais attention tout est en mauvais état ! Cd plus ou moins rayés, les boîtes sont abîmée… | — | [Open on Vinted](https://www.vinted.pt/items/11199900645-lot-6-jeux-gamecube) |
 
 ## Deferred
 
-- Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,12 +322,10 @@ Terminal detail failures evicted: 0
 - Lote de 2 EyeToy: Play PS2 originales PAL España/Portugal (SCES-51513) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote juegos ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - LFP Manager 2004 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jaquette avant et arriere et notice metal gear solid ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia nintendo 3ds — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Accessoire switch — Obvious non-game/accessory/packaging listing
