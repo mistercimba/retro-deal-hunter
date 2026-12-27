@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T17:24:05.650Z",
-    "sourceReviewGeneratedAt": "2026-12-27T17:23:23.579Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T17:21:29.471Z",
+    "generatedAt": "2026-12-27T18:23:41.948Z",
+    "sourceReviewGeneratedAt": "2026-12-27T18:22:56.566Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T18:21:23.240Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 22,
-    "visualInputCount": 23,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 18,
     "enabled": true,
-    "eligibleCount": 23,
+    "eligibleCount": 18,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 21,
+      "gamecube": 2,
+      "ps1-ps2": 2,
+      "bundle": 14,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 4,
+      "gamecube": 2,
+      "ps1-ps2": 2,
+      "bundle": 2,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 17,
+      "bundle": 12,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 17,
+    "deferredByBudget": 12,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,68 +81,56 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11273311209",
-      "title": "Lot jeux game cube",
+      "listingId": "11249660553",
+      "title": "Lot de 4 jeux Gamecube version américaine",
       "price": "25.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11273311209-lot-jeux-game-cube",
+      "url": "https://www.vinted.pt/items/11249660553-lot-de-4-jeux-gamecube-version-americaine",
       "components": [
         {
-          "label": "FIFA Football 2003",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "FIFA Street 2",
+          "label": "Luigi's Mansion",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": "NTSC-U",
+          "confidence": 0.98,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "Harry Potter et la Chambre des Secrets",
+          "label": "NBA Courtside 2002",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": "NTSC-U",
+          "confidence": 0.98,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "Les Sims: Permis de Sortir",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "UEFA Champions League 2004-2005",
+          "label": "Tony Hawk's Pro Skater 3",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": "NTSC-U",
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Wave Race: Blue Storm",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.98,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -155,92 +143,76 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA Football 2003",
+            "title": "Luigi's Mansion",
             "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "FIFA Street 2",
+            "title": "NBA Courtside 2002",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "Harry Potter et la Chambre des Secrets",
+            "title": "Tony Hawk's Pro Skater 3",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "Les Sims: Permis de Sortir",
-            "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "UEFA Champions League 2004-2005",
+            "title": "Wave Race: Blue Storm",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
         "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 6.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.16
         },
         "evidence": {
           "positive": {
@@ -257,23 +229,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ef6800fc172a9b06c6bfd0faa1e596682f7f9e18d419d907e0e3094e1fdea7c2"
+      "visualInputFingerprint": "351182a1d524a608a5d41e5c8aff91f8abde4cf4c1cb863ff64ca6d556186ba0"
     },
     {
       "source": "vinted",
-      "listingId": "11333629334",
-      "title": "Lot jeux et carte mémoire nintendo 64",
-      "price": "15.00",
+      "listingId": "11334620111",
+      "title": "Lot 3 jeux Nintendo DS – Brain Age 2, Brain Challenge, Mystery Case Files – version US",
+      "price": "5.00",
       "currency": "EUR",
-      "platform": "N64",
-      "url": "https://www.vinted.pt/items/11333629334-lot-jeux-et-carte-memoire-nintendo-64",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11334620111-lot-3-jeux-nintendo-ds-brain-age-2-brain-challenge-mystery-case-files-version-us",
       "components": [
         {
-          "label": "Nintendo 64 Controller Pak",
-          "type": "accessory",
-          "platform": "N64",
+          "label": "Brain Age 2: More Training in Minutes a Day!",
+          "type": "game",
+          "platform": "DS",
           "edition": null,
-          "region": null,
+          "region": "NTSC-U",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -281,11 +253,11 @@
           ]
         },
         {
-          "label": "International Superstar Soccer 64",
+          "label": "Brain Challenge",
           "type": "game",
-          "platform": "N64",
+          "platform": "DS",
           "edition": null,
-          "region": null,
+          "region": "NTSC-U",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -293,11 +265,11 @@
           ]
         },
         {
-          "label": "NHL Breakaway 99",
+          "label": "Mystery Case Files: MillionHeir",
           "type": "game",
-          "platform": "N64",
+          "platform": "DS",
           "edition": null,
-          "region": null,
+          "region": "NTSC-U",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -311,8 +283,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 64 Controller Pak",
-            "platform": "N64",
+            "title": "Brain Age 2: More Training in Minutes a Day!",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -325,8 +297,8 @@
             ]
           },
           {
-            "title": "International Superstar Soccer 64",
-            "platform": "N64",
+            "title": "Brain Challenge",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -339,8 +311,8 @@
             ]
           },
           {
-            "title": "NHL Breakaway 99",
-            "platform": "N64",
+            "title": "Mystery Case Files: MillionHeir",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -360,13 +332,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 5,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 1.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.6
         },
         "evidence": {
           "positive": {
@@ -375,61 +347,140 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "3d92cc4ca2fb3c47919b68993a3a57b9f27b67f58ff087b57b0ff0a04dd63c06"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "0b8e3e137668648fa19493cbdf17fd73c0178839d9a87f225b351dbae49d0051"
     },
     {
       "source": "vinted",
-      "listingId": "11333697352",
-      "title": "Lot 3 jeux Nintendo 3DS Mario / Smash Bros (loose)",
+      "listingId": "11334616056",
+      "title": "Lot de 10 jeux Gameboy advance",
       "price": "20.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11333697352-lot-3-jeux-nintendo-3ds-mario-smash-bros-loose",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11334616056-lot-de-10-jeux-gameboy-advance",
       "components": [
         {
-          "label": "Mario & Luigi: Dream Team Bros.",
+          "label": "Bionicle Heroes",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Paper Mario: Sticker Star",
+          "label": "Cars",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Super Smash Bros. for Nintendo 3DS",
+          "label": "Crash & Spyro Superpack Vol 3",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Finding Nemo",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Franklin the Turtle",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter and the Goblet of Fire",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Open Season",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Scooby-Doo! Mystery Mayhem",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SpongeBob SquarePants: SuperSponge / Nicktoons Unite!",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Titeuf: 10 GAG Machine",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -442,49 +493,147 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Mario & Luigi: Dream Team Bros.",
-            "platform": "3DS",
+            "title": "Bionicle Heroes",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Paper Mario: Sticker Star",
-            "platform": "3DS",
+            "title": "Cars",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Super Smash Bros. for Nintendo 3DS",
-            "platform": "3DS",
+            "title": "Crash & Spyro Superpack Vol 3",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Finding Nemo",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Franklin the Turtle",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter and the Goblet of Fire",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Open Season",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scooby-Doo! Mystery Mayhem",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SpongeBob SquarePants: SuperSponge / Nicktoons Unite!",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Titeuf: 10 GAG Machine",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 10,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -493,11 +642,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 20,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
@@ -513,438 +662,57 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "19b018c4966927ef310ca08d3c7d5b76dc73c8dce75562ef676a52a231a437f0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11333576438",
-      "title": "Lot de 14 jeux Nintendo DS et 3DS – Mario, WWE, Star Wars, Cars",
-      "price": "39.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11333576438-lot-de-14-jeux-nintendo-ds-et-3ds-mario-wwe-star-wars-cars",
-      "components": [
-        {
-          "label": "1000 Bornes",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Assassin's Creed II: Discovery",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cars",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ice Age 4: Continental Drift - Arctic Games",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego Star Wars: The Complete Saga",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic at the Olympic Games",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Playmobil Knight",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Playmobil Pirates",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "1000 Bornes",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Assassin's Creed II: Discovery",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cars",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ice Age 4: Continental Drift - Arctic Games",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego Star Wars: The Complete Saga",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic at the Olympic Games",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Playmobil Knight",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Playmobil Pirates",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 8,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39,
-        "signals": {
-          "totalUnits": 8,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4.88,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2051
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "60085306c1438a13f120bf6750a1d0d7f6cbaa655d849c804ee5b5e57190e9ff"
+      "visualInputFingerprint": "dab6ce82057cfd6427d3ae32df0332a21e5571a4f200915615840da39fe00fdc"
     },
     {
       "source": "vinted",
-      "listingId": "11333711696",
-      "title": "Lot de 8 jeux nintendo 3ds",
-      "price": "65.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11333711696-lot-de-8-jeux-nintendo-3ds",
-      "components": [
-        {
-          "label": "Animal Crossing: New Leaf",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart 7",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic aux Jeux Olympiques de Londres 2012",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2011 3D",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Animal Crossing: New Leaf",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart 7",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic aux Jeux Olympiques de Londres 2012",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2011 3D",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 65,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 16.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0615
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1b343dc233def74128a749a9387d7446a182eb57dd991f11e58a944979065677"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11333990337",
-      "title": "Shadow Man PS1",
-      "price": "55.00",
+      "listingId": "11334973647",
+      "title": "Jaquette avant et arriere et notice metal gear solid ps1 jap",
+      "price": "2.99",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11333990337-shadow-man-ps1",
+      "url": "https://www.vinted.pt/items/11334973647-jaquette-avant-et-arriere-et-notice-metal-gear-solid-ps1-jap",
+      "components": [],
+      "risks": [
+        {
+          "type": "packaging-only",
+          "label": "Metal Gear Solid Manual and Inserts",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6d0a847dc8b5f2b1f0e2f116904a3c7fce393966ee6438517d58105d1c5a404b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11334740773",
+      "title": "Bomberman PS1",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11334740773-bomberman-ps1",
       "components": [
         {
-          "label": "Shadow Man",
+          "label": "Bomberman",
           "type": "game",
           "platform": "PS1",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -957,14 +725,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Shadow Man",
+            "title": "Bomberman",
             "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -982,13 +750,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 55,
+        "effectiveListingPrice": 50,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 55,
+          "bundleUnitPrice": 50,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
+          "identifiedValueDensity": 0.02
         },
         "evidence": {
           "positive": {
@@ -997,7 +765,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -1005,7 +773,112 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4db2e52de6369103069460aa4a6d5b77eecb57a45f1b482e61ced97cb28484ec"
+      "visualInputFingerprint": "92e392d8ae134f77fd086daafca934a77cf2059a44b5db1690c6a5a83fc3e4d8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11334775565",
+      "title": "Nintendo gamecube gameboy player + Disc",
+      "price": "199.99",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11334775565-nintendo-gamecube-gameboy-player-disc",
+      "components": [
+        {
+          "label": "Game Boy Player",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Game Boy Player Startup Disc",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Player",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Game Boy Player Startup Disc",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 199.99,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 100,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.01
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 199.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "dc2cf09f5ee9b0a8dacbbab63734d8259ec886f65ab56a0b991ec91e031dd2f9"
     }
   ]
 }

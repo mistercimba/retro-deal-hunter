@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T17:23:23.579Z
+Generated: 2026-12-27T18:22:56.566Z
 Detail provider: direct-browser
-New candidates received: 257
+New candidates received: 242
 Carried from previous queue: 299
-Review queue considered: 556
-Uncached candidates before retention: 551
+Review queue considered: 541
+Uncached candidates before retention: 536
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 251 (0 stale + 251 over capacity)
+Evicted by queue retention: 236 (0 stale + 236 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeux game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux game cube - Fonctionnel | — | [Open on Vinted](https://www.vinted.pt/items/11273311209-lot-jeux-game-cube) |
+| GameCube | Lot de 4 jeux Gamecube version américaine | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux Gamecube version américaine - Lot de 4 jeux Nintendo Gamecube parfaitement fonctionnels en version américaine : -NBA Courtside 2002 -Tony Hawk's Pro Skater 3 -Luigi's Mansion -Waverace … | — | [Open on Vinted](https://www.vinted.pt/items/11249660553-lot-de-4-jeux-gamecube-version-americaine) |
 
 ## Deferred
 
-- Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -199,6 +198,7 @@ Terminal detail failures evicted: 0
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Le monde de Narnia Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter et la chambre des secrets Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Charlie's Angels Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube 007 nightFire — remains in bounded persistent queue; detail budget exhausted for this run
@@ -234,7 +234,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Le monde de Narnia Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -269,13 +268,13 @@ Terminal detail failures evicted: 0
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - XIII – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -318,18 +317,19 @@ Terminal detail failures evicted: 0
 - Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player , Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube complet +jeu(megaman et d’autre) — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo gamecube gameboy player + Disc — remains in bounded persistent queue; detail budget exhausted for this run
 - PS2 Lote de juegos y consola — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote de 2 EyeToy: Play PS2 originales PAL España/Portugal (SCES-51513) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
 - LFP Manager 2004 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Shadow Man PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jaquette avant et arriere et notice metal gear solid ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur Nintendo DS (USG-002) (3) — Obvious non-game/accessory/packaging listing
-- Custodia rigida Nintendo switch lite — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch lite — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo Switch 1 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 2 – Nero/Grigio — Obvious non-game/accessory/packaging listing
+- Custodia Cartucci GBA — Obvious non-game/accessory/packaging listing
+- Chargeur de Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Support chargeur Switch — Obvious non-game/accessory/packaging listing
+- Stand vintage GameBoy — Obvious non-game/accessory/packaging listing
+- Action Replay Ultimate Cheats for Pokémon Nintendo Ds — Obvious non-game/accessory/packaging listing
