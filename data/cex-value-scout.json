@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T21:45:02.654Z",
+    "generatedAt": "2026-12-27T01:04:05.417Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5117,
+    "cexInStockCount": 5116,
     "cexReferenceCatalogCount": 16536,
     "cexCategoryStats": [
       {
@@ -346,42 +346,69 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-26T21:45:02.654Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-27T01:04:05.417Z",
     "cexLocalCatalogGameCount": 16536,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-26T21:07:17.135Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "previousGeneratedAt": "2026-12-26T21:45:02.654Z",
+      "addedOnlineCount": 1,
+      "removedOnlineCount": 2,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 12,
-      "changedProductCount": 12,
-      "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "availabilityChangedCount": 34,
+      "changedProductCount": 34,
+      "addedOnlineKeys": [
+        "3DS|045496528997"
+      ],
+      "removedOnlineKeys": [
+        "PS2|5030942049190",
+        "Switch|045496428532"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "DS|045496463106",
-        "GBC|SGBCG293C",
-        "PS2|3348542192027",
-        "Switch|0045496425395",
-        "Switch|0045496479190",
-        "Switch|3307216026839",
-        "Switch|5055277056286",
+        "3DS|045496528997",
+        "DS|045496462338",
+        "DS|045496469290",
+        "GBA|SNINGBAG102C",
+        "PS2|3348542207622",
+        "PS2|5030917034770",
+        "PS2|5030917041709",
+        "PS2|5030942049190",
+        "PS2|5030944038222",
+        "PS2|5030944051405",
+        "PS2|5055060923320",
+        "PS2|5603625188839",
+        "PS2|5603625252301",
+        "PS2|5603625252561",
+        "PS2|8717418057596",
+        "Switch|0045496423001",
+        "Switch|045496421816",
+        "Switch|045496422202",
+        "Switch|045496428532",
+        "Switch|045496512446",
+        "Switch|3307216024415",
+        "Switch|5021290095441",
+        "Switch|5030934125383",
+        "Switch|5035225124045",
+        "Switch|811949033499",
+        "Wii|045496367596",
         "Wii|3307215586921",
+        "Wii|4005209150255",
+        "Wii|45496901301",
         "Wii|45496901424",
-        "Wii|5030930074241",
-        "Wii|5030949112163",
-        "Wii|5055277000906"
+        "Wii|5030943113234",
+        "Wii|5060138436152",
+        "Wii|5603625252875",
+        "Wii|SWIISPOE001"
       ]
     },
-    "pricechartingLookups": 5117,
+    "pricechartingLookups": 5116,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3819,
-    "pricechartingLocalMatchCount": 3844,
-    "pricechartingLocalMissCount": 1273,
+    "pricechartingUsableCount": 3820,
+    "pricechartingLocalMatchCount": 3845,
+    "pricechartingLocalMissCount": 1271,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -389,7 +416,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-26T21:41:10.894Z",
+    "fxFetchedAt": "2026-12-27T01:00:13.801Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -397,7 +424,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 680,
+      "observationCount": 643,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -406,11 +433,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-26T21:21:22.826Z",
-        "2026-12-26T21:21:24.767Z"
+        "2026-12-26T23:21:31.951Z",
+        "2026-12-26T23:21:33.904Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-26T20:28:17.298Z"
+        "2026-12-26T23:26:42.330Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -2624,7 +2651,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Maia Shopping",
         "Forum Algarve"
       ],
       "online": true,
@@ -8580,11 +8606,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
@@ -9408,6 +9429,11 @@
       "boxId": "5056635600455",
       "boxName": "SpongeBob SquarePants: Krusty Cook-Off",
       "platform": "Switch"
+    },
+    {
+      "boxId": "5021290088917",
+      "boxName": "Life Is Strange 1 Solo (Sem DLC)",
+      "platform": "Switch"
     }
   ],
   "errors": {
@@ -10193,7 +10219,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Maia Shopping",
         "Forum Algarve"
       ],
       "online": true,
