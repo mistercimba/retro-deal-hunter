@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T16:23:30.583Z
+Generated: 2026-12-27T17:23:23.579Z
 Detail provider: direct-browser
-New candidates received: 222
+New candidates received: 257
 Carried from previous queue: 299
-Review queue considered: 521
-Uncached candidates before retention: 516
+Review queue considered: 556
+Uncached candidates before retention: 551
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 216 (0 stale + 216 over capacity)
+Evicted by queue retention: 251 (0 stale + 251 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux gamecube et carte de garantie | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube et carte de garantie - Worms sans notice les autres complets, ce qui est sympa, c est la carte de garantie en excellent état ubisoft. Je peux faire des photos. | — | [Open on Vinted](https://www.vinted.pt/items/11277561885-lot-3-jeux-gamecube-et-carte-de-garantie) |
+| GameCube | Lot jeux game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux game cube - Fonctionnel | — | [Open on Vinted](https://www.vinted.pt/items/11273311209-lot-jeux-game-cube) |
 
 ## Deferred
 
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -285,6 +284,7 @@ Terminal detail failures evicted: 0
 - Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
+- La Somme de toutes Les Peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter en de Gevangene van Azkaban – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia: The Two Thrones – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -295,7 +295,6 @@ Terminal detail failures evicted: 0
 - La Somme de toutes Les peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
-- La Somme de toutes Les Peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube – Super Smash Bros. DX – Version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube james bond 007 nightfire boite disque sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Winnie the Pooh GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,11 +324,12 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
 - LFP Manager 2004 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Shadow Man PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accessoires switch — Obvious non-game/accessory/packaging listing
-- chargeur double pour Nintendo DSi-2DS-3DS — Obvious non-game/accessory/packaging listing
-- Accessoires switch — Obvious non-game/accessory/packaging listing
-- Chargeur secteur Nintendo 3DS 2DS officiel — Obvious non-game/accessory/packaging listing
-- Custodia nera rigida per Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS (USG-002) (3) — Obvious non-game/accessory/packaging listing
+- Custodia rigida Nintendo switch lite — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch lite — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo Switch 1 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch 2 – Nero/Grigio — Obvious non-game/accessory/packaging listing
