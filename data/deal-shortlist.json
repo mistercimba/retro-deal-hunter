@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T13:25:28.379Z",
-    "sourceGeneratedAt": "2026-12-27T13:25:26.769Z",
+    "generatedAt": "2026-12-27T14:24:52.293Z",
+    "sourceGeneratedAt": "2026-12-27T14:24:50.586Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 570,
+    "evaluatedCount": 566,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52114691442",
+      "runId": "52121874155",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -33,63 +33,120 @@
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 2,
+      "matchedTargetCount": 2
     }
   },
   "items": [
     {
       "source": "vinted",
-      "id": "11330568075",
-      "url": "https://www.vinted.pt/items/11330568075-game-boy-tetris",
-      "title": "Game boy Tetris",
-      "platform": "Game Boy",
-      "askPrice": 8,
-      "condition": "Unknown",
+      "id": "11331079392",
+      "url": "https://www.vinted.pt/items/11331079392-nintendo-3ds-kirby-planet-robobot",
+      "title": "Nintendo 3DS Kirby planet robobot",
+      "platform": "3DS",
+      "askPrice": 12,
+      "condition": "Loose",
       "listingText": {
-        "completeness": null,
+        "completeness": "Loose",
         "authenticity": "unstated",
         "descriptionRead": true
       },
       "pricecharting": {
         "selectedCondition": "Loose",
-        "selectedReferenceEur": null
+        "selectedReferenceEur": 34.26
       },
       "cex": {
-        "sellEur": 18,
-        "cashEur": 4,
-        "voucherEur": 6
+        "sellEur": 45,
+        "cashEur": 15,
+        "voucherEur": 21
       },
-      "conservativeReferenceEur": 18,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4444,
-      "absoluteSpreadEur": 10,
-      "score": 60,
+      "conservativeReferenceEur": 34.26,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.3503,
+      "absoluteSpreadEur": 22.26,
+      "score": 85,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 44.4% of the conservative reference (10.00 EUR spread).",
+        "Ask is 35% of the conservative reference (22.26 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
+      "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11330568075",
+        "key": "vinted:11331079392",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T13:25:26.769Z",
+        "notifiedAt": "2026-12-27T14:24:50.586Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
           "kind": "game",
           "specialHardware": false
         }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:kirby-planet-robobot",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Kirby: Planet Robobot",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 34,
+              "dealTargetEur": 27,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:kirby-planet-robobot",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Kirby: Planet Robobot",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 34,
+                "dealTargetEur": 27,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
       }
     },
     {

@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T13:25:09.615Z",
-    "sourceReviewGeneratedAt": "2026-12-27T13:23:32.380Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T13:21:27.261Z",
+    "generatedAt": "2026-12-27T14:24:35.604Z",
+    "sourceReviewGeneratedAt": "2026-12-27T14:23:28.185Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T14:21:26.798Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 27,
-    "visualInputCount": 28,
+    "freshCandidateInputCount": 21,
+    "visualInputCount": 22,
     "enabled": true,
-    "eligibleCount": 28,
+    "eligibleCount": 22,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 2,
-      "bundle": 25,
+      "gamecube": 2,
+      "ps1-ps2": 0,
+      "bundle": 20,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 2,
-      "bundle": 3,
+      "gamecube": 2,
+      "ps1-ps2": 0,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 22,
+      "bundle": 16,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 22,
+    "deferredByBudget": 16,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,156 +73,25 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 1
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11330437012",
-      "title": "Lot pour Nintendo 3DS",
-      "price": "5.90",
+      "listingId": "11330939283",
+      "title": "Lot de points nintendo vip new 3ds club xl cartes club nintendo",
+      "price": "1.10",
       "currency": "EUR",
       "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11330437012-lot-pour-nintendo-3ds",
+      "url": "https://www.vinted.pt/items/11330939283-lot-de-points-nintendo-vip-new-3ds-club-xl-cartes-club-nintendo",
       "components": [
         {
-          "label": "Bigben Flip & Play Case for Nintendo 3DS",
+          "label": "Nintendo Club VIP Cards Lot",
           "type": "accessory",
           "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Bigben Natural Accessory Kit for Nintendo 3DS",
-          "type": "accessory",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Bigben Polycarbonate Case for Nintendo 3DS",
-          "type": "accessory",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bigben Flip & Play Case for Nintendo 3DS",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Bigben Natural Accessory Kit for Nintendo 3DS",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Bigben Polycarbonate Case for Nintendo 3DS",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5.9,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.97,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5085
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "cc340b00f10c7a83e3f7acc3049b728bb863983e8587fe1d7ee14147ec77cc7e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11330593493",
-      "title": "Lot boîtes manettes rétro Nintendo Switch",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11330593493-lot-boites-manettes-retro-nintendo-switch",
-      "components": [
-        {
-          "label": "Nintendo Switch Online NES Controllers",
-          "type": "accessory",
-          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -230,40 +99,16 @@
           "sourceImageIndexes": [
             0
           ]
-        },
-        {
-          "label": "Nintendo Switch Online SEGA Mega Drive Control Pad",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Online SNES Controller",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch Online NES Controllers",
-            "platform": "Switch",
+            "title": "Nintendo Club VIP Cards Lot",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -274,24 +119,74 @@
             "sourceImageIndexes": [
               0
             ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 1.1,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.1,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.9091
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 1.1,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
           },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4d90d4c4744d384b62c97847182a1f5ff2a9a81cc65fcdebb3575740e44b3d37"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11316194494",
+      "title": "Pack de 2 stylets rétractables violets pour Nintendo DS, DS lite et DSi",
+      "price": "1.50",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11316194494",
+      "components": [
+        {
+          "label": "Magic Stylus",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
           {
-            "title": "Nintendo Switch Online SEGA Mega Drive Control Pad",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Online SNES Controller",
-            "platform": "Switch",
+            "title": "Magic Stylus",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -304,20 +199,101 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 1.5,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.33,
+          "bundleUnitPrice": 1.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.12
+          "identifiedValueDensity": 0.6667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 1.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "21b3fa8423fddf8b2d7cfd506a56311a130287c016d767bdfef1e6c6bf9dfe7a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11331190838",
+      "title": "Lot console new nintendo 3DS xl",
+      "price": "250.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11331190838-lot-console-new-nintendo-3ds-xl",
+      "components": [
+        {
+          "label": "New Nintendo 3DS XL",
+          "type": "console",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "New Nintendo 3DS XL",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 250,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 250,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.004
         },
         "evidence": {
           "positive": {
@@ -326,20 +302,103 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 250,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "8bb35bf7979c0cdac356b46f11929bfa2b4c119a58fc205cdbc50bc483c30cee"
+      "visualInputFingerprint": "191469378399112ff2c2bc21fc11c4609f199ba2e9bfa4935ced0b30ff828641"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11331701324",
+      "title": "cache arrière officiel nintendo gamecube dol-001",
+      "price": "5.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11331701324-cache-arriere-officiel-nintendo-gamecube-dol-001",
+      "components": [
+        {
+          "label": "Nintendo GameCube DOL-001 rear port cover",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube DOL-001 rear port cover",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "44f174fc80e1751ba377593daab76b0a358e6dbcfef82452e4df6387510d353e"
     }
   ]
 }
