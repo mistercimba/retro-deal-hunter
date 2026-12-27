@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T18:24:00.459Z",
-    "sourceGeneratedAt": "2026-12-27T18:23:58.914Z",
+    "generatedAt": "2026-12-27T19:24:13.929Z",
+    "sourceGeneratedAt": "2026-12-27T19:24:12.285Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 590,
+    "evaluatedCount": 599,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52151525318",
+      "runId": "52158841501",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 2,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,6 +38,61 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11335686142",
+      "url": "https://www.vinted.pt/items/11335686142-super-mario-64-n64-nintendo-64",
+      "title": "Super mario 64 n64 Nintendo 64",
+      "platform": "N64",
+      "askPrice": 9,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 28,
+        "cashEur": 12,
+        "voucherEur": 16
+      },
+      "conservativeReferenceEur": 28,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.3214,
+      "absoluteSpreadEur": 19,
+      "score": 74,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 32.1% of the conservative reference (19.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11335686142",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-27T19:24:12.285Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11332470651",
@@ -75,63 +130,9 @@
       ],
       "warnings": [],
       "notification": {
-        "shouldNotify": true,
+        "shouldNotify": false,
         "key": "vinted:11332470651",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T18:23:58.914Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11334620111",
-      "url": "https://www.vinted.pt/items/11334620111-lot-3-jeux-nintendo-ds-brain-age-2-brain-challenge-mystery-case-files-version-us",
-      "title": "Lot 3 jeux Nintendo DS – Brain Age 2, Brain Challenge, Mystery Case Files – version US",
-      "platform": "DS",
-      "askPrice": 5,
-      "condition": "Unknown",
-      "listingText": null,
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 16.5,
-        "cashEur": 4.3,
-        "voucherEur": 6.2
-      },
-      "conservativeReferenceEur": 16.5,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.303,
-      "absoluteSpreadEur": 11.5,
-      "score": 65,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 30.3% of the conservative reference (11.50 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11334620111",
-        "deltas": [
-          "bundle-components-changed",
-          "first-deal"
-        ],
+        "deltas": [],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-27T18:23:58.914Z",

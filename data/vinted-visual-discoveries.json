@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T18:23:41.948Z",
-    "sourceReviewGeneratedAt": "2026-12-27T18:22:56.566Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T18:21:23.240Z",
+    "generatedAt": "2026-12-27T19:23:49.205Z",
+    "sourceReviewGeneratedAt": "2026-12-27T19:22:57.098Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T19:21:23.892Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 17,
-    "visualInputCount": 18,
+    "freshCandidateInputCount": 15,
+    "visualInputCount": 16,
     "enabled": true,
-    "eligibleCount": 18,
+    "eligibleCount": 16,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 14,
+      "ps1-ps2": 1,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 2,
+      "ps1-ps2": 1,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 12,
+      "bundle": 10,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 12,
+    "deferredByBudget": 10,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,62 +75,38 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11249660553",
-      "title": "Lot de 4 jeux Gamecube version américaine",
+      "listingId": "11214710859",
+      "title": "Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices",
       "price": "25.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11249660553-lot-de-4-jeux-gamecube-version-americaine",
+      "url": "https://www.vinted.pt/items/11214710859-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices",
       "components": [
         {
-          "label": "Luigi's Mansion",
+          "label": "Dragon Ball Z: Budokai",
           "type": "game",
           "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.98,
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "NBA Courtside 2002",
+          "label": "Dragon Ball Z: Budokai 2",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Tony Hawk's Pro Skater 3",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Wave Race: Blue Storm",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.98,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -143,63 +119,36 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Luigi's Mansion",
+            "title": "Dragon Ball Z: Budokai",
             "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "NBA Courtside 2002",
+            "title": "Dragon Ball Z: Budokai 2",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Tony Hawk's Pro Skater 3",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Wave Race: Blue Storm",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -208,11 +157,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.25,
+          "bundleUnitPrice": 12.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.16
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
@@ -229,23 +178,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "351182a1d524a608a5d41e5c8aff91f8abde4cf4c1cb863ff64ca6d556186ba0"
+      "visualInputFingerprint": "1f0477a3155b476d50850f7865bb1d32f204867805a1fe2cae172d8c68c6e9c0"
     },
     {
       "source": "vinted",
-      "listingId": "11334620111",
-      "title": "Lot 3 jeux Nintendo DS – Brain Age 2, Brain Challenge, Mystery Case Files – version US",
-      "price": "5.00",
+      "listingId": "11335359517",
+      "title": "Nintendo 3DS Ice White – Super Mario 3D Land Pack completo con scatola e gioco",
+      "price": "215.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11334620111-lot-3-jeux-nintendo-ds-brain-age-2-brain-challenge-mystery-case-files-version-us",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11335359517-nintendo-3ds-ice-white-super-mario-3d-land-pack-completo-con-scatola-e-gioco",
       "components": [
         {
-          "label": "Brain Age 2: More Training in Minutes a Day!",
-          "type": "game",
-          "platform": "DS",
+          "label": "Nintendo 3DS AC Adapter",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
-          "region": "NTSC-U",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -253,11 +202,11 @@
           ]
         },
         {
-          "label": "Brain Challenge",
-          "type": "game",
-          "platform": "DS",
+          "label": "Nintendo 3DS Charging Cradle",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
-          "region": "NTSC-U",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -265,11 +214,23 @@
           ]
         },
         {
-          "label": "Mystery Case Files: MillionHeir",
+          "label": "Nintendo 3DS Ice White",
+          "type": "console",
+          "platform": "3DS",
+          "edition": "Super Mario 3D Land Pack",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario 3D Land",
           "type": "game",
-          "platform": "DS",
+          "platform": "3DS",
           "edition": null,
-          "region": "NTSC-U",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -283,8 +244,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Brain Age 2: More Training in Minutes a Day!",
-            "platform": "DS",
+            "title": "Nintendo 3DS AC Adapter",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -297,8 +258,8 @@
             ]
           },
           {
-            "title": "Brain Challenge",
-            "platform": "DS",
+            "title": "Nintendo 3DS Charging Cradle",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -311,14 +272,160 @@
             ]
           },
           {
-            "title": "Mystery Case Files: MillionHeir",
-            "platform": "DS",
+            "title": "Nintendo 3DS Ice White",
+            "platform": "3DS",
+            "edition": "Super Mario 3D Land Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario 3D Land",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 215,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 53.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0186
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 215,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e92c68cb4b6a40172135db90b69b3089574c0afd6eefffb2b4cc9f2413d98127"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11335733477",
+      "title": "Game boy Mario pack et tetris en boite bon état 100% fonctionnelle",
+      "price": "280.00",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11335733477-game-boy-mario-pack-et-tetris-en-boite-bon-etat-100-fonctionnelle",
+      "components": [
+        {
+          "label": "Nintendo Game Boy",
+          "type": "console",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Land",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tetris",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Game Boy",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Land",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tetris",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -332,13 +439,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 280,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.67,
+          "bundleUnitPrice": 93.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.6
+          "identifiedValueDensity": 0.0107
         },
         "evidence": {
           "positive": {
@@ -347,371 +454,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 280,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0b8e3e137668648fa19493cbdf17fd73c0178839d9a87f225b351dbae49d0051"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11334616056",
-      "title": "Lot de 10 jeux Gameboy advance",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11334616056-lot-de-10-jeux-gameboy-advance",
-      "components": [
-        {
-          "label": "Bionicle Heroes",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cars",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Crash & Spyro Superpack Vol 3",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Finding Nemo",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Franklin the Turtle",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Goblet of Fire",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Open Season",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Scooby-Doo! Mystery Mayhem",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SpongeBob SquarePants: SuperSponge / Nicktoons Unite!",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Titeuf: 10 GAG Machine",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bionicle Heroes",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cars",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Crash & Spyro Superpack Vol 3",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Finding Nemo",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Franklin the Turtle",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Goblet of Fire",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Open Season",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Scooby-Doo! Mystery Mayhem",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SpongeBob SquarePants: SuperSponge / Nicktoons Unite!",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Titeuf: 10 GAG Machine",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dab6ce82057cfd6427d3ae32df0332a21e5571a4f200915615840da39fe00fdc"
+      "visualInputFingerprint": "fc4ad6a6ac5e488152b494f710fb2bd7a010f1bcf4feab280cd6bfd7c08b3ff7"
     },
     {
       "source": "vinted",
-      "listingId": "11334973647",
-      "title": "Jaquette avant et arriere et notice metal gear solid ps1 jap",
-      "price": "2.99",
+      "listingId": "11335858954",
+      "title": "Manette game cube non officiel",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11334973647-jaquette-avant-et-arriere-et-notice-metal-gear-solid-ps1-jap",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "Metal Gear Solid Manual and Inserts",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6d0a847dc8b5f2b1f0e2f116904a3c7fce393966ee6438517d58105d1c5a404b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11334740773",
-      "title": "Bomberman PS1",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11334740773-bomberman-ps1",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11335858954-manette-game-cube-non-officiel",
       "components": [
         {
-          "label": "Bomberman",
-          "type": "game",
-          "platform": "PS1",
+          "label": "GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -725,8 +497,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bomberman",
-            "platform": "PS1",
+            "title": "GameCube Controller",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -750,13 +522,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 3,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -765,43 +537,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "92e392d8ae134f77fd086daafca934a77cf2059a44b5db1690c6a5a83fc3e4d8"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "5de628319fd25227509cd7b3b5ffc065e2990ccb3e797a458702e9bb7da4331a"
     },
     {
       "source": "vinted",
-      "listingId": "11334775565",
-      "title": "Nintendo gamecube gameboy player + Disc",
-      "price": "199.99",
+      "listingId": "11334768808",
+      "title": "Chrono Trigger Playstation 1 Ps1 Psx Japan Japanese",
+      "price": "24.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11334775565-nintendo-gamecube-gameboy-player-disc",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11334768808-chrono-trigger-playstation-1-ps1-psx-japan-japanese",
       "components": [
         {
-          "label": "Game Boy Player",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "Chrono Trigger",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Game Boy Player Startup Disc",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
+          "region": "NTSC-J",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -811,26 +576,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Player",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Game Boy Player Startup Disc",
-            "platform": "GameCube",
+            "title": "Chrono Trigger",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -843,20 +594,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 199.99,
+        "effectiveListingPrice": 24,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 100,
+          "bundleUnitPrice": 24,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.01
+          "identifiedValueDensity": 0.0417
         },
         "evidence": {
           "positive": {
@@ -865,20 +620,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199.99,
+            "listingWideAskingPrice": 24,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "dc2cf09f5ee9b0a8dacbbab63734d8259ec886f65ab56a0b991ec91e031dd2f9"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "9295337154271cedf64f1c8893754c4ed4d7ce46c5ccdced84b7b8532046c782"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T18:22:56.566Z
+Generated: 2026-12-27T19:22:57.098Z
 Detail provider: direct-browser
-New candidates received: 242
+New candidates received: 271
 Carried from previous queue: 299
-Review queue considered: 541
-Uncached candidates before retention: 536
+Review queue considered: 570
+Uncached candidates before retention: 566
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 236 (0 stale + 236 over capacity)
+Evicted by queue retention: 266 (0 stale + 266 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 5
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 4 jeux Gamecube version américaine | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux Gamecube version américaine - Lot de 4 jeux Nintendo Gamecube parfaitement fonctionnels en version américaine : -NBA Courtside 2002 -Tony Hawk's Pro Skater 3 -Luigi's Mansion -Waverace … | — | [Open on Vinted](https://www.vinted.pt/items/11249660553-lot-de-4-jeux-gamecube-version-americaine) |
+| GameCube | Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices - Vends lot de 2 jeux originaux Nintendo GameCube (version PAL) : Dragon Ball Z: Budokai (édition Player's Choice / Le Choix des… | — | [Open on Vinted](https://www.vinted.pt/items/11214710859-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices) |
 
 ## Deferred
 
-- Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -90,6 +89,7 @@ Terminal detail failures evicted: 0
 - Sim 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette game cube non officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube sims 2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,8 +328,7 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Custodia Cartucci GBA — Obvious non-game/accessory/packaging listing
-- Chargeur de Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Support chargeur Switch — Obvious non-game/accessory/packaging listing
-- Stand vintage GameBoy — Obvious non-game/accessory/packaging listing
-- Action Replay Ultimate Cheats for Pokémon Nintendo Ds — Obvious non-game/accessory/packaging listing
+- Custodia nintendo 3ds — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
