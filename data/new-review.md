@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T22:23:26.650Z
+Generated: 2026-12-27T23:23:01.988Z
 Detail provider: direct-browser
-New candidates received: 162
+New candidates received: 119
 Carried from previous queue: 299
-Review queue considered: 461
-Uncached candidates before retention: 459
+Review queue considered: 418
+Uncached candidates before retention: 414
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 159 (0 stale + 159 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 114 (0 stale + 114 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeux game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux game cube - Avec notice sauf spider man. Version pal mais pas jackette pas Française | — | [Open on Vinted](https://www.vinted.pt/items/11130413131-lot-jeux-game-cube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Lot ou à l'unité Game Cube | Etat Collection — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +310,7 @@ Terminal detail failures evicted: 0
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player , Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo GameCube Grise DOL-001 + Mod LED + Manette + 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube complet +jeu(megaman et d’autre) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube gameboy player + Disc — remains in bounded persistent queue; detail budget exhausted for this run
 - PS2 Lote de juegos y consola — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,7 +324,13 @@ Terminal detail failures evicted: 0
 - Lotto 3 videogiochi per ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack d'accessoires noirs pour Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- Jeu sonic mega collection 7 jeux gamecube — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Chargeur nintendo ds — Obvious non-game/accessory/packaging listing
-- Accessoires Nintendo 3ds xl — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes pro Nintendo Wii officielle blanche — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
+- Support de joycon officiel nintendo switch 1 — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo Switch — Obvious non-game/accessory/packaging listing
