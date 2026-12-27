@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T08:23:40.171Z",
-    "sourceReviewGeneratedAt": "2026-12-27T08:22:42.836Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T08:21:36.020Z",
+    "generatedAt": "2026-12-27T09:26:00.602Z",
+    "sourceReviewGeneratedAt": "2026-12-27T09:24:19.845Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T09:22:47.275Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 26,
-    "visualInputCount": 26,
+    "freshCandidateInputCount": 84,
+    "visualInputCount": 84,
     "enabled": true,
-    "eligibleCount": 26,
+    "eligibleCount": 84,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 25,
-      "bundle": 1,
+      "ps1-ps2": 84,
+      "bundle": 0,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 5,
-      "bundle": 1,
+      "ps1-ps2": 6,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 20,
+      "ps1-ps2": 78,
       "bundle": 0,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 20,
+    "deferredByBudget": 78,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
       "primaryTransientRetries": 2,
       "fallbackTransientRetries": 0,
       "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -73,497 +73,10 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 4
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11327897153",
-      "title": "🎮 Lot de 4 jeux Nintendo NES – Jeux rétro",
-      "price": "59.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11327897153-lot-de-4-jeux-nintendo-nes-jeux-retro",
-      "components": [
-        {
-          "label": "Gremlins 2: The New Batch",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Kung Fu",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Punch-Out!!",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Top Gun: The Second Mission",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Gremlins 2: The New Batch",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Kung Fu",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Punch-Out!!",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Top Gun: The Second Mission",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 59,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 14.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0678
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3e3fa9bf47c38c87fc640267bc2c9d37415000bd1ee33b1147346cb8ff95b038"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11327899122",
-      "title": "Bundle silent hill 2 & shattered memories ps2 ita",
-      "price": "400.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11327899122-bundle-silent-hill-2-shattered-memories-ps2-ita",
-      "components": [
-        {
-          "label": "Silent Hill 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Silent Hill: Shattered Memories",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Silent Hill 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Silent Hill: Shattered Memories",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 400,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 200,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.005
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 400,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f5b02225c5b503cf21b34087287997a870a0c4239b8aeeb0244a14559191ae3a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11327845904",
-      "title": "Baas in Eigen Bos (Open Season) - PS2",
-      "price": "2.50",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11327845904-baas-in-eigen-bos-open-season-ps2",
-      "components": [
-        {
-          "label": "Baas in Eigen Bos (Open Season)",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Baas in Eigen Bos (Open Season)",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 2.5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b729d429d96610fabbeb36e8eb52f3ccf911680c00c23cef5f608319e73039dc"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11327843580",
-      "title": "Over The Hedge - Beesten bij de Buren PS2",
-      "price": "2.50",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11327843580-over-the-hedge-beesten-bij-de-buren-ps2",
-      "components": [
-        {
-          "label": "Over The Hedge: Beesten bij de Buren",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Over The Hedge: Beesten bij de Buren",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 2.5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0c64460fa177766701e427078955ef57a27bd3c5772b7ca6f11bd550dea6d166"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11327851669",
-      "title": "Kirikú (Kirikou) PS1 PAL Completo con manual",
-      "price": "24.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11327851669-kiriku-kirikou-ps1-pal-completo-con-manual",
-      "components": [
-        {
-          "label": "Kiriku",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Kiriku",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 24,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 24,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0417
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e4e240059ccac1f8a46bc6d19d6e9db504618c612b97818965192bbc2785d3f8"
-    }
-  ]
+  "items": []
 }
