@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T12:25:03.867Z",
-    "sourceReviewGeneratedAt": "2026-12-27T12:24:00.285Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T12:21:34.569Z",
+    "generatedAt": "2026-12-27T13:25:09.615Z",
+    "sourceReviewGeneratedAt": "2026-12-27T13:23:32.380Z",
+    "sourceCandidatesGeneratedAt": "2026-12-27T13:21:27.261Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 22,
-    "visualInputCount": 23,
+    "freshCandidateInputCount": 27,
+    "visualInputCount": 28,
     "enabled": true,
-    "eligibleCount": 23,
+    "eligibleCount": 28,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 22,
+      "ps1-ps2": 2,
+      "bundle": 25,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "ps1-ps2": 2,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 17,
+      "bundle": 22,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 17,
+    "deferredByBudget": 22,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 2
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11329350363",
-      "title": "Lot 2 jeux nintendo Game Boy Advance GBA Mario Kart Super Circuit + Le Seigneur des Anneaux",
-      "price": "19.00",
+      "listingId": "11330437012",
+      "title": "Lot pour Nintendo 3DS",
+      "price": "5.90",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11329350363-lot-2-jeux-nintendo-game-boy-advance-gba-mario-kart-super-circuit-le-seigneur-des-anneaux",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11330437012-lot-pour-nintendo-3ds",
       "components": [
         {
-          "label": "The Lord of the Rings: The Two Towers",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Bigben Flip & Play Case for Nintendo 3DS",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
-          "region": "EUR",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,23 @@
           ]
         },
         {
-          "label": "Mario Kart Super Circuit",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Bigben Natural Accessory Kit for Nintendo 3DS",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
-          "region": "EUR",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Bigben Polycarbonate Case for Nintendo 3DS",
+          "type": "accessory",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,8 +131,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Lord of the Rings: The Two Towers",
-            "platform": "GBA",
+            "title": "Bigben Flip & Play Case for Nintendo 3DS",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,8 +145,22 @@
             ]
           },
           {
-            "title": "Mario Kart Super Circuit",
-            "platform": "GBA",
+            "title": "Bigben Natural Accessory Kit for Nintendo 3DS",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Bigben Polycarbonate Case for Nintendo 3DS",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +173,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19,
+        "effectiveListingPrice": 5.9,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.5,
+          "bundleUnitPrice": 1.97,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1053
+          "identifiedValueDensity": 0.5085
         },
         "evidence": {
           "positive": {
@@ -169,186 +195,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "40e66d6c9a59353ba017dcafaa627e0a71dbbff9831fc5a81e8610817fc3ca22"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11329468935",
-      "title": "Pack Nintendo 3DS XL édition Super Smash Bros rouge + 3 jeux et 2 stylets",
-      "price": "175.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11329468935-pack-nintendo-3ds-xl-edition-super-smash-bros-rouge-3-jeux-et-2-stylets",
-      "components": [
-        {
-          "label": "Nintendo 3DS carrying case",
-          "type": "accessory",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Stylus",
-          "type": "accessory",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo 3DS XL",
-          "type": "console",
-          "platform": "3DS",
-          "edition": "Super Smash Bros Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart 7",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros. 2",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo 3DS carrying case",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Stylus",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo 3DS XL",
-            "platform": "3DS",
-            "edition": "Super Smash Bros Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart 7",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros. 2",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 175,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 35,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 175,
+            "listingWideAskingPrice": 5.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -361,242 +208,21 @@
         "label": "3DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "98bd78343a0d1ec57384e0f3e06da7d734b94c2f71b1d16aab395df697dd2d22"
+      "visualInputFingerprint": "cc340b00f10c7a83e3f7acc3049b728bb863983e8587fe1d7ee14147ec77cc7e"
     },
     {
       "source": "vinted",
-      "listingId": "11329207899",
-      "title": "Pack Nintendo 64, 2 mandos y 6 juegos",
-      "price": "250.00",
+      "listingId": "11330593493",
+      "title": "Lot boîtes manettes rétro Nintendo Switch",
+      "price": "25.00",
       "currency": "EUR",
-      "platform": "N64",
-      "url": "https://www.vinted.pt/items/11329207899-pack-nintendo-64-2-mandos-y-6-juegos",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11330593493-lot-boites-manettes-retro-nintendo-switch",
       "components": [
         {
-          "label": "Nintendo 64 Controller",
+          "label": "Nintendo Switch Online NES Controllers",
           "type": "accessory",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo 64 Console",
-          "type": "console",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart 64",
-          "type": "game",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Episode I: Racer",
-          "type": "game",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars: Shadows of the Empire",
-          "type": "game",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 64",
-          "type": "game",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo 64 Controller",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo 64 Console",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart 64",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Episode I: Racer",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars: Shadows of the Empire",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario 64",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 250,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 41.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.024
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 250,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "2bde248742a90a0848242d2d92eee6288f651fac6dbbd8edcb2fc6e9584cf609"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11326085408",
-      "title": "Nintendo 64 Donkey Kong Game Console Bundle + 1 Controller Blue in Box + 8 Games",
-      "price": "1100.00",
-      "currency": "EUR",
-      "platform": "N64",
-      "url": "https://www.vinted.pt/items/11326085408-nintendo-64-donkey-kong-game-console-bundle-1-controller-blue-in-box-8-games",
-      "components": [
-        {
-          "label": "Nintendo 64 Donkey Kong 64 Bundle",
-          "type": "console",
-          "platform": "N64",
-          "edition": "Donkey Kong Pak",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Donkey Kong 64",
-          "type": "game",
-          "platform": "N64",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -604,6 +230,30 @@
           "sourceImageIndexes": [
             0
           ]
+        },
+        {
+          "label": "Nintendo Switch Online SEGA Mega Drive Control Pad",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Online SNES Controller",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
       "risks": [],
@@ -612,23 +262,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 64 Donkey Kong 64 Bundle",
-            "platform": "N64",
-            "edition": "Donkey Kong Pak",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Donkey Kong 64",
-            "platform": "N64",
+            "title": "Nintendo Switch Online NES Controllers",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -639,22 +274,50 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Nintendo Switch Online SEGA Mega Drive Control Pad",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Online SNES Controller",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1100,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 550,
+          "bundleUnitPrice": 8.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0018
+          "identifiedValueDensity": 0.12
         },
         "evidence": {
           "positive": {
@@ -663,7 +326,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1100,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -671,12 +334,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "3302871b3b041e16da3396a02aa5f2acd81edd02ed4cb7b1abff472e110449fb"
+      "visualInputFingerprint": "8bb35bf7979c0cdac356b46f11929bfa2b4c119a58fc205cdbc50bc483c30cee"
     }
   ]
 }

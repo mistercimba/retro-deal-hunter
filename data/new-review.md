@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T12:24:00.285Z
+Generated: 2026-12-27T13:23:32.380Z
 Detail provider: direct-browser
-New candidates received: 310
+New candidates received: 242
 Carried from previous queue: 299
-Review queue considered: 609
-Uncached candidates before retention: 606
+Review queue considered: 541
+Uncached candidates before retention: 533
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 306 (0 stale + 306 over capacity)
+Evicted by queue retention: 233 (0 stale + 233 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 8
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux gamecube jap | 22.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube jap - Lot 3 jeux gamecube jap : Naruto: Gekitō Ninja Taisen! - bon état Korokke! Ban-O no Kiki o Sukue- très bon état NBA Street - état moyen | — | [Open on Vinted](https://www.vinted.pt/items/11186785115-lot-3-jeux-gamecube-jap) |
+| GameCube | Lot 3 jeux gamecube jap | 22.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux gamecube jap - 3 jeux gamecube jap : Momotaro Dentetsu 11- très bon état Momotaro Dentetsu 12 - très bon état Jikkyō Powerful Pro Yakyū 11 Chō Ketteiban - état moyen Complets avec notices,… | — | [Open on Vinted](https://www.vinted.pt/items/11186748584-lot-3-jeux-gamecube-jap) |
 
 ## Deferred
 
-- Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette de jeu pour console game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube et carte de garantie — remains in bounded persistent queue; detail budget exhausted for this run
@@ -151,13 +150,13 @@ Terminal detail failures evicted: 0
 - Le Monde de Narnia Chapitre 1 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Cube tarjeta memoria 8mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube Les 4 Fantastiques — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu video nintendo gamecube Spider man 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Sans Disque – Prince of Persia Les Deux Royaumes GameCube – Boîte + Notice — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Game Cube tarjeta memoria 8mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Urbz- Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +323,16 @@ Terminal detail failures evicted: 0
 - Lote de 2 EyeToy: Play PS2 originales PAL España/Portugal (SCES-51513) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu de Playstation 1 ''Qui veut gagner des millions'' Sont inclus : boîte, notice et jeu d'origine — remains in bounded persistent queue; detail budget exhausted for this run
+- Spyro 2 En busca de los Talismanes PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
+- Lote accesorios para Wii — Obvious non-game/accessory/packaging listing
+- Support Joy-Con Antidérapant Switch — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo ds — Obvious non-game/accessory/packaging listing
+- Chargeur 3Ds — Obvious non-game/accessory/packaging listing
+- Stand espositivi per controlle Nintendo 64 — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
 - Chargeur pour Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 2 Cyber Cordura® nera — Obvious non-game/accessory/packaging listing
-- Accessoires switch — Obvious non-game/accessory/packaging listing
