@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-27T13:44:55.861Z",
-    "catalogGeneratedAt": "2026-12-27T13:44:54.332Z",
+    "generatedAt": "2026-12-27T16:37:04.520Z",
+    "catalogGeneratedAt": "2026-12-27T16:37:02.799Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5113,
+    "currentOnlineCount": 5109,
     "trackedProductCount": 16543,
-    "eventCount": 9,
+    "eventCount": 22,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 3,
-      "OUT_OF_STOCK": 6,
+      "RESTOCK": 9,
+      "OUT_OF_STOCK": 13,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,9 +23,9 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
+      "type": "RESTOCK",
       "key": "3DS|8154030101748",
-      "at": "2026-12-27T13:44:55.861Z",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
       "platform": "3DS",
       "boxId": "8154030101748",
@@ -34,83 +34,213 @@
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|045496471354",
-      "at": "2026-12-27T13:44:55.861Z",
+      "key": "DS|045496469290",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "045496471354",
-      "boxName": "Solatorobo: Red The Hunter",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496471354"
+      "boxId": "045496469290",
+      "boxName": "Pokemon Mystery Dungeon: Explorers Of Sky",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496469290"
     },
     {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G703AB",
-      "at": "2026-12-27T13:44:55.861Z",
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G811AB",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G703AB",
-      "boxName": "Vib-Ribbon, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G703AB"
+      "boxId": "SPS1G811AB",
+      "boxName": "Yu-Gi-Oh!: Forbidden Memories, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G811AB"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5055060921869",
-      "at": "2026-12-27T13:44:55.861Z",
+      "type": "RESTOCK",
+      "key": "PS2|4005209039680",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5055060921869",
-      "boxName": "Onimusha Blade Warriors",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5055060921869"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3665962029468",
-      "at": "2026-12-27T13:44:55.861Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3665962029468",
-      "boxName": "Architect Life",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3665962029468"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3760156482293",
-      "at": "2026-12-27T13:44:55.861Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3760156482293",
-      "boxName": "Moto Racer 4",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156482293"
+      "boxId": "4005209039680",
+      "boxName": "MX2002 Featuring Ricky Carmichael",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209039680"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|5026555067164",
-      "at": "2026-12-27T13:44:55.861Z",
+      "key": "PS2|4005209062558",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5026555067164",
-      "boxName": "NBA 2K19",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555067164"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|5030944125519",
-      "at": "2026-12-27T13:44:55.861Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5030944125519",
-      "boxName": "EA Sports FC 27",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
+      "platform": "PS2",
+      "boxId": "4005209062558",
+      "boxName": "Punisher, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209062558"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5060760881955",
-      "at": "2026-12-27T13:44:55.861Z",
+      "key": "PS2|5021290036024",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5021290036024",
+      "boxName": "Monster Lab",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290036024"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5036675004819",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5036675004819",
+      "boxName": "Steel Dragon EX",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5036675004819"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|711719157151",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719157151",
+      "boxName": "Jak and Daxter - A Fronteira Perdida",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719157151"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|8712823040171",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "8712823040171",
+      "boxName": "London Racer World Challenge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8712823040171"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|8713399013385",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "8713399013385",
+      "boxName": "International Cue Club",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8713399013385"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|0045496426453",
+      "at": "2026-12-27T16:37:04.520Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "5060760881955",
-      "boxName": "John Wick Hex",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060760881955"
+      "boxId": "0045496426453",
+      "boxName": "Paper Mario: The Origami King",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=0045496426453"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|045496429065",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "045496429065",
+      "boxName": "Grand Theft Auto: The Trilogy - Definitive Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429065"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|196388567973",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "196388567973",
+      "boxName": "Tony Hawk's Pro Skater 3 + 4",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=196388567973"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3700664526737",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3700664526737",
+      "boxName": "Construction Machines Simulator",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700664526737"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3700664529172",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3700664529172",
+      "boxName": "Instant Sports Paradise",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700664529172"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5016488141512",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5016488141512",
+      "boxName": "Hot Lap Racing",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488141512"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|8057168507591",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "8057168507591",
+      "boxName": "Hot Wheels Unleashed 2 - Turbocharged",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8057168507591"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|8437020062657",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "8437020062657",
+      "boxName": "Ashwalkers: A Survival Journey",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8437020062657"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|4012927091852",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4012927091852",
+      "boxName": "Yu-Gi-Oh! 5D's Wheelie",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927091852"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5051600222854",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5051600222854",
+      "boxName": "Lego Batman",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5051600222854"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060125485194",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060125485194",
+      "boxName": "Despicable Me",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125485194"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|SWIISPOE003",
+      "at": "2026-12-27T16:37:04.520Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "SWIISPOE003",
+      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
     }
   ]
 }
