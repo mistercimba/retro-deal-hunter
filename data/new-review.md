@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T07:24:11.272Z
+Generated: 2026-12-27T08:22:42.836Z
 Detail provider: direct-browser
-New candidates received: 312
+New candidates received: 39
 Carried from previous queue: 299
-Review queue considered: 611
-Uncached candidates before retention: 609
+Review queue considered: 338
+Uncached candidates before retention: 338
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 309 (0 stale + 309 over capacity)
+Evicted by queue retention: 38 (0 stale + 38 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote 2 Memory Cards GameCube (Oficial + 4Gamers) - Sin testear — remains in bounded persistent queue; detail budget exhausted for this run
@@ -134,6 +133,7 @@ No queued candidates have item details available yet.
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - NBA Courtside Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Rainbow six 3 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube uefa champions league 2004 2005 complet pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Disney's Winnie the Pooh's Rumbly Tumbly Adventure - Nintendo GameCube - Complete CIB [4246] — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube fifa football 2003 complet pal — remains in bounded persistent queue; detail budget exhausted for this run
@@ -147,7 +147,6 @@ No queued candidates have item details available yet.
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Rainbow six 3 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nba Courtside 2002 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard vendetta per game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube PlayStation sega — remains in bounded persistent queue; detail budget exhausted for this run
@@ -181,13 +180,13 @@ No queued candidates have item details available yet.
 - Wrestlemania X8 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard: Vendetta – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Virtua Striker 3 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Videogioco Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Les indestructibles Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro - Nintendo Gamecube GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Virtua Striker 3 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground 2 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Hulk — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +321,9 @@ No queued candidates have item details available yet.
 - Les Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Playstation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot de 2 jeux Nintendo GameCube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Support pour les cartouches sega Master system — Obvious non-game/accessory/packaging listing
+- Lot cartes VIP grattées Nintendo Gamecube — Vinted public item returned HTTP 404; removed from persistent queue
