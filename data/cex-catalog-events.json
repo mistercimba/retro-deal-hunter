@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-27T09:44:52.834Z",
-    "catalogGeneratedAt": "2026-12-27T09:44:50.944Z",
+    "generatedAt": "2026-12-27T13:44:55.861Z",
+    "catalogGeneratedAt": "2026-12-27T13:44:54.332Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5116,
+    "currentOnlineCount": 5113,
     "trackedProductCount": 16543,
-    "eventCount": 0,
+    "eventCount": 9,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 3,
+      "OUT_OF_STOCK": 6,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,96 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "3DS|8154030101748",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "8154030101748",
+      "boxName": "Barbie: Dreamhouse Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8154030101748"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|045496471354",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "045496471354",
+      "boxName": "Solatorobo: Red The Hunter",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496471354"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G703AB",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G703AB",
+      "boxName": "Vib-Ribbon, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G703AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5055060921869",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5055060921869",
+      "boxName": "Onimusha Blade Warriors",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5055060921869"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3665962029468",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3665962029468",
+      "boxName": "Architect Life",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3665962029468"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3760156482293",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3760156482293",
+      "boxName": "Moto Racer 4",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156482293"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5026555067164",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5026555067164",
+      "boxName": "NBA 2K19",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555067164"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5030944125519",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5030944125519",
+      "boxName": "EA Sports FC 27",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060760881955",
+      "at": "2026-12-27T13:44:55.861Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060760881955",
+      "boxName": "John Wick Hex",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060760881955"
+    }
+  ]
 }
