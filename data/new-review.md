@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T21:23:02.915Z
+Generated: 2026-12-28T22:22:46.865Z
 Detail provider: direct-browser
-New candidates received: 132
+New candidates received: 81
 Carried from previous queue: 299
-Review queue considered: 431
-Uncached candidates before retention: 426
+Review queue considered: 380
+Uncached candidates before retention: 378
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 126 (0 stale + 126 over capacity)
+Evicted by queue retention: 78 (0 stale + 78 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 5
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeu vidéo gamecube | 30.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeu vidéo gamecube - Lot 2 jeux vidéos gamecube Harry potter et la chambre des secrets Harry Potter et le prisonnier d Azkaban Très bon état | — | [Open on Vinted](https://www.vinted.pt/items/11259383512-lot-jeu-video-gamecube) |
+| GameCube | Lot de 4 jeux Nintendo GameCube | 30.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux Nintendo GameCube - Vends un lot de 4 jeux Nintendo GameCube : • Rayman 3 • Donkey Konga • NHL 2005 • NBA Live 2003 Versions européennes PAL avec leurs boîtiers et jaquettes. | — | [Open on Vinted](https://www.vinted.pt/items/11206860313-lot-de-4-jeux-nintendo-gamecube) |
 
 ## Deferred
 
-- Lot de 4 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo PlayStation gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -74,6 +73,7 @@ Terminal detail failures evicted: 0
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube sims 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Burnout Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -81,7 +81,6 @@ Terminal detail failures evicted: 0
 - Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
-- F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube – Worms 3D — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -113,6 +112,7 @@ Terminal detail failures evicted: 0
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - NBA Courtside Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 07 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia Chapitre 1 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube PlayStation sega — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard vendetta per game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -131,7 +131,6 @@ Terminal detail failures evicted: 0
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
-- FIFA 07 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Urbz- Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -147,6 +146,7 @@ Terminal detail failures evicted: 0
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - GUN – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
+- Call of Duty 2 Big Red One Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Memory Card Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard: Vendetta – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Wrestlemania X8 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -162,11 +162,11 @@ Terminal detail failures evicted: 0
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Call of Duty 2 Big Red One Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost recon Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty Le Jour de Gloire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - présentoir Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Tony Hawk American Wasteland GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Hulk — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground 2 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Virtua Striker 3 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -176,7 +176,6 @@ Terminal detail failures evicted: 0
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Tony Hawk American Wasteland GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les SIMS 2 Gamecube - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Coupe du monde de la FIFA 2002 - Gamecube - COB — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -251,6 +250,7 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty : Le Jour de Gloire – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
 - Spartan GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,12 +324,9 @@ Terminal detail failures evicted: 0
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot d’accessoires Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Indigo en boîte + Zelda Twilight Princess — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia switch — Obvious non-game/accessory/packaging listing
-- Accessoire 3ds — Obvious non-game/accessory/packaging listing
-- custodia nintendo switch 2 trasparente — Obvious non-game/accessory/packaging listing
-- Custodia per trasporto Nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia rigida originale Nintendo Switch rosa / fucsia — Obvious non-game/accessory/packaging listing
+- Support Joy-Con officiel Nintendo Switch fonctionnel — Obvious non-game/accessory/packaging listing
+- Custodia rigida Savage Raven per Nintendo Switch 2, nera — Obvious non-game/accessory/packaging listing

@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T21:23:42.345Z",
-    "sourceReviewGeneratedAt": "2026-12-28T21:23:02.915Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T21:21:33.751Z",
+    "generatedAt": "2026-12-28T22:23:28.132Z",
+    "sourceReviewGeneratedAt": "2026-12-28T22:22:46.865Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T22:21:29.151Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 15,
-    "visualInputCount": 16,
+    "freshCandidateInputCount": 11,
+    "visualInputCount": 12,
     "enabled": true,
-    "eligibleCount": 16,
+    "eligibleCount": 12,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 3,
       "ps1-ps2": 0,
-      "bundle": 15,
+      "bundle": 9,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 3,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 10,
+      "bundle": 6,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 10,
+    "deferredByBudget": 6,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,21 +75,21 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11259383512",
-      "title": "Lot jeu vidéo gamecube",
+      "listingId": "11206860313",
+      "title": "Lot de 4 jeux Nintendo GameCube",
       "price": "30.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11259383512-lot-jeu-video-gamecube",
+      "url": "https://www.vinted.pt/items/11206860313-lot-de-4-jeux-nintendo-gamecube",
       "components": [
         {
-          "label": "Harry Potter et la Chambre des Secrets",
+          "label": "Donkey Konga",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -101,10 +101,34 @@
           ]
         },
         {
-          "label": "Harry Potter et le Prisonnier d'Azkaban",
+          "label": "EA Sports NBA Live 2003",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "EA Sports NHL 2005",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Rayman 3: Hoodlum Havoc",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
@@ -119,7 +143,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter et la Chambre des Secrets",
+            "title": "Donkey Konga",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -133,8 +157,37 @@
             ]
           },
           {
-            "title": "Harry Potter et le Prisonnier d'Azkaban",
+            "title": "EA Sports NBA Live 2003",
             "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "EA Sports NHL 2005",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Rayman 3: Hoodlum Havoc",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +200,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "bullet",
         "warnings": [],
         "marketplace": "vinted",
         "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 7.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.1333
         },
         "evidence": {
           "positive": {
@@ -177,22 +230,46 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5770233d05aed91ca11842ce42d90edd4ddee660c2f785f334af3e772c785b47"
+      "visualInputFingerprint": "b9a652dbf2a1ad81e11d6057291e95ef85cb8c63b0c62bcdbb2c58cbf628b9b6"
     },
     {
       "source": "vinted",
-      "listingId": "11350454867",
-      "title": "Pack protection Nintendo Switch OLED Coque ergonomique dockable + Verre trempé",
-      "price": "15.00",
+      "listingId": "11351293736",
+      "title": "Lot Nintendo Ds Lite Hs",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11350454867-pack-protection-nintendo-switch-oled-coque-ergonomique-dockable-verre-trempe",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11351293736-lot-nintendo-ds-lite-hs",
       "components": [
         {
-          "label": "Nintendo Switch OLED Ergonomic Protective Case and Thumb Grips",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": "OLED",
+          "label": "Nintendo DS Lite Black",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite Red",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite White",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -203,13 +280,40 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch OLED Ergonomic Protective Case and Thumb Grips",
-            "platform": "Switch",
-            "edition": "OLED",
+            "title": "Nintendo DS Lite Black",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite Red",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite White",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -222,62 +326,347 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 13.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.075
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "fb97882eefadc255c015f0e2b69643b4dfe51fdd5e709547be8304491410bfbc"
+      "visualInputFingerprint": "895edca8d97d0c5d028610198fe3cc8d9a6f9bc8a224e2a28057878978202669"
     },
     {
       "source": "vinted",
-      "listingId": "11350053309",
-      "title": "1 Polystyrène pour pack gameboy tetris + capot",
-      "price": "31.00",
+      "listingId": "11351179623",
+      "title": "🎮 Nintendo Wii Bianca – Bundle completo con 2 Controller, 2 Giochi e Accessori",
+      "price": "60.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11350053309-1-polystyrene-pour-pack-gameboy-tetris-capot",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11351179623-nintendo-wii-bianca-bundle-completo-con-2-controller-2-giochi-e-accessori",
       "components": [
         {
-          "label": "Game Boy Tetris Pack Polystyrene Insert",
+          "label": "Nintendo Wii Remote and Nunchuk",
           "type": "accessory",
-          "platform": "Game Boy",
+          "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Fit",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Remote and Nunchuk",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Fit",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 60,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 60,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "86ab7d2ce53070f619daa14b1042730de50c985f372e00229a50111fb0a3fe77"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11351163760",
+      "title": "🎮 Nintendo Wii Nera – Bundle completo con 2 Controller Motion Plus e Accessori",
+      "price": "65.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11351163760-nintendo-wii-nera-bundle-completo-con-2-controller-motion-plus-e-accessori",
+      "components": [
+        {
+          "label": "Nintendo Wii Nunchuk",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Power Supply and AV Cable",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Remote Plus Controller",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console Black",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Nunchuk",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Power Supply and AV Cable",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Remote Plus Controller",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console Black",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 65,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 16.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0615
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 65,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "22b46178b463ddf727fbc9a5db3d08288d89e25a334f52560d2d0da42113cb24"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11351254300",
+      "title": "Game Cube",
+      "price": "11.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11351254300-game-cube",
+      "components": [
+        {
+          "label": "Nintendo GameCube Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -290,14 +679,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Tetris Pack Polystyrene Insert",
-            "platform": "Game Boy",
+            "title": "Nintendo GameCube Memory Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -315,13 +704,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 31,
+        "effectiveListingPrice": 11,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 31,
+          "bundleUnitPrice": 11,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0323
+          "identifiedValueDensity": 0.0909
         },
         "evidence": {
           "positive": {
@@ -330,7 +719,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 31,
+            "listingWideAskingPrice": 11,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -338,27 +727,27 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "fac6d9b8d39eafa511cabc7b35ddf8fe9db89c6fcdf2d070ef9c0a4d2df756ac"
+      "visualInputFingerprint": "fa81eea04e385a1760c7f5cd2135b80a9e164560431fc151075007ac90c53a8a"
     },
     {
       "source": "vinted",
-      "listingId": "11350438358",
-      "title": "Nintendo Switch + Bolsa Zelda (Bundle Completo) 🎮",
-      "price": "189.00",
+      "listingId": "11351288773",
+      "title": "Nintendo GameCube Indigo en boîte + Zelda Twilight Princess",
+      "price": "250.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11350438358-nintendo-switch-bolsa-zelda-bundle-completo",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11351288773-nintendo-gamecube-indigo-en-boite-zelda-twilight-princess",
       "components": [
         {
-          "label": "Nintendo Switch Carrying Case - Zelda Edition",
+          "label": "Nintendo GameCube Controller",
           "type": "accessory",
-          "platform": "Switch",
-          "edition": "Zelda Edition",
+          "platform": "GameCube",
+          "edition": "Indigo",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -367,12 +756,24 @@
           ]
         },
         {
-          "label": "Nintendo Switch",
+          "label": "Nintendo GameCube Console",
           "type": "console",
-          "platform": "Switch",
+          "platform": "GameCube",
+          "edition": "Indigo",
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: Twilight Princess",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -385,9 +786,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch Carrying Case - Zelda Edition",
-            "platform": "Switch",
-            "edition": "Zelda Edition",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "edition": "Indigo",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -400,34 +801,49 @@
             ]
           },
           {
-            "title": "Nintendo Switch",
-            "platform": "Switch",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Indigo",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Twilight Princess",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 189,
+        "effectiveListingPrice": 250,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 94.5,
+          "bundleUnitPrice": 83.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0106
+          "identifiedValueDensity": 0.012
         },
         "evidence": {
           "positive": {
@@ -436,7 +852,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 189,
+            "listingWideAskingPrice": 250,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -444,12 +860,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "1a251d60a019718703f6d4d73a055730c50abd96ed008917eef049e6df0710b3"
+      "visualInputFingerprint": "27aa62cd134e4b41a4f9265950412071fa0d26ef863ae5a214ccc0792d386b3d"
     }
   ]
 }
