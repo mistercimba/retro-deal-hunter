@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T19:22:45.243Z
+Generated: 2026-12-28T20:23:54.951Z
 Detail provider: direct-browser
-New candidates received: 98
+New candidates received: 161
 Carried from previous queue: 299
-Review queue considered: 397
-Uncached candidates before retention: 393
+Review queue considered: 460
+Uncached candidates before retention: 455
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 93 (0 stale + 93 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 3 boîtiers Mario gamecube | 29.99 EUR | — | GameCube explicit/inferred in search listing | Lot 3 boîtiers Mario gamecube - Très bon état Ne contient pas les jeux | — | [Open on Vinted](https://www.vinted.pt/items/11201166503-lot-3-boitiers-mario-gamecube) |
 
 ## Deferred
 
-- Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo PlayStation gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,15 +323,13 @@ No queued candidates have item details available yet.
 - Game Boy Player officiel Nintendo GameCube + coque gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo gamecube Super mario sunshine Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 10 jaquette sony ps2 jap — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- 2 cartes mémoire Nintendo GameCube — Vinted public item returned HTTP 404; removed from persistent queue
+- Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lote accesorios Nintendo switch — Obvious non-game/accessory/packaging listing
-- Support Switch — Obvious non-game/accessory/packaging listing
-- Soporte Vertical para Nintendo 64 — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur Caricatore Ac Nintendo 3ds 3dsxl new3ds n3ds xl 2ds n2ds xl dsi dsi xl — Obvious non-game/accessory/packaging listing
+- Support Joy-Con pour Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia Rigida Crystal Case New 3ds Xl — Obvious non-game/accessory/packaging listing
+- custodia rigida Super Mario per Nintendo Switch nuova — Obvious non-game/accessory/packaging listing
+- Custodia Rigida Crystal Case Nintendo 3ds XL — Obvious non-game/accessory/packaging listing
