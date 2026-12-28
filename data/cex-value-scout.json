@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:44:50.207Z",
+    "generatedAt": "2026-12-28T01:40:16.332Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5102,
+    "cexInStockCount": 5103,
     "cexReferenceCatalogCount": 16536,
     "cexCategoryStats": [
       {
@@ -346,32 +346,76 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-27T21:44:50.207Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-28T01:40:16.332Z",
     "cexLocalCatalogGameCount": 16536,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-27T21:38:34.244Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "previousGeneratedAt": "2026-12-27T21:44:50.207Z",
+      "addedOnlineCount": 2,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 2,
-      "changedProductCount": 2,
-      "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "availabilityChangedCount": 41,
+      "changedProductCount": 41,
+      "addedOnlineKeys": [
+        "Game Boy|SGBOS076C",
+        "SNES|083717150039C"
+      ],
+      "removedOnlineKeys": [
+        "PS2|3760007414381"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "PS2|5017783459852",
-        "PS2|5060015530997"
+        "3DS|5051892199520",
+        "DS|5051892011105",
+        "Game Boy|SGBOS076C",
+        "Game Boy|SGBOS238C",
+        "PS2|023272655358",
+        "PS2|3307210126306",
+        "PS2|3307210200594",
+        "PS2|3348542207622",
+        "PS2|3546430022733",
+        "PS2|3546430118429",
+        "PS2|3760007414381",
+        "PS2|4005209057646",
+        "PS2|4005209063081",
+        "PS2|4012927026182",
+        "PS2|5026555301695",
+        "PS2|5030917053344",
+        "PS2|5030930036010",
+        "PS2|5030944046357",
+        "PS2|5032921016346",
+        "PS2|5036675004826",
+        "PS2|5037930070365",
+        "PS2|5051272001054",
+        "PS2|711719665113",
+        "PS2|711719672975",
+        "PS2|711719674856",
+        "PS2|711719907329",
+        "SNES|045496830144C",
+        "SNES|083717150039C",
+        "Switch|0045496428310",
+        "Switch|0045496511661",
+        "Switch|3700664531397",
+        "Switch|3760156482651",
+        "Switch|5030934125338",
+        "Switch|5601988281457",
+        "Wii U|3307215655115",
+        "Wii U|45496332778",
+        "Wii U|5055277019885",
+        "Wii|045496366087",
+        "Wii|045496367CAR",
+        "Wii|5030930055882",
+        "Wii|5030930066178"
       ]
     },
-    "pricechartingLookups": 5102,
+    "pricechartingLookups": 5103,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3810,
     "pricechartingLocalMatchCount": 3835,
-    "pricechartingLocalMissCount": 1267,
+    "pricechartingLocalMissCount": 1268,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -379,7 +423,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-27T21:41:01.305Z",
+    "fxFetchedAt": "2026-12-28T01:36:22.858Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -387,7 +431,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 630,
+      "observationCount": 560,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -396,11 +440,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-27T21:21:28.379Z",
-        "2026-12-27T21:21:30.357Z"
+        "2026-12-27T23:21:31.107Z",
+        "2026-12-27T23:21:33.079Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-27T20:28:24.544Z"
+        "2026-12-27T23:26:58.101Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -8635,6 +8679,11 @@
       "platform": "SNES"
     },
     {
+      "boxId": "083717150039C",
+      "boxName": "Super Probotector, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
       "boxId": "083717150039B",
       "boxName": "Super Probotector, Sem Manual, Caixa",
       "platform": "SNES"
@@ -9402,11 +9451,6 @@
     {
       "boxId": "4260650746390",
       "boxName": "Bud Spencer & Terence Hill: Slaps and Beans 2",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4260650745676",
-      "boxName": "Ninja JaJaMaru: The Great Yokai Battle + Hell",
       "platform": "Switch"
     }
   ],
