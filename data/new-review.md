@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T17:23:30.177Z
+Generated: 2026-12-28T18:23:11.915Z
 Detail provider: direct-browser
-New candidates received: 152
+New candidates received: 176
 Carried from previous queue: 299
-Review queue considered: 451
-Uncached candidates before retention: 447
+Review queue considered: 475
+Uncached candidates before retention: 464
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 147 (0 stale + 147 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 164 (0 stale + 164 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 11
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) | 29.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) - Vends un lot de 3 jeux vidéo pour Nintendo GameCube en version originale PAL française (boîtes noires d'origine). … | — | [Open on Vinted](https://www.vinted.pt/items/11218408192-lot-3-jeux-nintendo-gamecube-pal-fr-star-wars-nfs-underground-2-medal-of-honor) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -169,6 +166,7 @@ Terminal detail failures evicted: 0
 - Call of Duty 2 Big Red One Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost recon Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty Le Jour de Gloire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- présentoir Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Hulk — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground 2 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,14 +319,25 @@ Terminal detail failures evicted: 0
 - Rayman 3 Hoodlum Havoc - Jeu Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mando Gamecube Original Color Negro/Buen Estado — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo gamecube Super mario sunshine platinum Pal sans notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Boy Player officiel Nintendo GameCube + coque gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo gamecube Super mario sunshine Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Joystic per Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Nintendo GameCube Pearl White (Blanche) Super Smash Bros Melee 3 manettes — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 4 jeux Gamecube version US — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Pack de 5 Soportes para Juegos Nintendo Switch – Diseño Retro de Cartucho NES — Obvious non-game/accessory/packaging listing
-- Custodia semirigida switch 2 — Obvious non-game/accessory/packaging listing
-- Accessoires Switch — Obvious non-game/accessory/packaging listing
-- Custodia rigida switch 2 — Obvious non-game/accessory/packaging listing
+- Lot 2 manette sega Master system officiel — Obvious non-game/accessory/packaging listing
+- custodia da viaggio switch 1 — Obvious non-game/accessory/packaging listing
+- Accessoire Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Soporte nintendo switch — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Custodia harry potter nitentdo switch 1 — Obvious non-game/accessory/packaging listing
+- Wiimote + Nunchuk - Wii - Bon état — Obvious non-game/accessory/packaging listing
+- Wiimote + Nunchuk - Wii - Bon état — Obvious non-game/accessory/packaging listing
+- Street Racer - Sega Megadrive - boîte seule — Obvious non-game/accessory/packaging listing
