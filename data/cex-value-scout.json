@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T08:52:02.163Z",
+    "generatedAt": "2026-12-28T09:45:07.609Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5102,
+    "cexInStockCount": 5103,
     "cexReferenceCatalogCount": 16536,
     "cexCategoryStats": [
       {
@@ -346,33 +346,35 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-28T08:52:02.163Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-28T09:45:07.609Z",
     "cexLocalCatalogGameCount": 16536,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-28T05:44:59.673Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 1,
+      "previousGeneratedAt": "2026-12-28T08:52:02.163Z",
+      "addedOnlineCount": 1,
+      "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 1,
-      "changedProductCount": 1,
-      "addedOnlineKeys": [],
-      "removedOnlineKeys": [
-        "PS2|4005209062558"
+      "availabilityChangedCount": 3,
+      "changedProductCount": 3,
+      "addedOnlineKeys": [
+        "GBC|SGBCG319A"
       ],
+      "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "PS2|4005209062558"
+        "GBC|SGBCG319A",
+        "Switch|0045496510763",
+        "Switch|045496420291"
       ]
     },
-    "pricechartingLookups": 5102,
+    "pricechartingLookups": 5103,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3809,
     "pricechartingLocalMatchCount": 3834,
-    "pricechartingLocalMissCount": 1268,
+    "pricechartingLocalMissCount": 1269,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -380,25 +382,25 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-28T08:48:08.731Z",
-    "buyCount": 0,
+    "fxFetchedAt": "2026-12-28T09:41:12.769Z",
+    "buyCount": 1,
     "watchCount": 0,
     "alertCount": 0,
     "cexErrorCount": 0,
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 545,
-      "suppressionCount": 100,
-      "suppressedCount": 100,
-      "suppressedNoComparableCount": 100,
-      "suppressedCheaperMarketplaceCount": 0,
+      "observationCount": 727,
+      "suppressionCount": 99,
+      "suppressedCount": 99,
+      "suppressedNoComparableCount": 98,
+      "suppressedCheaperMarketplaceCount": 1,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-28T08:21:20.000Z",
-        "2026-12-28T08:21:21.576Z"
+        "2026-12-28T09:21:44.117Z",
+        "2026-12-28T09:21:46.231Z"
       ],
       "olxSnapshotGeneratedAt": [
         "2026-12-28T08:27:09.522Z"
@@ -408,7 +410,80 @@
     }
   },
   "alerts": [],
-  "opportunities": [],
+  "opportunities": [
+    {
+      "boxId": "5060138435728",
+      "boxName": "Sonic Riders: Zero Gravity",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 8,
+      "cashPrice": 1.9,
+      "exchangePrice": 3,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Ubbo",
+        "Porto Santa Catarina",
+        "Guimaraes Shopping",
+        "La Vie Funchal",
+        "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
+        "Barra Shopping",
+        "Torres Vedras Arena Shopping",
+        "Telheiras",
+        "Madeira Shopping"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138435728",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Sonic Riders: Zero Gravity",
+        "lookupTitle": "Sonic Riders: Zero Gravity",
+        "title": "Sonic Riders: Zero Gravity",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/sonic-riders-zero-gravity",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 18.88,
+        "cibUsd": 18.91,
+        "newUsd": 77.4,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 17.65,
+      "cibEur": 17.68,
+      "referenceEur": 17.68,
+      "referenceCondition": "CIB",
+      "gapEur": 9.68,
+      "discountPct": 54.8,
+      "looseGapEur": 9.65,
+      "looseDiscountPct": 54.7,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [],
+      "activeComparableCount": 1,
+      "marketplaceFloor": 10,
+      "marketplaceMedian": 10,
+      "marketplaceP25": 10,
+      "priceChartingVsMarketRatio": 1.77,
+      "marketReferenceConfidence": "observed",
+      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
+      "marketplaceCoverageStatus": "verified",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": false,
+      "marketplaceActionable": true,
+      "comparableListingIds": [
+        "11341163442"
+      ],
+      "cheaperComparableListings": []
+    }
+  ],
   "topDiscrepancies": [
     {
       "boxId": "SLEGPS2S997B",
@@ -9166,6 +9241,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "045496425715",
+      "boxName": "Dragon Quest XI S: Echoes Of An Elusive Age",
+      "platform": "Switch"
+    },
+    {
       "boxId": "5055277046577",
       "boxName": "Demon Slayer: Kimetsu No Yaiba: The Hinokami Chronicles",
       "platform": "Switch"
@@ -9278,11 +9358,6 @@
     {
       "boxId": "3701529502446",
       "boxName": "Oddworld: Soulstorm",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "045496425715",
-      "boxName": "Dragon Quest XI S: Echoes Of An Elusive Age",
       "platform": "Switch"
     },
     {
@@ -11207,21 +11282,32 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 9.9,
+      "marketplaceMedian": 9.9,
+      "marketplaceP25": 9.9,
+      "priceChartingVsMarketRatio": 2.82,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11341263760"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11341263760",
+          "title": "inazuma eleven strikers nintendo wii",
+          "price": 9.9,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11341263760-inazuma-eleven-strikers-nintendo-wii"
+        }
+      ]
     },
     {
       "boxId": "045496401047",
@@ -12240,78 +12326,6 @@
       "discountPct": 35.5,
       "looseGapEur": 9.91,
       "looseDiscountPct": 35.5,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "5060138435728",
-      "boxName": "Sonic Riders: Zero Gravity",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 8,
-      "cashPrice": 1.9,
-      "exchangePrice": 3,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Ubbo",
-        "Porto Santa Catarina",
-        "Guimaraes Shopping",
-        "La Vie Funchal",
-        "Avenida Sao Joao Da Madeira",
-        "Braga Parque",
-        "Barra Shopping",
-        "Torres Vedras Arena Shopping",
-        "Telheiras",
-        "Madeira Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138435728",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Sonic Riders: Zero Gravity",
-        "lookupTitle": "Sonic Riders: Zero Gravity",
-        "title": "Sonic Riders: Zero Gravity",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/sonic-riders-zero-gravity",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 18.88,
-        "cibUsd": 18.91,
-        "newUsd": 77.4,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 17.65,
-      "cibEur": 17.68,
-      "referenceEur": 17.68,
-      "referenceCondition": "CIB",
-      "gapEur": 9.68,
-      "discountPct": 54.8,
-      "looseGapEur": 9.65,
-      "looseDiscountPct": 54.7,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -15918,5 +15932,18 @@
       "cheaperComparableListings": []
     }
   ],
-  "marketplaceAlternatives": []
+  "marketplaceAlternatives": [
+    {
+      "cexBoxId": "045496363796",
+      "cexTarget": "Inazuma Eleven Strikers",
+      "platform": "Wii",
+      "cexPrice": 12,
+      "source": "vinted",
+      "id": "11341263760",
+      "title": "inazuma eleven strikers nintendo wii",
+      "price": 9.9,
+      "currency": "EUR",
+      "url": "https://www.vinted.pt/items/11341263760-inazuma-eleven-strikers-nintendo-wii"
+    }
+  ]
 }

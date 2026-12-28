@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-28T08:52:03.410Z",
-    "catalogGeneratedAt": "2026-12-28T08:52:02.163Z",
+    "generatedAt": "2026-12-28T09:45:09.529Z",
+    "catalogGeneratedAt": "2026-12-28T09:45:07.609Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5102,
+    "currentOnlineCount": 5103,
     "trackedProductCount": 16543,
     "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 1,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,14 +23,14 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|4005209062558",
-      "at": "2026-12-28T08:52:03.410Z",
+      "type": "RESTOCK",
+      "key": "GBC|SGBCG319A",
+      "at": "2026-12-28T09:45:09.529Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209062558",
-      "boxName": "Punisher, The",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209062558"
+      "platform": "GBC",
+      "boxId": "SGBCG319A",
+      "boxName": "Resident Evil Gaiden, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG319A"
     }
   ]
 }

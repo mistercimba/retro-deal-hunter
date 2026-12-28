@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T08:52:02.163Z",
+  "generatedAt": "2026-12-28T09:45:07.609Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -235428,10 +235428,15 @@
       "sellPrice": 460,
       "cashPrice": 289,
       "exchangePrice": 335,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "La Vie Funchal"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG319A"
     },
     {
@@ -629418,7 +629423,6 @@
         "Forum Castelo Branco",
         "Forum Montijo",
         "Guimaraes Shopping",
-        "La Vie Funchal",
         "LA Vie Guarda",
         "Leiria Shopping",
         "Lisboa Almirante",
@@ -642597,7 +642601,6 @@
         "Forum Algarve",
         "Forum Viseu",
         "Guimaraes Shopping",
-        "La Vie Funchal",
         "LA Vie Guarda",
         "Leiria Shopping",
         "Loures Shopping",
@@ -734926,23 +734929,25 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-28T05:44:59.673Z",
-    "addedOnlineCount": 0,
-    "removedOnlineCount": 1,
+    "previousGeneratedAt": "2026-12-28T08:52:02.163Z",
+    "addedOnlineCount": 1,
+    "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 1,
-    "changedProductCount": 1,
-    "addedOnlineKeys": [],
-    "removedOnlineKeys": [
-      "PS2|4005209062558"
+    "availabilityChangedCount": 3,
+    "changedProductCount": 3,
+    "addedOnlineKeys": [
+      "GBC|SGBCG319A"
     ],
+    "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "PS2|4005209062558"
+      "GBC|SGBCG319A",
+      "Switch|0045496510763",
+      "Switch|045496420291"
     ]
   }
 }
