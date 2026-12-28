@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T20:23:54.951Z
+Generated: 2026-12-28T21:23:02.915Z
 Detail provider: direct-browser
-New candidates received: 161
+New candidates received: 132
 Carried from previous queue: 299
-Review queue considered: 460
-Uncached candidates before retention: 455
+Review queue considered: 431
+Uncached candidates before retention: 426
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Evicted by queue retention: 126 (0 stale + 126 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot 3 boîtiers Mario gamecube | 29.99 EUR | — | GameCube explicit/inferred in search listing | Lot 3 boîtiers Mario gamecube - Très bon état Ne contient pas les jeux | — | [Open on Vinted](https://www.vinted.pt/items/11201166503-lot-3-boitiers-mario-gamecube) |
+| GameCube | Lot jeu vidéo gamecube | 30.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeu vidéo gamecube - Lot 2 jeux vidéos gamecube Harry potter et la chambre des secrets Harry Potter et le prisonnier d Azkaban Très bon état | — | [Open on Vinted](https://www.vinted.pt/items/11259383512-lot-jeu-video-gamecube) |
 
 ## Deferred
 
-- Lot jeu vidéo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo PlayStation gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
@@ -59,9 +58,9 @@ Terminal detail failures evicted: 0
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube non officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - Charlie's angels - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,11 +324,12 @@ Terminal detail failures evicted: 0
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot d’accessoires Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur Caricatore Ac Nintendo 3ds 3dsxl new3ds n3ds xl 2ds n2ds xl dsi dsi xl — Obvious non-game/accessory/packaging listing
-- Support Joy-Con pour Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Custodia Rigida Crystal Case New 3ds Xl — Obvious non-game/accessory/packaging listing
-- custodia rigida Super Mario per Nintendo Switch nuova — Obvious non-game/accessory/packaging listing
-- Custodia Rigida Crystal Case Nintendo 3ds XL — Obvious non-game/accessory/packaging listing
+- Custodia switch — Obvious non-game/accessory/packaging listing
+- Accessoire 3ds — Obvious non-game/accessory/packaging listing
+- custodia nintendo switch 2 trasparente — Obvious non-game/accessory/packaging listing
+- Custodia per trasporto Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia rigida originale Nintendo Switch rosa / fucsia — Obvious non-game/accessory/packaging listing
