@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T11:24:35.755Z",
-    "sourceReviewGeneratedAt": "2026-12-28T11:23:11.810Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T11:21:23.723Z",
+    "generatedAt": "2026-12-28T12:24:36.349Z",
+    "sourceReviewGeneratedAt": "2026-12-28T12:23:58.594Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T12:21:40.790Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 156,
-    "visualInputCount": 156,
+    "freshCandidateInputCount": 23,
+    "visualInputCount": 23,
     "enabled": true,
-    "eligibleCount": 156,
+    "eligibleCount": 23,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 25,
-      "ps1-ps2": 122,
-      "bundle": 9,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 23,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 6,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 24,
-      "ps1-ps2": 118,
-      "bundle": 8,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 17,
       "other": 0
     },
     "completedCount": 4,
     "failedCount": 0,
     "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 150,
+    "deferredByBudget": 17,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,39 +73,39 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11263142875",
-      "title": "Heavy Fire Afghanistan Nintendo Wii pack Bigben neuf",
-      "price": "25.00",
+      "listingId": "11343086048",
+      "title": "Pack Fundas nintendo Switch y switch oled y funda protector.",
+      "price": "16.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11263142875",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11343086048-pack-fundas-nintendo-switch-y-switch-oled-y-funda-protector",
       "components": [
         {
-          "label": "Heavy Fire Afghanistan Bigben Gun Peripheral",
+          "label": "Just Dance Nintendo Switch Carrying Case",
           "type": "accessory",
-          "platform": "Wii",
-          "edition": "Bigben pack",
+          "platform": "Switch",
+          "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Heavy Fire Afghanistan",
-          "type": "game",
-          "platform": "Wii",
+          "label": "Nintendo Switch Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,23 +119,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Heavy Fire Afghanistan Bigben Gun Peripheral",
-            "platform": "Wii",
-            "edition": "Bigben pack",
+            "title": "Just Dance Nintendo Switch Carrying Case",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Heavy Fire Afghanistan",
-            "platform": "Wii",
+            "title": "Nintendo Switch Carrying Case",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -155,56 +154,49 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 16,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 8,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.125
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1d1b214f3ecff4ac29ec868c52a817e07f00fe8766971e6b46f5261582294acf"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "1e5d66e13d58e18892bd8769eeb2f46ebe42b487f253d7720c571071bf9e9269"
     },
     {
       "source": "vinted",
-      "listingId": "11342026149",
-      "title": "Sony PlayStation 2 Slim (PS2) Bundle + DualShock 2 & 4 Buzz! Controllers Beschrijving",
-      "price": "50.00",
+      "listingId": "11342452599",
+      "title": "Lot de 7 jeux Nintendo NES (Super Mario Bros 3, Tetris, Home Alone 2 etc)",
+      "price": "68.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11342026149-sony-playstation-2-slim-ps2-bundle-dualshock-2-4-buzz-controllers-beschrijving",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11342452599-lot-de-7-jeux-nintendo-nes-super-mario-bros-3-tetris-home-alone-2-etc",
       "components": [
         {
-          "label": "Buzz! Controllers",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PS2 Slim AC Adapter and Power Cords",
-          "type": "accessory",
-          "platform": "PS2",
+          "label": "Alpha Mission",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -214,9 +206,69 @@
           ]
         },
         {
-          "label": "Sony PlayStation 2 Slim",
-          "type": "console",
-          "platform": "PS2",
+          "label": "Home Alone 2: Lost in New York",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo World Cup",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Bros. 3",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Off Road",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Spike V'Ball",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tetris",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -232,22 +284,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Buzz! Controllers",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PS2 Slim AC Adapter and Power Cords",
-            "platform": "PS2",
+            "title": "Alpha Mission",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -260,8 +298,78 @@
             ]
           },
           {
-            "title": "Sony PlayStation 2 Slim",
-            "platform": "PS2",
+            "title": "Home Alone 2: Lost in New York",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo World Cup",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Bros. 3",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Off Road",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Spike V'Ball",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tetris",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -274,20 +382,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 7,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 68,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 7,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16.67,
+          "bundleUnitPrice": 9.71,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.06
+          "identifiedValueDensity": 0.1029
         },
         "evidence": {
           "positive": {
@@ -296,61 +404,44 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 68,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7470fe6c82cbc68d3221cbbd3c25f2802ee36d27afe709ffbf3dbf9a03df35bf"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "40fa5ea7e7f82965777caa6122a4e107aef20df32e151b04d084679407c7e621"
     },
     {
       "source": "vinted",
-      "listingId": "11342023761",
-      "title": "PlayStation 1 lot.",
-      "price": "55.00",
+      "listingId": "11342200462",
+      "title": "Lot 2 jeux Nintendo NES complets en boîte : Defender of the Crown + Wrath of the Black Manta",
+      "price": "75.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11342023761-playstation-1-lot",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11342200462-lot-2-jeux-nintendo-nes-complets-en-boite-defender-of-the-crown-wrath-of-the-black-manta",
       "components": [
         {
-          "label": "Memory Card",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 1",
-          "type": "console",
-          "platform": "PlayStation",
+          "label": "Defender of the Crown",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Moto Racer",
+          "label": "Wrath of the Black Manta",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -363,22 +454,161 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Memory Card",
-            "platform": null,
+            "title": "Defender of the Crown",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "PlayStation 1",
-            "platform": null,
+            "title": "Wrath of the Black Manta",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 75,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 37.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0267
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 75,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b77764b03af2448e32559a191da8043666f25445d4cfca217e17059fdee62627"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11343101051",
+      "title": "Nintendo Switch Lite Turquoise + EA Sports FC 24 + carregador/ Pack Consola",
+      "price": "115.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11343101051-nintendo-switch-lite-turquoise-ea-sports-fc-24-carregador-pack-consola",
+      "components": [
+        {
+          "label": "Nintendo Switch AC Adapter / Carregador",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Lite Turquoise",
+          "type": "console",
+          "platform": "Switch",
+          "edition": "Lite",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "EA Sports FC 24",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Switch AC Adapter / Carregador",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Carrying Case",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Lite Turquoise",
+            "platform": "Switch",
+            "edition": "Lite",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -391,34 +621,34 @@
             ]
           },
           {
-            "title": "Moto Racer",
-            "platform": null,
+            "title": "EA Sports FC 24",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 55,
+        "effectiveListingPrice": 115,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18.33,
+          "bundleUnitPrice": 28.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0545
+          "identifiedValueDensity": 0.0348
         },
         "evidence": {
           "positive": {
@@ -427,7 +657,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
+            "listingWideAskingPrice": 115,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -435,12 +665,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS1",
-        "category": "ps1",
-        "label": "PS1",
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "6aefbd3b0ca81daca71b889fbbea9f305b21e6798ca373246b2834e1ea120a39"
+      "visualInputFingerprint": "8a9cb555b75c8e13c1de7f71540bf6ad8bc81bf8ff7e98995c4fef1a14b6bfba"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T11:36:21.055Z",
-    "sourceGeneratedAt": "2026-12-28T11:36:19.225Z",
+    "generatedAt": "2026-12-28T12:24:52.163Z",
+    "sourceGeneratedAt": "2026-12-28T12:24:50.761Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 621,
+    "evaluatedCount": 626,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "52284663778",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "52293708122",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,6 +38,60 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11342016411",
+      "url": "https://www.vinted.pt/items/11342016411-soccer-nes",
+      "title": "Soccer NES",
+      "platform": "NES",
+      "askPrice": 5,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 18,
+        "cashEur": 4,
+        "voucherEur": 6
+      },
+      "conservativeReferenceEur": 18,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2778,
+      "absoluteSpreadEur": 13,
+      "score": 77,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11342016411",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-28T12:24:50.761Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "11332470651",
@@ -565,59 +619,6 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11180253649",
-      "url": "https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc",
-      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 40.7
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 40.7,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2455,
-      "absoluteSpreadEur": 30.71,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11180253649",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
       }
     }
   ]

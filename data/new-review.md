@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T11:23:11.810Z
+Generated: 2026-12-28T12:23:58.594Z
 Detail provider: direct-browser
-New candidates received: 304
+New candidates received: 286
 Carried from previous queue: 299
-Review queue considered: 603
-Uncached candidates before retention: 601
+Review queue considered: 585
+Uncached candidates before retention: 583
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 301 (0 stale + 301 over capacity)
+Evicted by queue retention: 283 (0 stale + 283 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux de Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,12 +322,13 @@ No queued candidates have item details available yet.
 - X-Men Next Dimension Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 Hoodlum Havoc - Jeu Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Fundas nintendo Switch y switch oled y funda protector. — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot de 4 jeux Gamecube version américaine — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot de 4 jeux Gamecube version USA — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia silicone switch 2 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Wii remote steering wheel — Obvious non-game/accessory/packaging listing
+- Soporte GameBoy color — Obvious non-game/accessory/packaging listing
