@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T07:24:11.698Z
+Generated: 2026-12-28T08:22:42.129Z
 Detail provider: direct-browser
-New candidates received: 319
+New candidates received: 177
 Carried from previous queue: 299
-Review queue considered: 618
-Uncached candidates before retention: 604
+Review queue considered: 476
+Uncached candidates before retention: 476
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 304 (0 stale + 304 over capacity)
+Evicted by queue retention: 176 (0 stale + 176 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 14
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot Carte mémoire game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot Carte mémoire game cube - Lot de 3 carte mémoire pour game cube Envoie mondial relay Envoie rapide | — | [Open on Vinted](https://www.vinted.pt/items/11097986774-lot-carte-memoire-game-cube) |
+| GameCube | 2 cartes mémoires GameCube | 10.00 EUR | — | GameCube explicit/inferred in search listing | 2 cartes mémoires GameCube - 2 cartes mémoires GameCube | — | [Open on Vinted](https://www.vinted.pt/items/11313802444-2-cartes-memoires-gamecube) |
 
 ## Deferred
 
-- 2 cartes mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Lot ou à l'unité Game Cube | Etat Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,8 +313,10 @@ Terminal detail failures evicted: 0
 - Les Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- juego harry potter gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton — remains in bounded persistent queue; detail budget exhausted for this run
 - supermario sunshine nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Vendu dans l'état HS Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player , Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube Grise DOL-001 + Mod LED + Manette + 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,21 +325,3 @@ Terminal detail failures evicted: 0
 - Console Nintendo gamecube violette et jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack game cube sylver+ manette et fourreau et le jeu Mario smash football inclus — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube+ 10 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Gamecube complet +jeu(megaman et d’autre) — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 2 manette Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes gris grise argenté neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes jaune neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes violet / violette neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes rouge neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes noir neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes rose neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes blanc / blanche neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes vert / vertes neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch Younik — Obvious non-game/accessory/packaging listing
-- Support de charge pour Nintendo Wii U — Obvious non-game/accessory/packaging listing
-- Support rotatif pour GamePad Nitendo Wii U — Obvious non-game/accessory/packaging listing
-- Wìi remote — Obvious non-game/accessory/packaging listing
-- Gamepad wii u non testato — Obvious non-game/accessory/packaging listing
