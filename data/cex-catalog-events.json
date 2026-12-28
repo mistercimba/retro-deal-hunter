@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-28T01:40:17.835Z",
-    "catalogGeneratedAt": "2026-12-28T01:40:16.332Z",
+    "generatedAt": "2026-12-28T01:45:06.257Z",
+    "catalogGeneratedAt": "2026-12-28T01:45:05.093Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5103,
     "trackedProductCount": 16543,
-    "eventCount": 3,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 2,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,36 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "RESTOCK",
-      "key": "Game Boy|SGBOS076C",
-      "at": "2026-12-28T01:40:17.835Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS076C",
-      "boxName": "Centipede, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS076C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3760007414381",
-      "at": "2026-12-28T01:40:17.835Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3760007414381",
-      "boxName": "Plan, The",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760007414381"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "SNES|083717150039C",
-      "at": "2026-12-28T01:40:17.835Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "083717150039C",
-      "boxName": "Super Probotector, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=083717150039C"
-    }
-  ]
+  "events": []
 }
