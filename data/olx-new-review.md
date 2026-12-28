@@ -1,22 +1,21 @@
 # New OLX retro candidates
 
-Generated: 2026-12-28T02:24:12.023Z
-Candidates: 13
+Generated: 2026-12-28T05:24:22.873Z
+Candidates: 12
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | PS2 | Jogo Nemo- (PS2) | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nemo-ps2-IDHQDmg.html) |
-| Bundle | PS1 | Jogos PS1, PS2, PS3 e PS4 | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-ps2-ps3-e-ps4-IDIbq8M.html) |
-| Single | N64 | Jogo Nintendo 64 Vrally | 27,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-64-vrally-IDJwqrw.html) |
-| Single | DS | Jogo Nintendo DS - Baby Pals | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-ds-baby-pals-IDIIDIJ.html) |
-| Single | DS | Jogo Nintendo DS - Toy Shop Tycoon | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-ds-toy-shop-tycoon-IDIIFgh.html) |
-| Bundle | DS | Conjunto de jogos Nintendo DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-ds-IDIEIq7.html) |
-| Bundle | 3DS | Jogos nintendo 3ds e ds | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-3ds-e-ds-IDIu0JX.html) |
-| Single | DS | 5 Jogo para Nintendo DS | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/5-jogo-para-nintendo-ds-IDILvmZ.html) |
-| Bundle | Wii | 4 Jogos para Nintendo Wii | 18,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/4-jogos-para-nintendo-wii-IDIEIkp.html) |
-| Single | Wii U | Shovel Knight - Nintendo Wii U | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/shovel-knight-nintendo-wii-u-IDJqo5i.html) |
-| Single | Switch | Jogo Cup head para nintendo switch | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-cup-head-para-nintendo-switch-IDJmBc9.html) |
-| Single | Game Boy | shark tale gameboy | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/shark-tale-gameboy-IDIWT9V.html) |
-| Bundle | Wii | Jogos Wii (familia) | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-wii-familia-IDIJlkp.html) |
+| Single | PS2 | Jogos de PS2 e PC | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-de-ps2-e-pc-IDIT0vZ.html) |
+| Single | PS1 | Jogos PlayStation 1 PS1 sem caixa em bom estado | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-ps1-sem-caixa-em-bom-estado-IDIn8aO.html) |
+| Single | Dreamcast | Jogos Sega Dreamcast sem caixa em bom estado | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-sega-dreamcast-sem-caixa-em-bom-estado-IDIn8aU.html) |
+| Single | PS2 | PS2 - Fireblade (completo) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-fireblade-completo-IDGqWHe.html) |
+| Single | PS2 | Robocop Playstation 2 PS2 | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/robocop-playstation-2-ps2-IDJwKWK.html) |
+| Single | DS | Jogo Galactic Taz Ball para Nintendo DS | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-galactic-taz-ball-para-nintendo-ds-IDI05Yo.html) |
+| Single | DS | Winx Magical Fairy Party - Nintendo DS | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/winx-magical-fairy-party-nintendo-ds-IDJwKN2.html) |
+| Single | Switch | Jogo Everybody 1 - 2 Nintendo switch | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-everybody-1-2-nintendo-switch-IDJjNly.html) |
+| Single | Switch | Sonic Forces Nintendo Switch | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sonic-forces-nintendo-switch-IDI0jcf.html) |
+| Bundle | Switch | Vários jogos Nintendo Switch | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJatSN.html) |
+| Single | Switch | Jogo splatoon nintendo switch LER | 28,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-splatoon-nintendo-switch-ler-IDGLCkH.html) |
+| Single | Switch | Jogo Nintendo Switch - Mario & Luigi: Brothership | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-switch-mario-luigi-brothership-IDJeKsJ.html) |
