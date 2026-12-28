@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-27T23:33:29.971Z
+Generated: 2026-12-28T02:31:06.868Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 14; selected 14; deferred 0
+Queue selection: eligible 22; selected 22; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -30,7 +30,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos PS2 e PSP Impecáveis](https://www.olx.pt/d/anuncio/jogos-ps2-e-psp-impecveis-IDtu2Lo.html) | PS1/PS2, High Priority | 2026-09-23T05:23:58.144Z | 2026-12-23T05:27:37.312Z | 2184.061 | 406 | Pass | detail-queue-capacity |
 | [8 Caixas Plásticas para Jogos do Game Boy](https://www.olx.pt/d/anuncio/8-caixas-plsticas-para-jogos-do-game-boy-IDJBo6u.html) | Bundles, High Priority | 2026-09-25T05:24:02.925Z | 2026-12-23T11:31:10.205Z | 2142.119 | 400 | — | detail-queue-capacity |
 | [Jogos Raros Demos de revistas oficiais ps2 e ps3, lançamento PS1](https://www.olx.pt/d/anuncio/jogos-raros-demos-de-revistas-oficiais-ps2-e-ps3-lanamento-ps1-IDHTJLU.html) | PS1/PS2, Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-12-23T14:30:14.733Z | 2115.104 | 396 | — | detail-queue-capacity |
-| [Jogos Wii (familia)](https://www.olx.pt/d/anuncio/jogos-wii-familia-IDIJlkp.html) | Bundles, High Priority | 2026-09-28T23:24:02.734Z | 2026-12-23T20:30:34.057Z | 2061.109 | 388 | — | detail-queue-capacity |
+| [Jogos Wii (familia)](https://www.olx.pt/d/anuncio/jogos-wii-familia-IDIJlkp.html) | Bundles, High Priority | 2026-09-28T23:24:02.734Z | 2026-12-23T20:30:34.057Z | 2061.109 | 388 | Pass | partial-bundle-coverage |
 | [Jogos PS2 usados e seminovos](https://www.olx.pt/d/anuncio/jogos-ps2-usados-e-seminovos-IDJ2Fn4.html) | PS1/PS2, High Priority | 2026-09-30T17:24:12.578Z | 2026-12-23T23:30:19.340Z | 2022.102 | 382 | Pass | detail-queue-capacity |
 | [Master System jogos para venda X 5](https://www.olx.pt/d/anuncio/master-system-jogos-para-venda-x-5-IDJCgpd.html) | Bundles, High Priority | 2026-10-03T15:15:37.499Z | 2026-12-24T02:28:09.520Z | 1955.209 | 374 | — | detail-queue-capacity |
 | [Jogos de game boy](https://www.olx.pt/d/anuncio/jogos-de-game-boy-IDIPPhk.html) | Bundles, High Priority | 2026-10-06T03:22:00.493Z | 2026-12-24T02:28:09.520Z | 1895.103 | 370 | — | detail-queue-capacity |
@@ -653,11 +653,11 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
+- **Current known timing rows:** 3
 - **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1575
-- **Known timing timelines (historical + rigorous):** 1178
-- **Excluded pre-deploy timing timelines:** 90
+- **Persisted snapshot/history rows considered:** 1576
+- **Known timing timelines (historical + rigorous):** 1180
+- **Excluded pre-deploy timing timelines:** 92
 - **Unique post-deploy instrumented timelines:** 1088
 - **Complete T0 → T4 timelines:** 131 / 30 minimum
 - **Volume gate:** MET
@@ -675,11 +675,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 14
-- **selected_total:** 14
+- **eligible_total:** 22
+- **selected_total:** 22
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 9
-- **fresh_unattempted_selected:** 9
+- **fresh_unattempted_total:** 10
+- **fresh_unattempted_selected:** 10
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -696,17 +696,17 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 12
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 0.3571
+- **retry_selected_total:** 12
+- **retry_selected_share:** 0.5455
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 13 | 0.02 | 0.02 | 0.03 | 3.01 |
-| queue_to_first_valuation_attempt | 14 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 18 | 0.02 | 0.02 | 3.01 | 5.97 |
+| queue_to_first_valuation_attempt | 22 | 0 | 0 | 0 | 0.01 |
 | discovery_to_first_reference_found | 131 | 6.08 | 36.17 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1088 | 6.14 | 76.94 | 1335.11 | 2444.9 |
