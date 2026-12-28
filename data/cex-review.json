@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T08:34:46.639Z",
+    "generatedAt": "2026-12-28T09:25:48.103Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -14,11 +14,11 @@
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
     "listingCount": 618,
-    "queryCount": 4,
-    "newRequestCount": 2,
+    "queryCount": 7,
+    "newRequestCount": 5,
     "cacheHitCount": 2,
     "errorCount": 0,
-    "freshVintedSelected": 2,
+    "freshVintedSelected": 1,
     "dealDescriptions": {
       "wanted": 0,
       "attempted": 0,
@@ -30,20 +30,18 @@
     "queueSelection": {
       "eligibleCount": 3,
       "selectedCount": 3,
-      "currentRunPriorityEligible": 2,
-      "currentRunPrioritySelected": 2,
+      "currentRunPriorityEligible": 3,
+      "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 2,
+      "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 1,
-      "retrySelectedShare": 0.3333333333333333,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "pending": 2,
-        "partial-bundle-coverage": 1
+        "pending": 3
       },
       "bySource": {
-        "olx": 2,
-        "vinted": 1
+        "vinted": 3
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -54,7 +52,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 2
+        "pending": 5
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -67,7 +65,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 3,
+      "candidateCount": 7,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -76,8 +74,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 3,
-      "cacheSkips": 3,
+      "httpAttemptsSaved": 7,
+      "cacheSkips": 7,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -173943,6 +173941,370 @@
           "identityConfirmationSource": "triage+high-cex",
           "identityMismatch": false,
           "targetPriority": "other Zelda",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11341384519",
+      "url": "https://www.vinted.pt/items/11341384519-digimon-story-time-stranger-switch",
+      "title": "Digimon Story: Time Stranger Switch",
+      "description": "",
+      "platform": "Switch",
+      "price": 38,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11341384519",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Digimon Story: Time Stranger Switch",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-28T09:25:46.246Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "3391892039801",
+            "boxName": "Digimon Story: Time Stranger",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 58,
+            "cashPrice": 27,
+            "exchangePrice": 34,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Guimaraes Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=3391892039801"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3391892039276",
+              "boxName": "Digimon Story: Time Stranger",
+              "categoryName": "Switch 2 Jogos",
+              "sellPrice": 50,
+              "cashPrice": 24,
+              "exchangePrice": 30,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Forum Montijo",
+                "LA Vie Guarda"
+              ],
+              "score": 145,
+              "titleScore": 1,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3391892039276"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 58,
+      "cexCashTotal": 27,
+      "cexVoucherTotal": 34,
+      "cexBaselineSellTotal": 58,
+      "cexDiscountPct": 34.5,
+      "cexBaselineDiscountPct": 34.5,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 38,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93502
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 1,
+          "usableCount": 0,
+          "fullMatchCoverage": true,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "Digimon Story: Time Stranger",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Digimon Story: Time Stranger",
+              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/digimon-story-time-stranger",
+              "looseUsd": null,
+              "cibUsd": 47.32,
+              "newUsd": 82.94,
+              "looseEur": null,
+              "cibEur": 44.25,
+              "newEur": 77.55,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 58,
+          "cashTotal": 27,
+          "voucherTotal": 34,
+          "identitySellTotal": 58,
+          "identityCashTotal": 27,
+          "identityVoucherTotal": 34
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Digimon Story: Time Stranger Switch",
+              "platform": "Switch",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 58,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 58,
+          "source": "CeX sell",
+          "askSpreadEur": 20,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 27,
+          "voucherEur": 34,
+          "cashSpreadEur": -11,
+          "voucherSpreadEur": -4,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 37,
+        "class": "👀 Watch",
+        "askReferenceRatio": 0.6552,
+        "absoluteSpreadEur": 20,
+        "components": {
+          "economics": 22,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 65.5% of the conservative reference (20.00 EUR spread).",
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
           "inferredCondition": "Unknown",
           "mediaType": "cartridge",
           "conditionCompatible": true,
@@ -356103,162 +356465,182 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDIn8aK",
-      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-sem-caixa-em-bom-estado-IDIn8aK.html",
-      "title": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
-      "description": "jogos ps2 GTA San Andreas (cópia em DVD) Dragon Ball Z Budokai VENDIDO Enter the Matrix The Lord of The Rings - The Return of the King Agent Hugo Roborumble Ratchet & Clank 3 VENDIDO Kelly Slater´s Pro Surfer Fifa 08 Vendido Terminator 3 Gran Turismo 3 A-Spec Vendido Medal of Honor Frontline Harry Potter Quidditch Worldcup Burnout 4 Revenge VENDIDO Burnout 3 - Takedown Mashed - Fully Loaded Eye Toy - Play 3 Smack Downs vs Raw Smack Downs vs Raw 2006 GrooveRider - Slot Car Racing World Rally ChampionShip VENDIDO Parasite Eve II (só o dvd 2) jogos ps1 Metal Gear Solid (2 dvds) VENDIDO Tekken 3 VENDIDO Crash Bandicoot 2: cortex strikes back Monster Rancher 2 Vendido Brave Fencer Musashi Vendido Xena Men in Black Crashdown The Unholy Vendido War Sheep Dog N Wolf Vendido LandMaker Vendido Disney´s action game featuring hercules BugsBunny & Taz - TimeBusters jogos Dreamcast Red Dog- Superior Firepower Chicken Run Spider-Man Toy Story 2 Chuchu Rocket! Sonic Adventure Tomb Raider - The last revelation Entrega em mãos na Maia ou envio pelos correios com portes a cargo do comprador.",
+      "source": "vinted",
+      "id": "11341227666",
+      "url": "https://www.vinted.pt/items/11341227666-lote-2-jogos-ps2-black-tom-clancys-rainbow-six-3-completos",
+      "title": "Lote 2 Jogos PS2: Black + Tom Clancy's Rainbow Six 3 (Completos)",
+      "description": "Lote completo confirmado por análise visual\n• Black\n• Tom Clancy's Rainbow Six 3",
       "platform": "PS2",
-      "price": 5,
+      "price": 9,
       "currency": "EUR",
-      "isBundle": false,
+      "isBundle": true,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
+        "category": "ps2",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
       },
-      "bundleParse": null,
-      "queueKey": "olx:IDIn8aK",
-      "availability": "https://schema.org/InStock",
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Black",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Tom Clancy's Rainbow Six 3",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 9,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": 2,
+            "titleQuantityInventory": 2,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 9,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11341227666",
+      "availability": null,
       "lookups": [
         {
-          "query": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
+          "query": "Black",
           "platform": "PS2",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-28T08:34:45.952Z",
-          "confidence": "none",
-          "match": null,
+          "fetchedAt": "2026-12-28T09:25:25.335Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030944047880",
+            "boxName": "Black",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 20,
+            "cashPrice": 4,
+            "exchangePrice": 7,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Barra Shopping",
+              "Centro Vasco Da Gama",
+              "Forum Castelo Branco",
+              "Guimaraes Shopping",
+              "La Vie Funchal",
+              "Leiria Shopping",
+              "Lisboa Almirante",
+              "Loures Shopping",
+              "Madeira Shopping",
+              "Oeiras Parque",
+              "Serra Shopping",
+              "Torres Vedras Arena Shopping",
+              "Ubbo",
+              "Vila Nova de Gaia Republica",
+              "Vila Real Nosso"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030944047880"
+          },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SLEGPS2S506C",
-              "boxName": "Drakengard 2, Sem Manual, Caixa",
-              "categoryName": "Playstation2 Raridades",
-              "sellPrice": 70,
-              "cashPrice": 31,
-              "exchangePrice": 40,
-              "availability": [],
-              "stores": [],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S506C"
-            },
-            {
-              "boxId": "SLEGPS2S1090C",
-              "boxName": "Manhunt 2, Sem Manual, Caixa",
-              "categoryName": "Playstation2 Raridades",
-              "sellPrice": 80,
-              "cashPrice": 36,
-              "exchangePrice": 46,
-              "availability": [],
-              "stores": [],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S1090C"
-            },
-            {
-              "boxId": "SLEGPS2S657C",
-              "boxName": "Forbidden Siren 2, Sem Manual, Caixa",
-              "categoryName": "Playstation2 Raridades",
-              "sellPrice": 55,
-              "cashPrice": 24,
-              "exchangePrice": 31,
+              "boxId": "3348542175433",
+              "boxName": "Black & Bruised",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Forum Algarve"
+                "Centro Vasco Da Gama",
+                "Telheiras"
               ],
-              "score": 52.2,
-              "titleScore": 0.222,
+              "score": 111.7,
+              "titleScore": 0.667,
               "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356289,29 +356671,35 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "boxed-no-manual",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S657C"
+              "url": "https://pt.webuy.com/product-detail?id=3348542175433"
             },
             {
-              "boxId": "SLEGPS2S1667C",
-              "boxName": "Silent Hill 2, Sem Manual, Caixa",
-              "categoryName": "Playstation2 Raridades",
-              "sellPrice": 60,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [],
-              "stores": [],
-              "score": 52.2,
-              "titleScore": 0.222,
+              "boxId": "4260086010300",
+              "boxName": "Black Buccaneer",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 20,
+              "cashPrice": 4,
+              "exchangePrice": 7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Parque",
+                "Olhao Algarve Outlet"
+              ],
+              "score": 111.7,
+              "titleScore": 0.667,
               "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356342,42 +356730,538 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "boxed-no-manual",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S1667C"
+              "url": "https://pt.webuy.com/product-detail?id=4260086010300"
+            },
+            {
+              "boxId": "5036675006356",
+              "boxName": "Black Market Bowling",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Leiria Shopping",
+                "Serra Shopping"
+              ],
+              "score": 95,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5036675006356"
+            },
+            {
+              "boxId": "711719674856",
+              "boxName": "Getaway, The: Black Monday",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Barra Shopping",
+                "Barreiro B Planet",
+                "Estacao Viana",
+                "Forum Castelo Branco",
+                "Forum Viseu",
+                "La Vie Funchal",
+                "Lisboa Chiado",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Serra Shopping",
+                "Telheiras",
+                "Ubbo",
+                "Vila Nova de Gaia Republica",
+                "Vila Real Nosso"
+              ],
+              "score": 95,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719674856"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Tom Clancy's Rainbow Six 3",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-28T09:25:25.335Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "3307210165626",
+            "boxName": "Rainbow Six 3",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 2.5,
+            "cashPrice": 0.4,
+            "exchangePrice": 0.7,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Aqua Portimao Shopping Centre",
+              "Forum Castelo Branco",
+              "Forum Coimbra",
+              "Forum Montijo",
+              "Guimaraes Shopping",
+              "Rio Sul Shopping"
+            ],
+            "score": 120,
+            "titleScore": 0.75,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "3"
+            ],
+            "resultNumbering": [
+              "3"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=3307210165626"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3307210192967",
+              "boxName": "Tom Clancy Rainbow Six Lockdown",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.6,
+              "exchangePrice": 1.2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira",
+                "Forum Algarve",
+                "Guimaraes Shopping",
+                "Leiria Shopping",
+                "Loures Shopping",
+                "Oeiras Parque",
+                "Olhao Algarve Outlet"
+              ],
+              "score": 70,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307210192967"
+            },
+            {
+              "boxId": "8017249592679",
+              "boxName": "Dalmatians 3",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Oeiras Parque",
+                "Olhao Algarve Outlet",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8017249592679"
+            },
+            {
+              "boxId": "3546430109847",
+              "boxName": "Driver 3",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Estacao Viana",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Forum Montijo",
+                "Lisboa Chiado",
+                "Telheiras",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3546430109847"
+            },
+            {
+              "boxId": "711719696049",
+              "boxName": "Jak 3",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Avenida Sao Joao Da Madeira",
+                "Braga Parque",
+                "Estacao Viana",
+                "Forum Castelo Branco",
+                "Forum Viseu",
+                "La Vie Funchal",
+                "LA Vie Guarda",
+                "Leiria Shopping",
+                "Lisboa Almirante",
+                "Loures Shopping",
+                "Maia Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Porto Alameda",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719696049"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
+      "cexTargetCount": 2,
+      "cexMatchedCount": 2,
+      "cexSellTotal": 22.5,
+      "cexCashTotal": 4.4,
+      "cexVoucherTotal": 7.7,
+      "cexBaselineSellTotal": 22.5,
+      "cexDiscountPct": 60,
+      "cexBaselineDiscountPct": 60,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 5,
+        "askPrice": 9,
         "currency": "EUR",
-        "inferredCondition": "Loose",
+        "inferredCondition": "Unknown",
         "pricecharting": {
           "mode": "local-first",
           "looseEur": null,
           "cibEur": null,
           "newEur": null,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
           "localReferenceCount": 0,
           "remoteFallbackCount": 0,
@@ -356388,32 +357272,52 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
+          "targetCount": 2,
+          "matchedCount": 2,
           "usableCount": 0,
-          "fullMatchCoverage": false,
+          "fullMatchCoverage": true,
           "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
           "currentSelectedReferenceEur": null,
           "differencePct": null,
           "references": [
             {
               "platform": "PS2",
-              "queryTitle": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
+              "queryTitle": "Black",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Black",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/black",
+              "looseUsd": 7.3,
+              "cibUsd": 7.49,
+              "newUsd": 18,
+              "looseEur": 6.83,
+              "cibEur": 7,
+              "newEur": 16.83,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Rainbow Six 3",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Rainbow Six 3",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/rainbow-six-3",
+              "looseUsd": 4.31,
+              "cibUsd": 4.67,
+              "newUsd": 40.79,
+              "looseEur": 4.03,
+              "cibEur": 4.37,
+              "newEur": 38.14,
+              "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
@@ -356424,16 +357328,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
+          "identitySellTotal": 22.5,
+          "identityCashTotal": 4.4,
+          "identityVoucherTotal": 7.7
         },
         "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
+          "targetCount": 2,
+          "cexIdentityExactCount": 2,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
+          "cexConditionMismatchCount": 2,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -356442,20 +357346,42 @@
         },
         "safety": {
           "mediaType": "optical",
-          "conditionVerificationRequired": false,
+          "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
+              "query": "Black",
               "platform": "PS2",
-              "condition": "Loose",
+              "condition": "Unknown",
               "mediaType": "optical",
-              "pricechartingCondition": "Loose"
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Tom Clancy's Rainbow Six 3",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
+          "cexConditionMismatchCount": 2,
+          "cexConditionMismatches": [
+            {
+              "query": "Black",
+              "boxName": "Black",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "Tom Clancy's Rainbow Six 3",
+              "boxName": "Rainbow Six 3",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": 22.5,
+          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
         },
         "conservativeReferenceEur": null,
         "conservativeReferenceSource": null,
@@ -356471,7 +357397,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 1,
+          "targetCount": 2,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -356487,31 +357413,34 @@
       },
       "dealScore": {
         "score": 0,
-        "class": "Pass",
+        "class": "👀 Watch",
         "askReferenceRatio": null,
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 4,
+          "identification": 8,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
-          "condition": 2,
-          "bundle": 0,
+          "condition": -3,
+          "bundle": -5,
           "targetPriority": 2,
-          "explicitFakeRisk": -65
+          "explicitFakeRisk": 0
         },
         "reasons": [
           "PS1/PS2 priority contributes 2 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit.",
+          "Identity-only CeX economics justify a condition-verification Watch, not an automated buy recommendation."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Listing explicitly signals reproduction/fake/clone/bootleg/counterfeit risk.",
-          "Explicit reproduction/fake risk is a hard blocker for automated deal promotion."
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
@@ -356524,16 +357453,16 @@
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "medium",
+          "identificationConfidence": "high",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
           "targetPriority": "PS1/PS2",
-          "inferredCondition": "Loose",
+          "inferredCondition": "Unknown",
           "mediaType": "optical",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
           "hardConstraintBlocked": true,
           "blastEconomics": false,
           "strongEconomics": false,
@@ -356541,25 +357470,25 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "2/2",
+          "cexConditionMismatchCount": 2,
+          "pricechartingCoverage": "0/2",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": false,
+          "realBundle": true,
           "fullyValuedBundle": false,
-          "explicitFakeRisk": true,
-          "opticalDiscOnly": true,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
           "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
+          "provisionalConditionWatch": true,
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
           "buyerProfileKind": "game",
           "buyerProfileAllowsAlert": true,
-          "listingContents": "loose"
+          "listingContents": "complete"
         }
       },
       "pricechartingDeferred": false,
@@ -356567,51 +357496,278 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDHKgf0",
-      "url": "https://www.olx.pt/d/anuncio/jogos-originais-para-a-sega-dreamcast-IDHKgf0.html",
-      "title": "Jogos originais para a Sega Dreamcast",
-      "description": "Os jogos serão todos testados antes de vender para garantir que os discos não estão deteriorados. Todos incluem os manuais em estado imaculado. Os CDs estão sem riscos, como novos. Envio fotos a pedido. Lista atualizada: 15 - Chuchu Rocket 45 - Red Dog 25 - Sega Extreme Sports",
-      "platform": "Dreamcast",
-      "price": 15,
+      "source": "vinted",
+      "id": "11341347168",
+      "url": "https://www.vinted.pt/items/11341347168-lot-de-jeux-jap-ps2",
+      "title": "Lot de jeux jap ps2",
+      "description": "Lote completo confirmado por análise visual\n• Astro Kyuudan\n• Kidou Senshi Gundam Seed Destiny: Generation of C.E. Plus\n• Ring of Red\n• Tenchu 3",
+      "platform": "PS2",
+      "price": 65,
       "currency": "EUR",
-      "isBundle": false,
+      "isBundle": true,
       "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 15,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
+        "category": "ps2",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Possible Japanese/NTSC-J version"
+        ]
       },
-      "bundleParse": null,
-      "queueKey": "olx:IDHKgf0",
-      "availability": "https://schema.org/InStock",
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Astro Kyuudan",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Kidou Senshi Gundam Seed Destiny: Generation of C.E. Plus",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Ring of Red",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Tenchu 3",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 65,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 16.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0615
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 65,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11341347168",
+      "availability": null,
       "lookups": [
         {
-          "query": "Jogos originais para a Sega Dreamcast",
-          "platform": "Dreamcast",
+          "query": "Astro Kyuudan",
+          "platform": "PS2",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-28T08:34:46.313Z",
+          "fetchedAt": "2026-12-28T09:25:46.627Z",
           "confidence": "none",
           "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SSEGDREC002",
-              "boxName": "Sega Dreamcast, Sem Caixa",
-              "categoryName": "Dreamcast Consolas",
-              "sellPrice": 145,
-              "cashPrice": 79,
-              "exchangePrice": 98,
+              "boxId": "711719980957",
+              "boxName": "Eye toy Play Astro Zoo",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping",
+                "Rio Sul Shopping",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Montijo",
+                "Almada Forum",
+                "Alegro Sintra",
+                "Porto Santa Catarina",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Serra Shopping",
+                "Forum Coimbra",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Forum Madeira"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719980957"
+            },
+            {
+              "boxId": "711719591122",
+              "boxName": "Astro Bot",
+              "categoryName": "Playstation5 Jogos",
+              "sellPrice": 48,
+              "cashPrice": 23,
+              "exchangePrice": 28,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Estacao Viana",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Serra Shopping",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Braga Parque",
+                "Maia Shopping",
+                "Forum Castelo Branco",
+                "Rio Sul Shopping",
+                "Ubbo",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Forum Algarve",
+                "Forum Coimbra"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719591122"
+            },
+            {
+              "boxId": "SSEGMASG124C",
+              "boxName": "Astro Warrior / Pit Pot, Sem Caixa",
+              "categoryName": "Master System Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
               "availability": [],
               "stores": [],
-              "score": 66.7,
-              "titleScore": 0.667,
+              "score": 33.3,
+              "titleScore": 0.333,
               "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356649,22 +357805,494 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGDREC002"
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMASG124C"
             },
             {
-              "boxId": "SSEGDREC001",
-              "boxName": "Sega Dreamcast, Caixa",
-              "categoryName": "Dreamcast Consolas",
-              "sellPrice": 225,
-              "cashPrice": 141,
-              "exchangePrice": 164,
+              "boxId": "711719762614",
+              "boxName": "Astro Bot Rescue Mission (PSVR)",
+              "categoryName": "Playstation4 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 12,
+              "exchangePrice": 15,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Ubbo",
+                "Forum Montijo",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719762614"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Kidou Senshi Gundam Seed Destiny: Generation of C.E. Plus",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-28T09:25:47.026Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5060004764266",
+              "boxName": "Sonic Mega Collection Plus",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Madeira",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Estacao Viana",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Ubbo",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Parque Nascente",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco"
+              ],
+              "score": 48.2,
+              "titleScore": 0.182,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5060004764266"
+            },
+            {
+              "boxId": "5030917124549",
+              "boxName": "Destiny (Sem DLC)",
+              "categoryName": "Playstation4 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barreiro B Planet",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Vila Real Nosso",
+                "Aveiro",
+                "Vila Nova de Gaia Republica",
+                "Porto Alameda",
+                "Loures Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Telheiras",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco"
+              ],
+              "score": 22.2,
+              "titleScore": 0.222,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917124549"
+            },
+            {
+              "boxId": "5603625331051",
+              "boxName": "Destiny (Sem DLC)",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "La Vie Funchal",
+                "Barreiro B Planet",
+                "Alegro Sintra",
+                "Olhao Algarve Outlet",
+                "Vila Real Nosso",
+                "Porto Santa Catarina",
+                "Almada Forum",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Rio Sul Shopping",
+                "Madeira Shopping",
+                "Glicínias Plaza",
+                "Telheiras",
+                "Forum Algarve",
+                "Oeiras Parque"
+              ],
+              "score": 22.2,
+              "titleScore": 0.222,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625331051"
+            },
+            {
+              "boxId": "5055277031672",
+              "boxName": "Sonic Mania Plus",
+              "categoryName": "Playstation4 Jogos",
+              "sellPrice": 20,
+              "cashPrice": 9,
+              "exchangePrice": 12,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "Porto Santa Catarina",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Vila Real Nosso",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Lisboa Chiado",
+                "Rio Sul Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Serra Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Loures Shopping"
+              ],
+              "score": 20,
+              "titleScore": 0.2,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5055277031672"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Ring of Red",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-28T09:25:47.405Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927020777",
+            "boxName": "Ring Of Red",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 22,
+            "cashPrice": 5,
+            "exchangePrice": 8,
+            "availability": [],
+            "stores": [],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927020777"
+          },
+          "baseline": null,
+          "alternatives": [],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Tenchu 3",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-28T09:25:47.793Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "882224445320",
+              "boxName": "Tenchu Z",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
               "availability": [],
               "stores": [],
-              "score": 66.7,
+              "score": 26.7,
               "titleScore": 0.667,
               "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356673,8 +358301,10 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
+              "numberingExact": false,
+              "wantedNumbering": [
+                "3"
+              ],
               "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
@@ -356695,34 +358325,35 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "boxed",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGDREC001"
+              "url": "https://pt.webuy.com/product-detail?id=882224445320"
             },
             {
-              "boxId": "SSEGDREACCON1",
-              "boxName": "Sega Dreamcast Official Controller",
-              "categoryName": "Dreamcast Acessórios",
+              "boxId": "45496737863",
+              "boxName": "Tenchu Dark Secret",
+              "categoryName": "DS Jogos",
               "sellPrice": 18,
-              "cashPrice": 8,
-              "exchangePrice": 10,
+              "cashPrice": 6,
+              "exchangePrice": 8,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Maia Shopping"
+                "Coimbra",
+                "Almada Forum"
               ],
-              "score": 57.1,
-              "titleScore": 0.571,
+              "score": 0,
+              "titleScore": 0.4,
               "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356731,8 +358362,10 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
+              "numberingExact": false,
+              "wantedNumbering": [
+                "3"
+              ],
               "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
@@ -356760,28 +358393,30 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGDREACCON1"
+              "url": "https://pt.webuy.com/product-detail?id=45496737863"
             },
             {
-              "boxId": "SSEGDREC003",
-              "boxName": "Sega Dreamcast, Descontada",
-              "categoryName": "Dreamcast Consolas",
-              "sellPrice": 115,
-              "cashPrice": 63,
-              "exchangePrice": 78,
+              "boxId": "3307215621561",
+              "boxName": "Tenchu Shadow Assassins",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Centro Vasco Da Gama",
-                "Glicínias Plaza"
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Forum Algarve",
+                "Braga Parque"
               ],
-              "score": 57.1,
-              "titleScore": 0.571,
+              "score": 0,
+              "titleScore": 0.4,
               "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -356790,8 +358425,10 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
+              "numberingExact": false,
+              "wantedNumbering": [
+                "3"
+              ],
               "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
@@ -356819,764 +358456,82 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGDREC003"
+              "url": "https://pt.webuy.com/product-detail?id=3307215621561"
+            },
+            {
+              "boxId": "3307211637641",
+              "boxName": "Tenchu Shadow Assassins",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 18,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211637641"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
+      "cexTargetCount": 4,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 22,
+      "cexCashTotal": 5,
+      "cexVoucherTotal": 8,
+      "cexBaselineSellTotal": 22,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 15,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93502
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Dreamcast",
-              "queryTitle": "Jogos originais para a Sega Dreamcast",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "other",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Jogos originais para a Sega Dreamcast",
-              "platform": "Dreamcast",
-              "condition": "Unknown",
-              "mediaType": "other",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 0,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "other supported target priority contributes 0 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "other supported target",
-          "inferredCondition": "Unknown",
-          "mediaType": "other",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11339268434",
-      "url": "https://www.vinted.pt/items/11339268434-pack-game-cube-sylver-manette-et-fourreau-et-le-jeu-mario-smash-football-inclus",
-      "title": "Pack game cube sylver+ manette et fourreau et le jeu Mario smash football inclus",
-      "description": "Lote completo confirmado por análise visual\n• Nintendo GameCube Controller\n• Nintendo GameCube Console",
-      "platform": "GameCube",
-      "price": 180,
-      "currency": "EUR",
-      "isBundle": true,
-      "sourceTriage": {
-        "category": "gamecube",
-        "confidence": "high",
-        "score": 108,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title",
-          "GameCube is explicit in visual evidence"
-        ],
-        "warnings": []
-      },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 180,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 90,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0111
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 180,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11339268434",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "Nintendo GameCube Controller",
-          "platform": "GameCube",
-          "expectedProductKind": "accessory",
-          "quantity": 1,
-          "fetchedAt": "2026-12-27T23:23:48.518Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454969500WBC",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
-            },
-            {
-              "boxId": "0454969500WBA",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 165,
-              "cashPrice": 103,
-              "exchangePrice": 120,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBA"
-            },
-            {
-              "boxId": "0454969500WB",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 150,
-              "cashPrice": 94,
-              "exchangePrice": 109,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WB"
-            },
-            {
-              "boxId": "0454969500WYC",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 58.6,
-              "titleScore": 0.286,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo GameCube Console",
-          "platform": "GameCube",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2026-12-27T23:23:48.889Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454969500WYC",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
-            },
-            {
-              "boxId": "0454969500WYA",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 165,
-              "cashPrice": 103,
-              "exchangePrice": 120,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYA"
-            },
-            {
-              "boxId": "0454969500WY",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 150,
-              "cashPrice": 94,
-              "exchangePrice": 109,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WY"
-            },
-            {
-              "boxId": "0454969500WBC",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 2,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
+      "cexHttpAttempts": 4,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 180,
+        "askPrice": 65,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -357595,8 +358550,8 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 2,
-          "matchedCount": 0,
+          "targetCount": 4,
+          "matchedCount": 1,
           "usableCount": 0,
           "fullMatchCoverage": false,
           "fullPriceCoverage": false,
@@ -357606,8 +358561,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo GameCube Controller",
+              "platform": "PS2",
+              "queryTitle": "Astro Kyuudan",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -357626,8 +358581,48 @@
               "selectedDifferencePct": null
             },
             {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo GameCube Console",
+              "platform": "PS2",
+              "queryTitle": "Kidou Senshi Gundam Seed Destiny: Generation of C.E. Plus",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Ring Of Red",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Ring of Red",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/ring-of-red",
+              "looseUsd": 20.24,
+              "cibUsd": 21.43,
+              "newUsd": 34.45,
+              "looseEur": 18.92,
+              "cibEur": 20.04,
+              "newEur": 32.21,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Tenchu 3",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -357651,16 +358646,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
+          "identitySellTotal": 22,
+          "identityCashTotal": 5,
+          "identityVoucherTotal": 8
         },
         "coverage": {
-          "targetCount": 2,
-          "cexIdentityExactCount": 0,
+          "targetCount": 4,
+          "cexIdentityExactCount": 1,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
+          "cexConditionMismatchCount": 1,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -357672,22 +358667,44 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Nintendo GameCube Controller",
-              "platform": "GameCube",
+              "query": "Astro Kyuudan",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             },
             {
-              "query": "Nintendo GameCube Console",
-              "platform": "GameCube",
+              "query": "Kidou Senshi Gundam Seed Destiny: Generation of C.E. Plus",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Ring of Red",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Tenchu 3",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
+          "cexConditionMismatchCount": 1,
+          "cexConditionMismatches": [
+            {
+              "query": "Ring of Red",
+              "boxName": "Ring Of Red",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -357705,7 +358722,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 2,
+          "targetCount": 4,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -357734,11 +358751,11 @@
           "liquidity": 0,
           "condition": -3,
           "bundle": -5,
-          "targetPriority": 4,
+          "targetPriority": 2,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "GameCube priority contributes 4 points.",
+          "PS1/PS2 priority contributes 2 points.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
@@ -357746,16 +358763,16 @@
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
           "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
-          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "mixed-bundle",
+          "kind": "game",
           "specialHardware": false,
-          "allowAlert": false,
-          "reason": "mixed-console-bundle-games-insufficient",
-          "gamesOnlyClass": "Pass"
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
         },
         "signals": {
           "conservativeReferenceAvailable": false,
@@ -357765,7 +358782,7 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "GameCube",
+          "targetPriority": "PS1/PS2",
           "inferredCondition": "Unknown",
           "mediaType": "optical",
           "conditionCompatible": false,
@@ -357777,10 +358794,10 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/2",
-          "cexIdentityMatchCoverage": "0/2",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/2",
+          "cexMatchCoverage": "0/4",
+          "cexIdentityMatchCoverage": "1/4",
+          "cexConditionMismatchCount": 1,
+          "pricechartingCoverage": "0/4",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
@@ -357793,9 +358810,9 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "mixed-bundle",
-          "buyerProfileAllowsAlert": false,
-          "listingContents": "complete"
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "japanese"
         }
       },
       "pricechartingDeferred": false,
@@ -357804,5 +358821,5 @@
     }
   ],
   "errors": [],
-  "generationId": "8a947529-3f30-45b0-8822-16267b362cf5"
+  "generationId": "38e13160-e46b-43bc-bcb1-c7f8fca38a90"
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T08:22:42.129Z
+Generated: 2026-12-28T09:23:43.389Z
 Detail provider: direct-browser
-New candidates received: 177
+New candidates received: 258
 Carried from previous queue: 299
-Review queue considered: 476
-Uncached candidates before retention: 476
+Review queue considered: 557
+Uncached candidates before retention: 555
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 176 (0 stale + 176 over capacity)
+Evicted by queue retention: 255 (0 stale + 255 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | 2 cartes mémoires GameCube | 10.00 EUR | — | GameCube explicit/inferred in search listing | 2 cartes mémoires GameCube - 2 cartes mémoires GameCube | — | [Open on Vinted](https://www.vinted.pt/items/11313802444-2-cartes-memoires-gamecube) |
+| GameCube | 🇫🇷 Lot ou à l'unité Game Cube \| Etat Collection | 10.00 EUR | — | GameCube explicit/inferred in search listing | 🇫🇷 Lot ou à l'unité Game Cube \| Etat Collection - ⚠️ MERCI DE M'ENVOYER UN MESSAGE POUR VÉRIFIER LA DISPONIBILITÉ ⚠️ LES PRIX ET ETAT SONT DANS LA LISTE ACCEPTÉ PROPOSITION LOT UNITÉ ⛰️ Les jeux so… | — | [Open on Vinted](https://www.vinted.pt/items/11295619553-fr-lot-ou-a-lunite-game-cube-etat-collection) |
 
 ## Deferred
 
-- 🇫🇷 Lot ou à l'unité Game Cube | Etat Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -73,6 +72,7 @@ Terminal detail failures evicted: 0
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Charlie's angels - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube FIFA 2004 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -95,6 +95,7 @@ Terminal detail failures evicted: 0
 - Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube – Worms 3D — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- cache arrière officiel nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube 2006 fifa world cup germany complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Coupe du monde fifa 2002 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - cache port serial 1 nintendo gamecube indigo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -116,7 +117,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- cache arrière officiel nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Sims per gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,14 +314,19 @@ Terminal detail failures evicted: 0
 - mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - juego harry potter gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- super smash bros melee nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- super mario party 5 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- mario smash football nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Mario smach Football — remains in bounded persistent queue; detail budget exhausted for this run
+- metroid prime nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- mario kart double dash nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - supermario sunshine nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Metroid Prime gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Sunshine Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Vendu dans l'état HS Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Game Boy Player , Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo GameCube Grise DOL-001 + Mod LED + Manette + 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube met Fifa — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube Platinum met HDMI — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo gamecube violette et jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack game cube sylver+ manette et fourreau et le jeu Mario smash football inclus — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot GameCube+ 10 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Support pour Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo Switch — Obvious non-game/accessory/packaging listing
