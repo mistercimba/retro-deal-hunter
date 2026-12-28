@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T12:23:58.594Z
+Generated: 2026-12-28T13:23:16.851Z
 Detail provider: direct-browser
-New candidates received: 286
+New candidates received: 165
 Carried from previous queue: 299
-Review queue considered: 585
-Uncached candidates before retention: 583
+Review queue considered: 464
+Uncached candidates before retention: 458
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 283 (0 stale + 283 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 158 (0 stale + 158 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) | 27.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) - Lot de 3 jeux vidéo rétrogaming pour console Nintendo GameCube en versions françaises (PAL). Détail des 3 jeux inclus d… | — | [Open on Vinted](https://www.vinted.pt/items/11129594081-lot-de-3-jeux-nintendo-gamecube-rayman-3-spyro-a-heros-tail-harry-potter) |
 
 ## Deferred
 
-- Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux de Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +323,14 @@ No queued candidates have item details available yet.
 - X-Men Next Dimension Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 Hoodlum Havoc - Jeu Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Fundas nintendo Switch y switch oled y funda protector. — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 4 jeux Gamecube version USA — Vinted public item returned HTTP 404; removed from persistent queue
+- Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- PS2 hdmi mod + mx4sio + usb c 9v — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Wii remote steering wheel — Obvious non-game/accessory/packaging listing
-- Soporte GameBoy color — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes 8bitdo snes super nintendo — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch 2 — Obvious non-game/accessory/packaging listing
+- Chargeur officiel Nintendo (DSi / 3DS / 2DS) — Obvious non-game/accessory/packaging listing
+- Accesorios para Joy-Con Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur officiel Nintendo Switch – Très bon état — Obvious non-game/accessory/packaging listing
+- accessoires pour switch — Obvious non-game/accessory/packaging listing
