@@ -1,6 +1,141 @@
 {
   "version": 1,
   "entries": {
+    "c5d6a6a121c79e3c2bd5412f9718cd8e92972481057ea90477199190df224b9b": {
+      "createdAt": "2026-12-28T07:24:43.254Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Controller",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "90610df9766ebf0695810cbdff7c2e6a3c464192b9bf00ced2c13d7a1ed029cb": {
+      "createdAt": "2026-12-28T07:24:38.282Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b7be82aa47bafefe0a336965215ceff4631b83a0e6730540ce3df49395c72670": {
+      "createdAt": "2026-12-28T07:24:29.703Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Skylanders: Swap Force Starter Pack",
+          "platform": "Nintendo Wii",
+          "edition": "Starter Pack",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0fdaac0c112d608c3bce2ea396fb94a6a9a0587ad7743958f179a8466caa9e00": {
+      "createdAt": "2026-12-28T07:24:24.638Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tom Clancy's Splinter Cell Trilogy: Exclusive Collection",
+          "platform": "PlayStation 2",
+          "edition": "Exclusive Collection",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "980215ce5116ac2d967780921ab60bfb8201d811505e7fce6b64241200b6483d": {
+      "createdAt": "2026-12-28T07:24:16.659Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Memory Card",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Memory Card",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "7128c6d1523145ce02ed38e618afe011b2378672152240bc6d2b2e9ab2826dc3": {
       "createdAt": "2026-12-27T23:23:33.871Z",
       "model": "gemini-3.5-flash-lite",
@@ -84883,292 +85018,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "b1acef9cc5edc4e94740b503b4ae1c77232849f8bf738cbf4f24b14140b3106b": {
-      "createdAt": "2026-12-06T22:22:51.760Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Oracle of Seasons",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "JPN",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "e96adfae58dc4aa9b82f5e9b78c900184cf3d16a2467f5500f07339d4859a0c7": {
-      "createdAt": "2026-12-06T22:22:45.797Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Zelda II: The Adventure of Link",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 games",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "e9cdc1eb6de9180a396936b4005738f61ce72c35e37f4680fcb04ea55351a094": {
-      "createdAt": "2026-12-06T21:23:19.234Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo GameCube Console",
-          "platform": "GameCube",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo GameCube Power Supply",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario Power Tennis",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo GameCube Controller",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo GameCube Controller",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9cdfd46cd7b14267798ee622cc50cdbf40a9565a6d7fb11dcbe614314dfadc2d": {
-      "createdAt": "2026-12-06T21:23:12.349Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "3in1 Advance Power Pack",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Battery Pack",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Game Boy Advance SP Magnifier Case",
-          "platform": "Game Boy Advance SP",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Pokémon Emerald",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Guitar Hero On Tour: Modern Hits",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "c6519a261974520cc7822d82162f17e584729126886fe89429e94527ce377bd0": {
-      "createdAt": "2026-12-06T21:23:05.048Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "Sony PlayStation 2 DualShock 2 Controller",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Sony PlayStation 2 DualShock 2 Controller",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 controllers",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-27T23:23:33.871Z"
+  "updatedAt": "2026-12-28T07:24:43.254Z"
 }

@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-27T23:23:01.988Z
+Generated: 2026-12-28T07:24:11.698Z
 Detail provider: direct-browser
-New candidates received: 119
+New candidates received: 319
 Carried from previous queue: 299
-Review queue considered: 418
-Uncached candidates before retention: 414
+Review queue considered: 618
+Uncached candidates before retention: 604
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 114 (0 stale + 114 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 304 (0 stale + 304 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 14
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot Carte mémoire game cube | 25.00 EUR | — | GameCube explicit/inferred in search listing | Lot Carte mémoire game cube - Lot de 3 carte mémoire pour game cube Envoie mondial relay Envoie rapide | — | [Open on Vinted](https://www.vinted.pt/items/11097986774-lot-carte-memoire-game-cube) |
 
 ## Deferred
 
-- Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Lot ou à l'unité Game Cube | Etat Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
@@ -92,6 +93,7 @@ No queued candidates have item details available yet.
 - Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube – Worms 3D — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube 2006 fifa world cup germany complet — remains in bounded persistent queue; detail budget exhausted for this run
@@ -116,6 +118,7 @@ No queued candidates have item details available yet.
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - cache arrière officiel nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Sims per gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -166,6 +169,7 @@ No queued candidates have item details available yet.
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Memory Card Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Hulk — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground 2 - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -228,6 +232,8 @@ No queued candidates have item details available yet.
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu nintendo gamecube fifa street 2 complet cib pal ea sports big 2006 — remains in bounded persistent queue; detail budget exhausted for this run
+- Bad boys 2 sur GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -309,28 +315,30 @@ No queued candidates have item details available yet.
 - mario power tennis nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby doo La nuit des 100 frissons Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Fox Adventures – GameCube – Version japonaise NTSC-J – Rare / Nintendo 2002 – avec étui carton — remains in bounded persistent queue; detail budget exhausted for this run
+- supermario sunshine nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player , Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube Grise DOL-001 + Mod LED + Manette + 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Gamecube met Fifa — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Gamecube Platinum met HDMI — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo gamecube violette et jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack game cube sylver+ manette et fourreau et le jeu Mario smash football inclus — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot GameCube+ 10 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube complet +jeu(megaman et d’autre) — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo gamecube gameboy player + Disc — remains in bounded persistent queue; detail budget exhausted for this run
-- PS2 Lote de juegos y consola — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote de 2 EyeToy: Play PS2 originales PAL España/Portugal (SCES-51513) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 4 jeux Guitar Hero PS2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu console ps1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote juegos ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-- LFP Manager 2004 para Ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Jaquette avant et arriere et notice metal gear solid ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
-- Lotto 3 videogiochi per ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack d'accessoires noirs pour Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Jeu sonic mega collection 7 jeux gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes pro Nintendo Wii officielle blanche — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
-- Support de joycon officiel nintendo switch 1 — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Lot 2 manette Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes gris grise argenté neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes jaune neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes violet / violette neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes rouge neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes noir neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes rose neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes blanc / blanche neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes vert / vertes neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch Younik — Obvious non-game/accessory/packaging listing
+- Support de charge pour Nintendo Wii U — Obvious non-game/accessory/packaging listing
+- Support rotatif pour GamePad Nitendo Wii U — Obvious non-game/accessory/packaging listing
+- Wìi remote — Obvious non-game/accessory/packaging listing
+- Gamepad wii u non testato — Obvious non-game/accessory/packaging listing

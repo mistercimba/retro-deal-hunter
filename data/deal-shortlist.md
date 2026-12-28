@@ -1,15 +1,15 @@
 # Retro deal shortlist
 
-Generated: 2026-12-28T05:31:48.116Z
-Source valuation: 2026-12-28T05:31:47.033Z
-Opportunities: 10/625 evaluated
+Generated: 2026-12-28T07:25:29.533Z
+Source valuation: 2026-12-28T07:25:27.885Z
+Opportunities: 10/614 evaluated
 Globally notifiable this run: 1
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
 
 | Deal | Score | Notify | Source | Listing | Ask | Condition | PriceCharting | CeX sell | CeX cash | Conservative ref | Ratio / spread | Link |
 |---|---:|---|---|---|---:|---|---:|---:|---:|---:|---|---|
-| 🔥 Strong Deal | 72 | YES: new-listing | olx | Vários jogos Nintendo Switch | 25,00 € | Unknown | Loose 51,93 € | 75,00 € | 35,00 € | 51,93 € (PriceCharting Loose component mix (lower of CeX/PriceCharting)) | 48.1% / 26,93 € | [Open listing](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJatSN.html) |
+| 🔥 Strong Deal | 82 | YES: condition-resolved, first-deal | vinted | FIFA 23 Legacy Edition – Nintendo Switch | 4,99 € | CIB | CIB — | 18,00 € | 4,00 € | 18,00 € (CeX sell) | 27.7% / 13,01 € | [Open listing](https://www.vinted.pt/items/11339293029-fifa-23-legacy-edition-nintendo-switch) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | Kirby's Dream Land 2 Nintendo Game Boy | 8,00 € | Loose | Loose — | 70,00 € | 38,00 € | 70,00 € (CeX sell) | 11.4% / 62,00 € | [Open listing](https://www.vinted.pt/items/11332470651-kirbys-dream-land-2-nintendo-game-boy) |
 | 🔥 GRANDA BLAST | 93 | no material delta | vinted | The Legend of Zelda The Minish Cap – Game Boy Advance GBA Multidioma | 9,98 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 17.2% / 48,02 € | [Open listing](https://www.vinted.pt/items/11277402824-the-legend-of-zelda-the-minish-cap-game-boy-advance-gba-multidioma) |
 | 🔥 Strong Deal | 93 | no material delta | vinted | Jeu Animal Crossing Happy Home Designer Nintendo 3DS | 4,00 € | CIB | CIB — | 22,00 € | 7,00 € | 22,00 € (CeX sell) | 18.2% / 18,00 € | [Open listing](https://www.vinted.pt/items/11304221597-jeu-animal-crossing-happy-home-designer-nintendo-3ds) |

@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T23:23:41.651Z",
-    "sourceReviewGeneratedAt": "2026-12-27T23:23:01.988Z",
-    "sourceCandidatesGeneratedAt": "2026-12-27T23:21:31.107Z",
+    "generatedAt": "2026-12-28T07:24:52.010Z",
+    "sourceReviewGeneratedAt": "2026-12-28T07:24:11.698Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T07:21:37.601Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 7,
-    "visualInputCount": 7,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 153,
+    "visualInputCount": 154,
     "enabled": true,
-    "eligibleCount": 7,
+    "eligibleCount": 154,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 6,
+      "gamecube": 22,
+      "ps1-ps2": 112,
+      "bundle": 20,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 4,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 1,
+      "gamecube": 18,
+      "ps1-ps2": 111,
+      "bundle": 19,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 1,
+    "deferredByBudget": 148,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,196 +75,70 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11338665825",
-      "title": "Nintendo DS Lite Rosa + Pack Juegos",
-      "price": "65.00",
+      "listingId": "11097986774",
+      "title": "Lot Carte mémoire game cube",
+      "price": "25.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11338665825-nintendo-ds-lite-rosa-pack-juegos",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11097986774-lot-carte-memoire-game-cube",
       "components": [
         {
-          "label": "Nintendo DS Lite Stylus",
+          "label": "Nintendo GameCube Memory Card",
           "type": "accessory",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo DS Lite",
-          "type": "console",
-          "platform": "DS",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Brain Training del Dr. Kawashima: ¿Cuántos años tiene tu cerebro?",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Drawn to Life: SpongeBob SquarePants Edition",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "More Brain Training from Dr Kawashima: How Old Is Your Brain?",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rio",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1,
+            2
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo DS Lite Stylus",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo DS Lite",
-            "platform": "DS",
+            "title": "Nintendo GameCube Memory Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Brain Training del Dr. Kawashima: ¿Cuántos años tiene tu cerebro?",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Drawn to Life: SpongeBob SquarePants Edition",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "More Brain Training from Dr Kawashima: How Old Is Your Brain?",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rio",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1,
+              2
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10.83,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0923
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -273,37 +147,37 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "DS",
-        "category": "ds",
-        "label": "DS",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "2867a3486abc90061b3e540be8e4c6a8615369ebced5013b468fd3b46c5e812f"
+      "visualInputFingerprint": "bd6c5fef9b3194e712b1f203025219444c45cc538f7e63f4097e6b997af7c223"
     },
     {
       "source": "vinted",
-      "listingId": "11338654066",
-      "title": "Pack Nintendo Switch Lite Bleu",
-      "price": "80.00",
+      "listingId": "11319022374",
+      "title": "Skylanders: Swap Force Starter Pack Completo (Wii)",
+      "price": "21.90",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11338654066-pack-nintendo-switch-lite-bleu",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11319022374-skylanders-swap-force-starter-pack-completo-wii",
       "components": [
         {
-          "label": "Nintendo Switch Lite Turquoise",
-          "type": "console",
-          "platform": "Switch",
-          "edition": null,
+          "label": "Skylanders: Swap Force Starter Pack",
+          "type": "game",
+          "platform": "Wii",
+          "edition": "Starter Pack",
           "region": null,
-          "confidence": 0.98,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -316,14 +190,15 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch Lite Turquoise",
-            "platform": "Switch",
+            "title": "Skylanders: Swap Force Starter Pack",
+            "platform": "Wii",
+            "edition": "Starter Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -332,80 +207,131 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 21.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 80,
+          "bundleUnitPrice": 21.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
+          "identifiedValueDensity": 0.0457
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
+            "listingWideAskingPrice": 21.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8c3491bea7f0fc8c809d08cd95b1d61f93afbf02d2582f4d6e472b3abfa6f9ed"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e6808a1c329ddcf252ee47a46f1f6a51484291cb33e18efd126a936e99de4d59"
     },
     {
       "source": "vinted",
-      "listingId": "11338776167",
-      "title": "Console Nintendo GameCube Grise DOL-001 + Mod LED + Manette + 2 Jeux",
-      "price": "95.00",
+      "listingId": "11338223186",
+      "title": "Splinter Cell Exclusive Collection – PS2",
+      "price": "39.99",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11338223186-splinter-cell-exclusive-collection-ps2",
+      "components": [
+        {
+          "label": "Tom Clancy's Splinter Cell Trilogy: Exclusive Collection",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Exclusive Collection",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tom Clancy's Splinter Cell Trilogy: Exclusive Collection",
+            "platform": "PS2",
+            "edition": "Exclusive Collection",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 39.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 39.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 39.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "fdb57824b81e6956d0c5c296b58d4b48e1d315d5743be976dc56c951562c4c05"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11339268434",
+      "title": "Pack game cube sylver+ manette et fourreau et le jeu Mario smash football inclus",
+      "price": "180.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11338776167-console-nintendo-gamecube-grise-dol-001-mod-led-manette-2-jeux",
+      "url": "https://www.vinted.pt/items/11339268434-pack-game-cube-sylver-manette-et-fourreau-et-le-jeu-mario-smash-football-inclus",
       "components": [
         {
           "label": "Nintendo GameCube Controller",
           "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lord of the Rings: The Two Towers",
-          "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": null,
@@ -416,12 +342,12 @@
           ]
         },
         {
-          "label": "Mario Golf: Toadstool Tour",
-          "type": "game",
+          "label": "Nintendo GameCube Console",
+          "type": "console",
           "platform": "GameCube",
-          "edition": null,
+          "edition": "Platinum",
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -441,12 +367,92 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 180,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 90,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0111
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 180,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "0f5b1159b1ca3db92e7a84adadff1b8836d1eab9e27f91f13adbf85223e9b988"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11330438608",
+      "title": "Lot GameCube+ 10 jeux",
+      "price": "199.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11330438608-lot-gamecube-10-jeux",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
           {
             "title": "Nintendo GameCube Console",
             "platform": "GameCube",
@@ -460,50 +466,26 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "The Lord of the Rings: The Two Towers",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Golf: Toadstool Tour",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 95,
+        "effectiveListingPrice": 199,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 23.75,
+          "bundleUnitPrice": 199,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0421
+          "identifiedValueDensity": 0.005
         },
         "evidence": {
           "positive": {
@@ -512,9 +494,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 95,
+            "listingWideAskingPrice": 199,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -525,7 +507,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "56e547ad37d2c89b9c83f9129ae0282bec0b1b7cc16ee3a8ba26bb1b646948fd"
+      "visualInputFingerprint": "47c1d76a5abc334e4a0c02e0c50fe116074c8bfac4a9bf0d9b97f267045d936b"
     }
   ]
 }
