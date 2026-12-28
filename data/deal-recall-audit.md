@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-28T20:24:46.809Z
+Generated: 2026-12-28T20:36:07.342Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 11; selected 11; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 1; selected 1; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -90,10 +90,10 @@ Reconciled: eligible true; selected true; deferred true
 | [PS2 - campainhas Buzz](https://www.olx.pt/d/anuncio/ps2-buzz-jogos-e-campainhas-IDJFq23.html) | PS1/PS2, High Priority | 2026-11-25T11:24:22.664Z | 2026-12-25T05:27:25.087Z | 714.051 | 208 | Pass | detail-queue-capacity |
 | [Comando original Sony dualshock 3 PS3 PlayStation 3 + 1 jogo à escolha (aceito retoma de jogos PS1 e PS2 do meu interesse)](https://www.olx.pt/d/anuncio/comando-original-sony-dualshock-3-ps3-playstation-3-1-jogo-escolha-aceito-retoma-de-jogos-ps1-e-ps2-do-meu-interesse-IDJqEZD.html) | PS1/PS2, High Priority | 2026-11-03T17:27:08.891Z | 2026-12-14T05:29:49.780Z | 972.045 | 207 | Pass | detail-queue-capacity |
 | [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKkG.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
-| [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKjD.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
-| [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKjS.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
 | [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKkm.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
 | [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKk9.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
+| [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKjD.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
+| [Capas de jogos PS2](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKjS.html) | PS1/PS2, Bundles, High Priority | 2026-11-29T05:24:53.513Z | 2026-12-25T08:30:53.728Z | 627.1 | 194 | — | detail-queue-capacity |
 | [Mortal Kombat X, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mortal-kombat-x-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Ft.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
 | [V-Rally 4, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/v-rally-4-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gd.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
 | [MX vs ATV all out, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/mx-vs-atv-all-out-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJK0Gz.html) | PS1/PS2, High Priority | 2026-11-30T11:24:36.283Z | 2026-12-25T08:30:53.728Z | 597.105 | 189 | Pass | detail-queue-capacity |
@@ -675,11 +675,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 11
-- **selected_total:** 11
+- **eligible_total:** 1
+- **selected_total:** 1
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 6
-- **fresh_unattempted_selected:** 6
+- **fresh_unattempted_total:** 0
+- **fresh_unattempted_selected:** 0
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -693,20 +693,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 4
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 1
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 0.4545
+- **retry_selected_total:** 1
+- **retry_selected_share:** 1
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 11 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 0 | — | — | — | — |
+| queue_to_first_valuation_attempt | 1 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 131 | 6.08 | 36.17 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1096 | 6.13 | 76.94 | 1293.11 | 2444.9 |

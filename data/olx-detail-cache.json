@@ -14031,7 +14031,23 @@
             "consola game stick em 4k traz cartao microsd 64gb com 10000 jogos jogos da ps1 snes gba gb gbc mame atari retro gaming 2 comandos wireless a pilhas aaa pilhas"
           ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Game Stick Lite",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -14051,10 +14067,20 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDIOax7": {
@@ -20671,7 +20697,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-22T05:32:18.294Z",
+      "fetchedAt": "2026-12-28T20:33:03.499Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Switch e 3DS (Novos e Selados c/ selo IGAC)",
@@ -23649,69 +23675,6 @@
         },
         "conflicts": [],
         "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
-    "IDGrMvs": {
-      "detailSchemaVersion": 5,
-      "id": "IDGrMvs",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-100-selos-portugueses-IDGrMvs.html",
-      "title": "Lote de 100 Selos Portugueses!",
-      "description": "Para venda lote de 100 selos portugueses -Selos em excelente estado -Selos circulados -Contém alguns selos repetidos Ideal para novos coleccionadores ou coleccionadores de longa data que assim podem completar e valorizar as suas colecções. Preço- 5 euros Veja os meus outros anúncios e faça a sua escolha entre as centenas de filmes, jogos, CDs, livros, cartas Magic e outros artigos que tenho para venda. Efectuo envios via ctt em correio normal, verde, registado ou cobrança! Entrego em mão na Trofa, Santo Tirso, Póvoa ou Norteshopping. Qualquer dúvida não hesite em me contactar! Obrigado",
-      "price": 5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/624aewjkgc2k2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/624aewjkgc2k2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/624aewjkgc2k2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-28T17:30:59.605Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de 100 Selos Portugueses!",
-        "advertisedPlatform": null,
-        "advertisedPrice": 5,
-        "currency": "EUR",
-        "description": "Para venda lote de 100 selos portugueses -Selos em excelente estado -Selos circulados -Contém alguns selos repetidos Ideal para novos coleccionadores ou coleccionadores de longa data que assim podem completar e valorizar as suas colecções. Preço- 5 euros Veja os meus outros anúncios e faça a sua escolha entre as centenas de filmes, jogos, CDs, livros, cartas Magic e outros artigos que tenho para venda. Efectuo envios via ctt em correio normal, verde, registado ou cobrança! Entrego em mão na Trofa, Santo Tirso, Póvoa ou Norteshopping. Qualquer dúvida não hesite em me contactar! Obrigado",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/624aewjkgc2k2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/624aewjkgc2k2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 100 Selos Portugueses!",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
         "visualEvidenceStatus": "completed"
       }
     },
@@ -34287,7 +34250,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:29.598Z",
+      "fetchedAt": "2026-12-28T20:32:57.163Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola portátil X7 de 32 BIT com mais de 200 jogos incluídos Novo)",
@@ -36218,7 +36181,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:35.451Z",
+      "fetchedAt": "2026-12-28T20:33:12.520Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
@@ -64989,7 +64952,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:25.610Z",
+      "fetchedAt": "2026-12-28T20:32:54.084Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Old Nintendo 3DS XL Edição Limitada Super Smash Bros. Com The Legend of Zelda: Ocarina of Time 3D",
@@ -70100,74 +70063,6 @@
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
-      }
-    },
-    "IDJCWUj": {
-      "detailSchemaVersion": 5,
-      "id": "IDJCWUj",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-game-watch-zelda-novo-e-selado-IDJCWUj.html",
-      "title": "Nintendo Game & Watch Zelda - Novo e selado",
-      "description": "Consola Nintendo Game & Watch Zelda Selada de fábrica Com selo IGAC Preço fixo Entrego em mão em Famalicão e Porto Envio por correio registado (+3,51 euros)",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sny2uxrnjfth3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sny2uxrnjfth3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wg1m5ggk6v6f-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jmgxor5fbl511-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sny2uxrnjfth3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-28T17:31:29.089Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Game & Watch Zelda - Novo e selado",
-        "advertisedPlatform": null,
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Consola Nintendo Game & Watch Zelda Selada de fábrica Com selo IGAC Preço fixo Entrego em mão em Famalicão e Porto Envio por correio registado (+3,51 euros)",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sny2uxrnjfth3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wg1m5ggk6v6f-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jmgxor5fbl511-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sny2uxrnjfth3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Game & Watch Zelda - Novo e selado",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
     "IDGwNRc": {
@@ -85718,7 +85613,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-29T11:33:13.736Z",
+      "fetchedAt": "2026-12-28T20:33:08.243Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "50 Jogos - Frozen II (Opt. Estado | NOVO)",
@@ -85805,7 +85700,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-29T17:30:55.013Z",
+      "fetchedAt": "2026-12-28T20:33:09.603Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Pack Funko Pop! Powerpuff Girls (Optimo Estado)",
@@ -85836,7 +85731,7 @@
         "visualEvidence": [
           {
             "type": "accessory",
-            "label": "Funko Pop! Powerpuff Girls Blossom",
+            "label": "Funko Pop Powerpuff Girls Blossom Figure",
             "platform": null,
             "edition": null,
             "region": null,
@@ -85851,7 +85746,7 @@
           },
           {
             "type": "accessory",
-            "label": "Funko Pop! Powerpuff Girls Bubbles",
+            "label": "Funko Pop Powerpuff Girls Bubbles Figure",
             "platform": null,
             "edition": null,
             "region": null,
@@ -85866,7 +85761,7 @@
           },
           {
             "type": "accessory",
-            "label": "Funko Pop! Powerpuff Girls Buttercup",
+            "label": "Funko Pop Powerpuff Girls Buttercup Figure",
             "platform": null,
             "edition": null,
             "region": null,
@@ -85881,11 +85776,11 @@
           },
           {
             "type": "item-count",
-            "label": "Powerpuff Girls Funko Pop figures set of 3",
+            "label": "3 Funko Pop figures",
             "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 3,
             "excluded": false,
@@ -85941,7 +85836,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:34.804Z",
+      "fetchedAt": "2026-12-28T20:33:06.376Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Wii U - Disney Infinity 3.0 Star Wars Starter Pack (Como Novo)",
@@ -86028,7 +85923,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:37.174Z",
+      "fetchedAt": "2026-12-28T20:33:14.760Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Wii U - Skylanders Imaginators Starter Pack (Completo)",
@@ -90345,108 +90240,6 @@
           "visualRegion": null,
           "visualConfidence": null,
           "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
-    "IDJH9Pe": {
-      "detailSchemaVersion": 5,
-      "id": "IDJH9Pe",
-      "url": "https://www.olx.pt/d/anuncio/zelda-2the-adventure-of-link-nes-IDJH9Pe.html",
-      "title": "Zelda 2:The adventure of Link Nes",
-      "description": "Zelda II é um jogo para a consola Nintendo, em cartucho dourado com etiqueta dourada.",
-      "price": 57,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hghcfv2jn9z32-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hghcfv2jn9z32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4mj1de79ph633-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4hyoswhbx9ay-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fx5fzxzl3ymg1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xfpm1gc359yg2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hghcfv2jn9z32-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-28T17:32:40.729Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda 2:The adventure of Link Nes",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": 57,
-        "currency": "EUR",
-        "description": "Zelda II é um jogo para a consola Nintendo, em cartucho dourado com etiqueta dourada.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hghcfv2jn9z32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4mj1de79ph633-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4hyoswhbx9ay-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fx5fzxzl3ymg1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xfpm1gc359yg2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hghcfv2jn9z32-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "NES Dust Sleeve",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Zelda II: The Adventure of Link",
-        "visualPlatform": "NES",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda 2:The adventure of Link Nes",
-          "advertisedPlatform": "NES",
-          "visualTitle": "Zelda II: The Adventure of Link",
-          "visualPlatform": "NES",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
@@ -107298,104 +107091,6 @@
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
-    "IDJysD2": {
-      "detailSchemaVersion": 5,
-      "id": "IDJysD2",
-      "url": "https://www.olx.pt/d/anuncio/consola-retro-sf2000-com-2-comandos-e-6000-jogos-IDJysD2.html",
-      "title": "Consola retro SF2000 com 2 comandos e 6000 jogos",
-      "description": "Consola retro SF2000 com 2 controladores novos. Divirta-se com jogos clássicos e reviva a nostalgia dos tempos antigos. Nova, na caixa. 7 emuladores. Jogos das máquinas, nintendo, etc, etc.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m9gx2ugee3551-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m9gx2ugee3551-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jajmreskdcqh3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0ihot03bn95p-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m9gx2ugee3551-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-28T17:32:15.553Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Consola retro SF2000 com 2 comandos e 6000 jogos",
-        "advertisedPlatform": null,
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Consola retro SF2000 com 2 controladores novos. Divirta-se com jogos clássicos e reviva a nostalgia dos tempos antigos. Nova, na caixa. 7 emuladores. Jogos das máquinas, nintendo, etc, etc.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m9gx2ugee3551-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jajmreskdcqh3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0ihot03bn95p-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m9gx2ugee3551-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Data Frog SF2000",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Data Frog SF2000 Controllers",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola retro SF2000 com 2 comandos e 6000 jogos",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
     "IDJJDIM": {
       "detailSchemaVersion": 5,
       "id": "IDJJDIM",
@@ -107416,7 +107111,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:28.711Z",
+      "fetchedAt": "2026-12-28T20:32:55.672Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Ocarina of Time • Ocarina Elétrica SELADA/NOVA • HORI",
@@ -111292,7 +110987,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:38.739Z",
+      "fetchedAt": "2026-12-28T20:33:15.501Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "The Legend of Zelda NES - Classic Series",
@@ -128158,7 +127853,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:40.279Z",
+      "fetchedAt": "2026-12-28T20:33:18.810Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Console de jogos portátil (10000 + jogos irrepetíveis incorporados)",
@@ -173179,7 +172874,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:46.227Z",
+      "fetchedAt": "2026-12-28T20:33:30.568Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixas em acrilico para jogos Nintendo DS",
@@ -175231,7 +174926,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:37.052Z",
+      "fetchedAt": "2026-12-28T20:34:09.062Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo Gamecube Jogos",
@@ -177460,7 +177155,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:58.828Z",
+      "fetchedAt": "2026-12-28T20:33:42.743Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo 3DS e Nintendo DS",
@@ -177532,7 +177227,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:00.178Z",
+      "fetchedAt": "2026-12-28T20:33:43.762Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo 64",
@@ -178141,7 +177836,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:44.876Z",
+      "fetchedAt": "2026-12-28T20:34:13.256Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos nintendo 3ds e ds",
@@ -178268,7 +177963,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:39.964Z",
+      "fetchedAt": "2026-12-28T20:34:15.907Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Wii",
@@ -179986,7 +179681,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:56.311Z",
+      "fetchedAt": "2026-12-28T20:34:59.608Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Famicom (NES Japonesa)",
@@ -181175,7 +180870,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:28.665Z",
+      "fetchedAt": "2026-12-28T20:34:05.983Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Saturn (cópias)",
@@ -187212,7 +186907,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:46.696Z",
+      "fetchedAt": "2026-12-28T20:34:15.101Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "[Gameboy Advance] Jogos Diversos - Lista na Descrição",
@@ -191905,7 +191600,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:40.100Z",
+      "fetchedAt": "2026-12-28T20:33:25.347Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "JOGOS Nintendo GAMECUBE || Portes Grátis || Preços na Descrição || Ler Descrição↓",
@@ -192503,7 +192198,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:49.271Z",
+      "fetchedAt": "2026-12-28T20:33:31.145Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Mega Drive (com manuais)",
@@ -199678,7 +199373,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:50.360Z",
+      "fetchedAt": "2026-12-28T20:33:34.616Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos dreamcast sonic, snow surfer, virtua athlete 2k",
@@ -204175,7 +203870,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:38.741Z",
+      "fetchedAt": "2026-12-28T20:33:23.941Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo 3DS & DS » Lista Na Descrição",
@@ -205108,7 +204803,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:26.657Z",
+      "fetchedAt": "2026-12-28T20:34:03.798Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para GameBoy",
@@ -205449,7 +205144,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:46.910Z",
+      "fetchedAt": "2026-12-28T20:34:24.049Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte de Exibição para Jogos Game Boy",
@@ -206738,7 +206433,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:37.338Z",
+      "fetchedAt": "2026-12-28T20:33:22.131Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo DS e 3DS",
@@ -208495,7 +208190,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:55.722Z",
+      "fetchedAt": "2026-12-28T20:33:40.910Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos originais para a Sega Dreamcast",
@@ -209848,7 +209543,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:17.390Z",
+      "fetchedAt": "2026-12-28T20:33:55.885Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Dreamcast",
@@ -210619,7 +210314,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:53.048Z",
+      "fetchedAt": "2026-12-28T20:34:39.930Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Varios jogos para Dreamcast",
@@ -211318,7 +211013,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:53.620Z",
+      "fetchedAt": "2026-12-28T20:34:54.216Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo jogos de Game Boy",
@@ -211524,7 +211219,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:05.672Z",
+      "fetchedAt": "2026-12-28T20:33:47.204Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos GameBoy Advance Pokemon & Kirby",
@@ -211898,7 +211593,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:18.424Z",
+      "fetchedAt": "2026-12-28T20:33:58.400Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Posters Promocionais Jogos PS2 PS3 GBA Nintendo DS WII",
@@ -213484,7 +213179,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:54.859Z",
+      "fetchedAt": "2026-12-28T20:34:40.680Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Dreamcast",
@@ -215090,7 +214785,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:08.128Z",
+      "fetchedAt": "2026-12-28T20:33:48.801Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Gamecube - V-Rally 3",
@@ -215230,7 +214925,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:08.921Z",
+      "fetchedAt": "2026-12-28T20:33:50.244Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Gamecube Game Cube - International Superstar Soccer 2",
@@ -217184,7 +216879,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:44.150Z",
+      "fetchedAt": "2026-12-28T20:34:21.059Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Cartucho Multijogos Game Boy Color (Não Oficial)",
@@ -217845,7 +217540,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:53.238Z",
+      "fetchedAt": "2026-12-28T20:33:37.445Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Wii Nintendo Wii/Wii U (Originais,Completos,Versão PT)",
@@ -218894,7 +218589,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:29.522Z",
+      "fetchedAt": "2026-12-28T20:34:06.991Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Saturn SEM CAIXA",
@@ -219947,7 +219642,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:42.701Z",
+      "fetchedAt": "2026-12-28T20:34:19.226Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Set pokemon jogos gameboy color e advance",
@@ -220999,7 +220694,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:41.857Z",
+      "fetchedAt": "2026-12-28T20:33:27.288Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo wii",
@@ -221070,7 +220765,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:44.712Z",
+      "fetchedAt": "2026-12-28T20:33:28.000Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Wii, Gamecube, PSP, Dreamcast, Nintendo DS e Gameboy Advance",
@@ -221874,7 +221569,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:19.955Z",
+      "fetchedAt": "2026-12-28T20:33:59.432Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos diversos para PS2 PS3 Dreamcast 3DS Saturn Mega Drive",
@@ -222331,7 +222026,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:58.679Z",
+      "fetchedAt": "2026-12-28T20:34:44.010Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Megadrive excelente estado , Comix Zone com CD raro",
@@ -222400,7 +222095,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:18.706Z",
+      "fetchedAt": "2026-12-28T20:33:33.724Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos wii zumba fitness 2",
@@ -223469,7 +223164,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:38.825Z",
+      "fetchedAt": "2026-12-28T20:34:10.196Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo WII Super Mario Bros / Mario & Sonic / Mario party",
@@ -224454,7 +224149,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T17:33:50.710Z",
+      "fetchedAt": "2026-12-28T20:33:39.723Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Wii/Wii U Nintendo (Originais,Completos,Versão PT)",
@@ -224480,7 +224175,203 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super Mario Galaxy",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Party 8",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Party 9",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Kart Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario & Sonic at the Olympic Games London 2012",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Galaxy 2",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "New Super Mario Bros. Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Sports Resort",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic and the Secret Rings",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Donkey Kong Country Returns",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Unleashed",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Party",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Wii Games Lot",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 12,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -224501,9 +224392,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDHFYbS": {
@@ -225138,7 +225028,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:45.695Z",
+      "fetchedAt": "2026-12-28T20:34:22.289Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Wii U",
@@ -225213,7 +225103,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:48.804Z",
+      "fetchedAt": "2026-12-28T20:34:25.598Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Wii €3,80",
@@ -225291,7 +225181,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:03.605Z",
+      "fetchedAt": "2026-12-28T20:34:47.894Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Wii U - Ler Descrição!",
@@ -226455,7 +226345,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:36.002Z",
+      "fetchedAt": "2026-12-28T20:33:20.815Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para Gameboy Vendo individual",
@@ -226656,7 +226546,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:04.181Z",
+      "fetchedAt": "2026-12-28T20:34:49.957Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coletânea de jogos - Sega Mega Drive Classics - Versão Nintendo Switch",
@@ -226726,7 +226616,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:09.267Z",
+      "fetchedAt": "2026-12-28T20:35:05.671Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos SEGA Master System",
@@ -227327,7 +227217,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:05.403Z",
+      "fetchedAt": "2026-12-28T20:33:45.519Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para Nintendo DS e 3DS",
@@ -227456,7 +227346,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:15.581Z",
+      "fetchedAt": "2026-12-28T20:33:53.281Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Game Boy e Game boy Color",
@@ -229318,7 +229208,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:11.809Z",
+      "fetchedAt": "2026-12-28T20:33:52.257Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Wii (familia)",
@@ -229506,7 +229396,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:41.546Z",
+      "fetchedAt": "2026-12-28T20:33:55.275Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos snes raridade",
@@ -229761,7 +229651,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:43.463Z",
+      "fetchedAt": "2026-12-28T20:34:12.085Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nitendo Wii -> SuperStar Kartz e Os pinguins do Madagascar",
@@ -230047,7 +229937,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:52.499Z",
+      "fetchedAt": "2026-12-28T20:34:27.013Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixas jogos Nintendo DS",
@@ -230602,7 +230492,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:52.119Z",
+      "fetchedAt": "2026-12-28T20:33:36.645Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo jogos Nintendo DS/ Nintendo 3DS e acessórios!",
@@ -231513,7 +231403,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:23.822Z",
+      "fetchedAt": "2026-12-28T20:34:01.234Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos PlayStation 1 PS1 sem caixa em bom estado",
@@ -231774,7 +231664,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:34:25.855Z",
+      "fetchedAt": "2026-12-28T20:34:02.839Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Dreamcast sem caixa em bom estado",
@@ -232101,7 +231991,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:41.676Z",
+      "fetchedAt": "2026-12-28T20:34:18.070Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Mega Drive",
@@ -238384,7 +238274,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:55.751Z",
+      "fetchedAt": "2026-12-28T20:34:43.419Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos PlayStation 2 (lista A/K)",
@@ -249580,7 +249470,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:00.660Z",
+      "fetchedAt": "2026-12-28T20:34:46.530Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos sega mega drive",
@@ -263520,7 +263410,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:06.635Z",
+      "fetchedAt": "2026-12-28T20:34:50.868Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Sega saturn jogos Dragon Ball",
@@ -263869,7 +263759,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-24T20:31:35.239Z",
+      "fetchedAt": "2026-12-28T20:34:53.199Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Wii Nintendo Wii Originais Wii/Wii U (PROMOÇÃO)",
@@ -269661,7 +269551,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:07.713Z",
+      "fetchedAt": "2026-12-28T20:34:56.343Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos PlayStation 1 (lista e valores na descrição)",
@@ -269797,7 +269687,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:55.519Z",
+      "fetchedAt": "2026-12-28T20:34:57.901Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos nintendo switch (lista e preços na descrição)",
@@ -280630,7 +280520,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:58.388Z",
+      "fetchedAt": "2026-12-28T20:35:01.005Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Gameboy Color e Advance",
@@ -281667,7 +281557,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:59.121Z",
+      "fetchedAt": "2026-12-28T20:35:02.582Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos PlayStation 2 (PS2) – Metal Gear Solid 2, FIFA e outros clássicos",
@@ -281872,7 +281762,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-25T08:32:43.944Z",
+      "fetchedAt": "2026-12-28T20:34:28.680Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas de jogos PS2",
@@ -281895,7 +281785,68 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Madagascar",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Need for Speed Underground 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "item-count",
+            "label": "PS2 game cases and manuals",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -281915,10 +281866,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDJBKjS": {
@@ -281938,7 +281894,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-25T08:32:44.651Z",
+      "fetchedAt": "2026-12-28T20:34:30.291Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas de jogos PS2",
@@ -281961,7 +281917,83 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Sonic Gems Collection",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Sonic Heroes",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Rayman 10ème Anniversaire",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Justice League Heroes",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "item-count",
+            "label": "4 PS2 game cases",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -281981,10 +282013,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDJBKk9": {
@@ -282004,7 +282041,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-25T08:32:46.545Z",
+      "fetchedAt": "2026-12-28T20:34:33.442Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas de jogos PS2",
@@ -282070,7 +282107,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-25T08:32:47.540Z",
+      "fetchedAt": "2026-12-28T20:34:34.193Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas de jogos PS2",
@@ -282136,7 +282173,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-25T08:32:48.984Z",
+      "fetchedAt": "2026-12-28T20:34:36.705Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas de jogos PS2",
@@ -282423,7 +282460,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:01.237Z",
+      "fetchedAt": "2026-12-28T20:35:04.069Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Switch",
@@ -288210,7 +288247,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:04.271Z",
+      "fetchedAt": "2026-12-28T20:35:07.219Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Sega Mega Drive",
@@ -297211,7 +297248,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:33:04.986Z",
+      "fetchedAt": "2026-12-28T20:35:08.568Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo para a consola Game Cube Gamecube The Incredibles",
@@ -301206,7 +301243,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:31.833Z",
+      "fetchedAt": "2026-12-28T20:32:58.715Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 2 jogos nintendo 3ds",
@@ -301347,7 +301384,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:51.832Z",
+      "fetchedAt": "2026-12-28T20:34:37.125Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Mega Drive e Master System",
@@ -305690,7 +305727,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:10.605Z",
+      "fetchedAt": "2026-12-28T20:35:10.071Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Game Boy Advance",
@@ -305757,7 +305794,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:31:12.172Z",
+      "fetchedAt": "2026-12-28T20:35:11.756Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Game Boy",
@@ -316597,7 +316634,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T11:32:32.353Z",
+      "fetchedAt": "2026-12-28T20:33:05.016Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Ps1 2 games gran turismo motortoon 2 playstation psx psone ps2 ps3 ps4 vita psone",
@@ -316722,7 +316759,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:34.586Z",
+      "fetchedAt": "2026-12-28T20:33:00.323Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 12 jogos PS2 (Ratchet Gladiator, The Sims, Harry Potter, The Incredibles..)",
@@ -316998,7 +317035,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T14:30:35.959Z",
+      "fetchedAt": "2026-12-28T20:33:17.896Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo Switch Oled + Zelda Breath of the Wild",
@@ -320466,7 +320503,375 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       }
+    },
+    "IDJM9Hw": {
+      "detailSchemaVersion": 5,
+      "id": "IDJM9Hw",
+      "url": "https://www.olx.pt/d/anuncio/ttulo-lote-de-21-jogos-originais-ps2-usa-mortal-kombat-naruto-god-of-war-e-muito-mais-IDJM9Hw.html",
+      "title": "Título: Lote de 21 Jogos Originais PS2 USA – Mortal Kombat, Naruto, God of War e muito mais",
+      "description": "God of War II - 18 cada Mortal Kombat: Shaolin Monks - 35 Mortal Kombat: Armageddon - 20 Mortal Kombat: Deadly Alliance - 15 Mortal Kombat: Deception - 15 Naruto Ultimate Ninja 3 - 12 Naruto Ultimate Ninja 5 - 20 Capcom vs. SNK 2 - 25 The King of Fighters: NeoWave - 25 Ben 10: Alien Force - 12 Ben 10: Vilgax Attacks - 12 Capcom vs. SNK 2 - 20 Bakugan: Battle Brawlers - 12 Guitar Hero 5 - 15 Marvel Nemesis: Rise of the Imperfects - 22",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qyya7vc87zdh2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qyya7vc87zdh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wu1o886dhje6-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/52ljud7gjxxv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/akuogjw788gj1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qyya7vc87zdh2-PT/image;s=1200x0;r=90"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-28T20:33:01.546Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Título: Lote de 21 Jogos Originais PS2 USA – Mortal Kombat, Naruto, God of War e muito mais",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "God of War II - 18 cada Mortal Kombat: Shaolin Monks - 35 Mortal Kombat: Armageddon - 20 Mortal Kombat: Deadly Alliance - 15 Mortal Kombat: Deception - 15 Naruto Ultimate Ninja 3 - 12 Naruto Ultimate Ninja 5 - 20 Capcom vs. SNK 2 - 25 The King of Fighters: NeoWave - 25 Ben 10: Alien Force - 12 Ben 10: Vilgax Attacks - 12 Capcom vs. SNK 2 - 20 Bakugan: Battle Brawlers - 12 Guitar Hero 5 - 15 Marvel Nemesis: Rise of the Imperfects - 22",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qyya7vc87zdh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wu1o886dhje6-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/52ljud7gjxxv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/akuogjw788gj1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qyya7vc87zdh2-PT/image;s=1200x0;r=90"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 18,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Título: Lote de 21 Jogos Originais PS2 USA – Mortal Kombat, Naruto, God of War e muito mais",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 18 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDEZFSQ": {
+      "detailSchemaVersion": 5,
+      "id": "IDEZFSQ",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-jogos-para-ps4-ps3-ps2-IDEZFSQ.html",
+      "title": "Conjunto de jogos para PS4 - PS3 - PS2",
+      "description": "Conjunto de jogos para consola, como novos: Para P4: - Fifa 20 - 10,00€ - Fifa 22 - 10,00€ - PES 2021 - 10,00€ - Rugby 22 - 10,00€ Para PS3: - PES 2014 - 5,00€ - Tiger Woods 08 - 5,00€ Para PS2: - PES 3 - 5,00€ - Final fantasy X - 5,00€ Aceito trocas. Na compra do conjunto, os portes de envio em correio registado estão incluídos.",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/mjf671hufyne2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mjf671hufyne2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cvr7dyzpm4rh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9qia8g6r12k21-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e53i7gjp5k4v1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ixkkteltipzb-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mjf671hufyne2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-28T20:33:11.829Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Conjunto de jogos para PS4 - PS3 - PS2",
+        "advertisedPlatform": "PS4",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Conjunto de jogos para consola, como novos: Para P4: - Fifa 20 - 10,00€ - Fifa 22 - 10,00€ - PES 2021 - 10,00€ - Rugby 22 - 10,00€ Para PS3: - PES 2014 - 5,00€ - Tiger Woods 08 - 5,00€ Para PS2: - PES 3 - 5,00€ - Final fantasy X - 5,00€ Aceito trocas. Na compra do conjunto, os portes de envio em correio registado estão incluídos.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mjf671hufyne2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cvr7dyzpm4rh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9qia8g6r12k21-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e53i7gjp5k4v1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ixkkteltipzb-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mjf671hufyne2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "FIFA 20",
+            "platform": "PS4",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 22",
+            "platform": "PS4",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Football PES 2021 Season Update",
+            "platform": "PS4",
+            "edition": "Season Update",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rugby 22",
+            "platform": "PS4",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pro Evolution Soccer 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Final Fantasy X",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto de jogos para PS4 - PS3 - PS2",
+          "advertisedPlatform": "PS4",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDJBKju": {
+      "detailSchemaVersion": 5,
+      "id": "IDJBKju",
+      "url": "https://www.olx.pt/d/anuncio/capas-jogos-ps2-IDJBKju.html",
+      "title": "Capas jogos PS2",
+      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
+      "price": 9,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1y9om63wv0m02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-28T20:34:31.598Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Capas jogos PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 9,
+        "currency": "EUR",
+        "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1y9om63wv0m02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Capas jogos PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJuypL": {
+      "detailSchemaVersion": 5,
+      "id": "IDJuypL",
+      "url": "https://www.olx.pt/d/anuncio/manual-jogo-sega-saturn-jonah-lomu-rugby-IDJuypL.html",
+      "title": "Manual jogo Sega Saturn Jonah Lomu Rugby",
+      "description": "Vendo manual colecionavel do jogo da Sega Saturn Jonah Lomu Rugby em bom estado",
+      "price": 16.5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2brqcselc75n1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2brqcselc75n1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2brqcselc75n1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-28T20:35:13.176Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Manual jogo Sega Saturn Jonah Lomu Rugby",
+        "advertisedPlatform": "Saturn",
+        "advertisedPrice": 16.5,
+        "currency": "EUR",
+        "description": "Vendo manual colecionavel do jogo da Sega Saturn Jonah Lomu Rugby em bom estado",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2brqcselc75n1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2brqcselc75n1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Manual jogo Sega Saturn Jonah Lomu Rugby",
+          "advertisedPlatform": "Saturn",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
     }
   },
-  "generationId": "47e159cf-e566-4c22-b49c-6efb89f3e43b"
+  "generationId": "6e3f4df0-04e9-4576-9a80-a2bafc4b7879"
 }
