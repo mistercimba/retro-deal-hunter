@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T15:22:58.311Z
+Generated: 2026-12-28T16:23:25.392Z
 Detail provider: direct-browser
-New candidates received: 146
+New candidates received: 167
 Carried from previous queue: 299
-Review queue considered: 445
-Uncached candidates before retention: 439
+Review queue considered: 466
+Uncached candidates before retention: 462
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 139 (0 stale + 139 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 162 (0 stale + 162 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 3 jeux de Nintendo GameCube | 12.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 3 jeux de Nintendo GameCube - Shrek 2 Le monde de Némo Chicken little | — | [Open on Vinted](https://www.vinted.pt/items/11295708470-lot-de-3-jeux-de-nintendo-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -242,6 +239,7 @@ Terminal detail failures evicted: 0
 - Enter the Matrix Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard Vendetta Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Micro Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,11 +324,13 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Joystic per Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- Lot jeux game cube — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Lot accessoires switch — Obvious non-game/accessory/packaging listing
-- Accessoire Wii — Obvious non-game/accessory/packaging listing
-- Custodia nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia Animal Crossing Nintendo Switch — Obvious non-game/accessory/packaging listing
-- support recharge switch — Obvious non-game/accessory/packaging listing
-- custodia per Nintendo switch — Obvious non-game/accessory/packaging listing
+- Lot de 4 accessoires Wii - raquette tennis . gants box . club golf . batte baseball — Obvious non-game/accessory/packaging listing
+- Lot accessoires Nintendo Wii (alimentation, barre capteur et supports) — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch Hori — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch Zelda Originale — Obvious non-game/accessory/packaging listing
