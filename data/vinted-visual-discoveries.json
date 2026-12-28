@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T13:24:26.702Z",
-    "sourceReviewGeneratedAt": "2026-12-28T13:23:16.851Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T13:21:33.843Z",
+    "generatedAt": "2026-12-28T14:24:11.238Z",
+    "sourceReviewGeneratedAt": "2026-12-28T14:23:13.530Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T14:21:31.914Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 17,
-    "visualInputCount": 18,
+    "freshCandidateInputCount": 12,
+    "visualInputCount": 13,
     "enabled": true,
-    "eligibleCount": 18,
+    "eligibleCount": 13,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 15,
+      "gamecube": 4,
+      "ps1-ps2": 0,
+      "bundle": 9,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 3,
+      "gamecube": 4,
+      "ps1-ps2": 0,
+      "bundle": 2,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 12,
+      "bundle": 7,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 12,
+    "deferredByBudget": 7,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,29 +81,17 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11322309393",
-      "title": "🎮 Dock Nintendo Switch noir – Pack complet",
-      "price": "50.00",
+      "listingId": "11344336819",
+      "title": "Consola Wii Sports Pack RVL 001",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11322309393-dock-nintendo-switch-noir-pack-complet",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11344336819-consola-wii-sports-pack-rvl-001",
       "components": [
         {
-          "label": "HDMI Cable",
+          "label": "Wii Remote",
           "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch AC Adapter",
-          "type": "accessory",
-          "platform": "Switch",
+          "platform": "Wii",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -113,24 +101,24 @@
           ]
         },
         {
-          "label": "Nintendo Switch Dock",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": "Wii Sports Pack",
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo Switch Joy-Con Grip",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Wii Sports",
+          "type": "game",
+          "platform": "Wii",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -143,22 +131,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "HDMI Cable",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch AC Adapter",
-            "platform": "Switch",
+            "title": "Wii Remote",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -171,8 +145,127 @@
             ]
           },
           {
-            "title": "Nintendo Switch Dock",
-            "platform": "Switch",
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "edition": "Wii Sports Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 23.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d00500bc25723e07e9ecab2e46acfb1cd26e589703cb3825502daac384bfbedb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11344384154",
+      "title": "Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe",
+      "price": "79.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11344384154-console-nintendo-game-cube-silver-argent-grise-pas-de-cables-ni-manette-2-jeux-video-prix-fixe",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console Silver",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart: Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Soulcalibur II",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console Silver",
+            "platform": "GameCube",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -185,34 +278,48 @@
             ]
           },
           {
-            "title": "Nintendo Switch Joy-Con Grip",
-            "platform": "Switch",
+            "title": "Mario Kart: Double Dash!!",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Soulcalibur II",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 79,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 26.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.038
         },
         "evidence": {
           "positive": {
@@ -221,7 +328,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 79,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -229,21 +336,21 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "cca0452bfe5f74da3040bdfc9c6b749794f5b53e4171c29ae294082301d4e9f9"
+      "visualInputFingerprint": "f9da6bd7207077f76cc5665986e551dbd28fdfc33aa9e3fd988997250f55e944"
     },
     {
       "source": "vinted",
-      "listingId": "11343617270",
-      "title": "Console Nintendo Game Cube",
-      "price": "80.00",
+      "listingId": "11344524044",
+      "title": "Joystic per Nintendo game cube",
+      "price": "85.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11343617270-console-nintendo-game-cube",
+      "url": "https://www.vinted.pt/items/11344524044-joystic-per-nintendo-game-cube",
       "components": [
         {
           "label": "Nintendo GameCube Controller",
@@ -256,35 +363,11 @@
           "sourceImageIndexes": [
             0
           ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply and Cables",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
@@ -300,50 +383,26 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply and Cables",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 85,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.67,
+          "bundleUnitPrice": 85,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0375
+          "identifiedValueDensity": 0.0118
         },
         "evidence": {
           "positive": {
@@ -352,9 +411,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
+            "listingWideAskingPrice": 85,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -365,48 +424,24 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "e37d16640ff672aac2e3ad28f9f04e30a9d66f8a699f98828383d33d4d09839d"
+      "visualInputFingerprint": "7894b32122b4d0214407d046ff7d62c2d4e7b25e22f707e889160b28bffdeba9"
     },
     {
       "source": "vinted",
-      "listingId": "11343784305",
-      "title": "Lot Switch Lite Jaune avec étui et jeu",
-      "price": "105.00",
+      "listingId": "11344439009",
+      "title": "Super Mario Sunshine per Nintendo game cube",
+      "price": "100.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11343784305-lot-switch-lite-jaune-avec-etui-et-jeu",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11344439009-super-mario-sunshine-per-nintendo-game-cube",
       "components": [
         {
-          "label": "Nintendo Switch Carrying Case (One Piece theme)",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Lite Yellow",
-          "type": "console",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Game Cartridge",
+          "label": "Super Mario Sunshine",
           "type": "game",
-          "platform": "Switch",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -415,26 +450,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch Carrying Case (One Piece theme)",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Lite Yellow",
-            "platform": "Switch",
+            "title": "Super Mario Sunshine",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -445,36 +466,26 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Nintendo Switch Game Cartridge",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 105,
+        "effectiveListingPrice": 100,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 35,
+          "bundleUnitPrice": 100,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.01
         },
         "evidence": {
           "positive": {
@@ -483,125 +494,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 105,
+            "listingWideAskingPrice": 100,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7ad87bd25ef913a4405e8b24b70183989a349fb2dad1c7199da4b550f718a271"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11343755390",
-      "title": "PS2 hdmi mod + mx4sio + usb c 9v",
-      "price": "130.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11343755390-ps2-hdmi-mod-mx4sio-usb-c-9v",
-      "components": [
-        {
-          "label": "DualShock 2 Controller",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Slim",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "DualShock 2 Controller",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Slim",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 130,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 65,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 130,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "b87c4847ba2a8f48470fa036a5de3bd6e0c1339fc29f6c4762f55efc7596092b"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f78e74dad2ce12a878d816ac1c2943f43fe1caa95c6f45f102132f440d96fc2f"
     }
   ]
 }
