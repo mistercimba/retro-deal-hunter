@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T09:45:07.609Z",
+    "generatedAt": "2026-12-28T13:44:58.670Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
     "cexPagesFetched": 53,
-    "cexExpectedHits": 16617,
-    "cexFetchedHits": 16617,
-    "cexUniqueHits": 16617,
+    "cexExpectedHits": 16618,
+    "cexFetchedHits": 16618,
+    "cexUniqueHits": 16618,
     "cexDuplicateHits": 0,
     "cexTotalRequests": 53,
     "cexPartitionRequests": 36,
@@ -18,8 +18,8 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5103,
-    "cexReferenceCatalogCount": 16536,
+    "cexInStockCount": 5104,
+    "cexReferenceCatalogCount": 16537,
     "cexCategoryStats": [
       {
         "categoryFriendlyName": "Playstation2 Jogos",
@@ -62,9 +62,9 @@
       {
         "categoryFriendlyName": "Switch Jogos",
         "platform": "Switch",
-        "nbHits": 1661,
-        "fetchedHits": 1661,
-        "uniqueHits": 1661,
+        "nbHits": 1662,
+        "fetchedHits": 1662,
+        "uniqueHits": 1662,
         "duplicateHits": 0,
         "firstPageHits": 1000,
         "pagesFetched": 5,
@@ -74,7 +74,7 @@
         "maxPartitionDepth": 2,
         "partitionStrategy": "numeric-range:sellPrice",
         "observedNbHitsMin": 154,
-        "observedNbHitsMax": 1661,
+        "observedNbHitsMax": 1662,
         "complete": true,
         "incompleteReason": null
       },
@@ -346,35 +346,267 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-28T09:45:07.609Z",
-    "cexLocalCatalogGameCount": 16536,
+    "cexLocalCatalogGeneratedAt": "2026-12-28T13:44:58.670Z",
+    "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-28T08:52:02.163Z",
-      "addedOnlineCount": 1,
-      "removedOnlineCount": 0,
+      "previousGeneratedAt": "2026-12-28T09:45:07.609Z",
+      "addedOnlineCount": 11,
+      "removedOnlineCount": 10,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 3,
-      "changedProductCount": 3,
+      "availabilityChangedCount": 214,
+      "changedProductCount": 215,
       "addedOnlineKeys": [
-        "GBC|SGBCG319A"
+        "DS|045496738082",
+        "DS|5030944101858",
+        "N64|045496870461B",
+        "N64|045496870782B",
+        "PS1|SPS1G1280B",
+        "PS1|SPS1G605FAB",
+        "PS2|3546430123652",
+        "PS2|8430613000876",
+        "Switch|4064635420042",
+        "Switch|5021290088214",
+        "Switch|5051892213592"
       ],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "DS|3307210322647",
+        "DS|5030945086048",
+        "PS2|5017783455557",
+        "SNES|009119940399AB",
+        "SNES|083717150107C",
+        "Switch|3760156481739",
+        "Switch|5030942124002",
+        "Switch|5060264372263",
+        "Switch|5060540771766",
+        "Wii U|045496331344"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "GBC|SGBCG319A",
+        "3DS|045496474287",
+        "3DS|045496520137",
+        "3DS|045496521196",
+        "3DS|045496522575",
+        "3DS|045496523961",
+        "3DS|045496528263",
+        "3DS|3391891984874",
+        "3DS|3499550329803",
+        "DS|013388320011",
+        "DS|045496462277",
+        "DS|045496463106",
+        "DS|045496465728",
+        "DS|045496470500",
+        "DS|045496738082",
+        "DS|045496739270",
+        "DS|045496740399",
+        "DS|045496741075",
+        "DS|3307210322647",
+        "DS|3348542202184",
+        "DS|3391891966368",
+        "DS|4005209105712",
+        "DS|4012927083871",
+        "DS|4017244017202",
+        "DS|5030917081590",
+        "DS|5030917095566",
+        "DS|5030936068497",
+        "DS|5030944057056",
+        "DS|5030944101858",
+        "DS|5030945086048",
+        "DS|5603625266834",
+        "N64|045496870461B",
+        "N64|045496870782B",
+        "PS1|SPS1G1201AB",
+        "PS1|SPS1G1280B",
+        "PS1|SPS1G1480AB",
+        "PS1|SPS1G440AB",
+        "PS1|SPS1G605FAB",
+        "PS2|3546430024768",
+        "PS2|3546430105696",
+        "PS2|3546430123652",
+        "PS2|3563650068419",
+        "PS2|3563650103417",
+        "PS2|4005209030458",
+        "PS2|4005209092753",
+        "PS2|4005209121439",
+        "PS2|4012927022559",
+        "PS2|4012927023570",
+        "PS2|4012927121085",
+        "PS2|4012927123218",
+        "PS2|4012927220047",
+        "PS2|5017783455557",
+        "PS2|5021290026070",
+        "PS2|5024866322873",
+        "PS2|5024866328790",
+        "PS2|5024866330076",
+        "PS2|5026555301213",
+        "PS2|5026555305389",
+        "PS2|5026555305402",
+        "PS2|5030917019791",
+        "PS2|5030917022647",
+        "PS2|5030917026300",
+        "PS2|5030917030116",
+        "PS2|5030917040191",
+        "PS2|5030917045677",
+        "PS2|5030917053344",
+        "PS2|5030917061929",
+        "PS2|5030917068102",
+        "PS2|5030932033963",
+        "PS2|5030934044639",
+        "PS2|5030942049190",
+        "PS2|5030944032619",
+        "PS2|5030944040225",
+        "PS2|5030944045350",
+        "PS2|5030944045589",
+        "PS2|5030944046357",
+        "PS2|5030944055090",
+        "PS2|5036675003218",
+        "PS2|5036675005830",
+        "PS2|5036675005922",
+        "PS2|5051272003393",
+        "PS2|5060004762255",
+        "PS2|5060125485255",
+        "PS2|5060138432666",
+        "PS2|5060138439672",
+        "PS2|5603625223875",
+        "PS2|5603625238107",
+        "PS2|711719109617",
+        "PS2|711719127246",
+        "PS2|711719163718",
+        "PS2|711719418924",
+        "PS2|711719606895",
+        "PS2|711719616115",
+        "PS2|711719621959",
+        "PS2|711719637561",
+        "PS2|711719656395",
+        "PS2|711719656814",
+        "PS2|711719688358",
+        "PS2|711719693055",
+        "PS2|711719696049",
+        "PS2|711719744955",
+        "PS2|711719762225",
+        "PS2|711719907329",
+        "PS2|8430613000876",
+        "PS2|8717249595335",
+        "PS2|8717418064884",
+        "PS2|8717418175450",
+        "PS2|8717418185299",
+        "PS2|SLEGPS2S501B",
+        "PS2|SLEGPS2S501C",
+        "SNES|009119940399AB",
+        "SNES|083717150107C",
+        "Switch|0045496420444",
+        "Switch|0045496420925",
+        "Switch|0045496425395",
+        "Switch|0045496429614",
+        "Switch|0045496478766",
         "Switch|0045496510763",
-        "Switch|045496420291"
+        "Switch|0045496511661",
+        "Switch|0045496513238",
+        "Switch|045496420291",
+        "Switch|045496420642",
+        "Switch|045496422479",
+        "Switch|045496422912",
+        "Switch|045496424343",
+        "Switch|045496425685",
+        "Switch|045496426200",
+        "Switch|045496426705",
+        "Switch|045496427160",
+        "Switch|045496429133",
+        "Switch|045496429751",
+        "Switch|045496478483",
+        "Switch|045496511135",
+        "Switch|045496512545",
+        "Switch|045496513023",
+        "Switch|3307216024415",
+        "Switch|3307216144311",
+        "Switch|3307216210344",
+        "Switch|3307216237204",
+        "Switch|3391892007503",
+        "Switch|3391892008906",
+        "Switch|3391892009736",
+        "Switch|3391892036237",
+        "Switch|3391892037180",
+        "Switch|3665962019834",
+        "Switch|3665962020342",
+        "Switch|3700664529431",
+        "Switch|3760156481739",
+        "Switch|3760156484433",
+        "Switch|3760156486789",
+        "Switch|4020628639525",
+        "Switch|4020628712235",
+        "Switch|5016488131773",
+        "Switch|5016488136983",
+        "Switch|5021290088214",
+        "Switch|5026555067720",
+        "Switch|5030942124002",
+        "Switch|5030944123508",
+        "Switch|5035223125358",
+        "Switch|5051892210478",
+        "Switch|5051892213592",
+        "Switch|5051892215206",
+        "Switch|5055277030101",
+        "Switch|5055277031979",
+        "Switch|5055277038879",
+        "Switch|5055277048380",
+        "Switch|5055277054305",
+        "Switch|5056635612045",
+        "Switch|5060264372263",
+        "Switch|5060522098997",
+        "Switch|5060528035514",
+        "Switch|5060540771766",
+        "Switch|5060760880989",
+        "Switch|5060968302146",
+        "Switch|5060997483342",
+        "Switch|5603625369443",
+        "Switch|9120080077578",
+        "Wii U|045496331344",
+        "Wii U|045496331740",
+        "Wii U|045496334567",
+        "Wii U|045496336424",
+        "Wii U|45496332709",
+        "Wii|045496367596",
+        "Wii|045496367CAR",
+        "Wii|045496368098",
+        "Wii|045496368999",
+        "Wii|045496369330",
+        "Wii|04549636WSSR",
+        "Wii|045496400439",
+        "Wii|045496401467",
+        "Wii|045496890117",
+        "Wii|045496900175",
+        "Wii|3307217936809",
+        "Wii|3700515800009",
+        "Wii|4005209102971",
+        "Wii|4005209105255",
+        "Wii|4012927093689",
+        "Wii|4020628507596",
+        "Wii|45496900052",
+        "Wii|5026555043526",
+        "Wii|5030917088124",
+        "Wii|5030930074241",
+        "Wii|5030944109878",
+        "Wii|5051892113922",
+        "Wii|5055277000906",
+        "Wii|5055277008711",
+        "Wii|5055277013661",
+        "Wii|5060004769353",
+        "Wii|5060138442313",
+        "Wii|5603625252875",
+        "Wii|5603625271661",
+        "Wii|5603625287594",
+        "Wii|8717418182540",
+        "Wii|8717418283384",
+        "Wii|SWIISPOE001"
       ]
     },
-    "pricechartingLookups": 5103,
+    "pricechartingLookups": 5104,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3809,
-    "pricechartingLocalMatchCount": 3834,
-    "pricechartingLocalMissCount": 1269,
+    "pricechartingUsableCount": 3806,
+    "pricechartingLocalMatchCount": 3831,
+    "pricechartingLocalMissCount": 1273,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -382,108 +614,35 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93502,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-28T09:41:12.769Z",
-    "buyCount": 1,
+    "fxFetchedAt": "2026-12-28T13:41:09.725Z",
+    "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
     "cexErrorCount": 0,
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 727,
-      "suppressionCount": 99,
-      "suppressedCount": 99,
-      "suppressedNoComparableCount": 98,
-      "suppressedCheaperMarketplaceCount": 1,
+      "observationCount": 669,
+      "suppressionCount": 100,
+      "suppressedCount": 100,
+      "suppressedNoComparableCount": 100,
+      "suppressedCheaperMarketplaceCount": 0,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-28T09:21:44.117Z",
-        "2026-12-28T09:21:46.231Z"
+        "2026-12-28T13:21:33.843Z",
+        "2026-12-28T13:21:35.945Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-28T08:27:09.522Z"
+        "2026-12-28T11:28:22.112Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
     }
   },
   "alerts": [],
-  "opportunities": [
-    {
-      "boxId": "5060138435728",
-      "boxName": "Sonic Riders: Zero Gravity",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 8,
-      "cashPrice": 1.9,
-      "exchangePrice": 3,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Ubbo",
-        "Porto Santa Catarina",
-        "Guimaraes Shopping",
-        "La Vie Funchal",
-        "Avenida Sao Joao Da Madeira",
-        "Braga Parque",
-        "Barra Shopping",
-        "Torres Vedras Arena Shopping",
-        "Telheiras",
-        "Madeira Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138435728",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Sonic Riders: Zero Gravity",
-        "lookupTitle": "Sonic Riders: Zero Gravity",
-        "title": "Sonic Riders: Zero Gravity",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/sonic-riders-zero-gravity",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 18.88,
-        "cibUsd": 18.91,
-        "newUsd": 77.4,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.93502,
-      "looseEur": 17.65,
-      "cibEur": 17.68,
-      "referenceEur": 17.68,
-      "referenceCondition": "CIB",
-      "gapEur": 9.68,
-      "discountPct": 54.8,
-      "looseGapEur": 9.65,
-      "looseDiscountPct": 54.7,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 10,
-      "marketplaceMedian": 10,
-      "marketplaceP25": 10,
-      "priceChartingVsMarketRatio": 1.77,
-      "marketReferenceConfidence": "observed",
-      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
-      "marketplaceCoverageStatus": "verified",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": false,
-      "marketplaceActionable": true,
-      "comparableListingIds": [
-        "11341163442"
-      ],
-      "cheaperComparableListings": []
-    }
-  ],
+  "opportunities": [],
   "topDiscrepancies": [
     {
       "boxId": "SLEGPS2S997B",
@@ -1396,9 +1555,9 @@
         "Disponível online"
       ],
       "stores": [
+        "Braga Parque",
         "Glicínias Plaza",
-        "Torres Vedras Arena Shopping",
-        "Braga Parque"
+        "Torres Vedras Arena Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -2367,10 +2526,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
         "Forum Montijo",
-        "Almada Forum"
+        "Avenida Sao Joao Da Madeira",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -2497,7 +2655,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Avenida Sao Joao Da Madeira"
+        "Avenida Sao Joao Da Madeira",
+        "Alegro Sintra"
       ],
       "online": true,
       "inStore": true,
@@ -6924,6 +7083,7 @@
         "Disponível online"
       ],
       "stores": [
+        "Braga Avenida Central",
         "Glicínias Plaza",
         "Aqua Portimao Shopping Centre",
         "Forum Madeira",
@@ -6931,8 +7091,7 @@
         "Almada Forum",
         "Alegro Sintra",
         "Estacao Viana",
-        "Vila Nova de Gaia Republica",
-        "Braga Avenida Central"
+        "Vila Nova de Gaia Republica"
       ],
       "online": true,
       "inStore": true,
@@ -7326,6 +7485,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5603625223875",
+      "boxName": "Carteiro Paulo",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5043211850051",
       "boxName": "Franklin - Uma Surpresa de Aniversario",
       "platform": "PS2"
@@ -7403,11 +7567,6 @@
     {
       "boxId": "5030930042998",
       "boxName": "Tiger Woods PGA Tour 2005",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3563650068419",
-      "boxName": "Roland Garros French Open 2002",
       "platform": "PS2"
     },
     {
@@ -7553,11 +7712,6 @@
     {
       "boxId": "5603625228641",
       "boxName": "Jumper",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625223875",
-      "boxName": "Carteiro Paulo",
       "platform": "PS2"
     },
     {
@@ -7723,6 +7877,11 @@
     {
       "boxId": "3563650096146",
       "boxName": "NGT - Next Generation Tennis 2003",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3563650068419",
+      "boxName": "Roland Garros French Open 2002",
       "platform": "PS2"
     },
     {
@@ -7951,11 +8110,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030917030116",
-      "boxName": "Tony Hawks - American Wasteland",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5603625232679",
       "boxName": "Guitar Hero Aerosmith (Solo Jogos)",
       "platform": "PS2"
@@ -8003,6 +8157,11 @@
     {
       "boxId": "5030946054985",
       "boxName": "Uefa Champions League 2006-07",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030917030116",
+      "boxName": "Tony Hawks - American Wasteland",
       "platform": "PS2"
     },
     {
@@ -8681,6 +8840,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "8430613000876",
+      "boxName": "Torrente The Protector 3",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5060050940904",
       "boxName": "KOF - Maximum Impact",
       "platform": "PS2"
@@ -9216,6 +9380,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "5051892213592",
+      "boxName": "Rocket League",
+      "platform": "Switch"
+    },
+    {
       "boxId": "3391891998635",
       "boxName": "One Piece: Pirate Warriors 3",
       "platform": "Switch"
@@ -9473,16 +9642,6 @@
     {
       "boxId": "4020628694920",
       "boxName": "Big Rumble Boxing - Creed Champions",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4012927087121",
-      "boxName": "Metal Gear Solid: Master Collection Vol. 2",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4012927086650",
-      "boxName": "Suikoden 1 & 2 HD Remaster",
       "platform": "Switch"
     }
   ],
@@ -10205,7 +10364,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Avenida Sao Joao Da Madeira"
+        "Avenida Sao Joao Da Madeira",
+        "Alegro Sintra"
       ],
       "online": true,
       "inStore": true,
@@ -11282,32 +11442,21 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 9.9,
-      "marketplaceMedian": 9.9,
-      "marketplaceP25": 9.9,
-      "priceChartingVsMarketRatio": 2.82,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11341263760"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11341263760",
-          "title": "inazuma eleven strikers nintendo wii",
-          "price": 9.9,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11341263760-inazuma-eleven-strikers-nintendo-wii"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "045496401047",
@@ -12346,6 +12495,78 @@
       "cheaperComparableListings": []
     },
     {
+      "boxId": "5060138435728",
+      "boxName": "Sonic Riders: Zero Gravity",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 8,
+      "cashPrice": 1.9,
+      "exchangePrice": 3,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Ubbo",
+        "Porto Santa Catarina",
+        "Guimaraes Shopping",
+        "La Vie Funchal",
+        "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
+        "Barra Shopping",
+        "Torres Vedras Arena Shopping",
+        "Telheiras",
+        "Madeira Shopping"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138435728",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Sonic Riders: Zero Gravity",
+        "lookupTitle": "Sonic Riders: Zero Gravity",
+        "title": "Sonic Riders: Zero Gravity",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/sonic-riders-zero-gravity",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 18.88,
+        "cibUsd": 18.91,
+        "newUsd": 77.4,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.93502,
+      "looseEur": 17.65,
+      "cibEur": 17.68,
+      "referenceEur": 17.68,
+      "referenceCondition": "CIB",
+      "gapEur": 9.68,
+      "discountPct": 54.8,
+      "looseGapEur": 9.65,
+      "looseDiscountPct": 54.7,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
       "boxId": "093155130388",
       "boxName": "Star Trek - Conquest",
       "platform": "PS2",
@@ -13134,9 +13355,9 @@
         "Disponível online"
       ],
       "stores": [
+        "Braga Parque",
         "Glicínias Plaza",
-        "Torres Vedras Arena Shopping",
-        "Braga Parque"
+        "Torres Vedras Arena Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -13785,10 +14006,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
         "Forum Montijo",
-        "Almada Forum"
+        "Avenida Sao Joao Da Madeira",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -15932,18 +16152,5 @@
       "cheaperComparableListings": []
     }
   ],
-  "marketplaceAlternatives": [
-    {
-      "cexBoxId": "045496363796",
-      "cexTarget": "Inazuma Eleven Strikers",
-      "platform": "Wii",
-      "cexPrice": 12,
-      "source": "vinted",
-      "id": "11341263760",
-      "title": "inazuma eleven strikers nintendo wii",
-      "price": 9.9,
-      "currency": "EUR",
-      "url": "https://www.vinted.pt/items/11341263760-inazuma-eleven-strikers-nintendo-wii"
-    }
-  ]
+  "marketplaceAlternatives": []
 }
