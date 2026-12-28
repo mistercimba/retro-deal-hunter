@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T16:24:45.756Z",
-    "sourceReviewGeneratedAt": "2026-12-28T16:23:25.392Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T16:21:32.254Z",
+    "generatedAt": "2026-12-28T17:24:10.031Z",
+    "sourceReviewGeneratedAt": "2026-12-28T17:23:30.177Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T17:21:33.389Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 16,
-    "visualInputCount": 16,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 17,
+    "visualInputCount": 18,
     "enabled": true,
-    "eligibleCount": 16,
+    "eligibleCount": 18,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 15,
+      "gamecube": 3,
+      "ps1-ps2": 2,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 3,
+      "ps1-ps2": 2,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 10,
+      "bundle": 12,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 10,
+    "deferredByBudget": 12,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,89 +56,141 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 3,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 4,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11346134610",
-      "title": "Training pack Wii Fit",
-      "price": "3.00",
+      "listingId": "11218408192",
+      "title": "Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor)",
+      "price": "29.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11346134610-training-pack-wii-fit",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11218408192-lot-3-jeux-nintendo-gamecube-pal-fr-star-wars-nfs-underground-2-medal-of-honor",
       "components": [
         {
-          "label": "Wii Fit Training Pack",
-          "type": "accessory",
-          "platform": "Wii",
+          "label": "Medal of Honor: En Première Ligne",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "label": "Need for Speed Underground 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Star Wars Rogue Squadron III: Rebel Strike",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Fit Training Pack",
-            "platform": "Wii",
+            "title": "Medal of Honor: En Première Ligne",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "title": "Need for Speed Underground 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Star Wars Rogue Squadron III: Rebel Strike",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3,
+        "effectiveListingPrice": 29,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 9.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.1034
         },
         "evidence": {
           "positive": {
@@ -147,117 +199,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
+            "listingWideAskingPrice": 29,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "1cb0049f207a9155e3cec01f0c6c42e96875e5ccff10c12d1a6c38ffe738466f"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "66a3763000c6c74b936f666c5cc208c24620b7ac80b2b3ee65e04b7d3f78c9ce"
     },
     {
       "source": "vinted",
-      "listingId": "11346101246",
-      "title": "Training pack Wii Fit",
-      "price": "3.00",
+      "listingId": "11347304010",
+      "title": "Pack Console Nintendo GameCube Pearl White (Blanche) Super Smash Bros Melee 3 manettes",
+      "price": "110.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11346101246-training-pack-wii-fit",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11347304010-pack-console-nintendo-gamecube-pearl-white-blanche-super-smash-bros-melee-3-manettes",
       "components": [
         {
-          "label": "Wii Fit Training Pack",
+          "label": "Nintendo GameCube Controller",
           "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Wii Fit Training Pack",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ffffe570c37c12b3fb4bfdd67391d558f79bc0747d890fac98c15917dc4f48b6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11300453762",
-      "title": "Lot accessoires Nintendo Wii (alimentation, barre capteur et supports)",
-      "price": "14.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11300453762-lot-accessoires-nintendo-wii-alimentation-barre-capteur-et-supports",
-      "components": [
-        {
-          "label": "Nintendo Wii Console Stand",
-          "type": "accessory",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -267,11 +231,23 @@
           ]
         },
         {
-          "label": "Nintendo Wii Power Supply",
+          "label": "Third Party GameCube Controller",
           "type": "accessory",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Pearl White",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -279,12 +255,12 @@
           ]
         },
         {
-          "label": "Nintendo Wii Sensor Bar",
-          "type": "accessory",
-          "platform": "Wii",
+          "label": "Super Smash Bros. Melee",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -297,8 +273,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Wii Console Stand",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -311,8 +287,23 @@
             ]
           },
           {
-            "title": "Nintendo Wii Power Supply",
-            "platform": "Wii",
+            "title": "Third Party GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Pearl White",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -325,43 +316,43 @@
             ]
           },
           {
-            "title": "Nintendo Wii Sensor Bar",
-            "platform": "Wii",
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14,
+        "effectiveListingPrice": 110,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.67,
+          "bundleUnitPrice": 27.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2143
+          "identifiedValueDensity": 0.0364
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -369,26 +360,26 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "3da06867f52c4a941d6ebb1868cf52b4a0604697155e37654ed37828f9c859a2"
+      "visualInputFingerprint": "e80b30f3c09475a6a9568b83627a82842c4646e7e7e423f7239f149115979346"
     },
     {
       "source": "vinted",
-      "listingId": "11346069743",
-      "title": "Pack console Wii black Mario kart Wii complète",
-      "price": "65.00",
+      "listingId": "11345322323",
+      "title": "bundle completo di Nintendo DS Lite nero",
+      "price": "155.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11346069743-pack-console-wii-black-mario-kart-wii-complete",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11345322323-bundle-completo-di-nintendo-ds-lite-nero",
       "components": [
         {
-          "label": "Wii Remote and Nunchuk controllers",
+          "label": "R4 Revolution for DS",
           "type": "accessory",
-          "platform": "Wii",
+          "platform": "DS",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -398,35 +389,11 @@
           ]
         },
         {
-          "label": "Wii Wheel",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console Black",
+          "label": "Nintendo DS Lite",
           "type": "console",
-          "platform": "Wii",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart Wii",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -440,8 +407,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Remote and Nunchuk controllers",
-            "platform": "Wii",
+            "title": "R4 Revolution for DS",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -454,36 +421,321 @@
             ]
           },
           {
-            "title": "Wii Wheel",
-            "platform": "Wii",
+            "title": "Nintendo DS Lite",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 155,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 77.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0129
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 155,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "35893dfe6d8542eafece32609a64541b9774ed95f3c2ed039d72746e36a80cad"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11346625591",
+      "title": "Time Crisis II ps2",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11346625591-time-crisis-ii-ps2",
+      "components": [
+        {
+          "label": "Time Crisis II",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Time Crisis II",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.04
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "cde013fcd6f981aa4c5f7cddc7cc395e0bf71d004f32c2e22c199cd84a49aecf"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11346610574",
+      "title": "Toy Story 3 ps2",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11346610574-toy-story-3-ps2",
+      "components": [
+        {
+          "label": "Toy Story 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Toy Story 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.04
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "92f468004b24ef6b8124bddeb7e877e97ef3c51235d8739d87fd492fdbaccd5a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11347154085",
+      "title": "Game cube avec le jeu dej jam",
+      "price": "120.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11347154085-game-cube-avec-le-jeu-dej-jam",
+      "components": [
+        {
+          "label": "Nintendo GameCube AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo Wii Console Black",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Mario Kart Wii",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Power Supply",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -503,22 +755,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 120,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16.25,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0615
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 120,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -526,12 +778,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "e027c372ad3df280d7356c68592d5407a443446b85bac262971bf2e7c9df33f1"
+      "visualInputFingerprint": "01b1927ed4dff5c181024d5b5afaebb736386151292d79a047c51620a534db76"
     }
   ]
 }

@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-28T16:25:00.017Z
+Generated: 2026-12-28T17:24:22.980Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Queue selection: eligible 14; selected 14; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -653,9 +653,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1607
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1608
 - **Known timing timelines (historical + rigorous):** 1209
 - **Excluded pre-deploy timing timelines:** 114
 - **Unique post-deploy instrumented timelines:** 1095
@@ -675,11 +675,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 14
+- **selected_total:** 14
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 3
-- **fresh_unattempted_selected:** 3
+- **fresh_unattempted_total:** 9
+- **fresh_unattempted_selected:** 9
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -696,17 +696,17 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 3
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 0.6667
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.3571
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 6 | 0 | 0 | 0.06 | 0.06 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 14 | 0 | 0 | 0 | 0.01 |
+| queue_to_first_valuation_attempt | 14 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 131 | 6.08 | 36.17 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1095 | 6.13 | 76.94 | 1293.11 | 2444.9 |

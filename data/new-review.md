@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T16:23:25.392Z
+Generated: 2026-12-28T17:23:30.177Z
 Detail provider: direct-browser
-New candidates received: 167
+New candidates received: 152
 Carried from previous queue: 299
-Review queue considered: 466
-Uncached candidates before retention: 462
+Review queue considered: 451
+Uncached candidates before retention: 447
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 162 (0 stale + 162 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 147 (0 stale + 147 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) | 29.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) - Vends un lot de 3 jeux vidéo pour Nintendo GameCube en version originale PAL française (boîtes noires d'origine). … | — | [Open on Vinted](https://www.vinted.pt/items/11218408192-lot-3-jeux-nintendo-gamecube-pal-fr-star-wars-nfs-underground-2-medal-of-honor) |
 
 ## Deferred
 
-- Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,14 +324,11 @@ No queued candidates have item details available yet.
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Joystic per Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot jeux game cube — Vinted public item returned HTTP 404; removed from persistent queue
+- Pack Console Nintendo GameCube Pearl White (Blanche) Super Smash Bros Melee 3 manettes — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 4 accessoires Wii - raquette tennis . gants box . club golf . batte baseball — Obvious non-game/accessory/packaging listing
-- Lot accessoires Nintendo Wii (alimentation, barre capteur et supports) — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch Hori — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch Zelda Originale — Obvious non-game/accessory/packaging listing
+- Pack de 5 Soportes para Juegos Nintendo Switch – Diseño Retro de Cartucho NES — Obvious non-game/accessory/packaging listing
+- Custodia semirigida switch 2 — Obvious non-game/accessory/packaging listing
+- Accessoires Switch — Obvious non-game/accessory/packaging listing
+- Custodia rigida switch 2 — Obvious non-game/accessory/packaging listing
