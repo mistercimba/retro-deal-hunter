@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-28T20:21:00.974Z
+Generated: 2026-12-28T21:45:05.949Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-28T20:20:59.307Z
+Catalog: 2026-12-28T21:45:04.806Z
 Bootstrap: no
-Current online: 5117
+Current online: 5127
 Tracked products: 16543
-Events: 16
+Events: 12
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 7 |
-| OUT_OF_STOCK | 9 |
+| RESTOCK | 11 |
+| OUT_OF_STOCK | 1 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,20 +25,16 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | Yo-Kai Watch Blasters: White Dog Squad | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496477622) |
-| OUT_OF_STOCK | Winx Club: Quest For the Codex | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927081983) |
-| RESTOCK | Bomberland Land Touch 2 | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060102950967) |
-| RESTOCK | Hello Kitty Loving Life | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060102952657) |
-| RESTOCK | Discworld Noir, + Manual, Caixa | PS1 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G1280AB) |
-| OUT_OF_STOCK | Pro Evolution Soccer 2014 | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927124901) |
-| OUT_OF_STOCK | Super Mario All Stars, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496330347C) |
-| OUT_OF_STOCK | F Zero, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496830021C) |
-| OUT_OF_STOCK | NBA Jam: Tournament Edition, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3455196201224C) |
-| RESTOCK | Grand Theft Auto: The Trilogy - Definitive Edition | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496429065) |
-| OUT_OF_STOCK | Agatha Christie Hercule Poirot The London Case | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3701529509971) |
-| OUT_OF_STOCK | Kingdom Hearts: Melody of Memory | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5021290088214) |
-| OUT_OF_STOCK | Harvest Moon: The Winds of Anthos | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060997482277) |
-| RESTOCK | Golazo 2 | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8437024411376) |
-| OUT_OF_STOCK | Spider-Man Friend Or Foe | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917046940) |
-| RESTOCK | Happy Feet | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5037930150081) |
+| RESTOCK | Beat City | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209132923) |
+| RESTOCK | Mario Kart Double Dash | GameCube | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496393052) |
+| RESTOCK | Mario Power Tennis | GameCube | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496962036) |
+| RESTOCK | Donkey Kong Country, Sem Caixa | GBA | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SNINGBAG026C) |
+| RESTOCK | Star Wars Episode 1 Racer, Sem Caixa | GBC | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG369C) |
+| OUT_OF_STOCK | Rayman 2: The Great Escape, + Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G322AB) |
+| RESTOCK | ATV Quad Power Racing 2 | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3455192330218) |
+| RESTOCK | Starsky And Hutch | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5017783455557) |
+| RESTOCK | Tony Hawk's Downhill Jam | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917044182) |
+| RESTOCK | Instant Sports Paradise | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3700664529172) |
+| RESTOCK | Rumble Fish 2, The | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=7350002931509) |
+| RESTOCK | Punch Out | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496901493) |
 

@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-28T20:21:00.974Z",
-    "catalogGeneratedAt": "2026-12-28T20:20:59.307Z",
+    "generatedAt": "2026-12-28T21:45:05.949Z",
+    "catalogGeneratedAt": "2026-12-28T21:45:04.806Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5117,
+    "currentOnlineCount": 5127,
     "trackedProductCount": 16543,
-    "eventCount": 16,
+    "eventCount": 12,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 7,
-      "OUT_OF_STOCK": 9,
+      "RESTOCK": 11,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,163 +24,123 @@
   "events": [
     {
       "type": "RESTOCK",
-      "key": "3DS|045496477622",
-      "at": "2026-12-28T20:21:00.974Z",
+      "key": "DS|4005209132923",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496477622",
-      "boxName": "Yo-Kai Watch Blasters: White Dog Squad",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496477622"
+      "platform": "DS",
+      "boxId": "4005209132923",
+      "boxName": "Beat City",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209132923"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|045496393052",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "045496393052",
+      "boxName": "Mario Kart Double Dash",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496393052"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|045496962036",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "045496962036",
+      "boxName": "Mario Power Tennis",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496962036"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GBA|SNINGBAG026C",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBA",
+      "boxId": "SNINGBAG026C",
+      "boxName": "Donkey Kong Country, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG026C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GBC|SGBCG369C",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG369C",
+      "boxName": "Star Wars Episode 1 Racer, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG369C"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|4012927081983",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4012927081983",
-      "boxName": "Winx Club: Quest For the Codex",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081983"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|5060102950967",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5060102950967",
-      "boxName": "Bomberland Land Touch 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102950967"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|5060102952657",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5060102952657",
-      "boxName": "Hello Kitty Loving Life",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952657"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1280AB",
-      "at": "2026-12-28T20:21:00.974Z",
+      "key": "PS1|SPS1G322AB",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G1280AB",
-      "boxName": "Discworld Noir, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1280AB"
+      "boxId": "SPS1G322AB",
+      "boxName": "Rayman 2: The Great Escape, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G322AB"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|4012927124901",
-      "at": "2026-12-28T20:21:00.974Z",
+      "type": "RESTOCK",
+      "key": "PS2|3455192330218",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "4012927124901",
-      "boxName": "Pro Evolution Soccer 2014",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927124901"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "SNES|045496330347C",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "045496330347C",
-      "boxName": "Super Mario All Stars, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496330347C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "SNES|045496830021C",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "045496830021C",
-      "boxName": "F Zero, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830021C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "SNES|3455196201224C",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "3455196201224C",
-      "boxName": "NBA Jam: Tournament Edition, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3455196201224C"
+      "boxId": "3455192330218",
+      "boxName": "ATV Quad Power Racing 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3455192330218"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|045496429065",
-      "at": "2026-12-28T20:21:00.974Z",
+      "key": "PS2|5017783455557",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "045496429065",
-      "boxName": "Grand Theft Auto: The Trilogy - Definitive Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429065"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3701529509971",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3701529509971",
-      "boxName": "Agatha Christie Hercule Poirot The London Case",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529509971"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5021290088214",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5021290088214",
-      "boxName": "Kingdom Hearts: Melody of Memory",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290088214"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5060997482277",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060997482277",
-      "boxName": "Harvest Moon: The Winds of Anthos",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060997482277"
+      "platform": "PS2",
+      "boxId": "5017783455557",
+      "boxName": "Starsky And Hutch",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5017783455557"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|8437024411376",
-      "at": "2026-12-28T20:21:00.974Z",
+      "key": "PS2|5030917044182",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "8437024411376",
-      "boxName": "Golazo 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8437024411376"
+      "platform": "PS2",
+      "boxId": "5030917044182",
+      "boxName": "Tony Hawk's Downhill Jam",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917044182"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5030917046940",
-      "at": "2026-12-28T20:21:00.974Z",
+      "type": "RESTOCK",
+      "key": "Switch|3700664529172",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3700664529172",
+      "boxName": "Instant Sports Paradise",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700664529172"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|7350002931509",
+      "at": "2026-12-28T21:45:05.949Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "7350002931509",
+      "boxName": "Rumble Fish 2, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=7350002931509"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|045496901493",
+      "at": "2026-12-28T21:45:05.949Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "5030917046940",
-      "boxName": "Spider-Man Friend Or Foe",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917046940"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Wii|5037930150081",
-      "at": "2026-12-28T20:21:00.974Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5037930150081",
-      "boxName": "Happy Feet",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930150081"
+      "boxId": "045496901493",
+      "boxName": "Punch Out",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496901493"
     }
   ]
 }
