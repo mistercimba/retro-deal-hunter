@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T05:44:59.673Z",
+  "generatedAt": "2026-12-28T08:52:02.163Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -479704,11 +479704,10 @@
       "sellPrice": 45,
       "cashPrice": 20,
       "exchangePrice": 26,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Torres Vedras Arena Shopping"
@@ -734927,25 +734926,23 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-28T01:45:05.093Z",
+    "previousGeneratedAt": "2026-12-28T05:44:59.673Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 5,
-    "changedProductCount": 5,
+    "availabilityChangedCount": 1,
+    "changedProductCount": 1,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|4005209062558"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "GameCube|SLEGGCS157B",
-      "PS2|711719247623",
-      "Switch|045496479428",
-      "Wii|5030917082672GO",
-      "Wii|5030917088124"
+      "PS2|4005209062558"
     ]
   }
 }
