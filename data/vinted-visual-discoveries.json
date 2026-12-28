@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T10:24:57.703Z",
-    "sourceReviewGeneratedAt": "2026-12-28T10:23:34.104Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T10:21:32.829Z",
+    "generatedAt": "2026-12-28T11:24:35.755Z",
+    "sourceReviewGeneratedAt": "2026-12-28T11:23:11.810Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T11:21:23.723Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 128,
-    "visualInputCount": 129,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 156,
+    "visualInputCount": 156,
     "enabled": true,
-    "eligibleCount": 129,
+    "eligibleCount": 156,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 17,
-      "ps1-ps2": 103,
+      "gamecube": 25,
+      "ps1-ps2": 122,
       "bundle": 9,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 2,
+      "gamecube": 1,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 14,
-      "ps1-ps2": 101,
+      "gamecube": 24,
+      "ps1-ps2": 118,
       "bundle": 8,
       "other": 0
     },
-    "completedCount": 0,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 123,
+    "deferredByBudget": 150,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,28 +55,392 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 3,
-      "fallbackTransientRetries": 0,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 1,
       "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 2
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11263142875",
+      "title": "Heavy Fire Afghanistan Nintendo Wii pack Bigben neuf",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11263142875",
+      "components": [
+        {
+          "label": "Heavy Fire Afghanistan Bigben Gun Peripheral",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": "Bigben pack",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Heavy Fire Afghanistan",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Heavy Fire Afghanistan Bigben Gun Peripheral",
+            "platform": "Wii",
+            "edition": "Bigben pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Heavy Fire Afghanistan",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.08
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1d1b214f3ecff4ac29ec868c52a817e07f00fe8766971e6b46f5261582294acf"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11342026149",
+      "title": "Sony PlayStation 2 Slim (PS2) Bundle + DualShock 2 & 4 Buzz! Controllers Beschrijving",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11342026149-sony-playstation-2-slim-ps2-bundle-dualshock-2-4-buzz-controllers-beschrijving",
+      "components": [
+        {
+          "label": "Buzz! Controllers",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PS2 Slim AC Adapter and Power Cords",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sony PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Buzz! Controllers",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PS2 Slim AC Adapter and Power Cords",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sony PlayStation 2 Slim",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 16.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.06
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "7470fe6c82cbc68d3221cbbd3c25f2802ee36d27afe709ffbf3dbf9a03df35bf"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11342023761",
+      "title": "PlayStation 1 lot.",
+      "price": "55.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11342023761-playstation-1-lot",
+      "components": [
+        {
+          "label": "Memory Card",
+          "type": "accessory",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 1",
+          "type": "console",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Moto Racer",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Memory Card",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 1",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Moto Racer",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0545
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6aefbd3b0ca81daca71b889fbbea9f305b21e6798ca373246b2834e1ea120a39"
+    }
+  ]
 }
