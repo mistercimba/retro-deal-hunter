@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-28T14:23:13.530Z
+Generated: 2026-12-28T15:22:58.311Z
 Detail provider: direct-browser
-New candidates received: 155
+New candidates received: 146
 Carried from previous queue: 299
-Review queue considered: 454
-Uncached candidates before retention: 447
+Review queue considered: 445
+Uncached candidates before retention: 439
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 147 (0 stale + 147 over capacity)
+Evicted by queue retention: 139 (0 stale + 139 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 7
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) | 12.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2003 et NHL 2003 jeux gamecube (PAL et complets) - Achetable à l’unité En très bonne état Livraison rapide | — | [Open on Vinted](https://www.vinted.pt/items/11321182168-fifa-2003-et-nhl-2003-jeux-gamecube-pal-et-complets) |
+| GameCube | Lot de 3 jeux de Nintendo GameCube | 12.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 3 jeux de Nintendo GameCube - Shrek 2 Le monde de Némo Chicken little | — | [Open on Vinted](https://www.vinted.pt/items/11295708470-lot-de-3-jeux-de-nintendo-gamecube) |
 
 ## Deferred
 
-- Lot de 3 jeux de Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,16 +321,16 @@ Terminal detail failures evicted: 0
 - X-Men Next Dimension Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 Hoodlum Havoc - Jeu Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mando Gamecube Original Color Negro/Buen Estado — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Joystic per Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accesorios de wii — Obvious non-game/accessory/packaging listing
-- Support switch — Obvious non-game/accessory/packaging listing
-- Accessoires nintendo switch — Obvious non-game/accessory/packaging listing
-- Support joy-con switch 1 — Obvious non-game/accessory/packaging listing
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo Switch di Animal crossing — Obvious non-game/accessory/packaging listing
-- Support Nintendo switch — Obvious non-game/accessory/packaging listing
+- Lot accessoires switch — Obvious non-game/accessory/packaging listing
+- Accessoire Wii — Obvious non-game/accessory/packaging listing
+- Custodia nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia Animal Crossing Nintendo Switch — Obvious non-game/accessory/packaging listing
+- support recharge switch — Obvious non-game/accessory/packaging listing
+- custodia per Nintendo switch — Obvious non-game/accessory/packaging listing

@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T14:24:11.238Z",
-    "sourceReviewGeneratedAt": "2026-12-28T14:23:13.530Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T14:21:31.914Z",
+    "generatedAt": "2026-12-28T15:24:29.450Z",
+    "sourceReviewGeneratedAt": "2026-12-28T15:22:58.311Z",
+    "sourceCandidatesGeneratedAt": "2026-12-28T15:21:27.778Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 12,
-    "visualInputCount": 13,
+    "freshCandidateInputCount": 24,
+    "visualInputCount": 25,
     "enabled": true,
-    "eligibleCount": 13,
+    "eligibleCount": 25,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 0,
-      "bundle": 9,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 22,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 0,
-      "bundle": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 7,
+      "bundle": 19,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 7,
+    "deferredByBudget": 19,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,23 +73,23 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 2
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11344336819",
-      "title": "Consola Wii Sports Pack RVL 001",
-      "price": "70.00",
+      "listingId": "11345086933",
+      "title": "Nintendo Wii Negra Wii Fit Plus Pack original con Balance Board y caja – Como nueva",
+      "price": "109.95",
       "currency": "EUR",
       "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11344336819-consola-wii-sports-pack-rvl-001",
+      "url": "https://www.vinted.pt/items/11345086933-nintendo-wii-negra-wii-fit-plus-pack-original-con-balance-board-y-caja-como-nueva",
       "components": [
         {
-          "label": "Wii Remote",
+          "label": "Wii Balance Board",
           "type": "accessory",
           "platform": "Wii",
           "edition": null,
@@ -101,24 +101,24 @@
           ]
         },
         {
-          "label": "Nintendo Wii Console",
+          "label": "Nintendo Wii Console Black Wii Fit Plus Pack",
           "type": "console",
           "platform": "Wii",
-          "edition": "Wii Sports Pack",
-          "region": "PAL",
-          "confidence": 0.98,
+          "edition": "Wii Fit Plus Pack",
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Wii Sports",
+          "label": "Wii Fit Plus",
           "type": "game",
           "platform": "Wii",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -131,7 +131,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Remote",
+            "title": "Wii Balance Board",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -145,29 +145,29 @@
             ]
           },
           {
-            "title": "Nintendo Wii Console",
+            "title": "Nintendo Wii Console Black Wii Fit Plus Pack",
             "platform": "Wii",
-            "edition": "Wii Sports Pack",
+            "edition": "Wii Fit Plus Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Wii Sports",
+            "title": "Wii Fit Plus",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -181,13 +181,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 109.95,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 23.33,
+          "bundleUnitPrice": 36.65,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0429
+          "identifiedValueDensity": 0.0273
         },
         "evidence": {
           "positive": {
@@ -196,7 +196,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 109.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -209,148 +209,16 @@
         "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "d00500bc25723e07e9ecab2e46acfb1cd26e589703cb3825502daac384bfbedb"
+      "visualInputFingerprint": "2330d6969eefffcd9d6df0adaed3c8216cc63f0c61d28d5eb492db697269766e"
     },
     {
       "source": "vinted",
-      "listingId": "11344384154",
-      "title": "Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe",
-      "price": "79.00",
+      "listingId": "11345373787",
+      "title": "Mando Gamecube Original Color Negro/Buen Estado",
+      "price": "20.99",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11344384154-console-nintendo-game-cube-silver-argent-grise-pas-de-cables-ni-manette-2-jeux-video-prix-fixe",
-      "components": [
-        {
-          "label": "Nintendo GameCube Console Silver",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Silver",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart: Double Dash!!",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Soulcalibur II",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console Silver",
-            "platform": "GameCube",
-            "edition": "Silver",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart: Double Dash!!",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Soulcalibur II",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 79,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 26.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.038
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 79,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "f9da6bd7207077f76cc5665986e551dbd28fdfc33aa9e3fd988997250f55e944"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11344524044",
-      "title": "Joystic per Nintendo game cube",
-      "price": "85.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11344524044-joystic-per-nintendo-game-cube",
+      "url": "https://www.vinted.pt/items/11345373787-mando-gamecube-original-color-negrobuen-estado",
       "components": [
         {
           "label": "Nintendo GameCube Controller",
@@ -358,7 +226,7 @@
           "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -378,7 +246,7 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -396,13 +264,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 85,
+        "effectiveListingPrice": 20.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 85,
+          "bundleUnitPrice": 20.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0118
+          "identifiedValueDensity": 0.0476
         },
         "evidence": {
           "positive": {
@@ -411,7 +279,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 85,
+            "listingWideAskingPrice": 20.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -424,85 +292,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "7894b32122b4d0214407d046ff7d62c2d4e7b25e22f707e889160b28bffdeba9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11344439009",
-      "title": "Super Mario Sunshine per Nintendo game cube",
-      "price": "100.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11344439009-super-mario-sunshine-per-nintendo-game-cube",
-      "components": [
-        {
-          "label": "Super Mario Sunshine",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Mario Sunshine",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 100,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 100,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.01
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f78e74dad2ce12a878d816ac1c2943f43fe1caa95c6f45f102132f440d96fc2f"
+      "visualInputFingerprint": "82f6abb98fae30749549504c0c49d88f5400bf498c224c64bd444708312ab815"
     }
   ]
 }

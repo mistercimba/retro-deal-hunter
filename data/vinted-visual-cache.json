@@ -1,6 +1,99 @@
 {
   "version": 1,
   "entries": {
+    "50d68a69be2b03db1851ee2296fdce2882750cc4dc3d9fdfd604149c307a1539": {
+      "createdAt": "2026-12-28T15:24:29.425Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii Console Black Wii Fit Plus Pack",
+          "platform": "Wii",
+          "edition": "Wii Fit Plus Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Wii Balance Board",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Wii Fit Plus",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "672ad806575531db1cfe2ab2120d65f6c756a70ead8bb037018aa861f7491662": {
+      "createdAt": "2026-12-28T15:24:21.558Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Controller",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "f7485ca3891a55dd6f92e2263001e473a4a44cee722cefc79bc334e55f88a844": {
+      "createdAt": "2026-12-28T15:24:12.052Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "SNES Console Styrofoam Inserts",
+          "platform": "SNES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ]
+    },
     "9f13e1da0df6fa1976d4eaa763dfc0b06ec1c1bedbbbb1065f6a893a4a18ef4a": {
       "createdAt": "2026-12-28T14:24:11.213Z",
       "model": "gemini-3.5-flash-lite",
@@ -85345,70 +85438,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "8cfd70711292fc2141d40f3e62f59d818058dbf5b79f59905bc4c8e70db03730": {
-      "createdAt": "2026-12-07T10:23:32.606Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "The Legend of Zelda Ocarina of Time Pre-order Bonus",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9ace9fa93becff745248340ef0be15bf2b42ac20de2f4bc576ab98cab25cfb12": {
-      "createdAt": "2026-12-07T08:24:35.019Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Twilight Princess",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "0650394f4f3a74923d8a050243258e254e394e0afb182f540658758d4c8dd9eb": {
-      "createdAt": "2026-12-07T08:24:28.847Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "packaging-only",
-          "label": "Lote portadas y contraportadas PlayStation",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-28T14:24:11.213Z"
+  "updatedAt": "2026-12-28T15:24:29.425Z"
 }
