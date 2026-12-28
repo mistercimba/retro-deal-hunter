@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T08:27:09.522Z",
+    "generatedAt": "2026-12-28T11:28:22.112Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 201,
+    "feedbackSuppressedCount": 181,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 65,
-      "terminal-card:unsupported-platform": 120,
-      "terminal-card:per-item-catalogue": 14,
-      "terminal-card:wanted-only": 2
+      "terminal-card:standalone-accessory": 64,
+      "terminal-card:wanted-only": 4,
+      "terminal-card:unsupported-platform": 101,
+      "terminal-card:per-item-catalogue": 12
     },
-    "directLinksFound": 1211,
+    "directLinksFound": 1188,
     "candidates": 4,
-    "eligible": 143,
+    "eligible": 155,
     "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19146,
-    "reviewQueueRemaining": 19146,
+    "detailDeferred": 19153,
+    "reviewQueueRemaining": 19153,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -64,7 +64,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 82,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -75,7 +75,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 12,
+          "seenStreak": 9,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -96,7 +96,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -107,22 +107,22 @@
           "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "GameCube",
           "query": "gamecube jogo",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 5,
+          "uniqueIds": 78,
+          "seenStreak": 4,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Sega",
@@ -130,7 +130,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -141,7 +141,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 37,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -163,7 +163,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -184,7 +184,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 98,
+          "uniqueIds": 97,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -195,7 +195,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 97,
+          "uniqueIds": 100,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -206,7 +206,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 99,
+          "uniqueIds": 95,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -218,7 +218,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -282,30 +282,30 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 142,
+      "queuedForVisual": 128,
       "attemptedListings": 5,
-      "completedThisRun": 53,
-      "cacheHitsThisRun": 48,
+      "completedThisRun": 37,
+      "cacheHitsThisRun": 32,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 89,
+      "deferredThisRun": 91,
       "noImagesThisRun": 0,
-      "imagesSelected": 30,
+      "imagesSelected": 25,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50435,
+      "elapsedMs": 88590,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 0,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 1,
         "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
@@ -313,14 +313,14 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 89,
-        "completed": 78
+        "deferred": 91,
+        "completed": 87
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
-    "qualityRejected": 1,
+    "qualityRefresh": 1,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
     "reviewCount": 4,
@@ -332,39 +332,39 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIn8aK",
-      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-sem-caixa-em-bom-estado-IDIn8aK.html",
-      "title": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
-      "description": "jogos ps2 GTA San Andreas (cópia em DVD) Dragon Ball Z Budokai VENDIDO Enter the Matrix The Lord of The Rings - The Return of the King Agent Hugo Roborumble Ratchet & Clank 3 VENDIDO Kelly Slater´s Pro Surfer Fifa 08 Vendido Terminator 3 Gran Turismo 3 A-Spec Vendido Medal of Honor Frontline Harry Potter Quidditch Worldcup Burnout 4 Revenge VENDIDO Burnout 3 - Takedown Mashed - Fully Loaded Eye Toy - Play 3 Smack Downs vs Raw Smack Downs vs Raw 2006 GrooveRider - Slot Car Racing World Rally ChampionShip VENDIDO Parasite Eve II (só o dvd 2) jogos ps1 Metal Gear Solid (2 dvds) VENDIDO Tekken 3 VENDIDO Crash Bandicoot 2: cortex strikes back Monster Rancher 2 Vendido Brave Fencer Musashi Vendido Xena Men in Black Crashdown The Unholy Vendido War Sheep Dog N Wolf Vendido LandMaker Vendido Disney´s action game featuring hercules BugsBunny & Taz - TimeBusters jogos Dreamcast Red Dog- Superior Firepower Chicken Run Spider-Man Toy Story 2 Chuchu Rocket! Sonic Adventure Tomb Raider - The last revelation Entrega em mãos na Maia ou envio pelos correios com portes a cargo do comprador.",
-      "price": 5,
+      "id": "IDImX48",
+      "url": "https://www.olx.pt/d/anuncio/jogos-diversos-para-ps2-ps3-dreamcast-3ds-saturn-mega-drive-IDImX48.html",
+      "title": "Jogos diversos para PS2 PS3 Dreamcast 3DS Saturn Mega Drive",
+      "description": "Diversos jogos para várias plataformas: * PS2 * Shadow of the Colossus - Completo, com manual e posters. Excelente estado - €30 - VENDIDO ICO Limited Edition - €30 - VENDIDO Shadow of Memories - €20 - VENDIDO Mana Khemia: Alchemists of Al-Revis - €60 Zone of the Enders - €10 - VENDIDO * PS3 * Yakuza 4 - €20 - VENDIDO Yakuza 3 - €15 - VENDIDO SEGA Mega Drive Ultimate Collection - €15 - VENDIDO * DREAMCAST * Tony Hawk's Pro Skater 2 - €25 - VENDIDO * 3DS * Pokémon Moon + Pin de oferta de pré-reserva - €20 - VENDIDO * SEGA SATURN * Doom (só disco) - €20 - VENDIDO Alone in the Dark: Jack is Back - €50 * MEGA DRIVE * The Lion King (sem manual) - €15 - VENDIDO Desert Demolition - €70 - VENDIDO Daffy Duck in Hollywood - €80 - VENDIDO Todos completos, excepto quando indicado. Posso enviar mais fotos de algum em específico que não tenha foto individual aqui. Entrego em mãos na zona da Cova da Piedade (Almada), ou envio para todo o país, com acréscimo de custos de envio + tubo de transporte, com pagamento prévio via MBWay ou transferência bancária.",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/w47m0bqd1mt81-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/v5l8hr6ep4e2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w47m0bqd1mt81-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/66ixedweey4v1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/igk30x45icgp1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q8zt46k245h53-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dyi94yjvvsz32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w47m0bqd1mt81-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v5l8hr6ep4e2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fkuhrxl0bd9u2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pedi6cefubpy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vwqqhwvlmppc2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s1uuos6uzcuc-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v5l8hr6ep4e2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T05:29:01.060Z",
+      "fetchedAt": "2026-12-28T11:34:19.955Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 5,
+        "advertisedTitle": "Jogos diversos para PS2 PS3 Dreamcast 3DS Saturn Mega Drive",
+        "advertisedPlatform": "PS3",
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "jogos ps2 GTA San Andreas (cópia em DVD) Dragon Ball Z Budokai VENDIDO Enter the Matrix The Lord of The Rings - The Return of the King Agent Hugo Roborumble Ratchet & Clank 3 VENDIDO Kelly Slater´s Pro Surfer Fifa 08 Vendido Terminator 3 Gran Turismo 3 A-Spec Vendido Medal of Honor Frontline Harry Potter Quidditch Worldcup Burnout 4 Revenge VENDIDO Burnout 3 - Takedown Mashed - Fully Loaded Eye Toy - Play 3 Smack Downs vs Raw Smack Downs vs Raw 2006 GrooveRider - Slot Car Racing World Rally ChampionShip VENDIDO Parasite Eve II (só o dvd 2) jogos ps1 Metal Gear Solid (2 dvds) VENDIDO Tekken 3 VENDIDO Crash Bandicoot 2: cortex strikes back Monster Rancher 2 Vendido Brave Fencer Musashi Vendido Xena Men in Black Crashdown The Unholy Vendido War Sheep Dog N Wolf Vendido LandMaker Vendido Disney´s action game featuring hercules BugsBunny & Taz - TimeBusters jogos Dreamcast Red Dog- Superior Firepower Chicken Run Spider-Man Toy Story 2 Chuchu Rocket! Sonic Adventure Tomb Raider - The last revelation Entrega em mãos na Maia ou envio pelos correios com portes a cargo do comprador.",
+        "description": "Diversos jogos para várias plataformas: * PS2 * Shadow of the Colossus - Completo, com manual e posters. Excelente estado - €30 - VENDIDO ICO Limited Edition - €30 - VENDIDO Shadow of Memories - €20 - VENDIDO Mana Khemia: Alchemists of Al-Revis - €60 Zone of the Enders - €10 - VENDIDO * PS3 * Yakuza 4 - €20 - VENDIDO Yakuza 3 - €15 - VENDIDO SEGA Mega Drive Ultimate Collection - €15 - VENDIDO * DREAMCAST * Tony Hawk's Pro Skater 2 - €25 - VENDIDO * 3DS * Pokémon Moon + Pin de oferta de pré-reserva - €20 - VENDIDO * SEGA SATURN * Doom (só disco) - €20 - VENDIDO Alone in the Dark: Jack is Back - €50 * MEGA DRIVE * The Lion King (sem manual) - €15 - VENDIDO Desert Demolition - €70 - VENDIDO Daffy Duck in Hollywood - €80 - VENDIDO Todos completos, excepto quando indicado. Posso enviar mais fotos de algum em específico que não tenha foto individual aqui. Entrego em mãos na zona da Cova da Piedade (Almada), ou envio para todo o país, com acréscimo de custos de envio + tubo de transporte, com pagamento prévio via MBWay ou transferência bancária.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w47m0bqd1mt81-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/66ixedweey4v1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/igk30x45icgp1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q8zt46k245h53-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dyi94yjvvsz32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w47m0bqd1mt81-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v5l8hr6ep4e2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fkuhrxl0bd9u2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pedi6cefubpy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vwqqhwvlmppc2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s1uuos6uzcuc-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v5l8hr6ep4e2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -375,13 +375,13 @@
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": [
-            "caixa em bom estado"
+            "manual 15 vendido desert demolition 70 vendido daffy duck in hollywood 80 vendido todos completos excepto quando indicado"
           ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Kelly Slater's Pro Surfer",
+            "label": "Shadow of the Colossus",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -396,9 +396,9 @@
           },
           {
             "type": "game",
-            "label": "Ratchet & Clank 3",
+            "label": "ICO",
             "platform": "PS2",
-            "edition": "Platinum",
+            "edition": "Limited Edition",
             "region": "PAL",
             "confidence": 0.99,
             "sourceImageIndex": 0,
@@ -411,22 +411,7 @@
           },
           {
             "type": "game",
-            "label": "FIFA 08",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Lord of the Rings: The Return of the King",
+            "label": "Shadow of Memories",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -441,27 +426,12 @@
           },
           {
             "type": "game",
-            "label": "Gran Turismo 3 A-Spec",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Terminator 3: Rise of the Machines",
+            "label": "Mana Khemia: Alchemists of Al-Revis",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -471,12 +441,12 @@
           },
           {
             "type": "game",
-            "label": "Harry Potter: Quidditch World Cup",
+            "label": "Zone of the Enders",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -486,12 +456,12 @@
           },
           {
             "type": "game",
-            "label": "Medal of Honor Frontline",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "label": "Yakuza 4",
+            "platform": "PS3",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -501,73 +471,148 @@
           },
           {
             "type": "game",
-            "label": "Grand Theft Auto: San Andreas",
-            "platform": "PS2",
+            "label": "Yakuza 3",
+            "platform": "PS3",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SEGA Mega Drive Ultimate Collection",
+            "platform": "PS3",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tony Hawk's Pro Skater 2",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokemon Moon",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Doom",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Alone in the Dark: Jack is Back",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lion King",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Desert Demolition",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Daffy Duck in Hollywood",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "group overview",
+            "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "World Rally Championship",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Enter the Matrix",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dragon Ball Z Budokai",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Agent Hugo Roborumble",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
+            "sourceImageIndex": 0,
+            "count": 13,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -584,8 +629,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos PlayStation 2 PS2 sem caixa em bom estado",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Jogos diversos para PS2 PS3 Dreamcast 3DS Saturn Mega Drive",
+          "advertisedPlatform": "PS3",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -617,6 +662,220 @@
       "identifiedTargetPriority": 75,
       "matchedQueryEvidence": [
         {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "overlapTerms": [
+            "dreamcast"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "overlapTerms": [
+            "saturn"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 15,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-26T23:23:57.497Z",
+        "detailSelectedAt": "2026-12-23T14:30:14.733Z",
+        "detailFetchedAt": "2026-12-28T11:34:19.955Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 394
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJBALU",
+      "url": "https://www.olx.pt/d/anuncio/ps1-2-games-gran-turismo-motortoon-2-playstation-psx-psone-ps2-ps3-ps4-vita-psone-IDJBALU.html",
+      "title": "Ps1 2 games gran turismo motortoon 2 playstation psx psone ps2 ps3 ps4 vita psone",
+      "description": "Jogos Gran Turismo e Motortoon 2. Caixa danificada.",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ejzjob249bgz2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ejzjob249bgz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qtunb8o6u0o01-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ejzjob249bgz2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-28T11:32:32.353Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Ps1 2 games gran turismo motortoon 2 playstation psx psone ps2 ps3 ps4 vita psone",
+        "advertisedPlatform": "PS4",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Jogos Gran Turismo e Motortoon 2. Caixa danificada.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ejzjob249bgz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qtunb8o6u0o01-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ejzjob249bgz2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Gran Turismo",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Motor Toon Grand Prix 2",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Motor Toon Grand Prix 2",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Ps1 2 games gran turismo motortoon 2 playstation psx psone ps2 ps3 ps4 vita psone",
+          "advertisedPlatform": "PS4",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "overlapTerms": [
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        },
+        {
           "label": "PS1",
           "query": "jogos playstation 1",
           "overlapTerms": [
@@ -633,24 +892,21 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 75,
       "dealScore": 45,
-      "effectivePrice": 5,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast"
-        },
         {
           "label": "PS1",
           "query": "jogos ps1"
@@ -674,9 +930,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -686,73 +942,71 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-29T11:24:04.192Z",
-        "detailSelectedAt": "2026-12-23T20:30:34.057Z",
-        "detailFetchedAt": "2026-12-28T05:29:01.060Z",
+        "firstDirectObservedAt": "2026-12-28T11:28:22.112Z",
+        "detailSelectedAt": "2026-12-28T11:32:20.797Z",
+        "detailFetchedAt": "2026-12-28T11:32:32.353Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 386
+        "detailDeferredRunsBeforeSelection": 0
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDGkbSu",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-e-3ds-mario-beyblade-IDGkbSu.html",
-      "title": "Jogos nintendo DS e 3DS mario beyblade",
-      "description": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20€ Yo kay watch 20€ Beyblade 20€ Disney planes 15€ Lea paixão da escola 12€ Fifa 13 10€ Pokemon sun 35€",
+      "id": "IDHBYgj",
+      "url": "https://www.olx.pt/d/anuncio/vendo-jogos-nintendo-ds-nintendo-3ds-e-acessrios-IDHBYgj.html",
+      "title": "Vendo jogos Nintendo DS/ Nintendo 3DS e acessórios!",
+      "description": "-Jogo Luigi's Mansion 2 para consolas das famílias 3DS/2DS/new 3DS (com caixa e manuais) - VENDIDO -Jogo Imagina ser Cocinera para consolas das famílias DS/DSi (com caixa e manuais) - VENDIDO Estado: Usado mas em bom estado. - Plate Superior não oficial para consola new Nintendo 3DS em preto com 3 slots para jogos Nintendo 3DS (caixa e Stylus preto incluídos) - 5€ Estado: Usado mas como novo! - Bolsa almofadada pré-reserva para Nintendo 3DS edição Mario Kart 7 - 5€ Estado: Nova! Luigi's Mansion 2 está disponível em Inglês UK mas também em Português PT e Espanhol. Região PAL (a capa brilha no escuro). Imagina ser Cocinera está em Espanhol masn também noutras línguas Europeias. Região PAL. Tenho preferência por negócio em mão na minha zona mas posso enviar por correio registado após transferência bancária e respectivo comprovativo. Alguma questão em relação ao anúncio e novas fotografias, por favor disponha. Obrigado.",
       "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s4t9nld4ctkh-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/foq5u5c5wtyj3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s4t9nld4ctkh-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7s6ge03501ol3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/872qcotj20wp1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ntwgb0qzozfc2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5wm3vq0fvs9h3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s4t9nld4ctkh-PT/image;s=1200x0;r=270"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/foq5u5c5wtyj3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qbbc75i4qlr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hfyvh4qxgzut2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bw5r445it6zt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cb5pee6w4cig-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/foq5u5c5wtyj3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T08:32:45.961Z",
+      "fetchedAt": "2026-12-28T11:33:52.119Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos nintendo DS e 3DS mario beyblade",
+        "advertisedTitle": "Vendo jogos Nintendo DS/ Nintendo 3DS e acessórios!",
         "advertisedPlatform": "3DS",
         "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20€ Yo kay watch 20€ Beyblade 20€ Disney planes 15€ Lea paixão da escola 12€ Fifa 13 10€ Pokemon sun 35€",
+        "description": "-Jogo Luigi's Mansion 2 para consolas das famílias 3DS/2DS/new 3DS (com caixa e manuais) - VENDIDO -Jogo Imagina ser Cocinera para consolas das famílias DS/DSi (com caixa e manuais) - VENDIDO Estado: Usado mas em bom estado. - Plate Superior não oficial para consola new Nintendo 3DS em preto com 3 slots para jogos Nintendo 3DS (caixa e Stylus preto incluídos) - 5€ Estado: Usado mas como novo! - Bolsa almofadada pré-reserva para Nintendo 3DS edição Mario Kart 7 - 5€ Estado: Nova! Luigi's Mansion 2 está disponível em Inglês UK mas também em Português PT e Espanhol. Região PAL (a capa brilha no escuro). Imagina ser Cocinera está em Espanhol masn também noutras línguas Europeias. Região PAL. Tenho preferência por negócio em mão na minha zona mas posso enviar por correio registado após transferência bancária e respectivo comprovativo. Alguma questão em relação ao anúncio e novas fotografias, por favor disponha. Obrigado.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s4t9nld4ctkh-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7s6ge03501ol3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/872qcotj20wp1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ntwgb0qzozfc2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5wm3vq0fvs9h3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s4t9nld4ctkh-PT/image;s=1200x0;r=270"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/foq5u5c5wtyj3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qbbc75i4qlr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hfyvh4qxgzut2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bw5r445it6zt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cb5pee6w4cig-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/foq5u5c5wtyj3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
+          "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Léa Passion Maîtresse d'École",
-            "platform": "DS",
+            "label": "Luigi's Mansion 2",
+            "platform": "3DS",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -763,57 +1017,12 @@
           },
           {
             "type": "game",
-            "label": "Mario Kart 7",
-            "platform": "3DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Animal Crossing: Happy Home Designer",
-            "platform": "3DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario 3D Land",
-            "platform": "3DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney Planes",
+            "label": "Imagina ser Cocinera",
             "platform": "DS",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 4,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -822,13 +1031,28 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "Léa Passion Maîtresse d'École",
-            "platform": "DS",
-            "edition": null,
-            "region": "EUR",
+            "type": "accessory",
+            "label": "Mario Kart 7 pouch",
+            "platform": "3DS",
+            "edition": "Mario Kart 7",
+            "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 5,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "New Nintendo 3DS cover plate and stylus",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -846,7 +1070,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos nintendo DS e 3DS mario beyblade",
+          "advertisedTitle": "Vendo jogos Nintendo DS/ Nintendo 3DS e acessórios!",
           "advertisedPlatform": "3DS",
           "visualTitle": null,
           "visualPlatform": null,
@@ -874,18 +1098,18 @@
       "identifiedTargetPriority": 55,
       "matchedQueryEvidence": [
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "overlapTerms": [
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
           "label": "DS",
           "query": "jogos nintendo ds",
           "overlapTerms": [
             "ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "overlapTerms": [
+            "3ds"
           ],
           "confidenceBonus": 5
         }
@@ -905,12 +1129,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds"
-        },
-        {
           "label": "DS",
           "query": "jogos nintendo ds"
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds"
         }
       ],
       "verdict": "REVIEW",
@@ -931,59 +1155,14 @@
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 23,
+            "priceEur": 5,
             "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
+            "evidence": "-Jogo Luigi's Mansion 2 para consolas das famílias 3DS/2DS/new 3DS (com caixa e manuais) - VENDIDO -Jogo Imagina ser Cocinera para consolas das famílias DS/DSi (com caixa e manuais) - VENDIDO Estado: Usado mas em bom est"
           },
           {
-            "priceEur": 23,
+            "priceEur": 5,
             "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 23,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 12,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Jogos para a nintendo DS, 2 DS e 3DS. Sem caixa. Os cartuchos funcionam na perfeição. Os preços são fixos. Mario kart 23€ Mario 3D land 23€ Animal crossing new happy home design 23€ New mario bros 20€ New mario bros 2 20"
+            "evidence": "-Jogo Luigi's Mansion 2 para consolas das famílias 3DS/2DS/new 3DS (com caixa e manuais) - VENDIDO -Jogo Imagina ser Cocinera para consolas das famílias DS/DSi (com caixa e manuais) - VENDIDO Estado: Usado mas em bom est"
           }
         ],
         "conditionNotes": [
@@ -994,852 +1173,50 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-05T07:28:27.281Z",
-        "detailSelectedAt": "2026-12-22T11:30:27.422Z",
-        "detailFetchedAt": "2026-12-28T08:32:45.961Z",
+        "firstDirectObservedAt": "2026-09-29T11:24:04.192Z",
+        "detailSelectedAt": "2026-12-23T20:30:34.057Z",
+        "detailFetchedAt": "2026-12-28T11:33:52.119Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 543
+        "detailDeferredRunsBeforeSelection": 386
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDFC850",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-e-3ds-IDFC850.html",
-      "title": "Jogos Nintendo DS e 3DS",
-      "description": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e sonic olympics 10€ Asterix at the olympics 7,5€ PAC PIX 7,5€ Metroid hunters first hunt 15€ DragonBall Origins 45€(VENDIDO) Narnia Prince caspian 7,5€ Zoo resort 3D 10€ A puzzle crush 3D 10€ Finding Nemo 7,5€ Crash boom bang 10€ Nintendo dogs 7,5€(VENDIDO) Pokemon Dash 20€ Pokémon Ranger 45€VENDIDO) Pokémon Ranger Shadow of Almia 45€(VENDIDO) Pokémon MysteryDungeon 15€(VENDIDO) Pokémon explorers of sky 70€(VENDIDO) Inazuma eleven go light 27,5€ Inazuma eleven 2 firestorm 15€(VENDIDO) Zelda Tri Force Heroes (selado) 25€ Lost in blue 2 (selado) 40€ Miami Crisis 50€(VENDIDO) Battle crashers 10€ SpongeBob globs of doom 7,5€ SpongeBob yellow avenger 7,5€ Carnival Wild West 3D 7,5€ One Pice unlimited cruise SP 35€ VALORES FIXOS Entrega em mão na zona de Carcavelos e Oeiras. Envio pelos ctt acresce o valor dos portes. Não faço envios a cobrança.",
-      "price": 7.5,
+      "id": "IDGrR9W",
+      "url": "https://www.olx.pt/d/anuncio/caixas-em-acrilico-para-jogos-nintendo-ds-IDGrR9W.html",
+      "title": "Caixas em acrilico para jogos Nintendo DS",
+      "description": "Caixas em acrílico de 4mm para proteger os teus jogos ao mesmo tempo que os podes exibir numa estante junto da tua colecção. Feitas em acrílico transparente de alta qualidade, muito resistente e oferece protecção UV. Fabrico manual. Compatíveis com jogos Nintendo DS e Nintendo 3DS. Preço por unidade. Jogos não incluídos. Possibilidade de entrega em mão ou envio por ctt com portes a cargo do comprador. Sega Nintendo Retro Saturn",
+      "price": 12,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zs8m0d4sh87w-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xtslsojjooia1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zs8m0d4sh87w-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2m51v2jyd99l-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dlb86h14pdq32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yk7y9b7qo1vf-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ls7w18hlzzp62-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zs8m0d4sh87w-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xtslsojjooia1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jjd7x59k68gp-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ipg35su3ea541-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n7xqa8zpfchz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xtslsojjooia1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T05:28:18.531Z",
+      "fetchedAt": "2026-12-28T11:33:46.227Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Nintendo DS e 3DS",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 7.5,
+        "advertisedTitle": "Caixas em acrilico para jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 12,
         "currency": "EUR",
-        "description": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e sonic olympics 10€ Asterix at the olympics 7,5€ PAC PIX 7,5€ Metroid hunters first hunt 15€ DragonBall Origins 45€(VENDIDO) Narnia Prince caspian 7,5€ Zoo resort 3D 10€ A puzzle crush 3D 10€ Finding Nemo 7,5€ Crash boom bang 10€ Nintendo dogs 7,5€(VENDIDO) Pokemon Dash 20€ Pokémon Ranger 45€VENDIDO) Pokémon Ranger Shadow of Almia 45€(VENDIDO) Pokémon MysteryDungeon 15€(VENDIDO) Pokémon explorers of sky 70€(VENDIDO) Inazuma eleven go light 27,5€ Inazuma eleven 2 firestorm 15€(VENDIDO) Zelda Tri Force Heroes (selado) 25€ Lost in blue 2 (selado) 40€ Miami Crisis 50€(VENDIDO) Battle crashers 10€ SpongeBob globs of doom 7,5€ SpongeBob yellow avenger 7,5€ Carnival Wild West 3D 7,5€ One Pice unlimited cruise SP 35€ VALORES FIXOS Entrega em mão na zona de Carcavelos e Oeiras. Envio pelos ctt acresce o valor dos portes. Não faço envios a cobrança.",
+        "description": "Caixas em acrílico de 4mm para proteger os teus jogos ao mesmo tempo que os podes exibir numa estante junto da tua colecção. Feitas em acrílico transparente de alta qualidade, muito resistente e oferece protecção UV. Fabrico manual. Compatíveis com jogos Nintendo DS e Nintendo 3DS. Preço por unidade. Jogos não incluídos. Possibilidade de entrega em mão ou envio por ctt com portes a cargo do comprador. Sega Nintendo Retro Saturn",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zs8m0d4sh87w-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2m51v2jyd99l-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dlb86h14pdq32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yk7y9b7qo1vf-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ls7w18hlzzp62-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zs8m0d4sh87w-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "New Super Mario Bros.",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario 64 DS",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario & Luigi: Partners in Time",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Yoshi Touch & Go",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario & Sonic at the Olympic Games",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Kart DS",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Inazuma Eleven 2: Firestorm",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Asterix at the Olympic Games",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Crash Boom Bang!",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Chronicles of Narnia: Prince Caspian",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SpongeBob SquarePants: Globs of Doom",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pac-Pix",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Dash",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Mystery Dungeon: Blue Rescue Team",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Ranger",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Ranger: Shadows of Almia",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Mystery Dungeon: Explorers of Sky",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lost in Blue 2",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Miami Crisis",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Finding Nemo: Escape to the Big Blue",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Nintendogs: Labrador & Friends",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Metroid Prime Hunters: First Hunt",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dragon Ball: Origins",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "New Super Mario Bros. 2",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario 3D Land",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Tri Force Heroes",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Cartoon Network: Battle Crashers",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Carnival Wild West 3D",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Inazuma Eleven Go: Light",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Zoo Resort 3D",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "A Puzzle Crush 3D",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "One Piece: Unlimited Cruise SP",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Total lot of games",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 32,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Nintendo DS e 3DS",
-          "advertisedPlatform": "3DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 60,
-      "identifiedTargetPriority": 50,
-      "matchedQueryEvidence": [],
-      "dealType": "Single",
-      "priority": 50,
-      "dealScore": 45,
-      "effectivePrice": 7.5,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 7.5,
-        "effectivePrice": 7.5,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 7.5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 7.5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 70,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 27.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 40,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 50,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS e 3DS VALORES FIXOS New super Mario bros 15€ Super Mario 3D land 15€(VENDIDO) New super Mario bros 2 15€ Super Mario 64 DS 25€ Mario e Luigi 20€ Mário kart 15€ Yoshi touch and go 15€(VENDIDO) Mario e so"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-23T11:24:06.801Z",
-        "detailSelectedAt": "2026-12-23T05:27:37.312Z",
-        "detailFetchedAt": "2026-12-28T05:28:18.531Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 405
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHKgf0",
-      "url": "https://www.olx.pt/d/anuncio/jogos-originais-para-a-sega-dreamcast-IDHKgf0.html",
-      "title": "Jogos originais para a Sega Dreamcast",
-      "description": "Os jogos serão todos testados antes de vender para garantir que os discos não estão deteriorados. Todos incluem os manuais em estado imaculado. Os CDs estão sem riscos, como novos. Envio fotos a pedido. Lista atualizada: 15 - Chuchu Rocket 45 - Red Dog 25 - Sega Extreme Sports",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/04a2u8lut7ar1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/04a2u8lut7ar1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ir5yi2ckedr43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7ayjv7fftvuj1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lmja2fbtd1r61-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/o3og2vzlac8u1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/04a2u8lut7ar1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T05:28:35.399Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos originais para a Sega Dreamcast",
-        "advertisedPlatform": "Dreamcast",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Os jogos serão todos testados antes de vender para garantir que os discos não estão deteriorados. Todos incluem os manuais em estado imaculado. Os CDs estão sem riscos, como novos. Envio fotos a pedido. Lista atualizada: 15 - Chuchu Rocket 45 - Red Dog 25 - Sega Extreme Sports",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/04a2u8lut7ar1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ir5yi2ckedr43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7ayjv7fftvuj1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lmja2fbtd1r61-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/o3og2vzlac8u1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/04a2u8lut7ar1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xtslsojjooia1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jjd7x59k68gp-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ipg35su3ea541-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n7xqa8zpfchz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xtslsojjooia1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1850,18 +1227,33 @@
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": [
-            "riscos como novos"
+            "jogos"
           ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "ChuChu Rocket!",
-            "platform": "Dreamcast",
+            "label": "Lego Indiana Jones 2: The Adventure Continues",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Acrylic Protective Case",
+            "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1871,42 +1263,27 @@
           },
           {
             "type": "game",
-            "label": "Red Dog: Superior Firepower",
-            "platform": "Dreamcast",
+            "label": "Ridge Racer 3D",
+            "platform": "3DS",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 2,
             "count": 0,
-            "excluded": false,
+            "excluded": true,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "Deadly Skies",
-            "platform": "Dreamcast",
+            "type": "accessory",
+            "label": "Acrylic Protective Case",
+            "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sega Extreme Sports",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1924,8 +1301,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos originais para a Sega Dreamcast",
-          "advertisedPlatform": "Dreamcast",
+          "advertisedTitle": "Caixas em acrilico para jogos Nintendo DS",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1944,30 +1321,30 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Dreamcast",
-      "identifiedTarget": "Dreamcast",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 70,
-      "identifiedTargetPriority": 75,
+      "identifiedTargetPriority": 55,
       "matchedQueryEvidence": [
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "overlapTerms": [
-            "dreamcast"
+            "ds"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 75,
-      "dealScore": 15,
-      "effectivePrice": 15,
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 12,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 12,
+        "effectivePrice": 12,
         "saleMode": "advertised",
         "note": null
       },
@@ -1975,8 +1352,16 @@
       "triageVersion": 4,
       "searchMatches": [
         {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds"
+        },
+        {
           "label": "Sega",
-          "query": "jogos dreamcast"
+          "query": "jogos sega saturn"
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
         }
       ],
       "verdict": "REVIEW",
@@ -1989,9 +1374,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 12,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 12,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -2001,17 +1386,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-23T23:24:04.850Z",
-        "detailSelectedAt": "2026-12-23T08:29:56.112Z",
-        "detailFetchedAt": "2026-12-28T05:28:35.399Z",
+        "firstDirectObservedAt": "2026-09-01T08:38:52.134Z",
+        "detailSelectedAt": "2026-12-22T11:30:27.422Z",
+        "detailFetchedAt": "2026-12-28T11:33:46.227Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 404
+        "detailDeferredRunsBeforeSelection": 597
       }
     }
   ],
-  "generationId": "9ae27bdd-fcc2-4ecc-8a20-56c46e911349"
+  "generationId": "70e1de14-8ce3-4963-888e-0f2906ec9fed"
 }
