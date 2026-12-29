@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-28T21:45:05.949Z
+Generated: 2026-12-29T01:45:16.696Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-28T21:45:04.806Z
+Catalog: 2026-12-29T01:45:15.507Z
 Bootstrap: no
-Current online: 5127
+Current online: 5122
 Tracked products: 16543
-Events: 12
+Events: 5
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 11 |
-| OUT_OF_STOCK | 1 |
+| RESTOCK | 0 |
+| OUT_OF_STOCK | 5 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,16 +25,9 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | Beat City | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209132923) |
-| RESTOCK | Mario Kart Double Dash | GameCube | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496393052) |
-| RESTOCK | Mario Power Tennis | GameCube | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496962036) |
-| RESTOCK | Donkey Kong Country, Sem Caixa | GBA | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SNINGBAG026C) |
-| RESTOCK | Star Wars Episode 1 Racer, Sem Caixa | GBC | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG369C) |
-| OUT_OF_STOCK | Rayman 2: The Great Escape, + Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G322AB) |
-| RESTOCK | ATV Quad Power Racing 2 | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3455192330218) |
-| RESTOCK | Starsky And Hutch | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5017783455557) |
-| RESTOCK | Tony Hawk's Downhill Jam | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917044182) |
-| RESTOCK | Instant Sports Paradise | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3700664529172) |
-| RESTOCK | Rumble Fish 2, The | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=7350002931509) |
-| RESTOCK | Punch Out | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496901493) |
+| OUT_OF_STOCK | Resident Evil Deadly Silence | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496462505) |
+| OUT_OF_STOCK | Castlevania Order Of Ecclesia | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927082874) |
+| OUT_OF_STOCK | MArch of the Penguins | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060034554967) |
+| OUT_OF_STOCK | Shadowgate Classic, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG347C) |
+| OUT_OF_STOCK | Rise Of The Robots, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3455190901557C) |
 
