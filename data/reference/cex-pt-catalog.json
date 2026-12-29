@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T04:01:36.819Z",
+  "generatedAt": "2026-12-29T05:45:05.459Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -40,7 +40,7 @@
       "partitionCount": 4,
       "maxPartitionDepth": 3,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 77,
+      "observedNbHitsMin": 73,
       "observedNbHitsMax": 1478,
       "complete": true,
       "incompleteReason": null
@@ -211,7 +211,7 @@
       "partitionCount": 4,
       "maxPartitionDepth": 3,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 326,
+      "observedNbHitsMin": 325,
       "observedNbHitsMax": 2159,
       "complete": true,
       "incompleteReason": null
@@ -268,7 +268,7 @@
       "partitionCount": 3,
       "maxPartitionDepth": 2,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 154,
+      "observedNbHitsMin": 124,
       "observedNbHitsMax": 1662,
       "complete": true,
       "incompleteReason": null
@@ -62875,9 +62875,9 @@
         },
         "hardwareModel": null
       },
-      "sellPrice": 12,
-      "cashPrice": 4,
-      "exchangePrice": 5,
+      "sellPrice": 18,
+      "cashPrice": 6,
+      "exchangePrice": 8,
       "online": false,
       "inStore": false,
       "availability": [],
@@ -189352,8 +189352,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Telheiras"
+        "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG097C"
     },
@@ -416863,7 +416862,6 @@
         "Alegro Sintra",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
-        "Barreiro B Planet",
         "Forum Coimbra",
         "Guimaraes Shopping",
         "Oeiras Parque"
@@ -416914,7 +416912,6 @@
       ],
       "stores": [
         "Barra Shopping",
-        "Barreiro B Planet",
         "Braga Parque",
         "Centro Vasco Da Gama",
         "Forum Algarve",
@@ -453328,9 +453325,9 @@
         },
         "hardwareModel": null
       },
-      "sellPrice": 12,
+      "sellPrice": 10,
       "cashPrice": 2,
-      "exchangePrice": 4,
+      "exchangePrice": 3,
       "online": true,
       "inStore": true,
       "availability": [
@@ -453615,7 +453612,6 @@
         "Leiria Shopping",
         "Maia Shopping",
         "Serra Shopping",
-        "Torres Vedras Arena Shopping",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4005209063081"
@@ -458351,7 +458347,6 @@
       "stores": [
         "Aqua Portimao Shopping Centre",
         "Forum Castelo Branco",
-        "Forum Viseu",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3348542193451"
@@ -468815,9 +468810,9 @@
         },
         "hardwareModel": null
       },
-      "sellPrice": 12,
-      "cashPrice": 2,
-      "exchangePrice": 4,
+      "sellPrice": 15,
+      "cashPrice": 3,
+      "exchangePrice": 5,
       "online": false,
       "inStore": false,
       "availability": [],
@@ -494816,7 +494811,6 @@
         "LA Vie Guarda",
         "Lisboa Chiado",
         "Maia Shopping",
-        "Torres Vedras Arena Shopping",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719621959"
@@ -537221,13 +537215,9 @@
       "cashPrice": 3,
       "exchangePrice": 5,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Forum Viseu"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496830021C"
     },
     {
@@ -627380,7 +627370,6 @@
       ],
       "stores": [
         "Barreiro B Planet",
-        "Guimaraes Shopping",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4020628611477"
@@ -644767,7 +644756,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Coimbra",
         "Lisboa Almirante"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307216237204"
@@ -735073,19 +735061,40 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-29T01:45:15.507Z",
+    "previousGeneratedAt": "2026-12-29T04:01:36.819Z",
     "addedOnlineCount": 0,
     "removedOnlineCount": 0,
-    "sellPriceChangedCount": 0,
-    "cashPriceChangedCount": 0,
-    "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "sellPriceChangedCount": 3,
+    "cashPriceChangedCount": 2,
+    "voucherPriceChangedCount": 3,
+    "availabilityChangedCount": 9,
+    "changedProductCount": 12,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [],
-    "sellPriceChangedKeys": [],
-    "cashPriceChangedKeys": [],
-    "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "sellPriceChangedKeys": [
+      "DS|5030935052046",
+      "PS2|4005209035323",
+      "PS2|5060073301386"
+    ],
+    "cashPriceChangedKeys": [
+      "DS|5030935052046",
+      "PS2|5060073301386"
+    ],
+    "voucherPriceChangedKeys": [
+      "DS|5030935052046",
+      "PS2|4005209035323",
+      "PS2|5060073301386"
+    ],
+    "availabilityChangedKeys": [
+      "GBA|SNINGBAG097C",
+      "PS2|3348542193451",
+      "PS2|4005209063081",
+      "PS2|5030930042875",
+      "PS2|5039225029010",
+      "PS2|711719621959",
+      "SNES|045496830021C",
+      "Switch|3307216237204",
+      "Switch|4020628611477"
+    ]
   }
 }
