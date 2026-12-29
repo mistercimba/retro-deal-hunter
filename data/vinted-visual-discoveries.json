@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T17:24:38.653Z",
-    "sourceReviewGeneratedAt": "2026-12-29T17:23:37.181Z",
-    "sourceCandidatesGeneratedAt": "2026-12-29T17:21:28.011Z",
+    "generatedAt": "2026-12-29T18:24:07.995Z",
+    "sourceReviewGeneratedAt": "2026-12-29T18:23:24.892Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T18:21:30.282Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 196,
-    "visualInputCount": 197,
+    "freshCandidateInputCount": 134,
+    "visualInputCount": 135,
     "enabled": true,
-    "eligibleCount": 197,
+    "eligibleCount": 135,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 42,
-      "ps1-ps2": 146,
-      "bundle": 9,
+      "gamecube": 22,
+      "ps1-ps2": 109,
+      "bundle": 4,
       "other": 0
     },
     "selectedByBucket": {
@@ -31,16 +31,16 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 39,
-      "ps1-ps2": 144,
-      "bundle": 8,
+      "gamecube": 19,
+      "ps1-ps2": 107,
+      "bundle": 3,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 191,
+    "deferredByBudget": 129,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,111 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11358997460",
-      "title": "Lot de 8 jeux PlayStation 2 PS2 - Ghosthunter + Tekken 4",
-      "price": "35.00",
+      "listingId": "11360948310",
+      "title": "Lote Nintendo Wii: Volante Original RVL-024 + Mando Clásico + Mando Compatible",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11358997460-lot-de-8-jeux-playstation-2-ps2-ghosthunter-tekken-4",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11360948310-lote-nintendo-wii-volante-original-rvl-024-mando-clasico-mando-compatible",
       "components": [
         {
-          "label": "Burnout 2 Point of Impact",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo Wii Wheel RVL-024",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FlatOut 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ghosthunter",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "KOF: Maximum Impact",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mace Griffin Bounty Hunter",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Naruto Ultimate Ninja",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Red Faction",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tekken 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -187,111 +103,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Burnout 2 Point of Impact",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FlatOut 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ghosthunter",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "KOF: Maximum Impact",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mace Griffin Bounty Hunter",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Naruto Ultimate Ninja",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Red Faction",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tekken 4",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Nintendo Wii Wheel RVL-024",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -304,46 +121,54 @@
             ]
           }
         ],
-        "parsedComponentCount": 8,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 8,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.38,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2286
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cde9d013128c55f5b552e5e739f21228f842f38bac67a5e488a1dadddbe3767a"
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "496d27567270cb5b9ef0f5a975423673f51667d51465bb5c0e4dcb99f25eea63"
     },
     {
       "source": "vinted",
-      "listingId": "11360689556",
-      "title": "Lot jeux gamecube zelda mario final fantasy",
-      "price": "220.00",
+      "listingId": "11361057514",
+      "title": "Lot jeux GameCube",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11360689556-lot-jeux-gamecube-zelda-mario-final-fantasy",
+      "url": "https://www.vinted.pt/items/11361057514-lot-jeux-gamecube",
       "components": [
         {
           "label": "Final Fantasy Crystal Chronicles",
@@ -358,36 +183,36 @@
           ]
         },
         {
-          "label": "The Legend of Zelda: Four Swords Adventures",
+          "label": "I Love My Little Girl",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "3DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "The Legend of Zelda: The Wind Waker",
+          "label": "I Love My Pony",
           "type": "game",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.99,
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Mario Kart: Double Dash!!",
+          "label": "Programme d'Entrainement Cérébral",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -414,43 +239,42 @@
             ]
           },
           {
-            "title": "The Legend of Zelda: Four Swords Adventures",
-            "platform": "GameCube",
+            "title": "I Love My Little Girl",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
+            "title": "I Love My Pony",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Mario Kart: Double Dash!!",
-            "platform": "GameCube",
+            "title": "Programme d'Entrainement Cérébral",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -464,13 +288,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 220,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 55,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -479,7 +303,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 220,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -487,7 +311,291 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d2d043e2e0f7ca944de7cb2402fe259e9acc1bd0724b94ea276e27494bdc6727"
+      "visualInputFingerprint": "ba25327473fa6d741bab330c979dda03f280b6004392f1078173385ed196bad6"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11361291915",
+      "title": "Lot Driver 1 & 2 SONY Playstation 1 Pal FR Complet",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11361291915-lot-driver-1-2-sony-playstation-1-pal-fr-complet",
+      "components": [
+        {
+          "label": "Driver",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Driver 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Driver",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Driver 2",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.04
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d9f0fbe8581d559a635918358facc60b33d5683abb21e9a0a4b2c8c299e09411"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11361400635",
+      "title": "Nintendo GameCube + Accessoires + 6 Jeux",
+      "price": "80.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11361400635-nintendo-gamecube-accessoires-6-jeux",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 80,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 80,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 80,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "f8828c2852b401c87662bc2f6d4d648a4116b127fc5152ca7b90230c43416030"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11361497223",
+      "title": "PlayStation 1 lot jeux disney",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11361497223-playstation-1-lot-jeux-disney",
+      "components": [
+        {
+          "label": "Disney Présente Hercule",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Disney's Kuzco, l'Empereur Mégalo",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Disney Présente Hercule",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Disney's Kuzco, l'Empereur Mégalo",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 45,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f77e3dd9eb043b6b1cbb21d1af72a746ee71d60d0047bdd712f7b0d10dd9c6d3"
     }
   ]
 }
