@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T08:28:21.932Z",
+    "generatedAt": "2026-12-29T11:29:02.943Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 175,
+    "feedbackSuppressedCount": 180,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 65,
-      "terminal-card:unsupported-platform": 97,
+      "terminal-card:standalone-accessory": 61,
+      "terminal-card:unsupported-platform": 106,
       "terminal-card:per-item-catalogue": 10,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1202,
+    "directLinksFound": 1195,
     "candidates": 1,
-    "eligible": 151,
+    "eligible": 156,
     "newCandidates": 1,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19131,
-    "reviewQueueRemaining": 19131,
+    "detailDeferred": 19149,
+    "reviewQueueRemaining": 19149,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -64,7 +64,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -86,7 +86,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 37,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -119,7 +119,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -129,8 +129,8 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 92,
-          "seenStreak": 1,
+          "uniqueIds": 90,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -140,7 +140,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 97,
+          "uniqueIds": 98,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -151,7 +151,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 95,
+          "uniqueIds": 93,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -163,7 +163,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -272,8 +272,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 85,
-          "seenStreak": 0,
+          "uniqueIds": 86,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -282,45 +282,46 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 132,
-      "attemptedListings": 4,
-      "completedThisRun": 51,
-      "cacheHitsThisRun": 51,
+      "queuedForVisual": 128,
+      "attemptedListings": 3,
+      "completedThisRun": 47,
+      "cacheHitsThisRun": 46,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 81,
+      "failedThisRun": 1,
+      "deferredThisRun": 80,
       "noImagesThisRun": 0,
-      "imagesSelected": 21,
+      "imagesSelected": 15,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": true,
-      "elapsedMs": 180006,
+      "phaseBudgetExhausted": false,
+      "elapsedMs": 103522,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 6,
-        "fallbackApiRequests": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 5,
+        "fallbackApiRequests": 3,
         "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 2,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "fallbackTransientRetries": 2,
+        "transientRetries": 4,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "completed": 91,
-        "deferred": 81
+        "completed": 96,
+        "deferred": 80,
+        "failed": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
-    "qualityRejected": 1,
+    "qualityRefresh": 0,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
     "reviewCount": 1,
@@ -332,45 +333,45 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDBZiQ5",
-      "url": "https://www.olx.pt/d/anuncio/ps2-jogos-mala-IDBZiQ5.html",
-      "title": "PS2 jogos + mala",
-      "description": "Para PlayStation jogos + mala Vários jogos originais, comando e mala Todos os elementos do pack são usados mas em bom estado. Podem também ser vendidos em separado... Jogos Originais Inclui: - comando Junto vem mala para levar ps2 e acessórios para onde for e mala para transportar os cds dos jogos. Juntamente com a PlayStation vêm 6 jogos: - EyeToy Play 2 - EyeToy Play 3 - Sims Platinum - Sims 2 - GT Concept 2002 Tokyo - Genova - Safary Rescue - Demo Entregas em Almada, Lisboa Sintra e Cascais conforme combinação. Para ver outros anúncios seleccione em baixo em ver outros anúncios deste anunciante.",
-      "price": 15,
+      "id": "IDJJVap",
+      "url": "https://www.olx.pt/d/anuncio/jogos-consola-sony-playstation-2-ps2-IDJJVap.html",
+      "title": "Jogos consola Sony Playstation 2 PS2",
+      "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Point of Impact = 5€; - Formula One 05 = 6€; - Grand Theft Auto: Vice City = 12,5€; - Gran Turismo 3 A-spec = 5€; - Pro Evolution Soccer 6 = 7€; - Syphon Filter The Omega Strain = 10€; - Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rncgzgk7hbdu-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/tm7owythgxj9-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qfm0v605qcm02-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9p4pngti14nr3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f5p5rdwdn7e63-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rn8ygbkmvjn81-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T08:32:52.988Z",
+      "fetchedAt": "2026-12-29T11:33:45.517Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "PS2 jogos + mala",
+        "advertisedTitle": "Jogos consola Sony Playstation 2 PS2",
         "advertisedPlatform": "PS2",
-        "advertisedPrice": 15,
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Para PlayStation jogos + mala Vários jogos originais, comando e mala Todos os elementos do pack são usados mas em bom estado. Podem também ser vendidos em separado... Jogos Originais Inclui: - comando Junto vem mala para levar ps2 e acessórios para onde for e mala para transportar os cds dos jogos. Juntamente com a PlayStation vêm 6 jogos: - EyeToy Play 2 - EyeToy Play 3 - Sims Platinum - Sims 2 - GT Concept 2002 Tokyo - Genova - Safary Rescue - Demo Entregas em Almada, Lisboa Sintra e Cascais conforme combinação. Para ver outros anúncios seleccione em baixo em ver outros anúncios deste anunciante.",
+        "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Point of Impact = 5€; - Formula One 05 = 6€; - Grand Theft Auto: Vice City = 12,5€; - Gran Turismo 3 A-spec = 5€; - Pro Evolution Soccer 6 = 7€; - Syphon Filter The Omega Strain = 10€; - Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rncgzgk7hbdu-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/tm7owythgxj9-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qfm0v605qcm02-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9p4pngti14nr3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f5p5rdwdn7e63-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rn8ygbkmvjn81-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 6,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
@@ -384,7 +385,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "PS2 jogos + mala",
+          "advertisedTitle": "Jogos consola Sony Playstation 2 PS2",
           "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
@@ -397,7 +398,7 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
       "platform": "PS2",
       "identifiedTarget": "PS2",
@@ -415,18 +416,18 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
+      "dealType": "Console lead",
       "priority": 75,
       "dealScore": 45,
-      "effectivePrice": 15,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
@@ -437,6 +438,7 @@
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -444,21 +446,59 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Po"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "- Formula One 05 = 6€"
+          },
+          {
+            "priceEur": 12.5,
+            "status": "unknown",
+            "evidence": "- Grand Theft Auto: Vice City = 12,5€"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Gran Turismo 3 A-spec = 5€"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "- Pro Evolution Soccer 6 = 7€"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Syphon Filter The Omega Strain = 10€"
+          },
+          {
+            "priceEur": 7.5,
+            "status": "unknown",
+            "evidence": "- Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes)."
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-29T08:28:21.932Z",
-        "detailSelectedAt": "2026-12-29T08:31:49.582Z",
-        "detailFetchedAt": "2026-12-29T08:32:52.988Z",
+        "firstDirectObservedAt": "2026-12-29T11:29:02.943Z",
+        "detailSelectedAt": "2026-12-29T11:33:27.623Z",
+        "detailFetchedAt": "2026-12-29T11:33:45.517Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -468,5 +508,5 @@
       }
     }
   ],
-  "generationId": "a64eb7fe-4dfa-4247-808d-fb103a3da06d"
+  "generationId": "6e6eddfa-8904-4f11-9d33-b9a1aac9d91b"
 }
