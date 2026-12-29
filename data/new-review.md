@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T14:23:32.239Z
+Generated: 2026-12-29T15:24:10.495Z
 Detail provider: direct-browser
-New candidates received: 222
+New candidates received: 285
 Carried from previous queue: 299
-Review queue considered: 521
-Uncached candidates before retention: 519
+Review queue considered: 584
+Uncached candidates before retention: 582
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 219 (0 stale + 219 over capacity)
+Evicted by queue retention: 282 (0 stale + 282 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -26,7 +26,6 @@ No queued candidates have item details available yet.
 
 - Lot de 3 connecteurs / ports manette pour Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Micro Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -176,6 +175,7 @@ No queued candidates have item details available yet.
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- True Crime New York City Nintendo GameCube Complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret d'instructions et précautions Nintendo GameCube EUR-1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Pro Skater 4 GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,9 +326,9 @@ No queued candidates have item details available yet.
 
 ## Detail errors
 
-- Lot de 4 jeux Gamecube version US — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot de 2 carte mémoires GameCube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
-- Custodia originale Nintendo Switch edizione Splatoon 2 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch pokemom — Obvious non-game/accessory/packaging listing
+- Support Nintendo Switch 2 / Switch – Plante Piranha 3D (40 cm) — Obvious non-game/accessory/packaging listing
