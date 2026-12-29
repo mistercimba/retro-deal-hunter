@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T11:42:04.885Z",
-    "sourceReviewGeneratedAt": "2026-12-29T11:40:56.391Z",
-    "sourceCandidatesGeneratedAt": "2026-12-29T11:24:01.601Z",
+    "generatedAt": "2026-12-29T12:25:01.628Z",
+    "sourceReviewGeneratedAt": "2026-12-29T12:23:58.599Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T12:21:29.949Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 26,
-    "visualInputCount": 27,
+    "freshCandidateInputCount": 187,
+    "visualInputCount": 188,
     "enabled": true,
-    "eligibleCount": 27,
+    "eligibleCount": 188,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 23,
+      "gamecube": 50,
+      "ps1-ps2": 126,
+      "bundle": 12,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 2,
-      "bundle": 2,
+      "gamecube": 4,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 21,
+      "gamecube": 46,
+      "ps1-ps2": 125,
+      "bundle": 11,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 21,
+    "deferredByBudget": 182,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,170 +75,38 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11355450674",
-      "title": "Lot de 13 jeux Nintendo 3ds",
-      "price": "90.00",
+      "listingId": "11356651533",
+      "title": "Lot FIFA GameCube",
+      "price": "7.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11355450674-lot-de-13-jeux-nintendo-3ds",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11356651533-lot-fifa-gamecube",
       "components": [
         {
-          "label": "Angry Birds Trilogy",
+          "label": "FIFA Football 2004",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Green Lantern: Rise of the Manhunters",
+          "label": "FIFA Football 2005",
           "type": "game",
-          "platform": "3DS",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "I Love My Dogs",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "LEGO City Undercover: The Chase Begins",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "LEGO Ninjago: Shadow of Ronin",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "LEGO Star Wars: The Force Awakens",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Party: Star Rush",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic at the Rio 2016 Olympic Games",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Tennis Open",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mon hotel de luxe pour animaux 3D",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Power Rangers Megaforce",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars III: The Clone Wars",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Transformers: Dark of the Moon",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -251,202 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Angry Birds Trilogy",
-            "platform": "3DS",
+            "title": "FIFA Football 2004",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Green Lantern: Rise of the Manhunters",
-            "platform": "3DS",
+            "title": "FIFA Football 2005",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "I Love My Dogs",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "LEGO City Undercover: The Chase Begins",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "LEGO Ninjago: Shadow of Ronin",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "LEGO Star Wars: The Force Awakens",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party: Star Rush",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic at the Rio 2016 Olympic Games",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Tennis Open",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mon hotel de luxe pour animaux 3D",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Power Rangers Megaforce",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars III: The Clone Wars",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Transformers: Dark of the Moon",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 13,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 7,
         "signals": {
-          "totalUnits": 13,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.92,
+          "bundleUnitPrice": 3.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1444
+          "identifiedValueDensity": 0.2857
         },
         "evidence": {
           "positive": {
@@ -455,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 7,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -463,22 +177,280 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "55fb493584f33580760b76fedee841ba940c13ba1055d8b5feeafd5b012b666f"
+      "visualInputFingerprint": "3e21eb570cafd22763505b0fe602978f49d32a05f368031d8ad9bf4363bc99d0"
     },
     {
       "source": "vinted",
-      "listingId": "11355392281",
-      "title": "Joypad Super Mito X Tecnologies PS1",
-      "price": "15.00",
+      "listingId": "11355052967",
+      "title": "Lot de 4 jeux nintendo game cube 13 braquage fifa",
+      "price": "18.99",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11355392281-joypad-super-mito-x-tecnologies-ps1",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11355052967-lot-de-4-jeux-nintendo-game-cube-13-braquage-fifa",
       "components": [
         {
-          "label": "Joypad Super Mito X Technologies",
-          "type": "accessory",
-          "platform": "PS1",
+          "label": "Braquage à l'Italienne",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2004",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Street",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "XIII",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Braquage à l'Italienne",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Football 2004",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Street",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "XIII",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18.99,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2106
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "0a35d04c504f4f62850549e6e1f4985a09b0e09ce598aeb2200a58571c8b2819"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11355734446",
+      "title": "Lot Consoles PlayStation 1 + Jeux",
+      "price": "75.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11355734446-lot-consoles-playstation-1-jeux",
+      "components": [
+        {
+          "label": "DualShock Controller",
+          "type": "accessory",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation One Console",
+          "type": "console",
+          "platform": "PlayStation",
+          "edition": "PSone",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "DualShock Controller",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation One Console",
+            "platform": null,
+            "edition": "PSone",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 75,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 37.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0267
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 75,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "91de4871793675d77610a56306aaf21b00d09b5adf5e961e8a0f778edd3b461d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11355334305",
+      "title": "Pack démarrage wii u skylanders trap team édition dark complet très bon état",
+      "price": "180.00",
+      "currency": "EUR",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11355334305",
+      "components": [
+        {
+          "label": "Skylanders Trap Team Dark Edition Starter Pack",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": "Dark Edition",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -493,8 +465,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Joypad Super Mito X Technologies",
-            "platform": "PS1",
+            "title": "Skylanders Trap Team Dark Edition Starter Pack",
+            "platform": "Wii U",
+            "edition": "Dark Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -509,31 +482,30 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "unknown",
+        "saleMode": "whole-lot",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
+          "No supported component delimiter was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 180,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 180,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0056
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 180,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -541,7 +513,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c86769e2508102a0b5a0ed14a1a137bf392ab16e6da52c956b3aeb4c52505578"
+      "visualInputFingerprint": "cb68e168ef6d22a936892d39291bfbe007712b016b1114bd12cc227c7b78e05b"
     }
   ]
 }

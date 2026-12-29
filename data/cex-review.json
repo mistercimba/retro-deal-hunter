@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T11:42:09.452Z",
+    "generatedAt": "2026-12-29T12:25:26.612Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,12 +13,12 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 649,
-    "queryCount": 14,
-    "newRequestCount": 4,
-    "cacheHitCount": 10,
+    "listingCount": 651,
+    "queryCount": 21,
+    "newRequestCount": 5,
+    "cacheHitCount": 16,
     "errorCount": 0,
-    "freshVintedSelected": 1,
+    "freshVintedSelected": 0,
     "dealDescriptions": {
       "wanted": 0,
       "attempted": 0,
@@ -28,20 +28,21 @@
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 2,
-      "currentRunPrioritySelected": 2,
+      "eligibleCount": 4,
+      "selectedCount": 4,
+      "currentRunPriorityEligible": 3,
+      "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 2,
+      "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 1,
+      "retrySelectedShare": 0.25,
       "byRetryState": {
-        "pending": 2
+        "pending": 3,
+        "partial-bundle-coverage": 1
       },
       "bySource": {
-        "vinted": 2
+        "vinted": 4
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -52,7 +53,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 4
+        "pending": 5
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -65,7 +66,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 14,
+      "candidateCount": 20,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -74,8 +75,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 14,
-      "cacheSkips": 14,
+      "httpAttemptsSaved": 20,
+      "cacheSkips": 20,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -372187,51 +372188,289 @@
     },
     {
       "source": "vinted",
-      "id": "11355392281",
-      "url": "https://www.vinted.pt/items/11355392281-joypad-super-mito-x-tecnologies-ps1",
-      "title": "Joypad Super Mito X Tecnologies PS1",
-      "description": "",
-      "platform": "PS1",
-      "price": 15,
+      "id": "11356651533",
+      "url": "https://www.vinted.pt/items/11356651533-lot-fifa-gamecube",
+      "title": "Lot FIFA GameCube",
+      "description": "Lote completo confirmado por análise visual\n• FIFA Football 2004\n• FIFA Football 2005",
+      "platform": "GameCube",
+      "price": 7,
       "currency": "EUR",
-      "isBundle": false,
+      "isBundle": true,
       "sourceTriage": {
-        "category": "ps1",
+        "category": "gamecube",
         "confidence": "high",
-        "score": 70,
-        "isBundle": false,
+        "score": 108,
+        "isBundle": true,
         "isConsoleLead": false,
         "reasons": [
-          "PS1 is explicit in title"
+          "GameCube is explicit in title",
+          "Bundle/lot signal in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ]
       },
-      "bundleParse": null,
-      "queueKey": "vinted:11355392281",
+      "bundleParse": {
+        "components": [
+          {
+            "title": "FIFA Football 2004",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "FIFA Football 2005",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 7,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2857
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 7,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11356651533",
       "availability": null,
       "lookups": [
         {
-          "query": "Joypad Super Mito X Tecnologies PS1",
-          "platform": "PS1",
+          "query": "FIFA Football 2004",
+          "platform": "GameCube",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-29T11:42:07.814Z",
-          "confidence": "none",
-          "match": null,
+          "fetchedAt": "2026-12-29T12:25:01.895Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030930034986",
+            "boxName": "Fifa 2004",
+            "categoryName": "GameCube Jogos",
+            "sellPrice": 6,
+            "cashPrice": 1.4,
+            "exchangePrice": 2,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Braga Parque",
+              "Vila Nova de Gaia Republica"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2004"
+            ],
+            "resultNumbering": [
+              "2004"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030930034986"
+          },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "SPS1G791AB",
-              "boxName": "X-Com: Enemy Unknown, + Manual, Caixa",
-              "categoryName": "PS1 Jogos",
-              "sellPrice": 52,
-              "cashPrice": 28,
-              "exchangePrice": 35,
-              "availability": [],
-              "stores": [],
+              "boxId": "5030944032206",
+              "boxName": "Fifa 2003",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
               "score": 30,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "2003"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944032206"
+            },
+            {
+              "boxId": "045496963255",
+              "boxName": "Mario Smash Football",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 40,
+              "cashPrice": 18,
+              "exchangePrice": 23,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 23.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496963255"
+            },
+            {
+              "boxId": "5030944029800",
+              "boxName": "007 Agent Under Fire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra"
+              ],
+              "score": -10,
               "titleScore": 0,
               "platformMatch": true,
               "productKind": "game",
@@ -372244,13 +372483,1480 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
+              "numberingExact": false,
               "wantedNumbering": [
-                "x"
+                "2004"
               ],
               "resultNumbering": [
-                "x"
+                "007"
               ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944029800"
+            },
+            {
+              "boxId": "5030942032413",
+              "boxName": "007 Nightfire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Almirante",
+                "Ubbo"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "007"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030942032413"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "FIFA Football 2005",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:25.340Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030934038652",
+              "boxName": "FIFA Football 2005",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Serra Shopping",
+                "Coimbra",
+                "Alegro Sintra",
+                "Forum Montijo",
+                "Ubbo",
+                "Barreiro B Planet",
+                "Loures Shopping",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Rio Sul Shopping"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2005"
+              ],
+              "resultNumbering": [
+                "2005"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030934038652"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 6,
+      "cexCashTotal": 1.4,
+      "cexVoucherTotal": 2,
+      "cexBaselineSellTotal": 6,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 7,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93659
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 1,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "GameCube",
+              "queryTitle": "Fifa 2004",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "FIFA Football 2005",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "FIFA Football 2005",
+              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/fifa-football-2005",
+              "looseUsd": 4.69,
+              "cibUsd": 5.27,
+              "newUsd": 20.27,
+              "looseEur": 4.39,
+              "cibEur": 4.94,
+              "newEur": 18.98,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 6,
+          "identityCashTotal": 1.4,
+          "identityVoucherTotal": 2
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 1,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "FIFA Football 2004",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "FIFA Football 2005",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 1,
+          "cexConditionMismatches": [
+            {
+              "query": "FIFA Football 2004",
+              "boxName": "Fifa 2004",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 4,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "GameCube priority contributes 4 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "GameCube",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "1/2",
+          "cexConditionMismatchCount": 1,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11355052967",
+      "url": "https://www.vinted.pt/items/11355052967-lot-de-4-jeux-nintendo-game-cube-13-braquage-fifa",
+      "title": "Lot de 4 jeux nintendo game cube 13 braquage fifa",
+      "description": "Lote completo confirmado por análise visual\n• Braquage à l'Italienne\n• FIFA Football 2004\n• FIFA Street\n• XIII",
+      "platform": "GameCube",
+      "price": 18.99,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "gamecube",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "GameCube is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Braquage à l'Italienne",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "FIFA Football 2004",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "FIFA Street",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "XIII",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18.99,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2106
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18.99,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11355052967",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Braquage à l'Italienne",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:24.465Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5032921019224",
+            "boxName": "Braquage A L Italienne",
+            "categoryName": "GameCube Jogos",
+            "sellPrice": 5,
+            "cashPrice": 1.2,
+            "exchangePrice": 1.9,
+            "availability": [],
+            "stores": [],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5032921019224"
+          },
+          "baseline": null,
+          "alternatives": [],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "FIFA Football 2004",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:01.895Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030930034986",
+            "boxName": "Fifa 2004",
+            "categoryName": "GameCube Jogos",
+            "sellPrice": 6,
+            "cashPrice": 1.4,
+            "exchangePrice": 2,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Braga Parque",
+              "Vila Nova de Gaia Republica"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2004"
+            ],
+            "resultNumbering": [
+              "2004"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030930034986"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030944032206",
+              "boxName": "Fifa 2003",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
+              "score": 30,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "2003"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944032206"
+            },
+            {
+              "boxId": "045496963255",
+              "boxName": "Mario Smash Football",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 40,
+              "cashPrice": 18,
+              "exchangePrice": 23,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 23.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496963255"
+            },
+            {
+              "boxId": "5030944029800",
+              "boxName": "007 Agent Under Fire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "007"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944029800"
+            },
+            {
+              "boxId": "5030942032413",
+              "boxName": "007 Nightfire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Almirante",
+                "Ubbo"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "007"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030942032413"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "FIFA Street",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:26.228Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030936113081",
+              "boxName": "Fifa Street",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Viseu",
+                "Forum Montijo",
+                "Almada Forum",
+                "Telheiras",
+                "Guimaraes Shopping",
+                "Ubbo",
+                "Lisboa Chiado",
+                "Barreiro B Planet",
+                "Rio Sul Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Maia Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Serra Shopping",
+                "LA Vie Guarda",
+                "Porto Santa Catarina",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Vila Real Nosso",
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Alegro Sintra"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030936113081"
+            },
+            {
+              "boxId": "5030930041984",
+              "boxName": "Fifa Street",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Aveiro",
+                "Coimbra",
+                "Alegro Sintra",
+                "Vila Real Nosso",
+                "Parque Nascente",
+                "Leiria Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Ubbo",
+                "Forum Viseu",
+                "Porto Santa Catarina",
+                "Porto Alameda",
+                "Loures Shopping",
+                "Estacao Viana",
+                "LA Vie Guarda"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930041984"
+            },
+            {
+              "boxId": "5030930041960",
+              "boxName": "Fifa Street",
+              "categoryName": "Xbox Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930041960"
+            },
+            {
+              "boxId": "5030944054185",
+              "boxName": "Fifa Street 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Forum Viseu",
+                "Almada Forum",
+                "Loures Shopping",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Estacao Viana",
+                "Porto Alameda",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina",
+                "Avenida Sao Joao Da Madeira",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Coimbra",
+                "Telheiras",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Madeira",
+                "Rio Sul Shopping",
+                "Glicínias Plaza"
+              ],
+              "score": 55,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944054185"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "XIII",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:01.895Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "3307210120984",
+            "boxName": "XIII",
+            "categoryName": "GameCube Jogos",
+            "sellPrice": 12,
+            "cashPrice": 2,
+            "exchangePrice": 4,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Glicínias Plaza"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "xiii"
+            ],
+            "resultNumbering": [
+              "xiii"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=3307210120984"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030944029800",
+              "boxName": "007 Agent Under Fire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "xiii"
+              ],
+              "resultNumbering": [
+                "007"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944029800"
+            },
+            {
+              "boxId": "5030942032413",
+              "boxName": "007 Nightfire",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Almirante",
+                "Ubbo"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "xiii"
+              ],
+              "resultNumbering": [
+                "007"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030942032413"
+            },
+            {
+              "boxId": "SLEGGCS013B",
+              "boxName": "Baten Kaitos, + Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 60,
+              "cashPrice": 27,
+              "exchangePrice": 34,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Montijo"
+              ],
+              "score": -10,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "xiii"
+              ],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -372277,84 +373983,27 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SPS1G791AB"
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013B"
             },
             {
-              "boxId": "SSONPSCON1003",
-              "boxName": "Sony PSone Consola, Branco, Descontada",
-              "categoryName": "PS1 Consolas",
-              "sellPrice": 60,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [],
-              "stores": [],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSCON1003"
-            },
-            {
-              "boxId": "SSONPSCON700003",
-              "boxName": "Sony PlayStation Consola, Cinzento, Dualshock Comando, Descontada",
-              "categoryName": "PS1 Consolas",
-              "sellPrice": 75,
-              "cashPrice": 33,
-              "exchangePrice": 43,
+              "boxId": "SLEGGCS013A",
+              "boxName": "Baten Kaitos, Perfeito",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 70,
+              "cashPrice": 38,
+              "exchangePrice": 47,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Olhao Algarve Outlet",
-                "Aveiro",
-                "Coimbra",
-                "Forum Castelo Branco",
-                "Leiria Shopping"
+                "Guimaraes Shopping"
               ],
-              "score": 30,
+              "score": -10,
               "titleScore": 0,
               "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -372363,8 +374012,10 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
+              "numberingExact": false,
+              "wantedNumbering": [
+                "xiii"
+              ],
               "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
@@ -372392,93 +374043,27 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSCON700003"
-            },
-            {
-              "boxId": "SSONPSACCMEM07",
-              "boxName": "Sony Playstation Oficial Cartao de Memoria, Cinzento",
-              "categoryName": "PS1 Acessórios",
-              "sellPrice": 20,
-              "cashPrice": 4,
-              "exchangePrice": 7,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Madeira",
-                "Aveiro",
-                "Coimbra",
-                "Olhao Algarve Outlet",
-                "LA Vie Guarda",
-                "Alegro Sintra",
-                "La Vie Funchal",
-                "Forum Castelo Branco",
-                "Maia Shopping"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCMEM07"
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013A"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
+      "cexTargetCount": 4,
+      "cexMatchedCount": 3,
+      "cexSellTotal": 23,
+      "cexCashTotal": 4.6,
+      "cexVoucherTotal": 7.9,
+      "cexBaselineSellTotal": 23,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
+      "cexHttpAttempts": 2,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 15,
+        "askPrice": 18.99,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -372497,7 +374082,920 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
+          "targetCount": 4,
+          "matchedCount": 2,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "GameCube",
+              "queryTitle": "Braquage A L Italienne",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "Fifa 2004",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "FIFA Street",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "FIFA Street",
+              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/fifa-street",
+              "looseUsd": 7.98,
+              "cibUsd": 9.31,
+              "newUsd": 26,
+              "looseEur": 7.47,
+              "cibEur": 8.72,
+              "newEur": 24.35,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "XIII",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "XIII",
+              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/xiii",
+              "looseUsd": 10.55,
+              "cibUsd": 12.3,
+              "newUsd": 34,
+              "looseEur": 9.88,
+              "cibEur": 11.52,
+              "newEur": 31.84,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 23,
+          "identityCashTotal": 4.6,
+          "identityVoucherTotal": 7.9
+        },
+        "coverage": {
+          "targetCount": 4,
+          "cexIdentityExactCount": 3,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 3,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Braquage à l'Italienne",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "FIFA Football 2004",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "FIFA Street",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "XIII",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 3,
+          "cexConditionMismatches": [
+            {
+              "query": "Braquage à l'Italienne",
+              "boxName": "Braquage A L Italienne",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "FIFA Football 2004",
+              "boxName": "Fifa 2004",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "XIII",
+              "boxName": "XIII",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 4,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 4,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "GameCube priority contributes 4 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "3 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "GameCube",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/4",
+          "cexIdentityMatchCoverage": "3/4",
+          "cexConditionMismatchCount": 3,
+          "pricechartingCoverage": "0/4",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11355734446",
+      "url": "https://www.vinted.pt/items/11355734446-lot-consoles-playstation-1-jeux",
+      "title": "Lot Consoles PlayStation 1 + Jeux",
+      "description": "Lote completo confirmado por análise visual\n• DualShock Controller\n• PlayStation One Console",
+      "platform": "PS1",
+      "price": 75,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "ps1",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "PS1 is explicit in title",
+          "Bundle/lot signal in title",
+          "PS1 is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "DualShock Controller",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "PlayStation One Console",
+            "quantity": 1,
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 75,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 37.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0267
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 75,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11355734446",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "DualShock Controller",
+          "platform": "PS1",
+          "expectedProductKind": "accessory",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:24.906Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "711719102205",
+              "boxName": "Oficial Playstation2 Dualshock Controller, B",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 42,
+              "cashPrice": 18,
+              "exchangePrice": 24,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Forum Castelo Branco",
+                "Forum Madeira",
+                "Braga Parque",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet",
+                "La Vie Funchal",
+                "Forum Viseu",
+                "Forum Montijo",
+                "LA Vie Guarda",
+                "Parque Nascente",
+                "Centro Vasco Da Gama",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Estacao Viana",
+                "Porto Alameda",
+                "Coimbra",
+                "Vila Nova de Gaia Republica",
+                "Telheiras",
+                "Leiria Shopping",
+                "Forum Coimbra",
+                "Braga Avenida Central"
+              ],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719102205"
+            },
+            {
+              "boxId": "711719102205C",
+              "boxName": "Oficial Playstation2 Dualshock Controller, C",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Porto Santa Catarina",
+                "Avenida Sao Joao Da Madeira",
+                "Lisboa Almirante",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "La Vie Funchal",
+                "Serra Shopping",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719102205C"
+            },
+            {
+              "boxId": "711719102205A",
+              "boxName": "Oficial Playstation2 Dualshock Controller, A",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 48,
+              "cashPrice": 21,
+              "exchangePrice": 27,
+              "availability": [],
+              "stores": [],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719102205A"
+            },
+            {
+              "boxId": "SPS2DUASHOCONPC",
+              "boxName": "Official Sony PlayStation 2 DualShock 2 Controller - Prateado, C",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama",
+                "Coimbra",
+                "La Vie Funchal",
+                "Loures Shopping",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Serra Shopping",
+                "Leiria Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS2DUASHOCONPC"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "PlayStation One Console",
+          "platform": "PS1",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T12:25:25.783Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SPS4S500GBS003",
+              "boxName": "Playstation 4 Slim 500GB Prateado (Con 1 Comando), Descontada",
+              "categoryName": "Playstation4 Consolas",
+              "sellPrice": 190,
+              "cashPrice": 85,
+              "exchangePrice": 110,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Madeira Shopping"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS4S500GBS003"
+            },
+            {
+              "boxId": "SPS4S500GBG002",
+              "boxName": "Playstation 4 Slim 500GB Dourado (Con 1 Dourado Comando), Sem Caixa",
+              "categoryName": "Playstation4 Consolas",
+              "sellPrice": 230,
+              "cashPrice": 103,
+              "exchangePrice": 133,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS4S500GBG002"
+            },
+            {
+              "boxId": "SPS4S500GBG003",
+              "boxName": "Playstation 4 Slim 500GB Dourado (Con 1 Comando), Descontada",
+              "categoryName": "Playstation4 Consolas",
+              "sellPrice": 200,
+              "cashPrice": 90,
+              "exchangePrice": 116,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "La Vie Funchal"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS4S500GBG003"
+            },
+            {
+              "boxId": "SPS4S500GBS002",
+              "boxName": "Playstation 4 Slim 500GB Prateado (Con 1 Prateado Comando), Sem Caixa",
+              "categoryName": "Playstation4 Consolas",
+              "sellPrice": 220,
+              "cashPrice": 99,
+              "exchangePrice": 127,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps1"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS4S500GBS002"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 2,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 75,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93659
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
           "matchedCount": 0,
           "usableCount": 0,
           "fullMatchCoverage": false,
@@ -372509,7 +375007,27 @@
           "references": [
             {
               "platform": "PS1",
-              "queryTitle": "Joypad Super Mito X Tecnologies PS1",
+              "queryTitle": "DualShock Controller",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "PlayStation One Console",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -372538,7 +375056,7 @@
           "identityVoucherTotal": null
         },
         "coverage": {
-          "targetCount": 1,
+          "targetCount": 2,
           "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
@@ -372554,7 +375072,14 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Joypad Super Mito X Tecnologies PS1",
+              "query": "DualShock Controller",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "PlayStation One Console",
               "platform": "PS1",
               "condition": "Unknown",
               "mediaType": "optical",
@@ -372580,7 +375105,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 1,
+          "targetCount": 2,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -372608,7 +375133,7 @@
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
           "condition": -3,
-          "bundle": 0,
+          "bundle": -5,
           "targetPriority": 2,
           "explicitFakeRisk": 0
         },
@@ -372620,15 +375145,17 @@
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "game",
+          "kind": "mixed-bundle",
           "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
         },
         "signals": {
           "conservativeReferenceAvailable": false,
@@ -372650,14 +375177,14 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "0/2",
           "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
+          "pricechartingCoverage": "0/2",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": false,
+          "realBundle": true,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
@@ -372666,9 +375193,9 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "complete"
         }
       },
       "pricechartingDeferred": false,
@@ -376582,9 +379109,9 @@
       "cexBaselineSellTotal": 106,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 3,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
         "askPrice": 90,
@@ -377228,5 +379755,5 @@
     }
   ],
   "errors": [],
-  "generationId": "760461d2-abee-48a9-9852-1b8d5619c469"
+  "generationId": "56b8dd55-03bd-49a7-9e31-865b741d3a9a"
 }
