@@ -296,6 +296,8 @@ jobs:
           node --check scripts/vinted-run-status.mjs
           node --check scripts/vinted-schedule-policy.mjs
           node --check scripts/publish-basis-guard.mjs
+          node --check scripts/notification-state-merge.mjs
+          bash -n scripts/pull-rebase-notification-state.sh
 
       - name: Enrich Vinted details and valuation
         id: vinted_enrich
@@ -384,9 +386,10 @@ jobs:
           if ! git diff --cached --quiet; then
             if [ "$VINTED_SEARCH_OUTCOME" = "success" ]; then
               git commit -m "Update Vinted search results"
-              git fetch origin main
-              PUBLISH_BASIS_PROFILE=vinted-enrich node scripts/publish-basis-guard.mjs "$VINTED_ENRICH_PUBLISH_BASIS_SHA" origin/main
-              git rebase origin/main
+              # Another run may publish fresh listings meanwhile and touch the same notification ledger:
+              # this helper checks the basis, rebases and merges that ledger (#70).
+              PUBLISH_BASIS_PROFILE=vinted-enrich PUBLISH_BASIS_SHA="$VINTED_ENRICH_PUBLISH_BASIS_SHA" \
+                bash scripts/pull-rebase-notification-state.sh
             else
               git commit -m "Record failed Vinted live run"
               git pull --rebase origin main
