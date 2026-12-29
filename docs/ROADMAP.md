@@ -453,7 +453,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## EM CURSO — pesquisar a Wishlist pelo nome (#46, 22/12)
 
-**State:** `TESTE DE 7 DIAS — em produção desde 22/12; só contagens, nada vai para o Discord`
+**State:** `IMPLEMENTED — avisos só dos muito baratos; falta confirmar o volume em produção`
 
 **Decisão do owner (22/12):** pesquisar também pelo nome no Vinted e no OLX, com uma semana de teste sem avisos. Substitui, para este workflow, a reserva anterior de só o Discord Digest ler a Wishlist.
 
@@ -463,11 +463,16 @@ This repair adds no marketplace queries or source-side budget and does not alter
 - Dependência: o catálogo CeX é de 16/12 (`refresh-incomplete-kept-previous`); os limites são os desse dia.
 - Privacidade: Wishlist só em memória, registos só com contagens, erros nunca impressos, estado em cache do Actions só com HMAC, marcas e datas. Sem commits.
 - «Escapou» = nunca visto pelas pesquisas por consola, ou sem a consola no título (o triage deixa-o cair).
-- Para sozinho ao fim de 7 dias e passa a mostrar só os totais.
 
-**Hipóteses a medir:** quantos anúncios escapam, quantas linhas dariam por dia, e se o Vinted aceita mais 10 pesquisas por hora.
+**Resultado do teste (22 a 29/12):** 182 runs, 1 932 pesquisas, 0 falhas, 0 bloqueios. Entre 24 e 28/12, por dia, até ao preço da CeX e fora das pesquisas por consola: cerca de 219 anúncios no Vinted e 11 no OLX, ou seja perto de 65 linhas no Discord.
 
-**Depois:** com os números, o owner decide se ligamos os avisos.
+**Decisão do owner (29/12):** avisar só dos muito baratos, até metade do preço da CeX e com 10 € ou mais de poupança.
+
+- Uma linha por jogo e no máximo uma mensagem por pesquisa, só com anúncios que as pesquisas por consola nunca viram. A página é aberta antes de avisar, para excluir repros, japoneses e estados diferentes.
+- Sem preço CeX não há aviso. Uma descida de preço de um anúncio já visto também não avisa.
+- Se a cache se perder, a primeira pesquisa de cada jogo fica calada durante 3 dias, para os anúncios antigos não chegarem todos juntos.
+
+**Hipóteses a medir:** cerca de 15 linhas por dia (estimativa com 96 anúncios), e quantos anúncios avisados aparecem depois nas pesquisas por consola e se repetem.
 
 ---
 

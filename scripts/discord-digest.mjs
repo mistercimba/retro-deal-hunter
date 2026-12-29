@@ -254,6 +254,17 @@ function affordableRows(wishlist, items, reference) {
 
 const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
 
+/** False for an accessory or another number of the series: «every word of the title» lets those through. */
+export const looksLikeTheGame = (target, title) => !NOT_THE_GAME.test(title) && !otherSequel(target, title);
+
+/** Very cheap Wishlist games found by name (#46). Not in the Ofertas page: no «reportar» link. `rows`: { item, platformName, cex } */
+export function buildNameSearchMessage({ source, at, rows }) {
+  if (!rows.length) return '';
+  const lines = [...rows].sort((a, b) => a.item.price / a.cex - b.item.price / b.cex)
+    .map(({ item, platformName, cex }) => `🎯 ${titleLink(item.title, item.url)} [${platformName}] — **${euro(item.price)}** (CeX ${euro(cex)})`);
+  return [`${SOURCES[source].label} · ${time(at)} — ${rows.length} da wishlist, muito ${rows.length === 1 ? 'barato' : 'baratos'}`, ...lines].join('\n');
+}
+
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
 function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [] }) {
   const shown = new Set();

@@ -3,9 +3,10 @@ import { execFile } from 'node:child_process';
 import fs from 'node:fs/promises';
 import { promisify } from 'node:util';
 import {
-  LIMITS, TRIAL_DAYS, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, judgeListing,
-  normalizeState, priceBand, ranRecently, runNameSearch, searchText, searchableTargets, selectTargets, summaryLines, trialEnded,
+  LIMITS, MAX_ALERTS_PER_RUN, confirmedByDetail, consolesIn, createFingerprint, isEmptyVintedResult, isVeryCheap, judgeListing, metLater,
+  normalizeState, priceBand, pruneFound, ranRecently, runNameSearch, searchText, searchableTargets, selectTargets, summaryLines,
 } from './wishlist-name-search.mjs';
+import { buildNameSearchMessage } from './discord-digest.mjs';
 
 const secret = 'test-secret-'.repeat(4);
 const fingerprint = createFingerprint(secret);
@@ -94,10 +95,10 @@ assert.equal(openState.startedAt, new Date(now).toISOString(), 'the empty first 
 const open = await runNameSearch({ ...options, targets: [toads], state: openState, referenceFor: () => 42,
   provider: { async search() { return [item('Battletoads NES', 60, { id: '201' }), item('Battletoads NES', 40, { id: '202' })]; } } });
 assert.deepEqual([open.escaped, open.escapedGood, open.lines, open.linesGood], [2, 1, 1, 1]);
-assert.match(summaryLines(openState, 1, now).join('\n'), /1 at or below the CeX price, 1 above it, 0 without/);
+assert.match(summaryLines(openState, 1).join('\n'), /1 at or below the CeX price, 1 above it, 0 without/);
 
 // Privacy: neither the state nor the summary names a game, a query or a listing.
-const published = [JSON.stringify(state), ...summaryLines(state, usable.length, now)].join('\n').toLowerCase();
+const published = [JSON.stringify(state), ...summaryLines(state, usable.length)].join('\n').toLowerCase();
 for (const secretText of ['metroid', 'fusion', 'soul', 'blazer', 'wii', 'ico', '"101"', '"102"', 'vinted.pt', secret]) assert.ok(!published.includes(secretText), 'private text leaked');
 
 // A block stops the run at once; repeated failures stop it after three.
@@ -109,12 +110,49 @@ calls = 0;
 await runNameSearch({ ...options, state: normalizeState(null, now), provider: failing(502) });
 assert.equal(calls, 3);
 
-// Cadence and end of trial.
+// Very cheap: at most half the CeX price and at least 10 € saved.
+assert.deepEqual([isVeryCheap(20, 40), isVeryCheap(20.5, 40), isVeryCheap(8, 17), isVeryCheap(5, null), isVeryCheap(0, 40)], [true, false, false, false, false]);
+
+// Alerts: never-met listings only, one per game, checked on the page, once.
+const weekOld = () => ({ ...normalizeState(null, now - 7 * 86_400_000), found: {}, searched: { vinted: {}, olx: {} }, totals: {}, lastRunAt: {} });
+const alertRun = (items, details = {}, over = {}) => runNameSearch({ ...options, feedback: new Map(), targets: [toads], state: weekOld(), consoleSeen: (id) => id === '300', referenceFor: (_, title, text) => (/sem caixa/i.test(text) ? 20 : 60),
+  provider: { async search() { return items; }, async detail(it) { if (details[it.id] === 'fail') throw new Error('x'); return { title: it.title, description: details[it.id] ?? 'bom estado' }; } }, ...over });
+const cheapOnes = [item('Battletoads NES', 10, { id: '300' }), item('Battletoads NES', 11, { id: '301' }), item('Battletoads NES', 12, { id: '302' }), item('Battletoads NES', 13, { id: '303' }), item('Battletoads NES', 14, { id: '304' }), item('Battletoads NES', 31, { id: '305' })];
+const alerted = await alertRun(cheapOnes, { 301: 'Repro', 302: 'vendo sem caixa' });
+assert.deepEqual([alerted.alerts.map((a) => a.item.id), alerted.checks, alerted.rejected], [['303'], 3, 2]);
+assert.deepEqual((await alertRun(cheapOnes, { 301: 'fail' })).alerts.map((a) => a.item.id), ['301'], 'an unreadable page does not hide a bargain');
+assert.equal((await alertRun([item('Battletoads 2 NES', 10, { id: '306' }), item('Battletoads NES', 31, { id: '307' })])).alerts.length, 0, 'another number of the series, or not cheap enough');
+const onceState = weekOld();
+assert.equal((await alertRun(cheapOnes, {}, { state: onceState })).alerts.length, 1);
+assert.equal((await alertRun(cheapOnes, {}, { state: onceState })).alerts.length, 0, 'never twice');
+assert.deepEqual([metLater(onceState, 'vinted', ['301', '302'], fingerprint), metLater(onceState, 'vinted', ['302'], fingerprint)], [1, 0]);
+assert.match(summaryLines(onceState, 1).join('\n'), /vinted alerts per day: 2026-12-22=1/);
+assert.ok(!/battletoads|"30\d"/i.test(JSON.stringify(onceState)));
+
+// A lost state must not send every old listing: a game's first search is silent.
+const lost = normalizeState(null, now);
+assert.equal((await alertRun(cheapOnes, {}, { state: lost })).alerts.length, 0);
+assert.deepEqual((await alertRun([item('Battletoads NES', 9, { id: '310' })], {}, { state: lost, now: now + 3_600_000 })).alerts.map((a) => a.item.id), ['310']);
+
+// Many games at once stay within one short message.
+const many = searchableTargets(['Alfa', 'Bravo', 'Charlie', 'Delta', 'Echo', 'Foxtrot', 'Golfe', 'Hotel', 'India', 'Juliett'].map((name) => row(name, 'NES', null)), fingerprint).usable;
+const flood = await alertRun([], {}, { targets: many, provider: { async search(query) { return [item(`${query} NES`, 10, { id: query })]; }, async detail(it) { return it; } } });
+assert.equal(flood.alerts.length, MAX_ALERTS_PER_RUN);
+
+// The message.
+assert.equal(buildNameSearchMessage({ source: 'vinted', at: '2026-12-22T12:00:00Z', rows: [] }), '');
+const message = buildNameSearchMessage({ source: 'vinted', at: '2026-12-22T12:00:00Z', rows: [{ item: { title: 'Battletoads NES', url: 'https://www.vinted.pt/items/303-battletoads', price: 13 }, platformName: 'NES', cex: 60 }] });
+assert.equal(message, '🟣 **Vinted** · 12:00 — 1 da wishlist, muito barato\n🎯 [Battletoads NES](<https://www.vinted.pt/items/303>) [NES] — **13 €** (CeX 60 €)');
+
+// Listings no search returned for a month are forgotten.
+const aged = { found: { a: { day: '2026-11-01' }, b: { day: '2026-11-01', last: '2026-12-20' }, c: { day: '2026-12-21' } } };
+pruneFound(aged, now);
+assert.deepEqual(Object.keys(aged.found), ['b', 'c']);
+
+// Cadence.
 assert.equal(ranRecently(state, 'vinted', now + 30 * 60_000), true);
 assert.equal(ranRecently(state, 'vinted', now + 60 * 60_000), false);
 assert.equal(ranRecently(state, 'olx', now), false);
-assert.equal(trialEnded(state, now + (TRIAL_DAYS * 24 - 1) * 3_600_000), false);
-assert.equal(trialEnded(state, now + TRIAL_DAYS * 24 * 3_600_000), true);
 assert.ok(LIMITS.vinted.names <= 10 && LIMITS.olx.names <= 12);
 
 // The command withholds raw errors, and the source never prints one.
@@ -125,8 +163,8 @@ const missingToken = await promisify(execFile)(process.execPath, ['scripts/wishl
 assert.equal(missingToken.code, 1);
 assert.match(missingToken.stdout, /Wishlist read: unavailable \(not-configured\)/);
 
-// Workflow: read-only, no Discord, no artifact and no commit.
+// Workflow: read-only, no artifact and no commit; the webhook only as a secret.
 const workflow = await fs.readFile(new URL('../.github/workflows/wishlist-name-search.yml', import.meta.url), 'utf8');
 assert.match(workflow, /permissions:\n  contents: read\n/);
-assert.ok(!/DISCORD|upload-artifact|git push|git commit|contents: write|DEBUG/.test(workflow));
-console.log('PASS Wishlist name search: selection, matching, privacy, limits and trial end');
+assert.ok(!/https:\/\/discord|upload-artifact|git push|git commit|contents: write|DEBUG/.test(workflow));
+console.log('PASS Wishlist name search: selection, matching, privacy, limits and very cheap alerts');
