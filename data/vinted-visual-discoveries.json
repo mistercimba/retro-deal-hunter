@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T23:23:56.628Z",
-    "sourceReviewGeneratedAt": "2026-12-28T23:22:59.343Z",
-    "sourceCandidatesGeneratedAt": "2026-12-28T23:21:34.155Z",
+    "generatedAt": "2026-12-29T07:29:16.746Z",
+    "sourceReviewGeneratedAt": "2026-12-29T07:28:37.862Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T07:25:07.483Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 11,
-    "visualInputCount": 11,
+    "freshCandidateInputCount": 19,
+    "visualInputCount": 19,
     "enabled": true,
-    "eligibleCount": 11,
+    "eligibleCount": 19,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 8,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 19,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 3,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 6,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 13,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 5,
+    "deferredByBudget": 13,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,349 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11351963155",
-      "title": "lote nintendo 64, soporte para mando y soporte para juego cartucho",
-      "price": "15.00",
+      "listingId": "11350828832",
+      "title": "Vários jogos Nintendo 64 (ler descrição)",
+      "price": "35.00",
       "currency": "EUR",
       "platform": "N64",
-      "url": "https://www.vinted.pt/items/11351963155-lote-nintendo-64-soporte-para-mando-y-soporte-para-juego-cartucho",
+      "url": "https://www.vinted.pt/items/11350828832-varios-jogos-nintendo-64-ler-descricao",
       "components": [
         {
-          "label": "Nintendo 64 Cartridge and Controller Stand",
-          "type": "accessory",
+          "label": "Wave Race 64",
+          "type": "game",
           "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo 64 Cartridge and Controller Stand",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "53271573baaf446e85c584c4d096a545e05d52d750bba8f54dbbb1d2226f3889"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11351790838",
-      "title": "Pack Completo Nintendo Switch Oled",
-      "price": "250.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11351790838-pack-completo-nintendo-switch-oled",
-      "components": [
-        {
-          "label": "Nintendo Switch Carrying Case",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch OLED Model",
-          "type": "console",
-          "platform": "Switch",
-          "edition": "OLED",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Animal Crossing: New Horizons",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
+          "edition": "Player's Choice",
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Minecraft",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Switch Carrying Case",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch OLED Model",
-            "platform": "Switch",
-            "edition": "OLED",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Animal Crossing: New Horizons",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Minecraft",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 250,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 62.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.016
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 250,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "9a4316a795a299dda377f6ab0bb5e738c00bd06821ef5e4dd8c6e9e3b64219ce"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11351709135",
-      "title": "Pack console Nintendo switch",
-      "price": "280.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11351709135-pack-console-nintendo-switch",
-      "components": [
-        {
-          "label": "Nintendo Switch Console Box",
-          "type": "console",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Switch Console Box",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 280,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 280,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0036
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 280,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "5ffc39da2800b74e9523881fb2a347d8b8d6d48d38cc1fea2f0ba1025f32c151"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11351883011",
-      "title": "Micro Nintendo GameCube",
-      "price": "9.99",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11351883011-micro-nintendo-gamecube",
-      "components": [
-        {
-          "label": "Nintendo GameCube Microphone",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -429,8 +107,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Microphone",
-            "platform": "GameCube",
+            "title": "Wave Race 64",
+            "platform": "N64",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -454,13 +133,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.99,
+        "effectiveListingPrice": 35,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.99,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1001
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -469,7 +148,242 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.99,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "12062241f78c0f651521dd9c1876b50d58f7836b4d14a5ec95997097ff44bcd2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11347575714",
+      "title": "Lot Nintendo DS Lite + Mario Kart DS + accessoires",
+      "price": "60.00",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11347575714-lot-nintendo-ds-lite-mario-kart-ds-accessoires",
+      "components": [
+        {
+          "label": "Nintendo DS Lite AC Adapter",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite Carrying Case",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart DS",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS Lite AC Adapter",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite Carrying Case",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart DS",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 60,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 60,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "904a17594e1a929f76dd0cc17e15e3f7626c8d56e3a8b12ae5b7e1c1bf7683fa"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11341344089",
+      "title": "Console Nintendo 64 PAL (NUS-001) + manette + jumper pack + cables",
+      "price": "84.00",
+      "currency": "EUR",
+      "platform": "N64",
+      "url": "https://www.vinted.pt/items/11341344089-console-nintendo-64-pal-nus-001-manette-jumper-pack-cables",
+      "components": [
+        {
+          "label": "Nintendo 64 Console",
+          "type": "console",
+          "platform": "N64",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo 64 Console",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 84,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 84,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0119
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 84,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -477,12 +391,201 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "N64",
+        "category": "n64",
+        "label": "N64",
         "source": "visual"
       },
-      "visualInputFingerprint": "eb334950a5929c4456c9add048d3a12a5abf39cd720e0449d4d653cfc980f8fb"
+      "visualInputFingerprint": "78938b9102d7fc11932a3f8c51ec5cf347ff763e9f0b698642e94dd462e5f9a9"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11341476987",
+      "title": "Nintendo Wii noire – Pack Wii Sports Resort en boîte d'origine",
+      "price": "95.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11341476987-nintendo-wii-noire-pack-wii-sports-resort-en-boite-dorigine",
+      "components": [
+        {
+          "label": "Nintendo Wii Console - Black Wii Sports Resort Pack",
+          "type": "console",
+          "platform": "Wii",
+          "edition": "Wii Sports Resort Pack",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Console - Black Wii Sports Resort Pack",
+            "platform": "Wii",
+            "edition": "Wii Sports Resort Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 95,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 95,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0105
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 95,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3f8c6f063b8daa4656f2185bd2b8ea8219f91ef98a7f65ccdf94a2cdcc8a9355"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11352112292",
+      "title": "Pack Nintendo Gameboy Zelda Tetris - Ttbe",
+      "price": "795.00",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11352112292-pack-nintendo-gameboy-zelda-tetris-ttbe",
+      "components": [
+        {
+          "label": "Nintendo Game Boy Console",
+          "type": "console",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tetris",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Game Boy Console",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tetris",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 795,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 397.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 795,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "20b5342ab47a116e6565450efdabfa6b1fed13f4956cf9f549f2bae317f175a9"
     }
   ]
 }
