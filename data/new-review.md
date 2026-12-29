@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T18:23:24.892Z
+Generated: 2026-12-29T19:23:46.622Z
 Detail provider: direct-browser
-New candidates received: 247
+New candidates received: 232
 Carried from previous queue: 299
-Review queue considered: 546
-Uncached candidates before retention: 545
+Review queue considered: 531
+Uncached candidates before retention: 529
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 245 (0 stale + 245 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 229 (0 stale + 229 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot jaquette et notice Nintendo game cube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot jaquette et notice Nintendo game cube - Lot jaquette et notice Nintendo game cube État voir photos 15€ | — | [Open on Vinted](https://www.vinted.pt/items/11223183912-lot-jaquette-et-notice-nintendo-game-cube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -30,7 +28,6 @@ Terminal detail failures evicted: 0
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Game cube japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes mémoire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -172,6 +169,7 @@ Terminal detail failures evicted: 0
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard Vendetta - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
+- Tom Clancy’s Splinter Cell – Nintendo GameCube – Complet avec Notice – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les SIMS 2 Gamecube - PAL — remains in bounded persistent queue; detail budget exhausted for this run
@@ -260,6 +258,7 @@ Terminal detail failures evicted: 0
 - Wwe Day of Reckoning - Nintendo GameCube - Complet avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clamcy’s splintercell gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clancy’s ghost recon Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia Les Deux Royaumes – Nintendo GameCube – Version Française — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -298,6 +297,9 @@ Terminal detail failures evicted: 0
 - Prince of Persia Warrior Within - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - X-Men Next Dimension - Nintendo GameCube - Complet avec Notice Pal — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Rayman 3 Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Harry Potter et la chambre des secrets Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- SoulCalibur II – Nintendo GameCube – Complet avec Notice – Version FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -310,6 +312,7 @@ Terminal detail failures evicted: 0
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Livre mode d'emploi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Final Fantasy Crystal Chronicles – Nintendo GameCube – Complet – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,12 +323,12 @@ Terminal detail failures evicted: 0
 - Tales of Symphonia per Nintendo GameCube Non Funzionante — remains in bounded persistent queue; detail budget exhausted for this run
 - La Somme de toutes Les Peurs nintendo GameCube NGC — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Harry Potter en de Gevangene van Azkaban – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia: The Two Thrones – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- The Scorpion King: Rise of the Akkadian – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Virtua Striker 3 ver. 2002 Nintendo GameCube PAL Occasion — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Monkey Ball Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Soporte Nintendo switch — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Custodia Animal Crossing -New Hotizons per Nintendo Switch — Obvious non-game/accessory/packaging listing
