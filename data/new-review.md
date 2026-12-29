@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T07:28:37.862Z
+Generated: 2026-12-29T08:39:27.569Z
 Detail provider: direct-browser
-New candidates received: 214
+New candidates received: 107
 Carried from previous queue: 299
-Review queue considered: 513
-Uncached candidates before retention: 512
+Review queue considered: 406
+Uncached candidates before retention: 405
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 212 (0 stale + 212 over capacity)
+Evicted by queue retention: 105 (0 stale + 105 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -24,7 +24,6 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,12 @@ No queued candidates have item details available yet.
 - Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 volants officiel Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Lego Nintendo 3DS Ninjago Marvel — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot de jeux Gamecube PAL FR — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Stand nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Ensemble accessoires wii — Obvious non-game/accessory/packaging listing
