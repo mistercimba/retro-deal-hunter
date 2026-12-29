@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T10:29:31.038Z
+Generated: 2026-12-29T11:40:56.391Z
 Detail provider: direct-browser
-New candidates received: 238
+New candidates received: 267
 Carried from previous queue: 299
-Review queue considered: 537
-Uncached candidates before retention: 536
+Review queue considered: 566
+Uncached candidates before retention: 563
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 236 (0 stale + 236 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 263 (0 stale + 263 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot de 3 jeux Gamecube Nintendo | 30.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 3 jeux Gamecube Nintendo - Lot de 3 jeux Nintendo Gamecube, True crime New York city, Les urbzs, Harry Potter, fonctionnels #gamecube #nintendo #jeuvideo #jeugamecube #nintendogamecube #retrog… | — | [Open on Vinted](https://www.vinted.pt/items/11183832063-lot-de-3-jeux-gamecube-nintendo) |
 
 ## Deferred
 
-- Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -48,6 +49,7 @@ No queued candidates have item details available yet.
 - Fascicule / Notice de sécurité et d'information Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de carte memoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -188,6 +190,7 @@ No queued candidates have item details available yet.
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Micro Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Micro Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeremy McGrath Supercross World EUR Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Enter the Matrix Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sega Soccer Slam Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -230,7 +233,6 @@ No queued candidates have item details available yet.
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Micro Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,13 +323,11 @@ No queued candidates have item details available yet.
 - Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu PlayStation 2 eye toy play — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 volants officiel Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Starter Pack accessoires Bigben Play 3ds xI — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de jeux Gamecube PAL FR — Vinted public item returned HTTP 404; removed from persistent queue
+- Joypad Super Mito X Tecnologies PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Incredible Hulk The Pantheon Saga PS1 PAL Eur - Playstation Videogioco Manuale — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot accessoires Wii — Obvious non-game/accessory/packaging listing
+- Lot de 4 accessoires Wii - raquette tennis . gants box . club golf . batte baseball — Obvious non-game/accessory/packaging listing
+- Lot 2 wiimote Nintendo wii — Obvious non-game/accessory/packaging listing
+- Accessoires étuis 3DS/DS Bigben Interactive Officiel — Obvious non-game/accessory/packaging listing
