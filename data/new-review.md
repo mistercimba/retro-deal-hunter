@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T12:31:39.476Z
+Generated: 2026-12-29T13:28:34.212Z
 Detail provider: direct-browser
-New candidates received: 271
-Carried from previous queue: 284
-Review queue considered: 555
-Uncached candidates before retention: 552
+New candidates received: 182
+Carried from previous queue: 299
+Review queue considered: 481
+Uncached candidates before retention: 480
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 252 (0 stale + 252 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 180 (0 stale + 180 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube | 30.00 EUR | — | GameCube explicit/inferred in search listing | Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube - Lot de 14 jeux vidéo en versions PAL (boîtes en bon état général, voir photos). | — | [Open on Vinted](https://www.vinted.pt/items/11163936913-lot-14-jeux-video-13-jeux-xbox-360-1-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Lot de 3 connecteurs / ports manette pour Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -245,6 +242,8 @@ Terminal detail failures evicted: 0
 - Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Robots – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – Nintendo GameCube (PAL / Player's Choice) — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for speed underground 2 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for speed most wanted Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -312,6 +311,7 @@ Terminal detail failures evicted: 0
 - FIFA Football 2004 GameCube PAL complete — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3: Hoodlum Havoc – GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mère Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Scooby-Doo Le Livre Des ténèbres Nintendo GameCube (GC) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube – Super Smash Bros. DX – Version japonaise — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nintendo gamecube james bond 007 nightfire boite disque sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Winnie the Pooh GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +323,11 @@ Terminal detail failures evicted: 0
 - Jeux gamecube men in black 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube red faction 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube power rangers — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux gamecube badboys 2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Naruto 4 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot 3 accessoires Nintendo Wii U Bigben – Neufs sous blister (Sacoche, Coque, Protection) — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes ps2 — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo switch — Obvious non-game/accessory/packaging listing
+- Soporte mando Nintendo switch 2 pro de chicle — Obvious non-game/accessory/packaging listing
