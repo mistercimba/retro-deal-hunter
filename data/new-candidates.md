@@ -1,225 +1,152 @@
 # New Vinted retro candidates
 
-Generated: 2026-12-29T22:21:33.566Z
-New raw listings: 332
-New plausible candidates: 215
+Generated: 2026-12-29T23:21:33.463Z
+New raw listings: 222
+New plausible candidates: 142
 
 > Daily deal-hunter queue: games from every supported console. Sega is collected but deliberately lower-priority unless the price is exceptional.
 
 | Target | Title | Price | Condition | Confidence | Warnings | Link |
 |---|---|---:|---|---|---|---|
-| GBA SP bundle | Support console Game Boy Advance SP - Support manette console | 8.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364681902-support-console-game-boy-advance-sp-support-manette-console) |
-| PS2 bundle | Lot midnight club ps2 | 9.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364704986-lot-midnight-club-ps2) |
-| Wii U bundle | Lot de 2 jeux Spyro's Adventure (Wii) & Swap Force (Wii U) | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364378771-lot-de-2-jeux-spyros-adventure-wii-swap-force-wii-u) |
-| Wii U bundle | Pack Grands classiques Wii U · 2 jeux Nintendo Wii U · A14 | 13.80 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364752541-pack-grands-classiques-wii-u-2-jeux-nintendo-wii-u-a14) |
-| Switch bundle | Jeu switch - The Disney afternoon collection | 23.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364875149-jeu-switch-the-disney-afternoon-collection) |
-| Wii U bundle | Pack Just Dance · 2 jeux Nintendo Wii U · A19 | 24.80 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364652215-pack-just-dance-2-jeux-nintendo-wii-u-a19) |
-| Switch bundle | The Disney Afternoon Collection - Switch | 29.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11309736798) |
-| Switch bundle | The Disney Afternoon Collection - Switch | 30.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364999368-the-disney-afternoon-collection-switch) |
-| PS1 bundle | crash bash pal fr francais jeu console playstation ps1 psx naughty dog bandicoot | 43.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364516501-crash-bash-pal-fr-francais-jeu-console-playstation-ps1-psx-naughty-dog-bandicoot) |
-| PS1 bundle | Lot Final Fantasy 7, 8 et 9 – ps1 – versions japonaises originales | 49.00 EUR | Satisfatório | high | Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11364534565-lot-final-fantasy-7-8-et-9-ps1-versions-japonaises-originales) |
-| Wii U bundle | Pack Danse & fitness · 2 jeux Nintendo Wii U · A16 | 56.80 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364701182-pack-danse-fitness-2-jeux-nintendo-wii-u-a16) |
-| Switch bundle | Marvel maximum collection nintendo switch | 65.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11348848361) |
-| Switch bundle | switch avec 1 jeux | 118.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364975635-switch-avec-1-jeux) |
-| Switch bundle | Lot de jeux Nintendo Switch | 130.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364906543-lot-de-jeux-nintendo-switch) |
-| Switch bundle | Nintendo Switch original gris – Pack completo | 170.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364859332-nintendo-switch-original-gris-pack-completo) |
-| GBA SP bundle | Console Nintendo game boy advance sp zelda édition écran IPS batterie funny playing | 190.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364525200-console-nintendo-game-boy-advance-sp-zelda-edition-ecran-ips-batterie-funny-playing) |
-| PS2 | Demo PS2 UPS2M - Solo disco | 1.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364994462-demo-ps2-ups2m-solo-disco) |
-| Wii U | Jeu Wii U Just Dance 2015 | 2.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364362267-jeu-wii-u-just-dance-2015) |
-| PS2 | Disney Sing It High School Musical 3 Nos Années Lycée - Playstation PS2 | 2.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11354569638) |
-| PS2 | Pro Evolution Soccer 4 PES4 PS2 PAL italiano | 2.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364989838-pro-evolution-soccer-4-pes4-ps2-pal-italiano) |
-| PS2 | Formula Challenge PS2 PAL | 2.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364980484-formula-challenge-ps2-pal) |
-| PS2 | FIFA 2001 PS2 PAL italiano | 2.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364959133-fifa-2001-ps2-pal-italiano) |
-| PS2 | Mission Impossible Opération Surma - Playstation PS2 | 3.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11354601272) |
-| PS2 | PS2 Slam Tennis | 3.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364415875-ps2-slam-tennis) |
-| PS2 | Driven to Destruction PS2 PAL | 3.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365027382-driven-to-destruction-ps2-pal) |
-| PS1 | Supercross 2000 per PlayStation 1 | 3.99 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364369200-supercross-2000-per-playstation-1) |
-| PS2 | Athens 2004 PS2 Jeux Olympiques avec notice | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364844184-athens-2004-ps2-jeux-olympiques-avec-notice) |
-| PS2 | Gioco PlayStation 2 | 4.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364623423-gioco-playstation-2) |
-| PS1 | Qui veut gagner des millions Ps1 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364699207-qui-veut-gagner-des-millions-ps1) |
-| PS2 | ps2 ratchet et clank platinum jeu video pal pegi 3 insomniac sony | 5.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11351347287-ps2-ratchet-et-clank-platinum-jeu-video-pal-pegi-3-insomniac-sony) |
-| PS2 | Jeu PlayStation 2 NBA Live 06 PS2 avec boîte et notice | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364875959-jeu-playstation-2-nba-live-06-ps2-avec-boite-et-notice) |
-| PS2 | Manuali giochi playstation 2 | 5.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364872429-manuali-giochi-playstation-2) |
-| PS2 | Gioco PlayStation 2 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364741579-gioco-playstation-2) |
-| PS2 | 🎮 *juego playstation 2 - singstar clásicos* 🎶 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364691683-juego-playstation-2-singstar-clasicos) |
-| PS2 | Final Fantasy XII PS2 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364613459-final-fantasy-xii-ps2) |
-| PS2 | winx club gioco ps2 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364555371-winx-club-gioco-ps2) |
-| PS2 | Heroes Of The Pacific PlayStation 2 PS2 | 5.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364977240-heroes-of-the-pacific-playstation-2-ps2) |
-| PS2 | Crazy Golf Playstation 2 (PS2) | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364847294-crazy-golf-playstation-2-ps2) |
-| PS2 | Mojo Playstation 2 (PS2) | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364809076-mojo-playstation-2-ps2) |
-| PS2 | L.A rush PS2 playstation 2 | 5.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364581400-la-rush-ps2-playstation-2) |
-| PS1 | Disc PROMO Zero Divide 2 Ps1 | 5.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364695688-disc-promo-zero-divide-2-ps1) |
-| Switch | Kit Orzly Nintendo Switch – Volante + Grip Joy-Con neri | 6.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364840841-kit-orzly-nintendo-switch-volante-grip-joy-con-neri) |
-| PS2 | 🎮 juego playstation 2 - singstar canciones disney 🎶 | 6.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364641827-juego-playstation-2-singstar-canciones-disney) |
-| PS2 | Aces of War Playstation 2 (PS2) | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365011367-aces-of-war-playstation-2-ps2) |
-| PS2 | Conflict Zone Playstation 2 (PS2) | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364917213-conflict-zone-playstation-2-ps2) |
-| PS2 | crazy frog racer PS2 PlayStation 2 | 6.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364630780-crazy-frog-racer-ps2-playstation-2) |
-| Wii U | Mario & Sonic aux Jeux Olympiques de Rio 2016 (Wii U – Boîte + notice disque manquant | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364435048-mario-sonic-aux-jeux-olympiques-de-rio-2016-wii-u-boite-notice-disque-manquant) |
-| Switch | station de recharge joy-con nintendo switch 2 rgb neuf | 7.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364986166-station-de-recharge-joy-con-nintendo-switch-2-rgb-neuf) |
-| PS1 | Infogrames V-Rally Championship Edition Platinum PS1 PAL 1997 Pegi 3 Sles-00565 | 7.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365037198-infogrames-v-rally-championship-edition-platinum-ps1-pal-1997-pegi-3-sles-00565) |
-| PS1 | Fifa 2000 Ps1 | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364653165-fifa-2000-ps1) |
-| PS2 | Spider-Man 2, PlayStation 2, PAL, completo com manual | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364789909-spider-man-2-playstation-2-pal-completo-com-manual) |
-| PS2 | garfield PS2 playstation 2 | 7.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364658343-garfield-ps2-playstation-2) |
-| PS1 | Disc PROMO Gex Deep Cover Gecko PS1 | 7.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364635510-disc-promo-gex-deep-cover-gecko-ps1) |
-| Wii U | Rayman Legends – Nintendo Wii U | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11017633297) |
-| Switch | Jeux switch | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365026649-jeux-switch) |
-| Switch | Jeux switch | 8.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364942558-jeux-switch) |
-| GameCube | Jeu Nintendo GameCube | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364600453-jeu-nintendo-gamecube) |
-| PS2 | Jeux Onimusha Warlords playstation 2 | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364835674-jeux-onimusha-warlords-playstation-2) |
-| PS1 | Disc Promo Namco Museum Volume 5 Ps1 | 8.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364763913-disc-promo-namco-museum-volume-5-ps1) |
-| PS2 | Ps2 La Grande Fuga | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364845287-ps2-la-grande-fuga) |
-| DS | Ben 10 Alien Force - Vilgax Attacks - Nintendo Ds completo di Manuale | 9.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11344908811) |
-| Switch | Protection switch | 9.99 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364951891-protection-switch) |
-| Wii U | Disney Epic Mickey 2: The Power of Two – Nintendo Wii U | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11016955703) |
-| Wii U | Captain Toad Treasure Tracker – Nintendo Wii U | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11016756308) |
-| Switch | Jeu switch Réussir Galops 1 à 7 | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365019755-jeu-switch-reussir-galops-1-a-7) |
-| Switch | Spirit of the north - Switch | 10.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11356179247) |
-| PS2 | Jeux PlayStation 2 24 heures chrono le jeu | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365014464-jeux-playstation-2-24-heures-chrono-le-jeu) |
-| PS2 | Jeux PlayStation 2 scooby-doo | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364945513-jeux-playstation-2-scooby-doo) |
-| Wii | Jeu Wii super Mario galaxy | 10.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11331326845) |
-| Switch | Jeux Switch | 11.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364906270-jeux-switch) |
-| GameCube | Jeu game cube | 11.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364572687-jeu-game-cube) |
-| Switch | Jeu Miraculous Paris Under Siege Nintendo Switch 1 et 2 | 12.49 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364992342-jeu-miraculous-paris-under-siege-nintendo-switch-1-et-2) |
-| 3DS | Dragon Ball Fusions 3DS | 12.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364434280-dragon-ball-fusions-3ds) |
-| PS1 | Jeu 1001 pâtes a bug's life ps1 SCES-01489 | 13.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364535130-jeu-1001-pates-a-bugs-life-ps1-sces-01489) |
-| PS2 | Need for Speed Most Wanted PS2 | 13.49 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11334796096-need-for-speed-most-wanted-ps2) |
-| Switch | Harvest Moon One World Nintendo Switch Pal Ita | 14.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364905464-harvest-moon-one-world-nintendo-switch-pal-ita) |
-| Switch | Just dance 2020 nintendo switch | 14.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308568317) |
-| PS2 | 50 cent bulletproof ps2 | 14.75 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364596274-50-cent-bulletproof-ps2) |
-| PS2 | Need for speed most wanted ps2 🇳🇱 | 14.75 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364564692-need-for-speed-most-wanted-ps2) |
-| Wii | Jeu Wii new super Mario bros | 14.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11350458897) |
-| PS2 | Lotto 11 giochi ps2/3 | 14.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364597410-lotto-11-giochi-ps23) |
-| Switch | EA Sports FC 25 Nintendo Switch – Originale con custodia | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364936854-ea-sports-fc-25-nintendo-switch-originale-con-custodia) |
-| Switch | Spells & secrets - Switch | 15.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11356224994) |
-| Switch | Syberia 3 - Switch | 15.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11356085624) |
-| Switch | Bendy and the ink machine Switch | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364903661-bendy-and-the-ink-machine-switch) |
-| PS2 | Judge Dredd - PlayStation 2 PS2 - Bon état - Complet | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11335265972-judge-dredd-playstation-2-ps2-bon-etat-complet) |
-| PS2 | TimeSplitters 2 - PlayStation 2 PS2 - Bon état - Complet | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11335286616-timesplitters-2-playstation-2-ps2-bon-etat-complet) |
-| PS2 | Half-Life - PlayStation 2 PS2 - Bon état - Complet | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11335303200-half-life-playstation-2-ps2-bon-etat-complet) |
-| PS2 | Resident Evil 4 Platinum - PlayStation 2 PS2 - Bon état - Complet | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11335322892-resident-evil-4-platinum-playstation-2-ps2-bon-etat-complet) |
-| Switch | Gioco Nintendo switch 1 "Two Point Hospital" | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365018603-gioco-nintendo-switch-1-two-point-hospital) |
-| Switch | Minecraft Dungeons nintendo switch | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11308570818) |
-| PS1 | Eidos Tomb Raider Iii PS1 Pal 1998 Pegi 16 Manuel Sles-01682 | 16.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364464531-eidos-tomb-raider-iii-ps1-pal-1998-pegi-16-manuel-sles-01682) |
-| Wii U | Jeux Nintendo wii u xenoblade chronicle | 17.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364547216-jeux-nintendo-wii-u-xenoblade-chronicle) |
-| Switch | Mando Nintendo Switch Donkey Kong | 17.95 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364925323-mando-nintendo-switch-donkey-kong) |
-| PS2 | Support à 12 emplacements pour jeux PlayStation 2 | 17.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364710960-support-a-12-emplacements-pour-jeux-playstation-2) |
-| Switch | Dora salvataggio nella foresta pluviale switch | 18.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364964567-dora-salvataggio-nella-foresta-pluviale-switch) |
-| PS1 | Hikaru no Go PS1 Japan NTSC-J Konami Edición Especial Completo | 18.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11364514947-hikaru-no-go-ps1-japan-ntsc-j-konami-edicion-especial-completo) |
-| Switch | Sugardew island - Switch | 19.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11356144702) |
-| PS1 | Disc PROMO Battle Arena Toshinden 3 Ps1 | 19.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364557621-disc-promo-battle-arena-toshinden-3-ps1) |
-| Wii U | Jeu wii u animal crossing | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364729770-jeu-wii-u-animal-crossing) |
-| Wii U | New Super Mario Bros. U + New Super Luigi U (Wii U – Sans notice, disque USK 0, boîte multilingue) | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364498645-new-super-mario-bros-u-new-super-luigi-u-wii-u-sans-notice-disque-usk-0-boite-multilingue) |
-| Switch | Super street racer voor nintendo switch | 20.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364954692-super-street-racer-voor-nintendo-switch) |
-| Switch | super mario maker 2 nintendo switch (solo cartuccia, senza custodia) - versione eur | 20.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364962354-super-mario-maker-2-nintendo-switch-solo-cartuccia-senza-custodia-versione-eur) |
-| Switch | Fifa 26 - Nintendo Switch | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364957838-fifa-26-nintendo-switch) |
-| Switch | Sonic Forces Nintendo Switch – Originale con custodia | 20.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364888204-sonic-forces-nintendo-switch-originale-con-custodia) |
-| Switch | Has rem heroes Nintendo switch | 20.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364864496-has-rem-heroes-nintendo-switch) |
-| PS1 | Psychic Force PS1 | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364497093-psychic-force-ps1) |
-| PS2 | Dragon Quest 8 L'Odyssée Du Roi Maudit - Playstation PS2 | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11354574073) |
-| PS2 | Lotto giochi PlayStation 2 | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364662030-lotto-giochi-playstation-2) |
-| PS1 | Shaolin Playstation 1 (PS1 | 20.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364533935-shaolin-playstation-1-ps1) |
-| GameCube | Metroid Prime (USA) - GameCube - Complet | 22.49 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11335223163-metroid-prime-usa-gamecube-complet) |
-| PS1 | International Superstar Soccer Pro 98 PS1 | 22.49 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11334773080-international-superstar-soccer-pro-98-ps1) |
-| Switch | Minecraft Nintendo Switch – Originale con custodia | 23.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364875286-minecraft-nintendo-switch-originale-con-custodia) |
-| Switch | Ring fit nintendo switch | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365011254-ring-fit-nintendo-switch) |
-| Switch | Jeu switch Cuphead | 25.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364997726-jeu-switch-cuphead) |
-| Switch | Star Wars - Dark Forces Remaster - Switch | 25.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11354878779) |
-| Switch | jeu switch | 25.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364889303-jeu-switch) |
-| Switch | Minecraft deluxe édition jeu Nintendo switch | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11361505466-minecraft-deluxe-edition-jeu-nintendo-switch) |
-| PS1 | Crash Bandicoot 2 – PS1 | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364754472-crash-bandicoot-2-ps1) |
-| PS1 | Juego Gauntlet Leyends (PS1) | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364733400-juego-gauntlet-leyends-ps1) |
-| PS1 | The Granstream Saga – PlayStation 1 PAL Originale | 25.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11364726702-the-granstream-saga-playstation-1-pal-originale) |
-| PS1 | The Lost World Jurassic Park – PlayStation 1 PAL Completo | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364698147-the-lost-world-jurassic-park-playstation-1-pal-completo) |
-| PS1 | Gran Turismo 2 PlayStation 1 PS1 - Platinum Edition | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364495968-gran-turismo-2-playstation-1-ps1-platinum-edition) |
-| PS2 | Metal Slug 3 - PlayStation 2 PS2 - Bon état | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11335344122-metal-slug-3-playstation-2-ps2-bon-etat) |
-| Switch | Pokémon diamante nintendo switch | 26.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11344598129) |
-| PS2 | Dragonball Z Budokai Tenkaichi PS2 completo di Manuale | 26.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11342946577) |
-| Switch | Súper Mario odyssey nintendo switch | 27.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11358687371) |
-| Switch | Pokémon lets go Pikachu nintendo switch | 27.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11358658416) |
-| GameCube | mario kart double dash nintendo gamecube vintage game | 27.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364869993-mario-kart-double-dash-nintendo-gamecube-vintage-game) |
-| PS2 | Dragon Ball Z Budokai Tenkaichi 3 PS2 Completo PAL ESP | 28.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364846198-dragon-ball-z-budokai-tenkaichi-3-ps2-completo-pal-esp) |
-| DS | Dragonball Origins - Nintendo Ds completo di Manuale | 28.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11344733694) |
-| Switch | Zombies army trilogy switch | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365020203-zombies-army-trilogy-switch) |
-| Switch | Nicktoons & The Dice of Destiny - Switch 2 | 29.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11363339969) |
-| Switch | Splatoon 3 nintendo switch | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11342629338) |
-| PS1 | Sony Spyro: Year of the Dragon Platinum PS1 PAL 2000 Sces-02835 | 29.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364847945-sony-spyro-year-of-the-dragon-platinum-ps1-pal-2000-sces-02835) |
-| DS | Pokemon Mistery Dungeon - Squadra Blu - Nintendo Ds completo di Manuale | 29.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11344889617) |
-| Switch | Mario Nintendo switch | 29.99 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364860444-mario-nintendo-switch) |
-| Switch | Jeu Nintendo, switch, la grande aventure, Lego deux | 30.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365037387-jeu-nintendo-switch-la-grande-aventure-lego-deux) |
-| Switch | Jeux Nintendo, switch, Luigi, mansion trois | 30.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364994989-jeux-nintendo-switch-luigi-mansion-trois) |
-| Switch | Super Mario Party - Nintendo Switch | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364988861-super-mario-party-nintendo-switch) |
-| Switch | Kirby è la terra perduta per Nintendo switch 1 | 30.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364958384-kirby-e-la-terra-perduta-per-nintendo-switch-1) |
-| Switch | Luigi’s Mansion 3 Switch | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364954417-luigis-mansion-3-switch) |
-| Switch | jeu switch | 30.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364931886-jeu-switch) |
-| Switch | Mario Party Superstars - Nintendo Switch (EUR, Complete) | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364918482-mario-party-superstars-nintendo-switch-eur-complete) |
-| Switch | Mario kart 8 deluxe per Nintendo switch 1 | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364915737-mario-kart-8-deluxe-per-nintendo-switch-1) |
-| Switch | Súper smash bross nintendo switch | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11358668560) |
-| PS1 | Martian gothic ps1 | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364522972-martian-gothic-ps1) |
-| PS2 | Dragon Ball Z Budokai Tenkaichi 3 – PS2 PAL Italia Completo | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364675323-dragon-ball-z-budokai-tenkaichi-3-ps2-pal-italia-completo) |
-| Switch | Súper Mario 3d World nintendo switch | 31.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11333531294) |
-| Wii U | The Amazing Spider-Man 2 - Wii U - Complet | 31.49 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11335310756-the-amazing-spider-man-2-wii-u-complet) |
-| Switch | The Legend of Zelda Breath of the wild battle pad Switch Hori | 32.90 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364880627-the-legend-of-zelda-breath-of-the-wild-battle-pad-switch-hori) |
-| Switch | Nintendo Switch Sports + fascia da gamba nuovo | 33.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364921480-nintendo-switch-sports-fascia-da-gamba-nuovo) |
-| Switch | Final fantasy VII nintendo switch 2 | 34.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11344582957) |
-| GameCube | Lost Kingdoms GameCube Pal complet teste | 34.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364945496-lost-kingdoms-gamecube-pal-complet-teste) |
-| Switch | Nintendo switch, Super, Mario, 3D, World | 35.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365013608-nintendo-switch-super-mario-3d-world) |
-| Switch | Jeu Nintendo, switch, animal Crossing, New Aurorise | 35.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365003729-jeu-nintendo-switch-animal-crossing-new-aurorise) |
-| GameCube | The Legend of Zelda The Wind Waker GameCube JAP | 35.00 EUR | Muito bom | high | Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11364945403-the-legend-of-zelda-the-wind-waker-gamecube-jap) |
-| GameCube | Mario KArt Double Dash !! Nintendo Game Cube - Complet | 35.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364546747-mario-kart-double-dash-nintendo-game-cube-complet) |
-| PS2 | soul reaver 2 - pal fr ps2 playstation legacy of kain | 38.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364733481-soul-reaver-2-pal-fr-ps2-playstation-legacy-of-kain) |
-| Switch | Cult of the lamb - définitive édition - Switch | 39.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11360501296) |
-| Switch | Fc27 - Switch | 39.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11337283168) |
-| PS2 | Def jam fight for ny ps2 | 39.75 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364541897-def-jam-fight-for-ny-ps2) |
-| GameCube | Goblin Commander GameCube Pal complet teste | 39.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364980388-goblin-commander-gamecube-pal-complet-teste) |
-| GameCube | Eternal Darkness: Sanity's Requiem – Nintendo GameCube (PAL) | 39.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11020431140) |
-| Switch | Nintendo Switch Sport | 40.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365038744-nintendo-switch-sport) |
-| Switch | Cargador, dock hdmi nintendo switch | 44.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11344914515) |
-| GameCube | Luigi's Mansion GameCube Pal complet teste | 44.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365018009-luigis-mansion-gamecube-pal-complet-teste) |
-| PS1 | Playstation 1! | 44.90 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364894046-playstation-1) |
-| PS2 | Metal slug anthology - Playstation 2 | 44.90 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364761651-metal-slug-anthology-playstation-2) |
-| Switch | The legend of Zelda Nintendo switch | 45.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364877167-the-legend-of-zelda-nintendo-switch) |
-| Switch | Pokemon arceus Nintendo switch | 45.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364853929-pokemon-arceus-nintendo-switch) |
-| GameCube | 🇫🇷 Super Mario Sunshine Gamecube | 45.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364505266-super-mario-sunshine-gamecube) |
-| Switch | Bethesda Fallout 4: Édition anniversaire - Switch 2 | 46.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11320669430) |
-| PS2 | Playstation 2 fat! | 47.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364860261-playstation-2-fat) |
-| Switch | Joycons edición Fornite nintendo switch | 48.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11330014342) |
-| Switch | Yooka-Replaylee - Switch | 49.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11357025571) |
-| PS2 | Playstation 2 fat! | 49.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364822918-playstation-2-fat) |
-| PS1 | Grandia ps1 | 50.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364462002-grandia-ps1) |
-| PS2 | Xenosaga Episode II PS2 PAL 3 Dischi DVD Bonus Digipak Senza Manuale | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364559891-xenosaga-episode-ii-ps2-pal-3-dischi-dvd-bonus-digipak-senza-manuale) |
-| Switch | Gioco Zelda Nintendo switch 2 | 55.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364993791-gioco-zelda-nintendo-switch-2) |
-| Switch | Jeu switch Super Mario 3D All Stars | 55.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364923373-jeu-switch-super-mario-3d-all-stars) |
-| GameCube | Manette game cube | 55.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364664977-manette-game-cube) |
-| Wii U | The Legend of Zelda Mario kart 8 Wii U Volant Link RARE | 59.90 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364922213-the-legend-of-zelda-mario-kart-8-wii-u-volant-link-rare) |
-| Switch | Hyper Light Drifter Special Edition Nintendo Switch Game | 59.99 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11365028543-hyper-light-drifter-special-edition-nintendo-switch-game) |
-| Switch | Super Mario Galaxy + Super Mario Galaxy 2 - Switch | 60.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11304949720) |
-| PS1 | Juego Jinx (PS1) | 60.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364811732-juego-jinx-ps1) |
-| PS1 | Jeu Très Rare Dragon Valor Ps1 Promo Presse PlayStation 1 | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364669737-jeu-tres-rare-dragon-valor-ps1-promo-presse-playstation-1) |
-| PS2 | Giochi PS2 vari e DVD | 60.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364551090-giochi-ps2-vari-e-dvd) |
-| Switch | Mario kart home circuit nintendo switch | 65.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11329955913) |
-| PS1 | Parasite eve 2 ps1 | 70.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364413188-parasite-eve-2-ps1) |
-| PS2 | Playstation 2 slim completa! | 74.90 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364653198-playstation-2-slim-completa) |
-| PS2 | Silent Hill 3 ps2 | 75.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364662304-silent-hill-3-ps2) |
-| PS2 | Silent Hill 3 PS2 - Completo con manual (PAL FR / Multi-idioma) | 75.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364624683-silent-hill-3-ps2-completo-con-manual-pal-fr-multi-idioma) |
-| PS2 | Playstation 2 fat completa! | 79.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364591497-playstation-2-fat-completa) |
-| PS1 | Resident Evil 3 Nemesis PS1 | 80.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364705034-resident-evil-3-nemesis-ps1) |
-| Switch | nintendo switch lite rosa | 83.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364851111-nintendo-switch-lite-rosa) |
-| Switch | SOMA nintendo switch | 85.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11348832108) |
-| PS1 | Herc's adventures ps1 formato custom | 90.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364854434-hercs-adventures-ps1-formato-custom) |
-| PS2 | PS2 original + mando + juego | 90.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364408188-ps2-original-mando-juego) |
-| Switch | vend Nintendo switch | 100.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11364823221-vend-nintendo-switch) |
-| PS2 | PS2 originale Slim Argento silver Sony Playstation 2 working | 100.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364484226-ps2-originale-slim-argento-silver-sony-playstation-2-working) |
-| Switch | Nintendo Switch - En Boîte - Complète | 110.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364884101-nintendo-switch-en-boite-complete) |
-| Switch | Nintendo switch 1 tres bon état | 130.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364989041-nintendo-switch-1-tres-bon-etat) |
-| PS2 | Ps2 con mx4sio, hdmi e usb c 9v | 130.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364995059-ps2-con-mx4sio-hdmi-e-usb-c-9v) |
-| Switch | Nintendo Switch Lite Turquoise + Mario Kart 8 Deluxe Gear.Club + accessoires | 149.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364959727-nintendo-switch-lite-turquoise-mario-kart-8-deluxe-gearclub-accessoires) |
-| Switch | Nintendo Switch Oled + Juegos, Funda y Accesorios | 150.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11364890581-nintendo-switch-oled-juegos-funda-y-accesorios) |
-| PS2 | Project Zero 3 The Tormented PS2 PAL ITA - completo con manuale | 150.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364790374-project-zero-3-the-tormented-ps2-pal-ita-completo-con-manuale) |
-| Switch | Switch 1 | 160.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364881720-switch-1) |
-| Switch | Nintendo Switch 1 | 190.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364873964-nintendo-switch-1) |
-| PS2 | PS2 + PSBBN | 209.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364890616-ps2-psbbn) |
-| Switch | Nintendo Switch Oled edizione speciale Mario Red | 220.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11364974888-nintendo-switch-oled-edizione-speciale-mario-red) |
-| Switch | Nintendo switch 2 en parfait état de fonctionnement | 435.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364890826-nintendo-switch-2-en-parfait-etat-de-fonctionnement) |
-| GBA SP | Game Boy Advance SP Kingdom Hearts giapponese, set completo | 750.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11364786321-game-boy-advance-sp-kingdom-hearts-giapponese-set-completo) |
-| Master System | Supwr Tennis Master System | 5.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364802898-supwr-tennis-master-system) |
-| Master System | World Soccer Master System | 6.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11364787845-world-soccer-master-system) |
+| PS2 bundle | Jogos PS2 – Venda Individual ou em Lote | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365063987-jogos-ps2-venda-individual-ou-em-lote) |
+| Wii U bundle | Lot protection Nintendo Wii U GamePad Bigben (Coque + Film écran) - Neuf | 8.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365427202-lot-protection-nintendo-wii-u-gamepad-bigben-coque-film-ecran-neuf) |
+| Switch bundle | Lot de 2 pochettes de transport Nintendo Switch | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365430127-lot-de-2-pochettes-de-transport-nintendo-switch) |
+| 3DS bundle | Lot 2 jeux Nintendo 3ds Lego LOTR et Le Hobbit | 10.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11362800377-lot-2-jeux-nintendo-3ds-lego-lotr-et-le-hobbit) |
+| PS2 bundle | Lot de 2 jeux ps2- GTA vice city et need for speed most wanted | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365465531-lot-de-2-jeux-ps2-gta-vice-city-et-need-for-speed-most-wanted) |
+| GameCube bundle | Lot 3 jeux game cube | 15.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365401562-lot-3-jeux-game-cube) |
+| PS2 bundle | Lote Manuales y Folletos Originales PlayStation 2 Slim (SCPH-70004) + EyeToy | 15.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365368634-lote-manuales-y-folletos-originales-playstation-2-slim-scph-70004-eyetoy) |
+| GameCube bundle | Lot 3 cartes mémoire game cube | 16.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11362718045-lot-3-cartes-memoire-game-cube) |
+| GBA bundle | Lot 3 jeux game boy advance | 20.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11362683958-lot-3-jeux-game-boy-advance) |
+| PS2 bundle | Lot PlayStation 2 Slim argenté et noir | 30.00 EUR | Satisfatório | high |  | [Open on Vinted](https://www.vinted.pt/items/11365296764-lot-playstation-2-slim-argente-et-noir) |
+| PS1 bundle | Tekken 2 + Soul Blade - 2 Games PS1 - Jeu seul - Bon état | 35.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11334689592-tekken-2-soul-blade-2-games-ps1-jeu-seul-bon-etat) |
+| PS2 bundle | Harry Potter Coleção - PS2 - Complet | 44.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11335203081-harry-potter-colecao-ps2-complet) |
+| PS2 bundle | PlayStation 2 Fat + 3 manettes + 5 jeux | 70.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365469514-playstation-2-fat-3-manettes-5-jeux) |
+| GBA SP bundle | 🎮 lot de 3 consoles nintendo – game boy advance sp, ds lite & game & watch donkey kong | 135.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365443697-lot-de-3-consoles-nintendo-game-boy-advance-sp-ds-lite-game-watch-donkey-kong) |
+| PS2 | FIFA 07 PS2 – Demo Disc originale | 1.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365576365-fifa-07-ps2-demo-disc-originale) |
+| PS2 | gta ps2 | 2.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365521799-gta-ps2) |
+| PS2 | FIFA Football 2005 PS2 PAL italiano | 2.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365051640-fifa-football-2005-ps2-pal-italiano) |
+| Wii U | Racing Grip pour Nintendo Wii U | 3.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365273570-racing-grip-pour-nintendo-wii-u) |
+| Switch | FIFA 21 – Nintendo Switch | 3.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365010104-fifa-21-nintendo-switch) |
+| Switch | Paire de dragonnes Joy-Con Nintendo Switch noires | 3.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365392690-paire-de-dragonnes-joy-con-nintendo-switch-noires) |
+| PS2 | Naruto Ultimate Ninja 2 PS2 PAL italiano | 3.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365400660-naruto-ultimate-ninja-2-ps2-pal-italiano) |
+| PS2 | Salt Lake 2002 PS2 | 3.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365205534-salt-lake-2002-ps2) |
+| PS2 | Gran Turismo 3 A-spec – PS2 Platinum (PAL FR) Complet avec notice | 3.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365158246-gran-turismo-3-a-spec-ps2-platinum-pal-fr-complet-avec-notice) |
+| PS2 | Catz PS2 PAL italiano | 3.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365087795-catz-ps2-pal-italiano) |
+| PS2 | TOCA Race Driver PS2 Platinum PAL italiano | 3.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365073858-toca-race-driver-ps2-platinum-pal-italiano) |
+| PS2 | Buzz Junior La Corsa Matta PS2 PAL italiano | 3.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365056710-buzz-junior-la-corsa-matta-ps2-pal-italiano) |
+| Wii U | Just Dance 2016 Wii U | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365502418-just-dance-2016-wii-u) |
+| PS2 | Spider-Man Il Regno delle Ombre – Gli Straordinari Alleati PS2 ITA | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365547750-spider-man-il-regno-delle-ombre-gli-straordinari-alleati-ps2-ita) |
+| PS2 | Gran Turismo 3 Ps2 | 4.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365541860-gran-turismo-3-ps2) |
+| PS2 | Peter Pan La leggenda dell’isola che non c’è PS2 completo ITA Disney | 4.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365509387-peter-pan-la-leggenda-dellisola-che-non-ce-ps2-completo-ita-disney) |
+| PS2 | G1 Jockey PS2 | 4.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365360127-g1-jockey-ps2) |
+| PS2 | Medal of honor Rising sun PS2 | 4.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365163629-medal-of-honor-rising-sun-ps2) |
+| GBA SP | Grip ergonomique pour gameboy advance sp | 4.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365092053-grip-ergonomique-pour-gameboy-advance-sp) |
+| PS2 | Jeu PlayStation 2 colin mcrae rally 3 | 4.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365157235-jeu-playstation-2-colin-mcrae-rally-3) |
+| Wii U | Nintendo Land (Wii U) | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365580816-nintendo-land-wii-u) |
+| Switch | Étui pour Nintendo Switch 1 | 5.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365512282-etui-pour-nintendo-switch-1) |
+| Switch | Jeu de switch neuf Barbie sous blister | 5.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365412732-jeu-de-switch-neuf-barbie-sous-blister) |
+| PS2 | Jeux PlayStation 2 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365478660-jeux-playstation-2) |
+| PS2 | 🎮 *juego playstation 2 - singstar clásicos* 🎶 | 5.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365305420-juego-playstation-2-singstar-clasicos) |
+| PS2 | Spartan Total Warrior PS2 PAL inglese | 5.90 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365104716-spartan-total-warrior-ps2-pal-inglese) |
+| PS2 | Juego PS2 hitman contracts | 6.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365484244-juego-ps2-hitman-contracts) |
+| PS2 | Disney Chi è PK? PS2 PlayStation 2 completo ITA Paperinik | 7.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365451128-disney-chi-e-pk-ps2-playstation-2-completo-ita-paperinik) |
+| PS2 | Ace combat-jefe de escuadrón PS2 | 7.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365179652-ace-combat-jefe-de-escuadron-ps2) |
+| PS2 | Gottlieb pinball classics PS2 Playstation 2 | 7.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365074760-gottlieb-pinball-classics-ps2-playstation-2) |
+| N64 | Pokémon Stadium Nintendo 64 jap | 8.00 EUR | Satisfatório | high | Very low price: verify that this is the full game/lot; Possible Japanese/NTSC-J version | [Open on Vinted](https://www.vinted.pt/items/11362615756-pokemon-stadium-nintendo-64-jap) |
+| Switch | Ensemble de verres trempés switch 2 neuf | 8.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365459827-ensemble-de-verres-trempes-switch-2-neuf) |
+| PS1 | Gubble PlayStation 1 | 8.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365117651-gubble-playstation-1) |
+| Switch | Mando Nintendo switch zelda | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365368159-mando-nintendo-switch-zelda) |
+| PS1 | Moto racer playstation1 | 9.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365280006-moto-racer-playstation1) |
+| Wii U | Jeu officiel Nintendo – Splatoon – Complet en boîte – Wii U | 9.80 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365185076-jeu-officiel-nintendo-splatoon-complet-en-boite-wii-u) |
+| PS2 | Set giochi playstation 2 | 9.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365156622-set-giochi-playstation-2) |
+| PS2 | Garfield: Lasagna World Tour – PlayStation 2 PS2 – Complet | 9.99 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11340565547-garfield-lasagna-world-tour-playstation-2-ps2-complet) |
+| Wii U | New Super Mario Bros. U + New Super Luigi U Wii U | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365480270-new-super-mario-bros-u-new-super-luigi-u-wii-u) |
+| Wii U | Mario Party 10 Wii U | 10.00 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365471625-mario-party-10-wii-u) |
+| Switch | Housse switch 1 SONIC | 10.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365574294-housse-switch-1-sonic) |
+| Switch | Station chargeurs joycon switch 1 | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365575799-station-chargeurs-joycon-switch-1) |
+| Switch | Jeu Mario pour switch neuf sans blister | 10.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365486958-jeu-mario-pour-switch-neuf-sans-blister) |
+| Switch | Just Dance 2019 Switch | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365439719-just-dance-2019-switch) |
+| Switch | Protector nintendo switch kitty | 10.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365390092-protector-nintendo-switch-kitty) |
+| Switch | Custodia Nintendo Switch 2 nera con porta schede | 10.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365358425-custodia-nintendo-switch-2-nera-con-porta-schede) |
+| PS1 | Jeux PlayStation 1 | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365318249-jeux-playstation-1) |
+| PS1 | Jeux PlayStation 1 | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365261338-jeux-playstation-1) |
+| PS2 | Gioco playstation 2 l’eredità | 10.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365571904-gioco-playstation-2-leredita) |
+| Switch | Jogo Nintendo Switch 1 - Naruto Storn | 11.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365536347-jogo-nintendo-switch-1-naruto-storn) |
+| Switch | Station d’accueil officielle Nintendo Switch – Dock noir | 11.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365409762-station-daccueil-officielle-nintendo-switch-dock-noir) |
+| GBC | Yu Gi Oh Racconti Oscuri originale Nintendo Game Boy Color GBC vintage vers ITA no porta cartuccia | 11.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11284936985-yu-gi-oh-racconti-oscuri-originale-nintendo-game-boy-color-gbc-vintage-vers-ita-no-porta-cartuccia) |
+| PS2 | Il Padrino PS2 PAL Italiano SLES-53970 | 11.90 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11362912299-il-padrino-ps2-pal-italiano-sles-53970) |
+| Wii U | Videojuego Epic Mickey 2: Wii U. - Incluye caja original, disco y manual de instrucciones. | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365117197-videojuego-epic-mickey-2-wii-u-incluye-caja-original-disco-y-manual-de-instrucciones) |
+| PS2 | jeux PS2 | 12.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365461655-jeux-ps2) |
+| Switch | Cover Protettiva Joy-Con + Gommini Analogici Pikachu & Eevee Pokémon Switch - NUOVO | 12.90 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365472379-cover-protettiva-joy-con-gommini-analogici-pikachu-eevee-pokemon-switch-nuovo) |
+| PS1 | Fear Effect PS1 - Sans notice - Bon état | 13.49 EUR | Bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11334665997-fear-effect-ps1-sans-notice-bon-etat) |
+| Switch | Gioco Nintendo switch super Mario | 14.99 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365414951-gioco-nintendo-switch-super-mario) |
+| Switch | LEGO Jurassic World Nintendo Switch jeu complet boîte cartouche PEGI 7 dinosaures | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365576803-lego-jurassic-world-nintendo-switch-jeu-complet-boite-cartouche-pegi-7-dinosaures) |
+| Switch | Juego Nintendo switch lego worlds | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365511460-juego-nintendo-switch-lego-worlds) |
+| Switch | Super mario odyssée switch | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365498152-super-mario-odyssee-switch) |
+| Switch | The karate kid street rumble switch | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365479302-the-karate-kid-street-rumble-switch) |
+| Switch | Jeu Mario pour switch neuf sous blister | 15.00 EUR | Novo com etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365454008-jeu-mario-pour-switch-neuf-sous-blister) |
+| PS2 | Harry Potter y el cáliz de fuego ps2 completo | 15.00 EUR | Novo sem etiquetas | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365561027-harry-potter-y-el-caliz-de-fuego-ps2-completo) |
+| PS2 | Jeux PlayStation 2 scooby-doo | 15.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365070193-jeux-playstation-2-scooby-doo) |
+| Switch | Minecraft Nintendo switch | 16.00 EUR | Muito bom | high | Very low price: verify that this is the full game/lot | [Open on Vinted](https://www.vinted.pt/items/11365457844-minecraft-nintendo-switch) |
+| Switch | FC26 switch | 20.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365526750-fc26-switch) |
+| Switch | Mario Tennis Aces Switch | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365425635-mario-tennis-aces-switch) |
+| Switch | Pokémon Épée – Nintendo Switch | 20.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365003899-pokemon-epee-nintendo-switch) |
+| PS1 | 🇮🇹 Gran Turismo PS1 | 22.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365564169-gran-turismo-ps1) |
+| Switch | Neverwinter Nights Enhanced Edition Nintendo Switch precintado | 24.99 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365474450-neverwinter-nights-enhanced-edition-nintendo-switch-precintado) |
+| Wii | PokéPark 2 Il Mondo dei Desideri Nintendo Wii completo italiano | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365285800-pokepark-2-il-mondo-dei-desideri-nintendo-wii-completo-italiano) |
+| Switch | Mando switch | 25.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365541777-mando-switch) |
+| Switch | Jeu Nintendo Switch Ring Fit Adventure complet (boîte + Ring-Con + sangle) | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365411880-jeu-nintendo-switch-ring-fit-adventure-complet-boite-ring-con-sangle) |
+| PS1 | Toy Story 2 PS1 full FR complet | 25.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365498872-toy-story-2-ps1-full-fr-complet) |
+| GBC | Jeu vidéo Shrek: Fairy Tale FreakDown sur Game Boy Color | 26.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365388816-jeu-video-shrek-fairy-tale-freakdown-sur-game-boy-color) |
+| Switch | Fire emblem engage Nintendo switch | 26.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365427048-fire-emblem-engage-nintendo-switch) |
+| Switch | Super Mario Party Nintendo Switch | 27.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365462249-super-mario-party-nintendo-switch) |
+| Switch | Jeu Dreamworks Gabby et la maison magique Nintendo Switch 1 et 2 | 29.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365430629-jeu-dreamworks-gabby-et-la-maison-magique-nintendo-switch-1-et-2) |
+| GameCube | Star Fox Adventures (USA) · GameCube · Boîte seule | 29.99 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11335157455-star-fox-adventures-usa-gamecube-boite-seule) |
+| Switch | Joy con switch | 30.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365569488-joy-con-switch) |
+| PS2 | Suporte Vertical Oficial Sony PS2 Slim (SCPH-70110 | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365442138-suporte-vertical-oficial-sony-ps2-slim-scph-70110) |
+| PS2 | Dragon Ball Z: Budokai Tenkaichi 3 – PS2 | 30.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365312127-dragon-ball-z-budokai-tenkaichi-3-ps2) |
+| PS1 | Medievil 2 for Playstation 1 | 32.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365561870-medievil-2-for-playstation-1) |
+| PS2 | Legend of Kay for Playstation 2 Rare ! | 32.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365544534-legend-of-kay-for-playstation-2-rare) |
+| PS2 | Ghost in the Shell Stand Alone Complex PS2 PAL Italiano SLES-53020 | 34.90 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11362922627-ghost-in-the-shell-stand-alone-complex-ps2-pal-italiano-sles-53020) |
+| Switch | One Last Breath Collector Edition Switch | 34.99 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365113667-one-last-breath-collector-edition-switch) |
+| Switch | Animal Crossing Switch 2 + Guide | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365580428-animal-crossing-switch-2-guide) |
+| Switch | Super smash bros ultimate Nintendo switch 1 | 35.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365572150-super-smash-bros-ultimate-nintendo-switch-1) |
+| Switch | Jeu switch kirby | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365572298-jeu-switch-kirby) |
+| Switch | Princess peach showtime - Nintendo Switch | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365513447-princess-peach-showtime-nintendo-switch) |
+| PS1 | Ps1 con cavi e adattatore, memori card. | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365304253-ps1-con-cavi-e-adattatore-memori-card) |
+| PS2 | Buffy the Vampire Slayer: Chaos Bleeds PS2 PAL | 35.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365073499-buffy-the-vampire-slayer-chaos-bleeds-ps2-pal) |
+| PS2 | Valkyrie Profile 2 Silmeria for Playstation 2 | 36.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365452267-valkyrie-profile-2-silmeria-for-playstation-2) |
+| Switch | Super Mario bros. wonder Switch sigillato | 39.90 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365459697-super-mario-bros-wonder-switch-sigillato) |
+| GameCube | Resident Evil 4 GameCube Pal Fra complet teste | 39.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365052635-resident-evil-4-gamecube-pal-fra-complet-teste) |
+| Switch | 🎮 1 Jeu switch (Mario Kart 8 deluxe) + 1 Jeu Mystère et porte cartouche offert 🎁 | 40.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11363798452-1-jeu-switch-mario-kart-8-deluxe-1-jeu-mystere-et-porte-cartouche-offert) |
+| GameCube | Def Jam Fight for NY - Nintendo GameCube Completo PAL. | 40.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365546137-def-jam-fight-for-ny-nintendo-gamecube-completo-pal) |
+| PS1 | Squaresoft Final Fantasy VIII PS1 PAL FR 1999 4 disques Manuel Sles-02080 | 40.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365344435-squaresoft-final-fantasy-viii-ps1-pal-fr-1999-4-disques-manuel-sles-02080) |
+| PS2 | Lotto giochi ps2 | 44.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365161605-lotto-giochi-ps2) |
+| Switch | Jeu de switch, Dragon Ball Z | 45.00 EUR | Novo com etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365575489-jeu-de-switch-dragon-ball-z) |
+| PS1 | Final Fantasy VIII PS1 Platinum PAL ITA completo | 45.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365542799-final-fantasy-viii-ps1-platinum-pal-ita-completo) |
+| Switch | Bolsa Nintendo switch 2 Zelda 40 aniversário | 49.99 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365393020-bolsa-nintendo-switch-2-zelda-40-aniversario) |
+| PS1 | 🇮🇹 CTR Crash Team Racing PS1 | 49.99 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365524934-ctr-crash-team-racing-ps1) |
+| GBA | Metroid Fusion GBA | 50.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365476728-metroid-fusion-gba) |
+| Switch | Gioco Nintendo switch 2 | 55.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365515429-gioco-nintendo-switch-2) |
+| Switch | Switch protection | 60.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365535418-switch-protection) |
+| Wii | Nintendo Wii (Hackée) | 60.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365235643-nintendo-wii-hackee) |
+| PS1 | Juego Jinx (PS1) | 60.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365490678-juego-jinx-ps1) |
+| Switch | Nintendo switch (ler a discrição) | 65.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365359262-nintendo-switch-ler-a-discricao) |
+| GameCube | Zelda The Wind Waker Limited GameCube Pal Hol complet | 69.90 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365089125-zelda-the-wind-waker-limited-gamecube-pal-hol-complet) |
+| PS2 | Silent Hill 3 – PlayStation 2 (PS2) \| PAL | 75.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365484185-silent-hill-3-playstation-2-ps2-pal) |
+| Switch | Splatoon 3 set nintendo switch | 80.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365415849-splatoon-3-set-nintendo-switch) |
+| PS2 | Ps2 complète | 85.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365444014-ps2-complete) |
+| GameCube | Baten Kairos Nintendo GameCube | 90.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365216311-baten-kairos-nintendo-gamecube) |
+| Switch | Nintendo Switch rose | 100.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365500760-nintendo-switch-rose) |
+| Switch | Nintendo Switch Lite grise 32 Go + boîte d’origine + chargeur + housse Konix | 120.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365327551-nintendo-switch-lite-grise-32-go-boite-dorigine-chargeur-housse-konix) |
+| Switch | Nintendo Switch V2 Neon rood/blauw – Complete set met doos en beschermhoes | 135.00 EUR | Bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365372048-nintendo-switch-v2-neon-roodblauw-complete-set-met-doos-en-beschermhoes) |
+| Switch | Nintendo Switch (Joy-Con azul/rojo) + fundas + caja original | 139.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365563492-nintendo-switch-joy-con-azulrojo-fundas-caja-original) |
+| Switch | Nintendo switch pokemon edition | 150.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365426535-nintendo-switch-pokemon-edition) |
+| Switch | nintendo switch lite grigia con cover e pellicola | 150.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365331733-nintendo-switch-lite-grigia-con-cover-e-pellicola) |
+| Switch | Vend switch très bonne état (voir description ) | 160.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365425103-vend-switch-tres-bonne-etat-voir-description) |
+| Switch | Nintendo switch oled + accesorios +mando zelda | 175.00 EUR | Novo sem etiquetas | high |  | [Open on Vinted](https://www.vinted.pt/items/11365482913-nintendo-switch-oled-accesorios-mando-zelda) |
+| Switch | Nintendo Switch ed. lim. Super Smash Bros Ultimate | 190.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365441084-nintendo-switch-ed-lim-super-smash-bros-ultimate) |
+| PS2 | Lotto PS2 | 290.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365525200-lotto-ps2) |
+| Switch | Nintendo Switch 2 + housse de transport | 315.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365569214-nintendo-switch-2-housse-de-transport) |
+| Switch | Nintendo Switch 2 | 360.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365557280-nintendo-switch-2) |
+| PS1 | Lotto PS1 | 400.00 EUR | Muito bom | high |  | [Open on Vinted](https://www.vinted.pt/items/11365499916-lotto-ps1) |
