@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T02:24:07.178Z",
+    "generatedAt": "2026-12-29T05:24:08.561Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,52 +24,28 @@
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 175,
+    "feedbackSuppressedCount": 174,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 98,
+      "terminal-card:unsupported-platform": 97,
       "terminal-card:standalone-accessory": 64,
       "terminal-card:per-item-catalogue": 10,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1207,
-    "candidates": 9,
-    "eligible": 198,
-    "newCandidates": 9,
+    "directLinksFound": 1205,
+    "candidates": 7,
+    "eligible": 194,
+    "newCandidates": 7,
     "detailAttempts": 90,
-    "detailSuccesses": 85,
-    "detailFailures": 5,
-    "detailDeferred": 19092,
-    "reviewQueueRemaining": 19092,
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 19087,
+    "reviewQueueRemaining": 19087,
     "detailFailureDetails": [
       {
-        "id": "IDJzhFQ",
-        "status": 404,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-master-system-castle-of-illusion-mickey-mouse-cartucho-IDJzhFQ.html"
-      },
-      {
-        "id": "IDJzi5e",
+        "id": "IDJzid3",
         "status": 410,
         "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/a-tale-of-synapse-the-chaos-theories-nintendo-switch-IDJzi5e.html"
-      },
-      {
-        "id": "IDJzi7F",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/cotton-reboot-nintendo-switch-IDJzi7F.html"
-      },
-      {
-        "id": "IDJzi9e",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/donut-dodo-nintendo-switch-IDJzi9e.html"
-      },
-      {
-        "id": "IDJzic2",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/nexomon-extinction-complete-collection-nintendo-switch-IDJzic2.html"
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/the-elf-on-the-shelf-christmas-heroes-nintendo-switch-selado-IDJzid3.html"
       }
     ],
     "searchErrors": [],
@@ -116,7 +92,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
+          "uniqueIds": 91,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -313,30 +289,30 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 168,
+      "queuedForVisual": 158,
       "attemptedListings": 5,
-      "completedThisRun": 49,
-      "cacheHitsThisRun": 45,
+      "completedThisRun": 43,
+      "cacheHitsThisRun": 38,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 119,
+      "deferredThisRun": 115,
       "noImagesThisRun": 0,
-      "imagesSelected": 18,
+      "imagesSelected": 20,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 114483,
+      "elapsedMs": 48611,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 1,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 2,
         "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
@@ -344,18 +320,18 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 119,
-        "completed": 101,
-        "missing": 5
+        "completed": 103,
+        "deferred": 115,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 5,
+    "qualityRefresh": 4,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 9,
+    "reviewCount": 7,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -364,118 +340,50 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJv54B",
-      "url": "https://www.olx.pt/d/anuncio/vendo-manuais-e-inserts-de-jogos-das-consolas-nintendo-gamecube-e-wii-IDJv54B.html",
-      "title": "Vendo Manuais e Inserts de jogos das consolas Nintendo GameCube e Wii!",
-      "description": "- Manual de Instruções e livrere Metroid Prime Trilogy - 5€ Estado: Usado mas em bom estado. - 3 Manuias de Instruções em Português PT a preto-e-branco - 2,50€ cada. Estado: Usados a em estado aceitável. Os manuais em Português PT são referentes aos Jogos GameCube Starfox Adventures, The Legend of Zelda Four Swords Adventures e Super Mario Sunshine. (O manual Pokémon XD Gale of Darkness já foi VENDIDO) Tenho preferência por negócio em mão na minha zona mas posso enviar por correio registado após transferência bancária e respectivo comprovativo. Alguma questão em relação ao anúncio e mais fotografias, por favor disponha. Obrigado.",
-      "price": 12.5,
+      "id": "IDwMMcC",
+      "url": "https://www.olx.pt/d/anuncio/jogo-ps2-g1-jockey-3-atualizvel-IDwMMcC.html",
+      "title": "Jogo PS2 - G1 Jockey 3 - ATUALIZÁVEL",
+      "description": "Embalagem e portes a cargo do comprador (€ 2,50 para Portugal). Na compra de 1 a 3 jogos mantem-se o valor dos portes.",
+      "price": 2.5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/3ymeyoh2g3wq2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/miosm80ru8eg-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3ymeyoh2g3wq2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wo81syluvve72-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h1bbx83dsraj1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zs19efaag98b2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d31w89a2rjhs2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3ymeyoh2g3wq2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/miosm80ru8eg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/miosm80ru8eg-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T23:31:54.440Z",
+      "fetchedAt": "2026-12-29T05:30:05.817Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Vendo Manuais e Inserts de jogos das consolas Nintendo GameCube e Wii!",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": 12.5,
+        "advertisedTitle": "Jogo PS2 - G1 Jockey 3 - ATUALIZÁVEL",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 2.5,
         "currency": "EUR",
-        "description": "- Manual de Instruções e livrere Metroid Prime Trilogy - 5€ Estado: Usado mas em bom estado. - 3 Manuias de Instruções em Português PT a preto-e-branco - 2,50€ cada. Estado: Usados a em estado aceitável. Os manuais em Português PT são referentes aos Jogos GameCube Starfox Adventures, The Legend of Zelda Four Swords Adventures e Super Mario Sunshine. (O manual Pokémon XD Gale of Darkness já foi VENDIDO) Tenho preferência por negócio em mão na minha zona mas posso enviar por correio registado após transferência bancária e respectivo comprovativo. Alguma questão em relação ao anúncio e mais fotografias, por favor disponha. Obrigado.",
+        "description": "Embalagem e portes a cargo do comprador (€ 2,50 para Portugal). Na compra de 1 a 3 jogos mantem-se o valor dos portes.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3ymeyoh2g3wq2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wo81syluvve72-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h1bbx83dsraj1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zs19efaag98b2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d31w89a2rjhs2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3ymeyoh2g3wq2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/miosm80ru8eg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/miosm80ru8eg-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
-          "perItemPrice": 2.5,
+          "bundle": true,
+          "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": 3,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Metroid Prime Trilogy Art Book and Manual (Wii)",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Pokemon XD Gale of Darkness Manual (GameCube)",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "G1 Jockey 3",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Starfox Adventures Manual (GameCube)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "The Legend of Zelda Four Swords Adventures Manual (GameCube)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Super Mario Sunshine Manual (GameCube)",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -494,8 +402,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Vendo Manuais e Inserts de jogos das consolas Nintendo GameCube e Wii!",
-          "advertisedPlatform": "GameCube",
+          "advertisedTitle": "Jogo PS2 - G1 Jockey 3 - ATUALIZÁVEL",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -504,282 +412,44 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 2.5 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GameCube",
-      "identifiedTarget": "GameCube",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 80,
-      "identifiedTargetPriority": 85,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
       "matchedQueryEvidence": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "overlapTerms": [
-            "gamecube"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "overlapTerms": [
-            "gamecube"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 85,
-      "dealScore": 45,
-      "effectivePrice": 12.5,
-      "priceNote": "Descrição indica 2.5 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 12.5,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 2.5 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube"
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 12.5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 12.5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "- Manual de Instruções e livrere Metroid Prime Trilogy - 5€ Estado: Usado mas em bom estado. - 3 Manuias de Instruções em Português PT a preto-e-branco - 2,50€ cada. Estado: Usados a em estado aceitável. Os manuais em Po"
-          },
-          {
-            "priceEur": 2.5,
-            "status": "unknown",
-            "evidence": "- Manual de Instruções e livrere Metroid Prime Trilogy - 5€ Estado: Usado mas em bom estado. - 3 Manuias de Instruções em Português PT a preto-e-branco - 2,50€ cada. Estado: Usados a em estado aceitável. Os manuais em Po"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-29T17:24:03.953Z",
-        "detailSelectedAt": "2026-12-23T20:30:34.057Z",
-        "detailFetchedAt": "2026-12-28T23:31:54.440Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 385
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJBKkG",
-      "url": "https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKkG.html",
-      "title": "Capas de jogos PS2",
-      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 3€ preço individual, 8€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-      "price": 8,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/j28ocerhca8b3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/j28ocerhca8b3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bzj7zwbk0gwi1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/j28ocerhca8b3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T20:34:34.193Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Capas de jogos PS2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 8,
-        "currency": "EUR",
-        "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 3€ preço individual, 8€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/j28ocerhca8b3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bzj7zwbk0gwi1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/j28ocerhca8b3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "PES 2009: Pro Evolution Soccer",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pro Evolution Soccer 3",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "International Pool Championship",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar ABBA",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Capas de jogos PS2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 75,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 75,
       "dealScore": 45,
-      "effectivePrice": 8,
+      "effectivePrice": 2.5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 8,
-        "effectivePrice": 8,
+        "advertisedPrice": 2.5,
+        "effectivePrice": 2.5,
         "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        },
         {
           "label": "PS2",
           "query": "jogos ps2"
@@ -795,496 +465,60 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 8,
+        "headlinePriceEur": 2.5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 8,
+        "effectivePriceEur": 2.5,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 3,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 3€ preço individual, 8€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          },
-          {
-            "priceEur": 8,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 3€ preço individual, 8€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-12-25T08:30:53.728Z",
-        "detailFetchedAt": "2026-12-28T20:34:34.193Z",
+        "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
+        "detailSelectedAt": "2026-12-29T05:27:54.278Z",
+        "detailFetchedAt": "2026-12-29T05:30:05.817Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 194
+        "detailDeferredRunsBeforeSelection": 619
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJBKkm",
-      "url": "https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKkm.html",
-      "title": "Capas de jogos PS2",
-      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 12€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-      "price": 12,
+      "id": "IDyK0yr",
+      "url": "https://www.olx.pt/d/anuncio/eye-toy-play-sports-para-ps2-IDyK0yr.html",
+      "title": "Eye Toy Play Sports para Ps2",
+      "description": "Jogo Eye Toy Play Sports PS2 . Como novo, com poucas marcas de utilização.",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s7nwjhmljfck2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ff4ilh7osjte2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s7nwjhmljfck2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oqk43ei9xho32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s7nwjhmljfck2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ff4ilh7osjte2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xdhvdzqjmpd61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ezh1ib825eyw1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ff4ilh7osjte2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T20:34:36.705Z",
+      "fetchedAt": "2026-12-29T05:30:06.942Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Capas de jogos PS2",
+        "advertisedTitle": "Eye Toy Play Sports para Ps2",
         "advertisedPlatform": "PS2",
-        "advertisedPrice": 12,
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 12€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
+        "description": "Jogo Eye Toy Play Sports PS2 . Como novo, com poucas marcas de utilização.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s7nwjhmljfck2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oqk43ei9xho32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s7nwjhmljfck2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles: Smash-Up",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Harry Potter and the Chamber of Secrets",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "LEGO Indiana Jones: The Original Adventures",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Capas de jogos PS2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 75,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 75,
-      "dealScore": 45,
-      "effectivePrice": 12,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 12,
-        "effectivePrice": 12,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 12,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 12,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 12€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          },
-          {
-            "priceEur": 12,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 12€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-12-25T08:30:53.728Z",
-        "detailFetchedAt": "2026-12-28T20:34:36.705Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 194
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJBKk9",
-      "url": "https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-IDJBKk9.html",
-      "title": "Capas de jogos PS2",
-      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 5€ preço individual, 16€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-      "price": 16,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xjog3ir5p3gq1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xjog3ir5p3gq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/set59x9xohyz-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xjog3ir5p3gq1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-28T20:34:33.442Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Capas de jogos PS2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 16,
-        "currency": "EUR",
-        "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 5€ preço individual, 16€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xjog3ir5p3gq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/set59x9xohyz-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xjog3ir5p3gq1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Kingdom Hearts",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          },
-          {
-            "type": "game",
-            "label": "Tenchu: La Colère Divine",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          },
-          {
-            "type": "game",
-            "label": "Manhunt",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          },
-          {
-            "type": "game",
-            "label": "Grand Theft Auto: Liberty City Stories",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Capas de jogos PS2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 75,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 75,
-      "dealScore": 45,
-      "effectivePrice": 16,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 16,
-        "effectivePrice": 16,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 16,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 16,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 5€ preço individual, 16€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          },
-          {
-            "priceEur": 16,
-            "status": "unknown",
-            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 5€ preço individual, 16€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-12-25T08:30:53.728Z",
-        "detailFetchedAt": "2026-12-28T20:34:33.442Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 194
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJzhYZ",
-      "url": "https://www.olx.pt/d/anuncio/ni-hao-kai-lan-new-years-celebration-nintendo-ds-IDJzhYZ.html",
-      "title": "Ni Hao Kai Lan: New Year's Celebration Nintendo DS",
-      "description": "Jogo Ni Hao Kai Lan: New Year's Celebration para Nintendo DS. - Jogo de aventura e celebração. - Personagens populares da Nickelodeon. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/43pw61s5te4a3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/43pw61s5te4a3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wlnlhkrko69d1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0sf8w0xzqq9c2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qxsvslcnupqw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yvy3zzwsxoj73-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/43pw61s5te4a3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-29T02:29:38.164Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Ni Hao Kai Lan: New Year's Celebration Nintendo DS",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Jogo Ni Hao Kai Lan: New Year's Celebration para Nintendo DS. - Jogo de aventura e celebração. - Personagens populares da Nickelodeon. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/43pw61s5te4a3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wlnlhkrko69d1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0sf8w0xzqq9c2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qxsvslcnupqw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yvy3zzwsxoj73-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/43pw61s5te4a3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ff4ilh7osjte2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xdhvdzqjmpd61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ezh1ib825eyw1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ff4ilh7osjte2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1306,7 +540,332 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Ni Hao Kai Lan: New Year's Celebration Nintendo DS",
+          "advertisedTitle": "Eye Toy Play Sports para Ps2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
+        "detailSelectedAt": "2026-12-29T05:27:54.278Z",
+        "detailFetchedAt": "2026-12-29T05:30:06.942Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 619
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJBKju",
+      "url": "https://www.olx.pt/d/anuncio/capas-jogos-ps2-IDJBKju.html",
+      "title": "Capas jogos PS2",
+      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
+      "price": 9,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1y9om63wv0m02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T05:29:25.748Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Capas jogos PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 9,
+        "currency": "EUR",
+        "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1y9om63wv0m02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqt9iopkk5591-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Monster Jam Urban Assault",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Monsters vs Aliens",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crazy Frog Racer 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Capas jogos PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 9,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 9,
+        "effectivePrice": 9,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 9,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 9,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 4,
+            "status": "unknown",
+            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
+          },
+          {
+            "priceEur": 9,
+            "status": "unknown",
+            "evidence": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio."
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-28T20:28:33.016Z",
+        "detailSelectedAt": "2026-12-28T20:32:50.029Z",
+        "detailFetchedAt": "2026-12-29T05:29:25.748Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDyN9S9",
+      "url": "https://www.olx.pt/d/anuncio/barbie-jogo-nintendo-ds-IDyN9S9.html",
+      "title": "Barbie - jogo Nintendo DS",
+      "description": "Barbie jogo Nintendo DS Entrego em mão no Porto portes de envio a cargo do comprador.",
+      "price": 14,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5a7qlp75oipg2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5a7qlp75oipg2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/170y0xgvp2rp-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5a7qlp75oipg2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T05:30:09.080Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Barbie - jogo Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 14,
+        "currency": "EUR",
+        "description": "Barbie jogo Nintendo DS Entrego em mão no Porto portes de envio a cargo do comprador.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5a7qlp75oipg2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/170y0xgvp2rp-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5a7qlp75oipg2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Barbie - jogo Nintendo DS",
           "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1340,11 +899,11 @@
       "dealType": "Single",
       "priority": 55,
       "dealScore": 45,
-      "effectivePrice": 15,
+      "effectivePrice": 14,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 14,
+        "effectivePrice": 14,
         "saleMode": "advertised",
         "note": null
       },
@@ -1366,148 +925,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 14,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Jogo Ni Hao Kai Lan: New Year's Celebration para Nintendo DS. - Jogo de aventura e celebração. - Personagens populares da Nickelodeon. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja "
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
-        "detailSelectedAt": "2026-12-29T02:27:41.129Z",
-        "detailFetchedAt": "2026-12-29T02:29:38.164Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 618
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJzhEc",
-      "url": "https://www.olx.pt/d/anuncio/jogo-nintendo-switch-original-IDJzhEc.html",
-      "title": "Jogo Nintendo Switch - Original",
-      "description": "Vendo jogo FC25 original para Nintendo Switch em caixa original. Entrego em mãos ou por CTT Correio Registado. Para mais fotos e detalhes, entre em contacto",
-      "price": 25,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/wkyhntaf21ba3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wkyhntaf21ba3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k2c3zavdyu7m1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wkyhntaf21ba3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-29T02:29:34.573Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogo Nintendo Switch - Original",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 25,
-        "currency": "EUR",
-        "description": "Vendo jogo FC25 original para Nintendo Switch em caixa original. Entrego em mãos ou por CTT Correio Registado. Para mais fotos e detalhes, entre em contacto",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wkyhntaf21ba3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k2c3zavdyu7m1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wkyhntaf21ba3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo Nintendo Switch - Original",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 45,
-      "matchedQueryEvidence": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "overlapTerms": [
-            "switch"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 45,
-      "dealScore": 45,
-      "effectivePrice": 25,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 14,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1518,45 +938,49 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
-        "detailSelectedAt": "2026-12-29T02:27:41.129Z",
-        "detailFetchedAt": "2026-12-29T02:29:34.573Z",
+        "detailSelectedAt": "2026-12-29T05:27:54.278Z",
+        "detailFetchedAt": "2026-12-29T05:30:09.080Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 618
+        "detailDeferredRunsBeforeSelection": 619
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJzhFl",
-      "url": "https://www.olx.pt/d/anuncio/jogo-nintendo-switch-original-IDJzhFl.html",
-      "title": "Jogo Nintendo Switch - Original",
-      "description": "Vendo jogo Minecraft original para Nintendo Switch em caixa original. Entrego em mãos ou por CTT Correio Registado. Para mais fotos e detalhes, entre em contacto",
-      "price": 25,
+      "id": "IDJvCuU",
+      "url": "https://www.olx.pt/d/anuncio/jogo-fc26-para-nintendo-switch-2-IDJvCuU.html",
+      "title": "Jogo FC26 para nintendo switch 2",
+      "description": "Jogo completamente novo. Nunca usado. O motivo da venda é porque erradamente comprei o jogo para a Nintendo switch 2 e devida ter comprada para a Nintendo switch 1. Não foi possivel trocar porque o pelicula plástica exterior foi aberta. Posso enviar fatura da compra.",
+      "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gm6x27kpyy811-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a69ipw50dhqg2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gm6x27kpyy811-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q2bzae0dk1nr2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gm6x27kpyy811-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a69ipw50dhqg2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7pt8mhrjddbr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/52pon0pwyeoh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/17mw4ohr2ba51-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a69ipw50dhqg2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T02:29:35.432Z",
+      "fetchedAt": "2026-12-29T05:30:13.364Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo Nintendo Switch - Original",
+        "advertisedTitle": "Jogo FC26 para nintendo switch 2",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 25,
+        "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Vendo jogo Minecraft original para Nintendo Switch em caixa original. Entrego em mãos ou por CTT Correio Registado. Para mais fotos e detalhes, entre em contacto",
+        "description": "Jogo completamente novo. Nunca usado. O motivo da venda é porque erradamente comprei o jogo para a Nintendo switch 2 e devida ter comprada para a Nintendo switch 1. Não foi possivel trocar porque o pelicula plástica exterior foi aberta. Posso enviar fatura da compra.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gm6x27kpyy811-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q2bzae0dk1nr2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gm6x27kpyy811-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a69ipw50dhqg2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7pt8mhrjddbr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/52pon0pwyeoh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/17mw4ohr2ba51-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a69ipw50dhqg2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1578,7 +1002,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo Nintendo Switch - Original",
+          "advertisedTitle": "Jogo FC26 para nintendo switch 2",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1612,11 +1036,11 @@
       "dealType": "Single",
       "priority": 45,
       "dealScore": 45,
-      "effectivePrice": 25,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
@@ -1638,9 +1062,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1650,9 +1074,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
-        "detailSelectedAt": "2026-12-29T02:27:41.129Z",
-        "detailFetchedAt": "2026-12-29T02:29:35.432Z",
+        "firstDirectObservedAt": "2026-09-04T07:28:38.244Z",
+        "detailSelectedAt": "2026-12-29T05:27:54.278Z",
+        "detailFetchedAt": "2026-12-29T05:30:13.364Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1663,42 +1087,42 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJzi6q",
-      "url": "https://www.olx.pt/d/anuncio/the-last-door-complete-edition-nintendo-switch-IDJzi6q.html",
-      "title": "The Last Door: Complete Edition - Nintendo Switch",
-      "description": "Jogo The Last Door: Complete Edition para Nintendo Switch. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
-      "price": 30,
+      "id": "IDJM81C",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-oled-zelda-breath-of-the-wild-IDJM81C.html",
+      "title": "Nintendo Switch Oled + Zelda Breath of the Wild",
+      "description": "Conjunto Nintendo Switch OLED e jogo The Legend of Zelda: Breath of the Wild. A consola portátil tem comandos destacáveis em vermelho e azul. Como novo tudo original comprado na cex há um ano",
+      "price": 200,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/hqs2ewbp0ail2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2egzh0uatrsr-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hqs2ewbp0ail2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dqrqgx66bgue2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/adbgsik3fgky-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dp3i836kqrx62-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1ec5u0ezzjvn3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hqs2ewbp0ail2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2egzh0uatrsr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rwcv5fu9mvy9-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l57bm1st933s2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5wr7spt8hot21-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/esr8eclvdocv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2egzh0uatrsr-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T02:29:40.518Z",
+      "fetchedAt": "2026-12-29T05:28:18.448Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Last Door: Complete Edition - Nintendo Switch",
+        "advertisedTitle": "Nintendo Switch Oled + Zelda Breath of the Wild",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 30,
+        "advertisedPrice": 200,
         "currency": "EUR",
-        "description": "Jogo The Last Door: Complete Edition para Nintendo Switch. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
+        "description": "Conjunto Nintendo Switch OLED e jogo The Legend of Zelda: Breath of the Wild. A consola portátil tem comandos destacáveis em vermelho e azul. Como novo tudo original comprado na cex há um ano",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hqs2ewbp0ail2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dqrqgx66bgue2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/adbgsik3fgky-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dp3i836kqrx62-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1ec5u0ezzjvn3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hqs2ewbp0ail2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2egzh0uatrsr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rwcv5fu9mvy9-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l57bm1st933s2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5wr7spt8hot21-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/esr8eclvdocv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2egzh0uatrsr-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -1707,7 +1131,68 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Switch Console",
+            "platform": "Switch",
+            "edition": "OLED",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Dock",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Carrying Case",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1717,7 +1202,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "The Last Door: Complete Edition - Nintendo Switch",
+          "advertisedTitle": "Nintendo Switch Oled + Zelda Breath of the Wild",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1728,9 +1213,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
@@ -1748,14 +1232,15 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 45,
-      "dealScore": 45,
-      "effectivePrice": 30,
+      "dealScore": 30,
+      "effectivePrice": 200,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 200,
+        "effectivePrice": 200,
         "saleMode": "advertised",
         "note": null
       },
@@ -1777,80 +1262,366 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 200,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 200,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Jogo The Last Door: Complete Edition para Nintendo Switch. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€."
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-04T05:28:16.076Z",
-        "detailSelectedAt": "2026-12-29T02:27:41.129Z",
-        "detailFetchedAt": "2026-12-29T02:29:40.518Z",
+        "firstDirectObservedAt": "2026-12-28T14:26:52.080Z",
+        "detailSelectedAt": "2026-12-28T14:30:31.416Z",
+        "detailFetchedAt": "2026-12-29T05:28:18.448Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 618
+        "detailDeferredRunsBeforeSelection": 0
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJM6h8",
-      "url": "https://www.olx.pt/d/anuncio/game-boy-color-jogos-e-acessrios-IDJM6h8.html",
-      "title": "Game Boy Color, Jogos e Acessórios",
-      "description": "Game Boy Color, Jogos e Acessórios Game Boy Color [€120,00] Lupa com Iluminação [€30,00] Capa Siliconada [€10,00] Jogo Tetrix [€35,00] Jogo Hormiga Z [€40,00] Jogo Chess Master [€10,00] Jogo Cannon Fodder [€55,00] Jogo Pokémon Blue [€100,00] Jogo Donkey Kong [€60,00] Vendo este produto usado.. Possibilidade de entregar em mão no concelho de Torres Vedras. Envio por correio para todo o país, com os portes a serem suportados por si. Obrigado pela visita. Veja os meus outros anúncios...",
-      "price": 10,
+      "id": "IDF7l08",
+      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-1-ps1-completos-preos-na-descrio-ler-descrio-IDF7l08.html",
+      "title": "JOGOS PLAYSTATION 1 / PS1 (COMPLETOS) || Preços na Descrição || Ler Descrição↓",
+      "description": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **NÃO ACEITO TROCAS*** Todos os jogos estão COMPLETOS, são PAL Europeus e estão em INGLÊS (Capas e manuais), excepto nos casos devidamente referenciados. Todas as caixa são NOVAS sem o holograma da Sony. Todos os trays de CD's são os Originais. (ver foto). Se pretender as caixas originais usadas indicar na mensagem. Levantamento/Recolha em Pedrouços (Porto), perto da Areosa. Não Faço Entregas! ou: + 1,5€ por correio normal (3 a 7 dias úteis e sem tracking) + 3€ para envios por correio registado (1 a 2 dias úteis com tracking) + 10€ para envios à cobrança (pagos antecipadamente, com tracking). Pagamentos por transferência bancária ou via MBWAY. - Para compras de valor igual ou superior a 30€ os portes por correio normal são GRÁTIS. - Para compras de valor igual ou superior a 50€ os portes por correio registado são GRÁTIS. Se o jogo está nas fotos e não está na listagem implica que já foi vendido. Tudo o que está na listagem está disponível. * -> Reservados/Vendidos. \"PL\" -> Platinum Tenho então os seguinte jogos PS1 disponíveis para venda: COMPLETOS (BLACK LABEL ou (PL = Platinum)): 007 Racing PS1 12 € 007 Tomorrow Never Dies PS1 10 € 007: Tomorrow Never Dies & The World Is Not Enough PS1 (White Label) 25 € 40 Winks PS1 20 € Alien Trilogy PS1 (PL) 20 € Armorines: Project S.W.A.R.M. PS1 30 € Battletanx Global Assault PS1 16 € Beyblade Let It Rip! PS1 12 € Bushido Blade PS1 (Small Box & Caixa Partida) (Manual com pagina rasgada) PS1 20 € Bust-A-Move 2 PS1 (PL) 10 € Capcom Vs. SNK Millennium Fight 2000 Pro PS1 70 € Colin McRae Rally PS1 (Capa Bestseller/Value Series) 10 € Command & Conquer PS1 (PL) 16 € Cool Boarders 3 PS1 10 € Crash Bandicoot PS1 (PL) 30 € Crash Bandicoot 2 Cortex Strikes Back PS1 (PL) 30 € Crash Bandicoot 3: Warped PS1 35 € Crime Killer PS1 16 € Croc: Legend of the Gobbos PS1 (PL) 12 € Croc: Legend of the Gobbos PS1 20 € Dancing Stage EuroMix PS1 6 € Dancing Stage Party Edition PS1 6 € Destruction Derby (PL) (Small Box & Caixa Partida) PS1 16 € Destruction Derby (PL) (Small Box) PS1 20 € Destruction Derby 2 (Big Box) PS1 20 € Disney's The Jungle Book Groove Party PS1 (PL) 10 € *Driver PS1 (PL) 16 € Driver 2 PS1 18 € *Driver 2 PS1 (PL) 16 € Duke Nukem Time to Kill PS1 20 € Dune PS1 (Capa Classics) 18 € ECW Anarchy Rulz PS1 20 € ECW Hardcore Revolution PS1 16 € Everybody's Golf 2 PS1 16 € Extreme Ghostbusters The Ultimate Invasion PS1 (Backcover ES, IT, FR) 16 € Extreme Ghostbusters The Ultimate Invasion PS1 20 € F1 World Grand Prix PS1 10 € FIFA 2000 PS1 10 € FIFA 2002 PS1 10 € FIFA 2002 World Cup PS1 10 € FIFA 2003 PS1 10 € Fighting Force 2 PS1 20 € Final Fantasy Anthology PS1 60 € Final Fantasy VII PS1 (PL) 45 € Final Fantasy VIII PS1 35 € Final Fantasy IX PS1 (Novo e Selado, Ed. USA Greatest Hits) 40 € Formula 1/One 98 PS1 10 € G-Police PS1 10 € G-Police Weapons of Justice PS1 16 € Gauntlet Legends PS1 20 € Gran Turismo 2 PS1 (PL) 20 € Gran Turismo 2 PS1 25 € Hard Edge PS1 80 € Harry Potter and the Philosopher's Stone PS1 18 € Heart of Darkness PS1 (Capa Value Series) (Sem Óculos 3D) (Manual em mau estado) 20 € Hogs of War (Capa Best Of) PS1 40 € Hugo 2 PS1 25 € International Track and Field 2 PS1 12 € Jetracer PS1 8 € Jimmy White's 2 Cueball PS1 5 € Lemmings & Oh No! More Lemmings PS1 12 € Marvel Vs. Capcom Clash Of Super Heroes PS1 120 € Metal Gear Solid PS1 60 € Metal Gear Solid PS1 (Com Demo Silent Hill) 75 € Mighty Hits Special PS1 16 € Mortal Kombat Special Forces PS1 120 € Oddworld Abe's Exoddus PS1 20 € Pandemonium! PS1 40 € Pro Pinball Fantastic Journey PS1 10 € Rayman PS1 (PL) 18 € Rayman 2 The Great Escape PS1 20 € Rayman + Rayman 2: The Great Escape PS1 (White Label) 30 € Resident Evil PS1 (Capa White Label) 60 € Resident Evil 2 PS1 65 € Resident Evil 3 Nemesis PS1 70 € Ridge Racer Revolution PS1 (PL) 12 € Ridge Racer Revolution PS1 16 € Roswell Conspiracies PS1 12 € Shadow Man PS1 (Com mapa e Manual) 16 € Shadow Master PS1 20 € Star Wars Demolition PS1 16 € Star Wars Episode I Jedi Power Battles PS1 16 € Syphon Filter 2 PS1 20 € Tekken (PL) (Small Box & Caixa Partida) PS1 25 € Tekken 2 (PL) (Small Box & Caixa Partida) PS1 16 € Tekken 2 (PL) (Small Box) PS1 25 € The Guardian Of Darkness PS1 20 € The Italian Job PS1 10 € The Lost World: Jurassic Park PS1 (PL) 16 € The Lost World: Jurassic Park PS1 (Value Series) 16 € Theme Park PS1 10 € Thrasher: Skate And Destroy PS1 10 € Time Crisis PS1 (PL) 12 € Tiny Toon Adventures Toonenstein Dare to Scare PS1 30 € TOCA World Touring Cars PS1 10 € Tom and Jerry in House Trap PS1 20 € Tomb Raider PS1 (PL) 20 € Tomb Raider PS1 (Value Series) 20 € Tomb Raider PS1 30 € Tomb Raider PS1 (Big Box) 40 € Tomb Raider 2/II PS1 16 € Tomb Raider 3/III PS1 (PL) 12 € Tomb Raider 3/III PS1 16 € Tomb Raider 3/III PS1 (Novo e Selado) (Danos no Celofane) 80 € Tomb Raider: The Last Revelation PS1 16 € Tomb Raider: Chronicles PS1 25 € Tony Hawk's Skateboarding PS1 (PL) 18 € Tony Hawk's Skateboarding PS1 20 € Tony Hawk's Pro Skater 2 PS1 25 € Tony Hawk's Pro Skater 3 PS1 20 € Tony Hawk's Pro Skater 4 PS1 20 € Tunguska Legend of Faith PS1 8 € V-Rally PS1 10 € Viper PS1 16 € Warhammer Dark Omen PS1 20 € Who Wants to Be A Millionaire PS1 5 € Who Wants to Be A Millionaire 2nd Edition PS1 5 € Worms PS1 (PL) 12 € Worms Armageddon PS1 (Capa Best of) 10 € Worms Armageddon PS1 12 € WWF Attitude PS1 10 € WWF Smackdown PS1 [PL] 10 € WWF Smackdown PS1 12 € WWF Smackdown 2 Know Your Role PS1 16 € X-Files The Game PS1 35 € X-Men Mutant Academy 2 PS1 16 €",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8vgpmlfvexqo-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4ulyc4jyv01u3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8vgpmlfvexqo-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a0cc5bt38qpa-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9wiof10ijhrz-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/py0kr52ymi8x1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8vgpmlfvexqo-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4ulyc4jyv01u3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6hcv7a0xyk513-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/39d8xe505cn8-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6168wxhzbstq1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r9a91iqn1lh8-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4ulyc4jyv01u3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T02:29:45.581Z",
+      "fetchedAt": "2026-12-29T02:28:42.716Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Game Boy Color, Jogos e Acessórios",
-        "advertisedPlatform": "GBC",
-        "advertisedPrice": 10,
+        "advertisedTitle": "JOGOS PLAYSTATION 1 / PS1 (COMPLETOS) || Preços na Descrição || Ler Descrição↓",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Game Boy Color, Jogos e Acessórios Game Boy Color [€120,00] Lupa com Iluminação [€30,00] Capa Siliconada [€10,00] Jogo Tetrix [€35,00] Jogo Hormiga Z [€40,00] Jogo Chess Master [€10,00] Jogo Cannon Fodder [€55,00] Jogo Pokémon Blue [€100,00] Jogo Donkey Kong [€60,00] Vendo este produto usado.. Possibilidade de entregar em mão no concelho de Torres Vedras. Envio por correio para todo o país, com os portes a serem suportados por si. Obrigado pela visita. Veja os meus outros anúncios...",
+        "description": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **NÃO ACEITO TROCAS*** Todos os jogos estão COMPLETOS, são PAL Europeus e estão em INGLÊS (Capas e manuais), excepto nos casos devidamente referenciados. Todas as caixa são NOVAS sem o holograma da Sony. Todos os trays de CD's são os Originais. (ver foto). Se pretender as caixas originais usadas indicar na mensagem. Levantamento/Recolha em Pedrouços (Porto), perto da Areosa. Não Faço Entregas! ou: + 1,5€ por correio normal (3 a 7 dias úteis e sem tracking) + 3€ para envios por correio registado (1 a 2 dias úteis com tracking) + 10€ para envios à cobrança (pagos antecipadamente, com tracking). Pagamentos por transferência bancária ou via MBWAY. - Para compras de valor igual ou superior a 30€ os portes por correio normal são GRÁTIS. - Para compras de valor igual ou superior a 50€ os portes por correio registado são GRÁTIS. Se o jogo está nas fotos e não está na listagem implica que já foi vendido. Tudo o que está na listagem está disponível. * -> Reservados/Vendidos. \"PL\" -> Platinum Tenho então os seguinte jogos PS1 disponíveis para venda: COMPLETOS (BLACK LABEL ou (PL = Platinum)): 007 Racing PS1 12 € 007 Tomorrow Never Dies PS1 10 € 007: Tomorrow Never Dies & The World Is Not Enough PS1 (White Label) 25 € 40 Winks PS1 20 € Alien Trilogy PS1 (PL) 20 € Armorines: Project S.W.A.R.M. PS1 30 € Battletanx Global Assault PS1 16 € Beyblade Let It Rip! PS1 12 € Bushido Blade PS1 (Small Box & Caixa Partida) (Manual com pagina rasgada) PS1 20 € Bust-A-Move 2 PS1 (PL) 10 € Capcom Vs. SNK Millennium Fight 2000 Pro PS1 70 € Colin McRae Rally PS1 (Capa Bestseller/Value Series) 10 € Command & Conquer PS1 (PL) 16 € Cool Boarders 3 PS1 10 € Crash Bandicoot PS1 (PL) 30 € Crash Bandicoot 2 Cortex Strikes Back PS1 (PL) 30 € Crash Bandicoot 3: Warped PS1 35 € Crime Killer PS1 16 € Croc: Legend of the Gobbos PS1 (PL) 12 € Croc: Legend of the Gobbos PS1 20 € Dancing Stage EuroMix PS1 6 € Dancing Stage Party Edition PS1 6 € Destruction Derby (PL) (Small Box & Caixa Partida) PS1 16 € Destruction Derby (PL) (Small Box) PS1 20 € Destruction Derby 2 (Big Box) PS1 20 € Disney's The Jungle Book Groove Party PS1 (PL) 10 € *Driver PS1 (PL) 16 € Driver 2 PS1 18 € *Driver 2 PS1 (PL) 16 € Duke Nukem Time to Kill PS1 20 € Dune PS1 (Capa Classics) 18 € ECW Anarchy Rulz PS1 20 € ECW Hardcore Revolution PS1 16 € Everybody's Golf 2 PS1 16 € Extreme Ghostbusters The Ultimate Invasion PS1 (Backcover ES, IT, FR) 16 € Extreme Ghostbusters The Ultimate Invasion PS1 20 € F1 World Grand Prix PS1 10 € FIFA 2000 PS1 10 € FIFA 2002 PS1 10 € FIFA 2002 World Cup PS1 10 € FIFA 2003 PS1 10 € Fighting Force 2 PS1 20 € Final Fantasy Anthology PS1 60 € Final Fantasy VII PS1 (PL) 45 € Final Fantasy VIII PS1 35 € Final Fantasy IX PS1 (Novo e Selado, Ed. USA Greatest Hits) 40 € Formula 1/One 98 PS1 10 € G-Police PS1 10 € G-Police Weapons of Justice PS1 16 € Gauntlet Legends PS1 20 € Gran Turismo 2 PS1 (PL) 20 € Gran Turismo 2 PS1 25 € Hard Edge PS1 80 € Harry Potter and the Philosopher's Stone PS1 18 € Heart of Darkness PS1 (Capa Value Series) (Sem Óculos 3D) (Manual em mau estado) 20 € Hogs of War (Capa Best Of) PS1 40 € Hugo 2 PS1 25 € International Track and Field 2 PS1 12 € Jetracer PS1 8 € Jimmy White's 2 Cueball PS1 5 € Lemmings & Oh No! More Lemmings PS1 12 € Marvel Vs. Capcom Clash Of Super Heroes PS1 120 € Metal Gear Solid PS1 60 € Metal Gear Solid PS1 (Com Demo Silent Hill) 75 € Mighty Hits Special PS1 16 € Mortal Kombat Special Forces PS1 120 € Oddworld Abe's Exoddus PS1 20 € Pandemonium! PS1 40 € Pro Pinball Fantastic Journey PS1 10 € Rayman PS1 (PL) 18 € Rayman 2 The Great Escape PS1 20 € Rayman + Rayman 2: The Great Escape PS1 (White Label) 30 € Resident Evil PS1 (Capa White Label) 60 € Resident Evil 2 PS1 65 € Resident Evil 3 Nemesis PS1 70 € Ridge Racer Revolution PS1 (PL) 12 € Ridge Racer Revolution PS1 16 € Roswell Conspiracies PS1 12 € Shadow Man PS1 (Com mapa e Manual) 16 € Shadow Master PS1 20 € Star Wars Demolition PS1 16 € Star Wars Episode I Jedi Power Battles PS1 16 € Syphon Filter 2 PS1 20 € Tekken (PL) (Small Box & Caixa Partida) PS1 25 € Tekken 2 (PL) (Small Box & Caixa Partida) PS1 16 € Tekken 2 (PL) (Small Box) PS1 25 € The Guardian Of Darkness PS1 20 € The Italian Job PS1 10 € The Lost World: Jurassic Park PS1 (PL) 16 € The Lost World: Jurassic Park PS1 (Value Series) 16 € Theme Park PS1 10 € Thrasher: Skate And Destroy PS1 10 € Time Crisis PS1 (PL) 12 € Tiny Toon Adventures Toonenstein Dare to Scare PS1 30 € TOCA World Touring Cars PS1 10 € Tom and Jerry in House Trap PS1 20 € Tomb Raider PS1 (PL) 20 € Tomb Raider PS1 (Value Series) 20 € Tomb Raider PS1 30 € Tomb Raider PS1 (Big Box) 40 € Tomb Raider 2/II PS1 16 € Tomb Raider 3/III PS1 (PL) 12 € Tomb Raider 3/III PS1 16 € Tomb Raider 3/III PS1 (Novo e Selado) (Danos no Celofane) 80 € Tomb Raider: The Last Revelation PS1 16 € Tomb Raider: Chronicles PS1 25 € Tony Hawk's Skateboarding PS1 (PL) 18 € Tony Hawk's Skateboarding PS1 20 € Tony Hawk's Pro Skater 2 PS1 25 € Tony Hawk's Pro Skater 3 PS1 20 € Tony Hawk's Pro Skater 4 PS1 20 € Tunguska Legend of Faith PS1 8 € V-Rally PS1 10 € Viper PS1 16 € Warhammer Dark Omen PS1 20 € Who Wants to Be A Millionaire PS1 5 € Who Wants to Be A Millionaire 2nd Edition PS1 5 € Worms PS1 (PL) 12 € Worms Armageddon PS1 (Capa Best of) 10 € Worms Armageddon PS1 12 € WWF Attitude PS1 10 € WWF Smackdown PS1 [PL] 10 € WWF Smackdown PS1 12 € WWF Smackdown 2 Know Your Role PS1 16 € X-Files The Game PS1 35 € X-Men Mutant Academy 2 PS1 16 €",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8vgpmlfvexqo-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a0cc5bt38qpa-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9wiof10ijhrz-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/py0kr52ymi8x1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8vgpmlfvexqo-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4ulyc4jyv01u3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6hcv7a0xyk513-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/39d8xe505cn8-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6168wxhzbstq1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r9a91iqn1lh8-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4ulyc4jyv01u3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "holograma da sony",
+            "tracking 3 para envios por correio registado 1 a 2 dias uteis com tracking 10 para envios a cobranca pagos antecipadamente com tracking",
+            "oculos 3d manual em mau estado 20 hogs of war capa best of ps1 40 hugo 2 ps1 25 international track and field 2 ps1 12 jetracer ps1 8 jimmy white s 2 cueball ps1 5 lemmings oh no"
+          ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "007: The World Is Not Enough",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "007: Tomorrow Never Dies",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 2002 World Cup",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Armorines: Project S.W.A.R.M.",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Battletanx Global Assault",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade Let It Rip!",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Blade",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Brian Lara Cricket",
+            "platform": "PS1",
+            "edition": "Value Series",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Bushido Blade",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Bust-A-Move 2 Arcade Edition",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Capcom vs. SNK Millennium Fight 2000 Pro",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Chase the Express",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Civilization II",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Colin McRae Rally",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Colin McRae Rally 2.0",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Colony Wars",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crash Bandicoot",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crash Bandicoot 2: Cortex Strikes Back",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crime Killer",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1860,8 +1631,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Game Boy Color, Jogos e Acessórios",
-          "advertisedPlatform": "GBC",
+          "advertisedTitle": "JOGOS PLAYSTATION 1 / PS1 (COMPLETOS) || Preços na Descrição || Ler Descrição↓",
+          "advertisedPlatform": "PS1",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1870,62 +1641,71 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "GBC",
-      "identifiedTarget": "GBC",
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 60,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
       "matchedQueryEvidence": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "PS1",
+          "query": "jogos ps1",
           "overlapTerms": [
-            "boy"
+            "ps1"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "overlapTerms": [
-            "boy",
-            "color"
+            "playstation"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 60,
+      "priority": 75,
       "dealScore": 15,
-      "effectivePrice": 10,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "PS1",
+          "query": "jogos ps1"
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color"
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -1933,29 +1713,687 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 1.5,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 50,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 70,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 45,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 40,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 80,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 40,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 120,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 75,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 120,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 40,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 65,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 70,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 40,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 80,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "**LISTA COM NOVAS ENTRADAS A 17/11/2026** FOTOS ATUALIZADAS A 11/03/2026** CONSULTAR LISTAGEM! **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!** **PREÇOS FIXOS!**PREÇOS FIXOS!**PREÇOS FIXOS!**"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-27T20:28:24.544Z",
-        "detailSelectedAt": "2026-12-29T02:27:41.129Z",
-        "detailFetchedAt": "2026-12-29T02:29:45.581Z",
+        "firstDirectObservedAt": "2026-10-05T02:26:30.525Z",
+        "detailSelectedAt": "2026-12-24T02:28:09.520Z",
+        "detailFetchedAt": "2026-12-29T02:28:42.716Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 10
+        "detailDeferredRunsBeforeSelection": 371
       }
     }
   ],
-  "generationId": "c96c2ac3-c0d0-4f5e-88f3-00140f9f422f"
+  "generationId": "eb935f7a-cf95-41cb-a7d8-92bee8e269af"
 }
