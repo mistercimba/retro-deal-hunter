@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T19:24:24.972Z",
-    "sourceReviewGeneratedAt": "2026-12-29T19:23:46.622Z",
-    "sourceCandidatesGeneratedAt": "2026-12-29T19:21:27.639Z",
+    "generatedAt": "2026-12-29T20:23:57.015Z",
+    "sourceReviewGeneratedAt": "2026-12-29T20:23:11.721Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T20:21:29.478Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 149,
-    "visualInputCount": 149,
+    "freshCandidateInputCount": 125,
+    "visualInputCount": 125,
     "enabled": true,
-    "eligibleCount": 149,
+    "eligibleCount": 125,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 22,
-      "ps1-ps2": 124,
-      "bundle": 3,
+      "gamecube": 12,
+      "ps1-ps2": 108,
+      "bundle": 5,
       "other": 0
     },
     "selectedByBucket": {
@@ -31,16 +31,16 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 21,
-      "ps1-ps2": 120,
-      "bundle": 2,
+      "gamecube": 11,
+      "ps1-ps2": 104,
+      "bundle": 4,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 143,
+    "deferredByBudget": 119,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,23 +75,23 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11303627653",
-      "title": "Sega Drive Collection PS2 - Gioco Italiano Disco Testato",
-      "price": "9.90",
+      "listingId": "11362952413",
+      "title": "Midway Arcade's Greatest Hits: The Atari Collection 2 PS1 PAL Manuel 1998",
+      "price": "18.00",
       "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11303627653-sega-drive-collection-ps2-gioco-italiano-disco-testato",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11362952413-midway-arcades-greatest-hits-the-atari-collection-2-ps1-pal-manuel-1998",
       "components": [
         {
-          "label": "Sega Mega Drive Collection",
+          "label": "Midway Arcade's Greatest Hits: The Atari Collection 2",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -107,8 +107,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sega Mega Drive Collection",
-            "platform": "PS2",
+            "title": "Midway Arcade's Greatest Hits: The Atari Collection 2",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -132,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.9,
+        "effectiveListingPrice": 18,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.9,
+          "bundleUnitPrice": 18,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.101
+          "identifiedValueDensity": 0.0556
         },
         "evidence": {
           "positive": {
@@ -147,36 +147,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.9,
+            "listingWideAskingPrice": 18,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "bbf4f641e947d8b0bc29bd59509cca205a31a4a8088fee94cd6d7f4f08fc982b"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "159967b8c2e33a55512247fabf67f1da5f607879ab6aabffffb4996522da233d"
     },
     {
       "source": "vinted",
-      "listingId": "11362302140",
-      "title": "Lot de Jeux Ps2",
-      "price": "15.00",
+      "listingId": "11336490962",
+      "title": "Lot 3 jeux Harry Potter: Chambre des Secrets, Coupe de Feu, Ordre du Phénix PS2",
+      "price": "29.99",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11362302140-lot-de-jeux-ps2",
+      "url": "https://www.vinted.pt/items/11336490962-lot-3-jeux-harry-potter-chambre-des-secrets-coupe-de-feu-ordre-du-phenix-ps2",
       "components": [
         {
-          "label": "Medal of Honor: European Assault",
+          "label": "Harry Potter e a Câmara dos Segredos",
           "type": "game",
           "platform": "PS2",
           "edition": "Platinum",
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -184,11 +179,11 @@
           ]
         },
         {
-          "label": "Tom Clancy's Rainbow Six 3",
+          "label": "Harry Potter e a Ordem da Fénix",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -196,35 +191,11 @@
           ]
         },
         {
-          "label": "Tom Clancy's Splinter Cell",
+          "label": "Harry Potter e o Cálice de Fogo",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Proving Ground",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Worms 4 Mayhem",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -238,7 +209,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Medal of Honor: European Assault",
+            "title": "Harry Potter e a Câmara dos Segredos",
             "platform": "PS2",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -253,7 +224,7 @@
             ]
           },
           {
-            "title": "Tom Clancy's Rainbow Six 3",
+            "title": "Harry Potter e a Ordem da Fénix",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -267,36 +238,9 @@
             ]
           },
           {
-            "title": "Tom Clancy's Splinter Cell",
+            "title": "Harry Potter e o Cálice de Fogo",
             "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Proving Ground",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Worms 4 Mayhem",
-            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -309,20 +253,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 29.99,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -331,7 +275,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 29.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -339,119 +283,29 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c72fd25ea7a83b5a41d5f80ced75e63e22001152a5abdfeff6881c3e3b95f24e"
+      "visualInputFingerprint": "c7e52f5af069a3fee1da694f39f3011354e2a500bce9a425b709fb2930987a86"
     },
     {
       "source": "vinted",
-      "listingId": "11362017514",
-      "title": "lot 2 jeux playstation 1 ps1 medal of honor + medal of honor underground pal platinum",
-      "price": "24.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11362017514-lot-2-jeux-playstation-1-ps1-medal-of-honor-medal-of-honor-underground-pal-platinum",
-      "components": [
-        {
-          "label": "Medal of Honor",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Medal of Honor Underground",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Medal of Honor",
-            "platform": null,
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Medal of Honor Underground",
-            "platform": null,
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 24,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 12,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0833
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "73056e858aabfa22d0f43d992dc8e917e611237574df67ddbcb34bfa149a4713"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11362579246",
-      "title": "Lot Nintendo Switch : dock officiel + accessoires Joy-Con + Mario & Sonic",
-      "price": "45.00",
+      "listingId": "11363455853",
+      "title": "Pack Completo Nintendo Switch + 2 Mandos Extra + Funda De Transporte",
+      "price": "160.00",
       "currency": "EUR",
       "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11362579246-lot-nintendo-switch-dock-officiel-accessoires-joy-con-mario-sonic",
+      "url": "https://www.vinted.pt/items/11363455853-pack-completo-nintendo-switch-2-mandos-extra-funda-de-transporte",
       "components": [
+        {
+          "label": "Nintendo Switch Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
         {
           "label": "Nintendo Switch Dock",
           "type": "accessory",
@@ -465,36 +319,12 @@
           ]
         },
         {
-          "label": "Nintendo Switch Joy-Con Grip",
-          "type": "accessory",
+          "label": "Nintendo Switch Console",
+          "type": "console",
           "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Joy-Con Straps",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic at the Olympic Games Tokyo 2020",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -506,6 +336,20 @@
       "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
+          {
+            "title": "Nintendo Switch Carrying Case",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
           {
             "title": "Nintendo Switch Dock",
             "platform": "Switch",
@@ -521,71 +365,43 @@
             ]
           },
           {
-            "title": "Nintendo Switch Joy-Con Grip",
+            "title": "Nintendo Switch Console",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Joy-Con Straps",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic at the Olympic Games Tokyo 2020",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 160,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.25,
+          "bundleUnitPrice": 53.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0889
+          "identifiedValueDensity": 0.0187
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 160,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -598,35 +414,23 @@
         "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "b4e8b950a1b7612685ea72369172858f41c3195f6e6c1184cc2eb09220b13f74"
+      "visualInputFingerprint": "f91cd7757150dbdbd9a0d311fb2ac92ce14fd76f90d793ddd3933bbdba246417"
     },
     {
       "source": "vinted",
-      "listingId": "11361891902",
-      "title": "Nintendo GameCube Tales of Symphonia – Symphonic Green – Édition Limitée",
-      "price": "299.00",
+      "listingId": "11362811695",
+      "title": "Harry Potter à L'école des Sorciers GameCube",
+      "price": "62.90",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11361891902-nintendo-gamecube-tales-of-symphonia-symphonic-green-edition-limitee",
+      "url": "https://www.vinted.pt/items/11362811695-harry-potter-a-lecole-des-sorciers-gamecube",
       "components": [
         {
-          "label": "Nintendo GameCube Controller Symphonic Green",
-          "type": "accessory",
+          "label": "Harry Potter en de Steen der Wijzen",
+          "type": "game",
           "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Tales of Symphonia Symphonic Green Edition",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": null,
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -636,28 +440,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller Symphonic Green",
+            "title": "Harry Potter en de Steen der Wijzen",
             "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Tales of Symphonia Symphonic Green Edition",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -670,20 +458,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 299,
+        "effectiveListingPrice": 62.9,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 149.5,
+          "bundleUnitPrice": 62.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0067
+          "identifiedValueDensity": 0.0159
         },
         "evidence": {
           "positive": {
@@ -692,20 +484,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 299,
+            "listingWideAskingPrice": 62.9,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ad620c8e5dfbb646997ab806978ff71bec4be1d197573e09fbfb2e6749c49cab"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c3f6a7d943806717c6b2d8fcd17d4d70986ce141696c353da64ee50a763b6c92"
     }
   ]
 }
