@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   digest:
@@ -41,6 +42,9 @@ jobs:
         env:
           WORKFLOW_NAME: ${{ github.event.workflow.name }}
           RUN_STARTED_AT: ${{ github.event.workflow_run.run_started_at }}
+          # A run that skipped its search must not repeat the other run's digest (#72).
+          PRODUCER_RUN_ID: ${{ github.event.workflow_run.id }}
+          GH_TOKEN: ${{ github.token }}
           DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
           # Live Wishlist from the private Collection; held in memory only, never written or logged.
           RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
