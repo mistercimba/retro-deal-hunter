@@ -1,6 +1,447 @@
 {
   "version": 1,
   "entries": {
+    "f7a8ad7531d591babb5baa89ee984a4e6dc1e3694420f9e8fdc9e52bf4d5e8d7": {
+      "createdAt": "2026-12-29T12:32:18.237Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Slim Console",
+          "platform": "PS2",
+          "edition": "Slim",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 AC Power Adapter",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Killzone",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Call of Duty Trologie",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e51a1624d78d4c777748fbd36929904c859958575dac8fe1389d02a2aa762b3e": {
+      "createdAt": "2026-12-29T12:32:10.857Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Metal Gear Solid",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Final Fantasy VII",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "79901a80fdb2346a345cc594438e364b45ce0c120c1935850b4ac2411e4308b8": {
+      "createdAt": "2026-12-29T12:32:03.698Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tales of Symphonia",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Donkey Konga 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 games lot",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "20fd1caf8b036f799148c26ac805d03e21745cc411f2735492977e3a30ef0574": {
+      "createdAt": "2026-12-29T12:31:56.466Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Call of Duty: Black Ops II",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "LEGO City Undercover",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "c8472e3c929e6ab224944cae56864a78c2061fe9e55ca1ae2d7e6c3419a2b4e1": {
+      "createdAt": "2026-12-29T12:31:49.213Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Dream Story: Les Aventures de Tim et Lola",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ]
+    },
+    "161fe542675e226b0e11997cf071a722c8701563bc9234e77ba8148e8f61e35a": {
+      "createdAt": "2026-12-29T12:31:45.238Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Hitman: Absolution",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Assassin's Creed IV Black Flag",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Medal of Honor Warfighter",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tomb Raider",
+          "platform": "Xbox 360",
+          "edition": "Limited Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Hitman: Absolution",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Borderlands 2",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Fallout 3 & Oblivion Pack Spécial",
+          "platform": "Xbox 360",
+          "edition": "Classic",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Borderlands Game of the Year Edition",
+          "platform": "Xbox 360",
+          "edition": "Classic",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Mafia II",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Assassin's Creed II",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Saints Row 2",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Elder Scrolls V: Skyrim",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Le Parrain 2",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Shrek SuperSlam",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Lot of 14 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": 14,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "02201e7d2c02d0cbd4b700c1129b455ad18c6ef4f41ed27cd120e77179ed06cc": {
       "createdAt": "2026-12-29T12:25:01.581Z",
       "model": "gemini-3.5-flash-lite",
@@ -83842,238 +84283,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "1ac9f362e63432186bed3d2e74c16cbd6251b1c71ee8a21ed2df9a799a420977": {
-      "createdAt": "2026-12-08T18:23:12.588Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda Collection",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "counterfeit-risk",
-          "label": "Bootleg multi-cart",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "875952ec0733a267808f127bc34ff342498c4eee99d947f57533882e98f93148": {
-      "createdAt": "2026-12-08T18:22:59.828Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "ce0eba7be663e4e3da77a0c41a709fbc2bb872c9a265c7c49f9ec029d59dda98": {
-      "createdAt": "2026-12-08T17:24:03.523Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Resident Evil 4",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Resident Evil Code: Veronica X",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "b3f77a8f58fdbf9bd3b9745e028e9adcdf2f519ea6e372e883d4ee27d29fb079": {
-      "createdAt": "2026-12-08T17:24:01.395Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Nes Classic 150 Games",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "2f4438166bcc9cf7d33a450a44e634175a2e455d62ff28eff365ca11be12ab62": {
-      "createdAt": "2026-12-08T16:24:18.622Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "La Somme de toutes les peurs",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Tom Clancy's Splinter Cell",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Alexandra Ledermann: Le Défi des Champions",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Conflict: Desert Storm II",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "WRC World Rally Championship",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "5 games",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "d8fe3fdc5bf6e74e5f3501693d8bd49cdbd392d6e424feff958774ea75d98924": {
-      "createdAt": "2026-12-08T16:24:11.640Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "Nintendo Switch Wired Controller",
-          "platform": "Nintendo Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-29T12:25:01.581Z"
+  "updatedAt": "2026-12-29T12:32:18.237Z"
 }

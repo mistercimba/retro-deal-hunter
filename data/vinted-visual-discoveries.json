@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T12:25:01.628Z",
-    "sourceReviewGeneratedAt": "2026-12-29T12:23:58.599Z",
-    "sourceCandidatesGeneratedAt": "2026-12-29T12:21:29.949Z",
+    "generatedAt": "2026-12-29T12:32:18.284Z",
+    "sourceReviewGeneratedAt": "2026-12-29T12:31:39.476Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T12:28:05.585Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 187,
-    "visualInputCount": 188,
+    "freshCandidateInputCount": 176,
+    "visualInputCount": 177,
     "enabled": true,
-    "eligibleCount": 188,
+    "eligibleCount": 177,
     "selectedCount": 6,
-    "cachedReuseCount": 0,
+    "cachedReuseCount": 4,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 50,
-      "ps1-ps2": 126,
-      "bundle": 12,
+      "gamecube": 43,
+      "ps1-ps2": 117,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 1,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 46,
-      "ps1-ps2": 125,
-      "bundle": 11,
+      "gamecube": 41,
+      "ps1-ps2": 114,
+      "bundle": 12,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 182,
+    "deferredByBudget": 167,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,12 +73,112 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 7,
+    "promotedVisualOnlyReviewCount": 7
   },
   "items": [
+    {
+      "source": "vinted",
+      "listingId": "11355376760",
+      "title": "Lot de 2 jeux Wii U – LEGO City Undercover + Call of Duty Black Ops II",
+      "price": "1.00",
+      "currency": "EUR",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11355376760-lot-de-2-jeux-wii-u-lego-city-undercover-call-of-duty-black-ops-ii",
+      "components": [
+        {
+          "label": "Call of Duty: Black Ops II",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "LEGO City Undercover",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Call of Duty: Black Ops II",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "LEGO City Undercover",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 1,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 0.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 1,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "baa9bba479c17b49534e69bc7c2bdd58edbab6b1e187787c1ceb318aa9db6158"
+    },
     {
       "source": "vinted",
       "listingId": "11356651533",
@@ -178,6 +278,106 @@
       },
       "visualPlatformCorrection": null,
       "visualInputFingerprint": "3e21eb570cafd22763505b0fe602978f49d32a05f368031d8ad9bf4363bc99d0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11356776887",
+      "title": "Lot de 2 jeux Nintendo Game cube japonais",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11356776887-lot-de-2-jeux-nintendo-game-cube-japonais",
+      "components": [
+        {
+          "label": "Donkey Konga 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tales of Symphonia",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Donkey Konga 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tales of Symphonia",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8d15835f7a686bae5d3ff57254be0064d6ba4cf1e52a4dc4da150c3eeb222efe"
     },
     {
       "source": "vinted",
@@ -333,19 +533,19 @@
     },
     {
       "source": "vinted",
-      "listingId": "11355734446",
-      "title": "Lot Consoles PlayStation 1 + Jeux",
-      "price": "75.00",
+      "listingId": "11356110809",
+      "title": "🎮 Lot PS1 – Final Fantasy VII & Metal Gear Solid – Éditions originales PAL",
+      "price": "39.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11355734446-lot-consoles-playstation-1-jeux",
+      "url": "https://www.vinted.pt/items/11356110809-lot-ps1-final-fantasy-vii-metal-gear-solid-editions-originales-pal",
       "components": [
         {
-          "label": "DualShock Controller",
-          "type": "accessory",
-          "platform": "PlayStation",
+          "label": "Final Fantasy VII",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -353,12 +553,12 @@
           ]
         },
         {
-          "label": "PlayStation One Console",
-          "type": "console",
-          "platform": "PlayStation",
-          "edition": "PSone",
-          "region": null,
-          "confidence": 0.99,
+          "label": "Metal Gear Solid",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -371,8 +571,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DualShock Controller",
-            "platform": null,
+            "title": "Final Fantasy VII",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -385,15 +585,14 @@
             ]
           },
           {
-            "title": "PlayStation One Console",
-            "platform": null,
-            "edition": "PSone",
+            "title": "Metal Gear Solid",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -407,13 +606,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 39,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 37.5,
+          "bundleUnitPrice": 19.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0267
+          "identifiedValueDensity": 0.0513
         },
         "evidence": {
           "positive": {
@@ -422,7 +621,161 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 39,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "690cdb2ac6ad3c1484e0e87ea1e939fc04e6ce559f014f820e2a8e41ef571d2d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11356320953",
+      "title": "Lot PlayStation 2 Slim d’origine",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11356320953-lot-playstation-2-slim-dorigine",
+      "components": [
+        {
+          "label": "PlayStation 2 AC Power Adapter",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim Console",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Slim",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Call of Duty Trologie",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Killzone",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 AC Power Adapter",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim Console",
+            "platform": "PS2",
+            "edition": "Slim",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Call of Duty Trologie",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Killzone",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0444
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -430,12 +783,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS1",
-        "category": "ps1",
-        "label": "PS1",
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "91de4871793675d77610a56306aaf21b00d09b5adf5e961e8a0f778edd3b461d"
+      "visualInputFingerprint": "3449934f482e3c6d897e774046aa45aa1675e0ff22db1bae0d3946d3d62759f9"
     },
     {
       "source": "vinted",
@@ -444,7 +797,7 @@
       "price": "180.00",
       "currency": "EUR",
       "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11355334305",
+      "url": "https://www.vinted.pt/items/11355334305-pack-demarrage-wii-u-skylanders-trap-team-edition-dark-complet-tres-bon-etat",
       "components": [
         {
           "label": "Skylanders Trap Team Dark Edition Starter Pack",
