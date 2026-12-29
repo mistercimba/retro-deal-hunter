@@ -1,9 +1,9 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-29T05:45:06.631Z
+Generated: 2026-12-29T05:49:41.332Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-29T05:45:05.459Z
+Catalog: 2026-12-29T05:49:40.155Z
 Bootstrap: no
 Current online: 5122
 Tracked products: 16543
