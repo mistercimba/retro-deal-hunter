@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-29T01:45:16.696Z",
-    "catalogGeneratedAt": "2026-12-29T01:45:15.507Z",
+    "generatedAt": "2026-12-29T04:01:38.534Z",
+    "catalogGeneratedAt": "2026-12-29T04:01:36.819Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5122,
     "trackedProductCount": 16543,
-    "eventCount": 5,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 5,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,56 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|045496462505",
-      "at": "2026-12-29T01:45:16.696Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "045496462505",
-      "boxName": "Resident Evil Deadly Silence",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496462505"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|4012927082874",
-      "at": "2026-12-29T01:45:16.696Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4012927082874",
-      "boxName": "Castlevania Order Of Ecclesia",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927082874"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|5060034554967",
-      "at": "2026-12-29T01:45:16.696Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5060034554967",
-      "boxName": "MArch of the Penguins",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034554967"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG347C",
-      "at": "2026-12-29T01:45:16.696Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG347C",
-      "boxName": "Shadowgate Classic, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG347C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "SNES|3455190901557C",
-      "at": "2026-12-29T01:45:16.696Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "3455190901557C",
-      "boxName": "Rise Of The Robots, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3455190901557C"
-    }
-  ]
+  "events": []
 }
