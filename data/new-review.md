@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T21:23:15.044Z
+Generated: 2026-12-29T22:23:29.683Z
 Detail provider: direct-browser
-New candidates received: 227
+New candidates received: 215
 Carried from previous queue: 299
-Review queue considered: 526
-Uncached candidates before retention: 523
+Review queue considered: 514
+Uncached candidates before retention: 514
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 223 (0 stale + 223 over capacity)
+Evicted by queue retention: 214 (0 stale + 214 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -28,7 +28,6 @@ No queued candidates have item details available yet.
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Game cube japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes mémoire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux nintendo game cube 13 braquage fifa — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader — remains in bounded persistent queue; detail budget exhausted for this run
@@ -38,10 +37,10 @@ No queued candidates have item details available yet.
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de carte memoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fascicule / Notice de sécurité et d'information Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de carte memoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -170,6 +169,7 @@ No queued candidates have item details available yet.
 - jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard Vendetta - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy’s Splinter Cell – Nintendo GameCube – Complet avec Notice – FR — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les SIMS 2 Gamecube - PAL — remains in bounded persistent queue; detail budget exhausted for this run
@@ -276,6 +276,7 @@ No queued candidates have item details available yet.
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Bob l'éponge : Silence on tourne ! gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty : Le Jour de Gloire – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spartan GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,14 +323,7 @@ No queued candidates have item details available yet.
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Party 7 – Nintendo GameCube – Version japonaise NTSC-J — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu vidéo pikmin - Nintendo gamecube - IDXB16 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
 - 2 cartes mémoire pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot de 2 manettes de playstation 1 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
-- Chargeur voiture PowerA Super Mario bloc ? Nintendo Switch USB-C — Obvious non-game/accessory/packaging listing
