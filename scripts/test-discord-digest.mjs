@@ -286,3 +286,18 @@ console.log('Discord digest cut tests passed.');
   assert.equal(reportUrl('cex', 'PS1|X 1'), null, 'no link for a malformed key');
 }
 console.log('Discord digest report-link tests passed.');
+
+{
+  const { compileWishlist: compile, isOtherNumber } = await import('./discord-digest.mjs');
+  const finds = (wanted, title, platform = null) => wishlistMatch(compile([].concat(wanted).map((name) => ({ title: name, platform: 'PlayStation' }))), title, platform)?.title ?? null;
+  assert.equal(finds('Dino Crisis', 'Dino Crisis 2 PS1 completo', 'PS1'), null, 'the sequel is another game');
+  assert.equal(finds('Final Fantasy', 'Final Fantasy VIII PS1'), null, 'roman numbers too');
+  assert.equal(finds('Dino Crisis', 'Dino Crisis PS1 completo', 'PS1'), 'Dino Crisis');
+  assert.equal(finds('Dino Crisis 2', 'Dino Crisis 2 PS1', 'PS1'), 'Dino Crisis 2');
+  assert.equal(finds(['Dino Crisis', 'Dino Crisis 2'], 'Dino Crisis 2 PS1'), 'Dino Crisis 2', 'when both are wanted, the right one is named');
+  assert.equal(finds('Dino Crisis', 'Lote Dino Crisis 2 + Dino Crisis PS1'), 'Dino Crisis', 'a lot with both still counts');
+  assert.equal(finds('Final Fantasy Tactics', 'Final Fantasy Tactics 2 discos'), 'Final Fantasy Tactics', 'a number that counts discs is not a sequel');
+  assert.equal(finds('Dino Crisis', 'Dino Crisis PlayStation 2'), 'Dino Crisis', 'the number of the console is not a sequel');
+  assert.equal(isOtherNumber('The Getaway', 'Getaway 2 PS2'), true, 'listings leave the article out');
+}
+console.log('Discord digest other-sequel tests passed.');

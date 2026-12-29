@@ -508,6 +508,13 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — avisos 🎯 e sequelas (#76, 29/12)
+
+**Priority:** P2 — aviso de um jogo que não é o procurado
+**State:** em PR
+
+**Facto:** o aviso 🎯 habitual aceitava qualquer título com todas as palavras do jogo, por isso «Dino Crisis 2» contava como «Dino Crisis». **Mudança:** um número da série logo a seguir ao nome completo passa a ser outro jogo, exceto num lote que também traga o jogo procurado.
+
 ## EM CURSO — arranque duplo do Vinted (#70, 29/12)
 
 **Priority:** P1 — há avisos 🔥 que não chegam ao Discord
