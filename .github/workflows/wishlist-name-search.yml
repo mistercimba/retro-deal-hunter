@@ -1,7 +1,7 @@
 name: Wishlist Name Search
 
-# Seven-day counting trial (#46): searches Wishlist games by name after each Vinted/OLX run,
-# on its own runner, and logs counts only. It sends nothing and commits nothing.
+# Searches Wishlist games by name after each Vinted/OLX run (#46), on its own runner. Only the very
+# cheap ones go to Discord; the log carries counts only, and nothing is committed.
 on:
   workflow_run:
     workflows:
@@ -51,7 +51,7 @@ jobs:
         run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
 
       # The state holds keyed fingerprints, flags and dates only, never a title or listing id.
-      - name: Restore trial state
+      - name: Restore state
         uses: actions/cache/restore@v4
         with:
           path: .wishlist-name-search
@@ -59,11 +59,12 @@ jobs:
           restore-keys: wishlist-name-search-v2-
           enableCrossOsArchive: true
 
-      - name: Search by name and count
+      - name: Search by name
         env:
           WORKFLOW_NAME: ${{ github.event.workflow.name }}
           # Live Wishlist from the private Collection; held in memory only, never written or logged.
           RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
           OLX_FETCH_TRANSPORT: 'edge-playwright-headful'
           OLX_BROWSER_TIMEOUT_MS: '30000'
           OLX_BROWSER_SETTLE_MS: '1500'
@@ -74,7 +75,7 @@ jobs:
             node scripts/wishlist-name-search.mjs "$WORKFLOW_NAME" .wishlist-name-search/state.json
           fi
 
-      - name: Save trial state
+      - name: Save state
         if: always() && hashFiles('.wishlist-name-search/state.json') != ''
         uses: actions/cache/save@v4
         with:

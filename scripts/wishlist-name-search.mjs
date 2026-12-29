@@ -1,15 +1,17 @@
-// Wishlist search by game name (#46) — counting trial. Nothing is sent to Discord.
+// Wishlist search by game name (#46). After a counting week the owner chose (29/12) to be told
+// only about the very cheap ones the console searches never met; the rest is counted.
 //
 // Privacy contract (this repository, its Action logs and its caches are public):
 //   - the Wishlist lives in memory only;
 //   - logs carry counts, never a title, query, listing or raw error (browser errors contain the search URL);
-//   - the saved state carries only keyed fingerprints (HMAC with a private secret), flags and dates.
+//   - the saved state carries only keyed fingerprints (HMAC with a private secret), flags and dates;
+//   - titles and links go only to the owner's Discord channel.
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
-import { compileFeedback, compileWishlist, consoleKey, judgeListing, readFeedbackDecisions, sourceForWorkflow } from './discord-digest.mjs';
+import { buildNameSearchMessage, compileFeedback, compileWishlist, consoleKey, judgeListing, looksLikeTheGame, readFeedbackDecisions, sendDigest, sourceForWorkflow } from './discord-digest.mjs';
 import { consoleVerdict, consolesIn } from './listing-console.mjs';
 import { isJapanese } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
@@ -17,13 +19,20 @@ import { loadCexReference } from './wishlist-price-reference.mjs';
 
 export { consolesIn, judgeListing };
 
-export const TRIAL_DAYS = 7;
+// Owner decision 29/12: at most half the CeX price, and at least 10 € saved.
+export const VERY_CHEAP = Object.freeze({ maxShare: 0.5, minSavingEur: 10 });
+export const MAX_ALERTS_PER_RUN = 8;
+const MAX_ALERT_CHECKS = 8;
+// With no saved state every old listing looks new, so a game's first search stays silent for this long.
+const BASELINE_DAYS = 3;
+const KEEP_DAYS = 30;
 export const LIMITS = Object.freeze({
   // names per run, listing pages opened per run to confirm the console, minimum minutes between runs
   vinted: { names: 10, details: 6, minGapMinutes: 45 },
   olx: { names: 12, details: 8, minGapMinutes: 120 },
 });
 const DAY_MS = 86_400_000;
+const dayOf = (ms) => new Date(ms).toISOString().slice(0, 10);
 const VINTED_GAMES_CATALOG = ['3002'];
 const PAUSE_MS = 1_500;
 const MAX_CONSECUTIVE_FAILURES = 3;
@@ -46,7 +55,11 @@ export function normalizeState(value, now) {
   return value;
 }
 
-export const trialEnded = (state, now) => now - Date.parse(state.startedAt) >= TRIAL_DAYS * DAY_MS;
+/** Forgets listings no search has returned for a month, so the state does not grow for ever. */
+export function pruneFound(state, now) {
+  const oldest = dayOf(now - KEEP_DAYS * DAY_MS);
+  for (const [id, row] of Object.entries(state.found)) if ((row.last ?? row.day) < oldest) delete state.found[id];
+}
 
 export function ranRecently(state, source, now) {
   const last = Date.parse(state.lastRunAt?.[source] ?? '');
@@ -94,6 +107,12 @@ export const confirmedByDetail = (target, detail) => {
   return !isJapanese(text) && !isReproduction(detail?.title, detail?.description) && consoleVerdict(target, text) === 'confirmed';
 };
 
+/** Unlike `confirmedByDetail`, a page that names no console is fine: the title already did. */
+export const contradictedByDetail = (target, detail) => {
+  const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
+  return isJapanese(text) || isReproduction(detail?.title, detail?.description) || !['confirmed', 'unknown'].includes(consoleVerdict(target, text));
+};
+
 // --- Price reference -----------------------------------------------------------------------
 /** 'ceiling' (the owner's own), else against CeX: 'below' | 'above' | 'unknown'. */
 export function priceBand(target, price, reference) {
@@ -103,6 +122,9 @@ export function priceBand(target, price, reference) {
 }
 const GOOD_BANDS = new Set(['ceiling', 'below']);
 
+export const isVeryCheap = (price, cex) => Number(price) > 0 && Number(cex) > 0
+  && Number(price) <= cex * VERY_CHEAP.maxShare && cex - Number(price) >= VERY_CHEAP.minSavingEur;
+
 // --- One run -------------------------------------------------------------------------------
 /**
  * `provider`: { search(query) → items, detail(item) → {title, description}, close() }.
@@ -110,8 +132,9 @@ const GOOD_BANDS = new Set(['ceiling', 'below']);
  */
 export async function runNameSearch({ source, targets, state, provider, fingerprint, consoleSeen, referenceFor = () => null, feedback = new Map(), now, pause = defaultPause }) {
   const limits = LIMITS[source];
-  const day = new Date(now).toISOString().slice(0, 10);
-  const run = { searched: 0, empty: 0, failed: 0, blocked: false, listings: 0, details: 0, detailFailed: 0, unconfirmed: 0, fresh: 0, escaped: 0, escapedGood: 0, lines: 0, linesGood: 0 };
+  const day = dayOf(now);
+  const baseline = now - Date.parse(state.startedAt) < BASELINE_DAYS * DAY_MS;
+  const run = { searched: 0, empty: 0, failed: 0, blocked: false, listings: 0, details: 0, detailFailed: 0, unconfirmed: 0, fresh: 0, escaped: 0, escapedGood: 0, lines: 0, linesGood: 0, checks: 0, rejected: 0, alerts: [] };
   const linesFor = new Set();
   const goodLinesFor = new Set();
   let failuresInARow = 0;
@@ -132,14 +155,16 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
     run.searched += 1;
     run.listings += items.length;
     if (items.length === 0) run.empty += 1;
+    const silent = baseline && !state.searched[source][target.id];
     state.searched[source][target.id] = new Date(now).toISOString();
+    const cheap = [];
 
     // Cheapest first, so the pages opened to confirm the console go to the best prices.
     for (const item of [...items].sort((a, b) => Number(a.price) - Number(b.price))) {
       const verdict = judgeListing(target, item);
       if (!verdict || HIDDEN.has(feedback.get(`${source}:${item.id}`))) continue;
       const id = fingerprint(`listing:${source}`, item.id);
-      if (state.found[id]) continue;
+      if (state.found[id]) { state.found[id].last = day; continue; }
       let description = '';
       if (verdict === 'confirm') {
         // Not remembered when the console stays unknown or the budget ends: a later round may confirm it.
@@ -156,13 +181,36 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
       // Until #61 (22/12) a listing the console searches met, but whose title hides the console, never reached the digest.
       // Still counted, so the week stays comparable; the summary also gives the never-met ones alone.
       const escaped = unseen || verdict === 'confirm';
-      const band = priceBand(target, item.price, target.ceilingEur == null ? referenceFor(target, item.title, description) : null);
+      const cex = referenceFor(target, item.title, description);
+      const band = priceBand(target, item.price, cex);
       if (escaped) {
         run.escaped += 1;
         linesFor.add(target.id);
         if (GOOD_BANDS.has(band)) { run.escapedGood += 1; goodLinesFor.add(target.id); }
       }
       state.found[id] = { source, day, target: target.id, unseen, noConsole: verdict === 'confirm', band };
+      // A listing the console searches met already has its own way to Discord.
+      if (unseen && !silent && isVeryCheap(item.price, cex) && looksLikeTheGame(target, item.title)) cheap.push({ id, item, cex, opened: verdict === 'confirm' });
+    }
+
+    // One line per game: the cheapest whose page does not contradict the title (reproduction, Japanese, other state).
+    for (const row of cheap) {
+      if (run.alerts.length >= MAX_ALERTS_PER_RUN) break;
+      let { cex } = row;
+      if (!row.opened && run.checks < MAX_ALERT_CHECKS) {
+        run.checks += 1;
+        await pause();
+        let detail = null;
+        try { detail = await provider.detail(row.item); } catch { run.detailFailed += 1; }
+        if (detail) {
+          if (contradictedByDetail(target, detail)) { run.rejected += 1; continue; }
+          cex = referenceFor(target, row.item.title, detail.description ?? '');
+          if (!isVeryCheap(row.item.price, cex)) { run.rejected += 1; continue; }
+        }
+      }
+      state.found[row.id].alerted = true;
+      run.alerts.push({ item: row.item, platformName: target.platformName, cex });
+      break;
     }
   }
   run.lines = linesFor.size;
@@ -174,6 +222,7 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
   total.blockedRuns += run.blocked ? 1 : 0;
   total.lines += run.lines;
   total.linesGood += run.linesGood;
+  total.alerts = { ...total.alerts, [day]: (total.alerts?.[day] ?? 0) + run.alerts.length };
   state.lastRunAt[source] = new Date(now).toISOString();
   return run;
 }
@@ -181,8 +230,8 @@ export async function runNameSearch({ source, targets, state, provider, fingerpr
 const defaultPause = () => new Promise((resolve) => setTimeout(resolve, PAUSE_MS));
 
 /** Counts only. */
-export function summaryLines(state, targetCount, now) {
-  const lines = [`Trial started ${state.startedAt.slice(0, 10)}, day ${Math.min(TRIAL_DAYS, Math.floor((now - Date.parse(state.startedAt)) / DAY_MS) + 1)} of ${TRIAL_DAYS}${trialEnded(state, now) ? ' (ended)' : ''}.`];
+export function summaryLines(state, targetCount) {
+  const lines = [`Counting since ${state.startedAt.slice(0, 10)}; listings not seen for ${KEEP_DAYS} days are forgotten.`];
   for (const source of ['vinted', 'olx']) {
     const total = state.totals[source];
     if (!total) continue;
@@ -195,9 +244,9 @@ export function summaryLines(state, targetCount, now) {
     lines.push(`${source} missed by price: ${band('ceiling')} within the owner's ceiling, ${band('below')} at or below the CeX price, ${band('above')} above it, ${band('unknown')} without a CeX price.`);
     const never = (name) => escaped.filter((row) => row.unseen && row.band === name).length;
     lines.push(`${source} never met by price: ${never('ceiling')} within the owner's ceiling, ${never('below')} at or below the CeX price, ${never('above')} above it, ${never('unknown')} without a CeX price.`);
-    lines.push(`${source} Discord lines: ${total.lines} at any price, ${total.linesGood} within the ceiling or the CeX price.`);
+    lines.push(`${source} alerts per day: ${Object.entries(total.alerts ?? {}).slice(-14).map(([day, count]) => `${day}=${count}`).join(' ') || 'none yet'}`);
     const days = [...new Set(escaped.map((row) => row.day))].sort();
-    if (days.length) lines.push(`${source} missed per day: ${days.map((day) => `${day}=${escaped.filter((row) => row.day === day).length}`).join(' ')}`);
+    if (days.length) lines.push(`${source} missed per day: ${days.slice(-14).map((day) => `${day}=${escaped.filter((row) => row.day === day).length}`).join(' ')}`);
   }
   return lines;
 }
@@ -251,11 +300,16 @@ async function consoleSeenReader(source) {
   if (source === 'vinted') {
     const seen = new Set((await readJson('data/seen.json', [])).map(String));
     if (!seen.size) throw new Error('no history');
-    return (id) => seen.has(id);
+    return Object.assign((id) => seen.has(id), { ids: [...seen] });
   }
   const ids = (await readJson('data/olx-seen.json', {})).ids ?? {};
   if (!Object.keys(ids).length) throw new Error('no history');
-  return (id) => Object.hasOwn(ids, id);
+  return Object.assign((id) => Object.hasOwn(ids, id), { ids: Object.keys(ids) });
+}
+
+export function metLater(state, source, ids, fingerprint) {
+  if (!Object.values(state.found).some((row) => row.alerted && row.source === source)) return 0;
+  return ids.filter((id) => state.found[fingerprint(`listing:${source}`, String(id))]?.alerted).length;
 }
 
 async function main([workflowName, statePath]) {
@@ -263,10 +317,7 @@ async function main([workflowName, statePath]) {
   if (!LIMITS[source] || !statePath) { console.log('Usage: wishlist-name-search.mjs <Vinted or OLX workflow name> <state file>'); process.exitCode = 1; return; }
   const now = Date.now();
   const state = normalizeState(await readJson(statePath, null), now);
-  if (trialEnded(state, now)) {
-    summaryLines(state, '?', now).forEach((line) => console.log(line));
-    return;
-  }
+  pruneFound(state, now);
   if (ranRecently(state, source, now)) { console.log(`Skipped: a ${source} name search already ran in the last ${LIMITS[source].minGapMinutes} minutes.`); return; }
   const token = process.env.RETRO_HUB_TARGETS_READ_TOKEN;
   const read = await readRetroHubTargets({ token });
@@ -290,8 +341,18 @@ async function main([workflowName, statePath]) {
   await fs.writeFile(statePath, JSON.stringify(state));
   console.log(`${source} run: ${run.searched} searched (${run.empty} empty), ${run.failed} failed${run.blocked ? ', BLOCKED and stopped' : ''}; ${run.listings} listings read, ${run.details} opened to confirm the console (${run.detailFailed} failed), ${run.unconfirmed} left unconfirmed.`);
   console.log(`${source} run: ${run.fresh} new matching listings, ${run.escaped} missed by the console searches, ${run.escapedGood} of those within the ceiling or the CeX price.`);
-  summaryLines(state, usable.length, now).forEach((line) => console.log(line));
+  console.log(`${source} run: ${run.alerts.length} very cheap (at most half the CeX price, 10 € saved); ${run.checks} pages opened to check them, ${run.rejected} rejected.`);
+  // Known duplicate risk: a listing alerted here can be met by the console searches later. Counted to see if it matters.
+  console.log(`${source} alerted listings the console searches met later: ${metLater(state, source, consoleSeen.ids, fingerprint)}.`);
+  summaryLines(state, usable.length).forEach((line) => console.log(line));
   if (run.searched === 0 && run.failed > 0) process.exitCode = 1;
+  // After the state is on disk: a repeated alert is worse than a missing one.
+  const message = buildNameSearchMessage({ source, at: new Date(now).toISOString(), rows: run.alerts });
+  if (message) {
+    const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content: message });
+    console.log(`Discord: HTTP ${status}, ${run.alerts.length} line(s).`);
+    if (status < 200 || status >= 300) process.exitCode = 1;
+  }
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
