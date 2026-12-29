@@ -483,6 +483,26 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — limitar a fila de avaliações (#68, 29/12)
+
+**Priority:** P0 — sem isto as pesquisas deixam de conseguir publicar por volta de 31/12
+**State:** em PR; falta aprovação do owner e confirmar a primeira run
+
+**Factos (29/12, `fe21197`):** `data/marketplace-valuation-queue.json` tem 100,4 MB e o GitHub recusa ficheiros acima de 104,9 MB. Cresce cerca de 2,4 MB por dia. As avaliações terminadas (`snapshots`, 7383) nunca eram reduzidas e ocupam 96,8 MB; só 648 entram em `cex-review.json`.
+
+**Mudança** (`retainSnapshots`, em cada run):
+- Avaliação completa só para o que entra no relatório, até 30 dias depois da última vez que as pesquisas o encontraram.
+- As restantes ficam num registo curto, com a impressão digital que evita avaliar o mesmo anúncio outra vez.
+- Os registos sem sinal há mais de 180 dias saem. A 29/12 não há nenhum.
+
+**Medido com os dados reais:** 100,4 MB → 17,6 MB; relatório 648 → 592 anúncios, os restantes iguais byte a byte.
+
+**Hipótese:** ao ritmo da última semana, a fila estabiliza perto dos 50 MB. Rever se passar os 60 MB.
+
+**Reversão:** o detalhe retirado continua no histórico Git (commit `fe21197` e anteriores).
+
+---
+
 ## NEXT ACTION
 
 ### Um só 🎯 por anúncio do OLX, também para os que ficam na fila (#63)

@@ -1,6 +1,6 @@
 import { compareDeals, scoreDeal } from './deal-score.mjs';
 import { shouldSuppressListing } from './feedback-state.mjs';
-import { MARKETPLACE_VALUATION_OBSERVATION_VERSION } from './marketplace-valuation-queue.mjs';
+import { isCompactSnapshot, MARKETPLACE_VALUATION_OBSERVATION_VERSION } from './marketplace-valuation-queue.mjs';
 import { VALUATION_REPORT_POLICY_VERSION } from './valuation-report-policy.mjs';
 import { buildMarketplaceValueChannels } from './marketplace-value-channels.mjs';
 
@@ -46,6 +46,7 @@ export function buildMarketplaceValuationReportView({
 
   for (const [queueKey, snapshot] of Object.entries(valuationQueue.snapshots ?? {})) {
     if (snapshot?.state !== 'fully-valued'
+        || isCompactSnapshot(snapshot)
         || snapshot?.observationVersion !== MARKETPLACE_VALUATION_OBSERVATION_VERSION
         || !snapshot?.observationFingerprint
         || snapshot?.valuationReportPolicyVersion !== valuationReportPolicyVersion

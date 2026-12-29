@@ -16,6 +16,9 @@ export const MAX_PARTIAL_NO_PROGRESS_ATTEMPTS = 3;
 export const PARTIAL_RETRY_BASE_MS = 60 * 60 * 1000;
 export const MARKETPLACE_VALUATION_OBSERVATION_VERSION = 'valuation-observation-v2';
 export const HISTORICAL_SNAPSHOT_TOMBSTONE_VERSION = 1;
+// GitHub refuses files over 100 MiB, so finished valuations cannot be kept in full for ever.
+export const FULL_SNAPSHOT_RETENTION_DAYS = 30;
+export const SNAPSHOT_RETENTION_DAYS = 180;
 
 export const TERMINAL_VALUATION_STATES = new Set([
   'fully-valued',
@@ -74,6 +77,40 @@ export function compactHistoricalSnapshot(snapshot = {}) {
       queueKey: listing.queueKey ?? null
     }
   };
+}
+
+export const isCompactSnapshot = (snapshot) => snapshot?.historicalSnapshotVersion != null;
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+const daysSince = (value, now) => (Date.parse(now) - Date.parse(value ?? '')) / DAY_MS;
+
+/** Bound the finished valuations (`snapshots`) and their history.
+ * Only a fully valued listing under the current policy feeds the report, so only that one is kept in
+ * full, and for as long as the searches still find it (plus FULL_SNAPSHOT_RETENTION_DAYS). The others
+ * keep the identity and fingerprint that stop the same listing from being valued again. After
+ * SNAPSHOT_RETENTION_DAYS unseen the record goes away. An unreadable date never removes anything. */
+export function retainSnapshots(queue, now = new Date().toISOString()) {
+  for (const [key, snapshot] of Object.entries(queue.snapshots)) {
+    const unseenDays = daysSince(snapshot?.lastSeenAt ?? snapshot?.finalizedAt, now);
+    if (unseenDays > SNAPSHOT_RETENTION_DAYS) {
+      delete queue.snapshots[key];
+      continue;
+    }
+    if (isCompactSnapshot(snapshot)) continue;
+    const inReport = snapshot?.state === 'fully-valued'
+      && snapshot.valuationReportPolicyVersion === VALUATION_REPORT_POLICY_VERSION;
+    if (inReport && !(unseenDays > FULL_SNAPSHOT_RETENTION_DAYS)) continue;
+    queue.snapshots[key] = {
+      ...compactHistoricalSnapshot(snapshot),
+      ...(snapshot?.lastSeenAt && { lastSeenAt: snapshot.lastSeenAt })
+    };
+  }
+  for (const [key, entries] of Object.entries(queue.snapshotHistory)) {
+    const kept = entries.filter((entry) => !(daysSince(entry?.finalizedAt, now) > SNAPSHOT_RETENTION_DAYS));
+    if (kept.length) queue.snapshotHistory[key] = kept;
+    else delete queue.snapshotHistory[key];
+  }
+  return queue;
 }
 
 function observationFingerprintForItem(item, bundleTargets, valuationReportPolicyVersion) {
@@ -383,7 +420,10 @@ export function mergeQueue(queue, discoveries, now = new Date().toISOString()) {
 
   for (const discovered of discoveries) {
     const snapshot = snapshots[discovered.key];
-    if (snapshot?.observationFingerprint === discovered.observationFingerprint) continue;
+    if (snapshot?.observationFingerprint === discovered.observationFingerprint) {
+      snapshots[discovered.key] = { ...snapshot, lastSeenAt: now };
+      continue;
+    }
     if (snapshot) {
       snapshotHistory[discovered.key] = [...(snapshotHistory[discovered.key] ?? []), compactHistoricalSnapshot(snapshot)];
       delete snapshots[discovered.key];
@@ -406,14 +446,14 @@ export function mergeQueue(queue, discoveries, now = new Date().toISOString()) {
     } : discovered;
   }
 
-  const merged = {
+  const merged = retainSnapshots({
     version: MARKETPLACE_VALUATION_QUEUE_VERSION,
     updatedAt: now,
     items,
     snapshots,
     snapshotHistory,
     normalizationMetrics: normalized.normalizationMetrics
-  };
+  }, now);
   Object.defineProperty(merged, 'currentRunPriorityKeys', {
     value: currentRunPriorityKeys,
     enumerable: false

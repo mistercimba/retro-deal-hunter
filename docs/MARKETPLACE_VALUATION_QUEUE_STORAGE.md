@@ -1,5 +1,7 @@
 # Marketplace valuation queue storage
 
+> **Superseded in part (2026-12-29, #68):** the queue now has a retention policy. `retainSnapshots` keeps in full only the valuations that feed the report, for 30 days after the listing was last found, compacts the others and drops records unseen for 180 days. The sections below describe the earlier, serialization-only change, when nothing was removed.
+
 **Scope:** representation-only change for `data/marketplace-valuation-queue.json`. The queue remains schema v5 and a complete in-memory JavaScript object. No fields, histories, retry states or business decisions are removed or transformed.
 
 ## Measured representation comparison
