@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T08:41:17.819Z",
-    "sourceReviewGeneratedAt": "2026-12-29T08:39:27.569Z",
-    "sourceCandidatesGeneratedAt": "2026-12-29T08:26:43.523Z",
+    "generatedAt": "2026-12-29T09:30:11.978Z",
+    "sourceReviewGeneratedAt": "2026-12-29T09:29:16.198Z",
+    "sourceCandidatesGeneratedAt": "2026-12-29T09:24:38.468Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 18,
-    "visualInputCount": 18,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 20,
+    "visualInputCount": 21,
     "enabled": true,
-    "eligibleCount": 18,
+    "eligibleCount": 21,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 18,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 6,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 12,
+      "bundle": 15,
       "other": 0
     },
-    "completedCount": 2,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 12,
+    "deferredByBudget": 15,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 2,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 1
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11354327120",
-      "title": "Lot Zelda Ocarina of Time 3D + New Super Mario Bros 2 Nintendo 3DS",
-      "price": "30.00",
+      "listingId": "11354598766",
+      "title": "Pack Nintendo GameCube",
+      "price": "259.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11354327120-lot-zelda-ocarina-of-time-3d-new-super-mario-bros-2-nintendo-3ds",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11354598766-pack-nintendo-gamecube",
       "components": [
         {
-          "label": "New Super Mario Bros. 2",
-          "type": "game",
-          "platform": "3DS",
+          "label": "Nintendo GameCube + Game Boy Player",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -107,8 +107,90 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "New Super Mario Bros. 2",
-            "platform": "3DS",
+            "title": "Nintendo GameCube + Game Boy Player",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 259,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 259,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0039
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 259,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "5f2a290faa26595f32b7bab3ed1c8733c8bc597a6a6dc76cd499f65076361fca"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11354550781",
+      "title": "Jeu PlayStation 2 eye toy play",
+      "price": "2.99",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11354550781-jeu-playstation-2-eye-toy-play",
+      "components": [
+        {
+          "label": "EyeToy: Play",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "EyeToy: Play",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -132,13 +214,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 2.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 2.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.3344
         },
         "evidence": {
           "positive": {
@@ -147,7 +229,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 2.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -155,7 +237,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "031e1469d12d53f97f4936b6f6120929643eb6a1158647b8179e0be40e4ff6c5"
+      "visualInputFingerprint": "3e3ad1322321c379e6d0b1a96406adb9642b4c7eb852b893599b74033bee4d17"
     }
   ]
 }

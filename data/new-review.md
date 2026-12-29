@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T08:39:27.569Z
+Generated: 2026-12-29T09:29:16.198Z
 Detail provider: direct-browser
-New candidates received: 107
+New candidates received: 153
 Carried from previous queue: 299
-Review queue considered: 406
-Uncached candidates before retention: 405
+Review queue considered: 452
+Uncached candidates before retention: 449
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 105 (0 stale + 105 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 149 (0 stale + 149 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection | 30.00 EUR | — | GameCube explicit/inferred in search listing | Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection - 🔥 SUPERBE OCCASION POUR COLLECTIONNEUR 🔥 🔥 PIÈCE DE COLLECTION - DRAGON BALL Z BUDOKAI (GAMECUBE) 🔥 Je vends le jeu cultissime Dr… | — | [Open on Vinted](https://www.vinted.pt/items/10415190173-jeu-nintendo-gamecube-dragon-ball-z-budokai-etat-collection) |
 
 ## Deferred
 
-- Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,15 +320,14 @@ No queued candidates have item details available yet.
 - Jeu Nintendo gamecube Super mario sunshine Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube Silver argent grise pas de câbles ni manette + 2 jeux vidéo prix fixe — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo GameCube violette — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Game Boy Player - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu PlayStation 2 eye toy play — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 volants officiel Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux Lego Nintendo 3DS Ninjago Marvel — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de jeux Gamecube PAL FR — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Ensemble accessoires wii — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire bon état — Obvious non-game/accessory/packaging listing
+- Chargeur gris neuf compatible Nintendo 3DS 2DS DSi XL n°D004 — Obvious non-game/accessory/packaging listing
