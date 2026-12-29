@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {
   buildCexDigest, buildOlxDigest, buildVintedDigest, compileFeedback, compileWishlist, DISCORD_LIMIT, fitDiscord, isMagicCards,
-  platformKey, QUIET_WHEN_EMPTY, readFeedbackDecisions, sendDigest, sourceForWorkflow, wishlistMatch,
+  platformKey, producerSearched, QUIET_WHEN_EMPTY, readFeedbackDecisions, sendDigest, sourceForWorkflow, wishlistMatch,
 } from './discord-digest.mjs';
 
 const started = '2026-12-02T09:30:00.000Z';
@@ -161,9 +161,23 @@ await assert.rejects(() => sendDigest({ webhookUrl: 'https://evil.example/hook',
 }
 console.log('Discord digest transport tests passed.');
 
+// #72: OLX runs 52540498364 (searched) and 52540813023 (skipped) of 29/12 sent the same digest twice.
+{
+  const run = (jobs, status = 200) => ({ repository: 'o/r', runId: '1', token: 't', fetcher: async () => ({ status, json: async () => ({ jobs }) }) });
+  assert.equal(await producerSearched(run([{ name: 'gate', conclusion: 'success' }, { name: 'search', conclusion: 'success' }])), true);
+  assert.equal(await producerSearched(run([{ name: 'gate', conclusion: 'success' }, { name: 'search', conclusion: 'skipped' }])), false);
+  assert.equal(await producerSearched(run([{ name: 'scout', conclusion: 'success' }])), true, 'CeX has a single job');
+  assert.equal(await producerSearched(run(null, 403)), true, 'an API refusal never silences a digest');
+  assert.equal(await producerSearched({ ...run([]), fetcher: async () => { throw new Error('offline'); } }), true);
+  assert.equal(await producerSearched({}), true, 'without credentials it behaves as before');
+}
+console.log('Discord digest producer-run tests passed.');
+
 const workflow = await fs.readFile(new URL('../.github/workflows/discord-digest.yml', import.meta.url), 'utf8');
 for (const name of ['Vinted Retro Search', 'OLX Retro Search', 'CeX Value Scout']) assert.match(workflow, new RegExp(`- ${name}`));
 assert.match(workflow, /contents: read/);
+assert.match(workflow, /actions: read/, 'needed to see whether the producer run searched');
+assert.match(workflow, /PRODUCER_RUN_ID: \$\{\{ github\.event\.workflow_run\.id \}\}/);
 assert.match(workflow, /WORKFLOW_NAME: \$\{\{ github\.event\.workflow\.name \}\}/, 'the run title (run-name) is not the workflow name; OLX digests were silently skipped');
 assert.doesNotMatch(workflow, /git push|contents: write/);
 assert.match(workflow, /sparse-checkout: \|[\s\S]*vendor/, 'the digest imports the vendored target reader');

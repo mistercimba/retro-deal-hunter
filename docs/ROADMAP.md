@@ -483,10 +483,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
-## EM CURSO — limitar a fila de avaliações (#68, 29/12)
+## CONCLUÍDO — limitar a fila de avaliações (#68, 29/12)
 
 **Priority:** P0 — sem isto as pesquisas deixam de conseguir publicar por volta de 31/12
-**State:** integrado (`4dd1751`, PR #69). Run Vinted das 13:22 UTC de 29/12 confirmada: fila com 17,7 MB. Falta confirmar uma run OLX
+**State:** integrado (`4dd1751`, PR #69). Confirmado a 29/12 no Vinted (13:22 UTC) e no OLX (14:23 UTC): fila com 17,8 MB
 
 **Factos (29/12, `fe21197`):** `data/marketplace-valuation-queue.json` tem 100,4 MB e o GitHub recusa ficheiros acima de 104,9 MB. Cresce cerca de 2,4 MB por dia. As avaliações terminadas (`snapshots`, 7383) nunca eram reduzidas e ocupam 96,8 MB; só 648 entram em `cex-review.json`.
 
@@ -506,7 +506,9 @@ This repair adds no marketplace queries or source-side budget and does not alter
 ## EM CURSO — arranque duplo do Vinted (#70, 29/12)
 
 **Priority:** P1 — há avisos 🔥 que não chegam ao Discord
-**State:** em PR; falta aprovação do owner e confirmar as runs seguintes
+**State:** integrado (`1fb544b`, PR #71). A 29/12 às 14:22 UTC o segundo arranque desistiu, como previsto. Falta ver um conflito real resolvido no Windows
+
+**Resumo repetido (#72, em PR):** um arranque que não pesquisou também disparava o Discord Digest e repetia o resumo da outra run (OLX, 29/12 14:38 UTC). O digest passa a perguntar ao GitHub se a run pesquisou; em caso de dúvida, envia.
 
 **Factos:** a 29/12, das 07h às 13h UTC, o agendamento do GitHub começou 2 a 7 minutos depois do agendador externo. Em 6 das 7 horas a run externa falhou ao publicar, por conflito em `notification-state.json`. Os registos dessas runs somam 13 avisos por enviar, e a run seguinte não os recupera.
 

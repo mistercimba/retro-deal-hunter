@@ -469,11 +469,29 @@ export async function sendDigest({ webhookUrl, content, fetcher = fetch }) {
   return status;
 }
 
+/** False when the producer run skipped its search job because another run covered the slot: the fresh
+ *  data is then the other run's, which sends its own digest (#72). Any doubt counts as searched. */
+export async function producerSearched({ repository, runId, token, apiUrl = 'https://api.github.com', fetcher = fetch }) {
+  if (!repository || !runId || !token) return true;
+  try {
+    const response = await fetcher(`${apiUrl}/repos/${repository}/actions/runs/${runId}/jobs`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }, signal: AbortSignal.timeout(10_000),
+    });
+    if (response.status !== 200) return true;
+    const { jobs } = await response.json();
+    return !(Array.isArray(jobs) && jobs.some((job) => job?.conclusion === 'skipped'));
+  } catch { return true; }
+}
+
 async function main([command, ...args]) {
   if (command !== 'run') throw new Error('usage: discord-digest.mjs run <workflow name> <run started at ISO>');
   const [workflowName, runStartedAt] = args;
   const source = sourceForWorkflow(workflowName);
   if (!source) { console.log(`No digest for workflow "${workflowName}".`); return; }
+  const searched = await producerSearched({
+    repository: process.env.GITHUB_REPOSITORY, runId: process.env.PRODUCER_RUN_ID, token: process.env.GH_TOKEN, apiUrl: process.env.GITHUB_API_URL,
+  });
+  if (!searched) { console.log(`This ${source} run did not search: another run covered it; nothing sent.`); return; }
   let wishlist = [];
   const token = process.env.RETRO_HUB_TARGETS_READ_TOKEN;
   if (token) {
