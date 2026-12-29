@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T11:29:02.943Z",
+    "generatedAt": "2026-12-29T14:29:18.963Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 21,
       "secondaryCapacity": 38,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83265,
-      "rotationOffset": 0,
+      "rotationSlot": 83266,
+      "rotationOffset": 17,
       "rotationCycles": 1,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 180,
+    "feedbackSuppressedCount": 174,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 61,
-      "terminal-card:unsupported-platform": 106,
+      "terminal-card:standalone-accessory": 58,
+      "terminal-card:wanted-only": 2,
       "terminal-card:per-item-catalogue": 10,
-      "terminal-card:wanted-only": 3
+      "terminal-card:unsupported-platform": 104
     },
-    "directLinksFound": 1195,
-    "candidates": 1,
-    "eligible": 156,
-    "newCandidates": 1,
+    "directLinksFound": 1180,
+    "candidates": 7,
+    "eligible": 177,
+    "newCandidates": 7,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19149,
-    "reviewQueueRemaining": 19149,
+    "detailDeferred": 19145,
+    "reviewQueueRemaining": 19145,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -48,12 +48,56 @@
       "budgetExhausted": false,
       "queries": [
         {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 81,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
           "label": "GameCube",
           "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -64,7 +108,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -107,7 +151,7 @@
           "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -119,7 +163,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -129,7 +173,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
+          "uniqueIds": 93,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -140,7 +184,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 98,
+          "uniqueIds": 99,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -163,7 +207,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -196,7 +240,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -229,51 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 5,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 3,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 1,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -282,49 +282,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 128,
-      "attemptedListings": 3,
-      "completedThisRun": 47,
-      "cacheHitsThisRun": 46,
+      "queuedForVisual": 158,
+      "attemptedListings": 5,
+      "completedThisRun": 45,
+      "cacheHitsThisRun": 40,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 1,
-      "deferredThisRun": 80,
+      "failedThisRun": 0,
+      "deferredThisRun": 113,
       "noImagesThisRun": 0,
-      "imagesSelected": 15,
+      "imagesSelected": 29,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 103522,
+      "elapsedMs": 56872,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 5,
-        "fallbackApiRequests": 3,
-        "primaryTransientRetries": 2,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 2,
-        "transientRetries": 4,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": true,
-        "resilienceCircuitBreakerOpen": true
+        "circuitBreakerOpen": false,
+        "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 96,
-        "deferred": 80,
-        "failed": 1
+        "deferred": 113,
+        "completed": 91
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 6,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 7,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -333,40 +332,34 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJJVap",
-      "url": "https://www.olx.pt/d/anuncio/jogos-consola-sony-playstation-2-ps2-IDJJVap.html",
-      "title": "Jogos consola Sony Playstation 2 PS2",
-      "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Point of Impact = 5€; - Formula One 05 = 6€; - Grand Theft Auto: Vice City = 12,5€; - Gran Turismo 3 A-spec = 5€; - Pro Evolution Soccer 6 = 7€; - Syphon Filter The Omega Strain = 10€; - Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+      "id": "IDJJVOk",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps2-ps3-psp-IDJJVOk.html",
+      "title": "Jogos Ps2 / Ps3 / PSP",
+      "description": "Varios jogos em ótimo estado, contacte para negociar os preços Apenas vendo em mãos na zona de Massamá , nao faço envios",
       "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8vgmas49h4nl2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9p4pngti14nr3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f5p5rdwdn7e63-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rn8ygbkmvjn81-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8vgmas49h4nl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8vgmas49h4nl2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-29T11:33:45.517Z",
+      "fetchedAt": "2026-12-29T14:34:51.829Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos consola Sony Playstation 2 PS2",
-        "advertisedPlatform": "PS2",
+        "advertisedTitle": "Jogos Ps2 / Ps3 / PSP",
+        "advertisedPlatform": "PS3",
         "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Point of Impact = 5€; - Formula One 05 = 6€; - Grand Theft Auto: Vice City = 12,5€; - Gran Turismo 3 A-spec = 5€; - Pro Evolution Soccer 6 = 7€; - Syphon Filter The Omega Strain = 10€; - Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+        "description": "Varios jogos em ótimo estado, contacte para negociar os preços Apenas vendo em mãos na zona de Massamá , nao faço envios",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9p4pngti14nr3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f5p5rdwdn7e63-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rn8ygbkmvjn81-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d9c0ywde94w61-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8vgmas49h4nl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8vgmas49h4nl2-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -385,8 +378,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos consola Sony Playstation 2 PS2",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Jogos Ps2 / Ps3 / PSP",
+          "advertisedPlatform": "PS3",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -416,7 +409,7 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Console lead",
+      "dealType": "Bundle",
       "priority": 75,
       "dealScore": 45,
       "effectivePrice": 5,
@@ -427,9 +420,458 @@
         "saleMode": "advertised",
         "note": null
       },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-29T14:29:18.963Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:34:51.829Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDBZiQ5",
+      "url": "https://www.olx.pt/d/anuncio/ps2-jogos-mala-IDBZiQ5.html",
+      "title": "PS2 jogos + mala",
+      "description": "Para PlayStation jogos + mala Vários jogos originais, comando e mala Todos os elementos do pack são usados mas em bom estado. Podem também ser vendidos em separado... Jogos Originais Inclui: - comando Junto vem mala para levar ps2 e acessórios para onde for e mala para transportar os cds dos jogos. Juntamente com a PlayStation vêm 6 jogos: - EyeToy Play 2 - EyeToy Play 3 - Sims Platinum - Sims 2 - GT Concept 2002 Tokyo - Genova - Safary Rescue - Demo Entregas em Almada, Lisboa Sintra e Cascais conforme combinação. Para ver outros anúncios seleccione em baixo em ver outros anúncios deste anunciante.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rncgzgk7hbdu-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tm7owythgxj9-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qfm0v605qcm02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:34:35.928Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PS2 jogos + mala",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Para PlayStation jogos + mala Vários jogos originais, comando e mala Todos os elementos do pack são usados mas em bom estado. Podem também ser vendidos em separado... Jogos Originais Inclui: - comando Junto vem mala para levar ps2 e acessórios para onde for e mala para transportar os cds dos jogos. Juntamente com a PlayStation vêm 6 jogos: - EyeToy Play 2 - EyeToy Play 3 - Sims Platinum - Sims 2 - GT Concept 2002 Tokyo - Genova - Safary Rescue - Demo Entregas em Almada, Lisboa Sintra e Cascais conforme combinação. Para ver outros anúncios seleccione em baixo em ver outros anúncios deste anunciante.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rncgzgk7hbdu-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tm7owythgxj9-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qfm0v605qcm02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qxo5dk0og56s2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 6,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "EyeToy: Play 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "EyeToy: Play 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SingStar '80s",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Sims",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Sims 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SingStar Party",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo Concept 2002 Tokyo-Genève",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Official PlayStation 2 Magazine Demo Disc",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Zapper: One Wicked Cricket! / Safari Rescue",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "CD storage wallet case",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "PlayStation branded carry bag",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PS2 jogos + mala",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 15,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-29T08:28:21.932Z",
+        "detailSelectedAt": "2026-12-29T08:31:49.582Z",
+        "detailFetchedAt": "2026-12-29T14:34:35.928Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJJXpX",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps5-ps4-nintendo-switch-IDJJXpX.html",
+      "title": "Jogos ps5/PS4 nintendo switch",
+      "description": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ Rise of ronin ps5 26€ Assassin's Creed Shadows ps5 30€ Spiderman ps5 2 33€ Mafia the old country ps5 29€ Unchartd the Lost legacy PS4 10€ Lego movie PS4 10€ Ghost of tsushima PS4 24€ Monster Hunter wilds ps5 22€ Rachaet and clank PS4 10€ Entrega na em mãos na zona de Gondomar posso fazer um pequeno desconto se levar vários",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xrkgtkfwj2u63-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xrkgtkfwj2u63-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k25zna9vi0ge2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gdn7a7dl9k502-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/sgepqrzkeod42-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xrkgtkfwj2u63-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:34:51.654Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos ps5/PS4 nintendo switch",
+        "advertisedPlatform": "PS5",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ Rise of ronin ps5 26€ Assassin's Creed Shadows ps5 30€ Spiderman ps5 2 33€ Mafia the old country ps5 29€ Unchartd the Lost legacy PS4 10€ Lego movie PS4 10€ Ghost of tsushima PS4 24€ Monster Hunter wilds ps5 22€ Rachaet and clank PS4 10€ Entrega na em mãos na zona de Gondomar posso fazer um pequeno desconto se levar vários",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xrkgtkfwj2u63-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k25zna9vi0ge2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gdn7a7dl9k502-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/sgepqrzkeod42-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xrkgtkfwj2u63-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos ps5/PS4 nintendo switch",
+          "advertisedPlatform": "PS5",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 45,
+      "dealScore": 45,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
       "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        },
         {
           "label": "PS2",
           "query": "jogos ps2"
@@ -446,46 +888,66 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
+        "headlinePriceEur": 10,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
+        "effectivePriceEur": 10,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 5,
+            "priceEur": 16,
             "status": "unknown",
-            "evidence": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogos para a consola Sony Playstation 2 PS2. Diversos títulos, valores variam conforme lista infra. - Burnout 2: Po"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
-            "priceEur": 6,
+            "priceEur": 26,
             "status": "unknown",
-            "evidence": "- Formula One 05 = 6€"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
-            "priceEur": 12.5,
+            "priceEur": 26,
             "status": "unknown",
-            "evidence": "- Grand Theft Auto: Vice City = 12,5€"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
-            "priceEur": 5,
+            "priceEur": 30,
             "status": "unknown",
-            "evidence": "- Gran Turismo 3 A-spec = 5€"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
-            "priceEur": 7,
+            "priceEur": 33,
             "status": "unknown",
-            "evidence": "- Pro Evolution Soccer 6 = 7€"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
+          },
+          {
+            "priceEur": 29,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
             "priceEur": 10,
             "status": "unknown",
-            "evidence": "- Syphon Filter The Omega Strain = 10€"
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           },
           {
-            "priceEur": 7.5,
+            "priceEur": 10,
             "status": "unknown",
-            "evidence": "- Tomb Raider: Underworld = 7,5€. Possibilidade de entregar em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes)."
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
+          },
+          {
+            "priceEur": 24,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
+          },
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos em caixas físicas para PlayStation 4, PlayStation 5 e Nintendo Switch, com capas de cores variadas. Vendo diversos jogos PlayStation e nintendo Far cry 6 PS4 16€ Super Mario maker 2 nintendo switch 26€ "
           }
         ],
         "conditionNotes": [
@@ -496,9 +958,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-29T11:29:02.943Z",
-        "detailSelectedAt": "2026-12-29T11:33:27.623Z",
-        "detailFetchedAt": "2026-12-29T11:33:45.517Z",
+        "firstDirectObservedAt": "2026-12-29T14:29:18.963Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:34:51.654Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -506,7 +968,564 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJMc5C",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-links-awakening-nintendo-switch-IDJMc5C.html",
+      "title": "The Legend of Zelda: Link's Awakening (Nintendo Switch)",
+      "description": "Vendo The Legend of Zelda: Link's Awakening para Nintendo Switch em excelente estado e a funcionar perfeitamente! Detalhes do artigo: - Plataforma: Nintendo Switch - Formato: Completo com caixa original, folheto e cartucho - Capa: Edicao Francesa (capa em frances) - Estado: Caixa e cartucho limpos, testado e a funcionar na perfeicao (ver fotos) - Idioma do jogo: Multilingue — inclui Ingles, Espanhol, Frances, Alemao, Italiano, Holandes, etc. (adapta-se automaticamente ao idioma da consola) Entrega e envio: - Entrego em maos na zona da Maia (ou a combinar). - Envio por CTT bem embalado (portes a cargo do comprador). Qualquer duvida, envia mensagem! :)",
+      "price": 35,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/enswu9u91kkx1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/enswu9u91kkx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rh9rwq6izmn82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/enswu9u91kkx1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:33:09.802Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda: Link's Awakening (Nintendo Switch)",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 35,
+        "currency": "EUR",
+        "description": "Vendo The Legend of Zelda: Link's Awakening para Nintendo Switch em excelente estado e a funcionar perfeitamente! Detalhes do artigo: - Plataforma: Nintendo Switch - Formato: Completo com caixa original, folheto e cartucho - Capa: Edicao Francesa (capa em frances) - Estado: Caixa e cartucho limpos, testado e a funcionar na perfeicao (ver fotos) - Idioma do jogo: Multilingue — inclui Ingles, Espanhol, Frances, Alemao, Italiano, Holandes, etc. (adapta-se automaticamente ao idioma da consola) Entrega e envio: - Entrego em maos na zona da Maia (ou a combinar). - Envio por CTT bem embalado (portes a cargo do comprador). Qualquer duvida, envia mensagem! :)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/enswu9u91kkx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rh9rwq6izmn82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/enswu9u91kkx1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda: Link's Awakening (Nintendo Switch)",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 45,
+      "dealScore": 40,
+      "effectivePrice": 35,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 35,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 35,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-29T14:29:18.963Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:33:09.802Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJMc10",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-desbloqueada-com-mario-kart-zelda-pokmon-e-outros-jogos-IDJMc10.html",
+      "title": "Nintendo Switch Desbloqueada com Mario Kart, Zelda, Pokémon e outros jogos",
+      "description": "Nintendo Switch Desbloqueada – Pronta a Jogar Vários jogos instalados, incluindo Mario Kart 8 deluxe, Nintendo Sports, Pokémon, Red Dead Redemption, Resident Evil, Zelda e muitos outros! Desbloqueada Cartão de memória de 256 GB incluído Vários jogos já instalados Dock para ligar à televisão Alimentador original Todos os acessórios incluídos Observação: O analógico do Joy-Con azul está com algum problema. Por isso, ofereço também um comando extra, totalmente funcional e compatível com Nintendo Switch e PC. 200€",
+      "price": 200,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/idxfu8k7ghme-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/idxfu8k7ghme-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x2q68zquijib2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yn2by98skqse1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p48yho1khlfo1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gtkys5ng269f1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/idxfu8k7ghme-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:33:57.709Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo Switch Desbloqueada com Mario Kart, Zelda, Pokémon e outros jogos",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 200,
+        "currency": "EUR",
+        "description": "Nintendo Switch Desbloqueada – Pronta a Jogar Vários jogos instalados, incluindo Mario Kart 8 deluxe, Nintendo Sports, Pokémon, Red Dead Redemption, Resident Evil, Zelda e muitos outros! Desbloqueada Cartão de memória de 256 GB incluído Vários jogos já instalados Dock para ligar à televisão Alimentador original Todos os acessórios incluídos Observação: O analógico do Joy-Con azul está com algum problema. Por isso, ofereço também um comando extra, totalmente funcional e compatível com Nintendo Switch e PC. 200€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/idxfu8k7ghme-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x2q68zquijib2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yn2by98skqse1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p48yho1khlfo1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gtkys5ng269f1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/idxfu8k7ghme-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo Switch Desbloqueada com Mario Kart, Zelda, Pokémon e outros jogos",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 45,
+      "dealScore": 30,
+      "effectivePrice": 200,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 200,
+        "effectivePrice": 200,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 200,
+        "headlineVariantStatus": "functional",
+        "effectivePriceEur": 200,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 200,
+            "status": "functional",
+            "evidence": "Nintendo Switch Desbloqueada – Pronta a Jogar Vários jogos instalados, incluindo Mario Kart 8 deluxe, Nintendo Sports, Pokémon, Red Dead Redemption, Resident Evil, Zelda e muitos outros! Desbloqueada Cartão de memória de"
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-29T14:29:18.963Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:33:57.709Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIFa4T",
+      "url": "https://www.olx.pt/d/anuncio/10-jogos-sega-rally-ps1-mais-diversos-jogos-no-originais-IDIFa4T.html",
+      "title": "10 Jogos Sega Rally PS1 mais diversos jogos não originais",
+      "description": "10 Jogos Sega Rally PS1 mais diversos jogos não originais, tudo da PlayStation 1",
+      "price": 6,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/w6yczqc4qfbo-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w6yczqc4qfbo-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1orv6jg7tns21-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vlgyu88y3bme2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ap5q1eekzh5x2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mqx59gaxz4f3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w6yczqc4qfbo-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:33:23.402Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "10 Jogos Sega Rally PS1 mais diversos jogos não originais",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 6,
+        "currency": "EUR",
+        "description": "10 Jogos Sega Rally PS1 mais diversos jogos não originais, tudo da PlayStation 1",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w6yczqc4qfbo-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1orv6jg7tns21-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vlgyu88y3bme2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ap5q1eekzh5x2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mqx59gaxz4f3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w6yczqc4qfbo-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 10,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "10 Jogos Sega Rally PS1 mais diversos jogos não originais",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "overlapTerms": [
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 75,
+      "dealScore": 15,
+      "effectivePrice": 6,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 6,
+        "effectivePrice": 6,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 6,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 6,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-29T14:29:18.963Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:33:23.402Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJy6ai",
+      "url": "https://www.olx.pt/d/anuncio/jogos-sega-saturn-IDJy6ai.html",
+      "title": "Jogos sega saturn",
+      "description": "Jogos da sega saturn Pack de 3 ou vendido individualmente",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/li7iznwfnjma3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/li7iznwfnjma3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tumxw0qkzls1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vv0nla6yzvh31-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/li7iznwfnjma3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-29T14:34:14.184Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos sega saturn",
+        "advertisedPlatform": "Saturn",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Jogos da sega saturn Pack de 3 ou vendido individualmente",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/li7iznwfnjma3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tumxw0qkzls1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vv0nla6yzvh31-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/li7iznwfnjma3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos sega saturn",
+          "advertisedPlatform": "Saturn",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Saturn",
+      "identifiedTarget": "Saturn",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "overlapTerms": [
+            "sega",
+            "saturn"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 75,
+      "dealScore": 15,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-08-26T20:04:31.600Z",
+        "detailSelectedAt": "2026-12-29T14:33:02.372Z",
+        "detailFetchedAt": "2026-12-29T14:34:14.184Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 680
+      }
     }
   ],
-  "generationId": "6e6eddfa-8904-4f11-9d33-b9a1aac9d91b"
+  "generationId": "2e8a1e12-70e8-4f92-8bd8-fc1b73d88dc4"
 }
