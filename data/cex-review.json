@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T09:30:15.947Z",
+    "generatedAt": "2026-12-29T10:30:15.345Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,10 +13,10 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 648,
-    "queryCount": 4,
-    "newRequestCount": 1,
-    "cacheHitCount": 3,
+    "listingCount": 649,
+    "queryCount": 8,
+    "newRequestCount": 4,
+    "cacheHitCount": 4,
     "errorCount": 0,
     "freshVintedSelected": 0,
     "dealDescriptions": {
@@ -28,22 +28,21 @@
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
+      "eligibleCount": 3,
+      "selectedCount": 3,
       "currentRunPriorityEligible": 1,
       "currentRunPrioritySelected": 1,
       "currentRunPriorityDeferred": 0,
       "neverAttemptedSelected": 1,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 1,
-      "retrySelectedShare": 0.5,
+      "retrySelectedTotal": 2,
+      "retrySelectedShare": 0.6666666666666666,
       "byRetryState": {
         "pending": 1,
-        "partial-bundle-coverage": 1
+        "partial-bundle-coverage": 2
       },
       "bySource": {
-        "vinted": 1,
-        "olx": 1
+        "vinted": 3
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -54,7 +53,8 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 1
+        "pending": 2,
+        "partial-bundle-coverage": 2
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -67,7 +67,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 4,
+      "candidateCount": 8,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -76,8 +76,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 4,
-      "cacheSkips": 4,
+      "httpAttemptsSaved": 8,
+      "cacheSkips": 8,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -371637,57 +371637,1465 @@
     },
     {
       "source": "vinted",
-      "id": "11354550781",
-      "url": "https://www.vinted.pt/items/11354550781-jeu-playstation-2-eye-toy-play",
-      "title": "Jeu PlayStation 2 eye toy play",
-      "description": "",
-      "platform": "PS2",
-      "price": 2.99,
+      "id": "11355042828",
+      "url": "https://www.vinted.pt/items/11355042828-lot-de-7-jeux-nintendo-ds",
+      "title": "Lot de 7 jeux Nintendo ds",
+      "description": "Lote completo confirmado por análise visual\n• Oui-Oui Grande Fête au Pays des Jouets\n• Tinker Bell",
+      "platform": "DS",
+      "price": 10.99,
       "currency": "EUR",
-      "isBundle": false,
+      "isBundle": true,
       "sourceTriage": {
-        "category": "ps2",
+        "category": "ds",
         "confidence": "high",
-        "score": 70,
-        "isBundle": false,
+        "score": 108,
+        "isBundle": true,
         "isConsoleLead": false,
         "reasons": [
-          "PS2 is explicit in title"
+          "DS is explicit in title",
+          "Bundle/lot signal in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ]
       },
-      "bundleParse": null,
-      "queueKey": "vinted:11354550781",
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Oui-Oui Grande Fête au Pays des Jouets",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Tinker Bell",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10.99,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.182
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10.99,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11355042828",
       "availability": null,
       "lookups": [
         {
-          "query": "Jeu PlayStation 2 eye toy play",
-          "platform": "PS2",
+          "query": "Oui-Oui Grande Fête au Pays des Jouets",
+          "platform": "DS",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-29T09:30:15.576Z",
-          "confidence": "medium",
+          "fetchedAt": "2026-12-29T10:30:13.837Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "711719673262",
+              "boxName": "Buzz O Grande Quiz",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aveiro",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Estacao Viana",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Ubbo",
+                "La Vie Funchal",
+                "Barreiro B Planet",
+                "Rio Sul Shopping",
+                "Loures Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Oeiras Parque",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Coimbra",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Aqua Portimao Shopping Centre"
+              ],
+              "score": 20,
+              "titleScore": 0.2,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719673262"
+            },
+            {
+              "boxId": "SSEGGAMG176C",
+              "boxName": "Tintin au Tibet, Sem Caixa",
+              "categoryName": "Game Gear Jogos",
+              "sellPrice": 18,
+              "cashPrice": 4,
+              "exchangePrice": 6,
+              "availability": [],
+              "stores": [],
+              "score": 20,
+              "titleScore": 0.2,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGGAMG176C"
+            },
+            {
+              "boxId": "711719186670",
+              "boxName": "Buzz O Grande Desafio Musical",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Porto Alameda",
+                "Guimaraes Shopping",
+                "Ubbo",
+                "Braga Parque",
+                "Leiria Shopping"
+              ],
+              "score": 18.2,
+              "titleScore": 0.182,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719186670"
+            },
+            {
+              "boxId": "5601887592203",
+              "boxName": "Oz o Grande e Poderoso (2013)",
+              "categoryName": "Blu-Ray Filmes",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Telheiras",
+                "La Vie Funchal",
+                "Barreiro B Planet"
+              ],
+              "score": 18.2,
+              "titleScore": 0.182,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5601887592203"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Tinker Bell",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T10:30:14.204Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "8717418228453",
+              "boxName": "Tinker Bell & The Lost Treasure",
+              "categoryName": "Blu-Ray Crianças",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Porto Alameda"
+              ],
+              "score": 81.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8717418228453"
+            },
+            {
+              "boxId": "8717418178086",
+              "boxName": "Tinker Bell 2008 Sem Sub PT",
+              "categoryName": "Blu-Ray Crianças",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [],
+              "stores": [],
+              "score": 72.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8717418178086"
+            },
+            {
+              "boxId": "8717418386269",
+              "boxName": "Tinker Bell and the Secret of Wings (2012) Sem Sub PT",
+              "categoryName": "Blu-Ray Crianças",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [],
+              "stores": [],
+              "score": 59.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8717418386269"
+            },
+            {
+              "boxId": "8717418272494",
+              "boxName": "Tinker Bell and the Great Fairy Rescue (BR+DVD)",
+              "categoryName": "Blu-Ray Crianças",
+              "sellPrice": 10,
+              "cashPrice": 4,
+              "exchangePrice": 5,
+              "availability": [],
+              "stores": [],
+              "score": 59.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8717418272494"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 2,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 10.99,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 1,
+          "remoteFallbackCount": 0,
+          "references": [
+            {
+              "key": null,
+              "source": "local-pal-catalog",
+              "identitySource": "marketplace-query",
+              "title": "Tinker Bell",
+              "url": "https://www.pricecharting.com/game/pal-nintendo-ds/tinker-bell",
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "looseEur": 6.42,
+              "cibEur": 6.47,
+              "newEur": 12.18,
+              "selectedCondition": "Loose"
+            }
+          ],
+          "fxRate": 0.93659
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 1,
+          "usableCount": 1,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "DS",
+              "queryTitle": "Oui-Oui Grande Fête au Pays des Jouets",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "DS",
+              "queryTitle": "Tinker Bell",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Tinker Bell",
+              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-ds/tinker-bell",
+              "looseUsd": 6.85,
+              "cibUsd": 6.91,
+              "newUsd": 13,
+              "looseEur": 6.42,
+              "cibEur": 6.47,
+              "newEur": 12.18,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": 6.42,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 1,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 1,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Oui-Oui Grande Fête au Pays des Jouets",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Tinker Bell",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": 0,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "0/2",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "1/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11347575714",
+      "url": "https://www.vinted.pt/items/11347575714-lot-nintendo-ds-lite-mario-kart-ds-accessoires",
+      "title": "Lot Nintendo DS Lite + Mario Kart DS + accessoires",
+      "description": "Lote completo confirmado por análise visual\n• Nintendo DS Lite AC Adapter\n• Nintendo DS Lite Carrying Case\n• Nintendo DS Lite\n• Mario Kart DS",
+      "platform": "DS",
+      "price": 60,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "ds",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "DS is explicit in title",
+          "Bundle/lot signal in title",
+          "DS is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS Lite AC Adapter",
+            "quantity": 1,
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Nintendo DS Lite Carrying Case",
+            "quantity": 1,
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Nintendo DS Lite",
+            "quantity": 1,
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Mario Kart DS",
+            "quantity": 1,
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 60,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 60,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11347575714",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Nintendo DS Lite AC Adapter",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T07:29:19.278Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "0045496510046",
+              "boxName": "Official New 3DS/3DS/New 3DS XL/3DS XL/DSi XL/DSi AC Adaptor",
+              "categoryName": "3DS Acessórios",
+              "sellPrice": 15,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Almada Forum",
+                "Lisboa Chiado",
+                "Forum Algarve"
+              ],
+              "score": 22.2,
+              "titleScore": 0.222,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0045496510046"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Nintendo DS Lite Carrying Case",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T07:29:20.083Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496510114",
+              "boxName": "Nintendo Official 2DS Carrying Case Azul",
+              "categoryName": "3DS Acessórios",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama",
+                "Leiria Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Alegro Sintra",
+                "Coimbra",
+                "Lisboa Almirante"
+              ],
+              "score": 57.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496510114"
+            },
+            {
+              "boxId": "SACCNO2DCCR",
+              "boxName": "Nintendo Official 2DS Carrying Case Red",
+              "categoryName": "3DS Acessórios",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [],
+              "stores": [],
+              "score": 57.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SACCNO2DCCR"
+            },
+            {
+              "boxId": "SACCNO2DCCC",
+              "boxName": "Nintendo Official 2DS Carrying Case Cinza",
+              "categoryName": "3DS Acessórios",
+              "sellPrice": 22,
+              "cashPrice": 5,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 57.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SACCNO2DCCC"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Nintendo DS Lite",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T07:29:20.498Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SNINLITSIL2A",
+              "boxName": "DS Lite Silver, Sem Caixa",
+              "categoryName": "DS Consolas",
+              "sellPrice": 130,
+              "cashPrice": 58,
+              "exchangePrice": 75,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 96.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINLITSIL2A"
+            },
+            {
+              "boxId": "NINDSLIGHTB",
+              "boxName": "DS Lite Branco, Sem Caixa",
+              "categoryName": "DS Consolas",
+              "sellPrice": 130,
+              "cashPrice": 58,
+              "exchangePrice": 75,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre"
+              ],
+              "score": 96.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=NINDSLIGHTB"
+            },
+            {
+              "boxId": "SNINDSLITNEGB",
+              "boxName": "DS Lite Preto, Sem Caixa",
+              "categoryName": "DS Consolas",
+              "sellPrice": 150,
+              "cashPrice": 67,
+              "exchangePrice": 87,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 96.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINDSLITNEGB"
+            },
+            {
+              "boxId": "NINDSLIGHTA",
+              "boxName": "DS Lite Branco, Caixa",
+              "categoryName": "DS Consolas",
+              "sellPrice": 150,
+              "cashPrice": 67,
+              "exchangePrice": 87,
+              "availability": [],
+              "stores": [],
+              "score": 96.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=NINDSLIGHTA"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Mario Kart DS",
+          "platform": "DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T10:30:15.013Z",
+          "confidence": "high",
           "match": {
-            "boxId": "711719481027",
-            "boxName": "Eye Toy Play + Camara",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 4,
-            "cashPrice": 0.6,
-            "exchangePrice": 1.2,
+            "boxId": "045496462338",
+            "boxName": "Mario Kart DS",
+            "categoryName": "DS Jogos",
+            "sellPrice": 28,
+            "cashPrice": 9,
+            "exchangePrice": 13,
             "availability": [
               "Disponível em loja",
               "Disponível online"
             ],
             "stores": [
-              "La Vie Funchal",
-              "Forum Montijo",
+              "Oeiras Parque",
+              "Porto Santa Catarina",
               "Coimbra",
-              "Rio Sul Shopping"
+              "Alegro Sintra",
+              "Guimaraes Shopping",
+              "Forum Montijo",
+              "Forum Viseu",
+              "Ubbo",
+              "Lisboa Chiado",
+              "Avenida Sao Joao Da Madeira",
+              "Forum Madeira",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Centro Vasco Da Gama",
+              "Barra Shopping"
             ],
-            "score": 96.7,
-            "titleScore": 0.667,
+            "score": 145,
+            "titleScore": 1,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -371728,50 +373136,24 @@
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=711719481027"
+            "url": "https://pt.webuy.com/product-detail?id=045496462338"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "711719670278",
-              "boxName": "Eye Toy Play Sports (No Camera)",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 1.5,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "La Vie Funchal",
-                "Ubbo",
-                "Forum Montijo",
-                "Almada Forum",
-                "Guimaraes Shopping",
-                "Alegro Sintra",
-                "Porto Alameda",
-                "Coimbra",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica",
-                "Oeiras Parque",
-                "Rio Sul Shopping",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Braga Parque",
-                "Torres Vedras Arena Shopping",
-                "Serra Shopping",
-                "Telheiras",
-                "Forum Coimbra",
-                "Barra Shopping",
-                "Barreiro B Planet"
-              ],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
+              "boxId": "045496510077",
+              "boxName": "Nintendo Mario Kart 7 Wheel",
+              "categoryName": "3DS Acessórios",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
+              "availability": [],
+              "stores": [],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -371804,186 +373186,51 @@
                 },
                 "packaging": "standard",
                 "accessory": {
-                  "camera": "without-camera",
+                  "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=711719670278"
+              "url": "https://pt.webuy.com/product-detail?id=045496510077"
             },
             {
-              "boxId": "711719980957",
-              "boxName": "Eye toy Play Astro Zoo",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 1,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
+              "boxId": "045496521264",
+              "boxName": "Mario Kart 7",
+              "categoryName": "3DS Jogos",
+              "sellPrice": 18,
+              "cashPrice": 6,
+              "exchangePrice": 8,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Serra Shopping",
                 "Porto Santa Catarina",
-                "Alegro Sintra",
-                "Almada Forum",
-                "Forum Montijo",
-                "Ubbo",
-                "La Vie Funchal",
-                "Lisboa Chiado",
-                "Rio Sul Shopping",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Madeira Shopping",
-                "Maia Shopping",
-                "Forum Coimbra",
-                "Centro Vasco Da Gama",
-                "Barra Shopping"
-              ],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=711719980957"
-            },
-            {
-              "boxId": "711719759652",
-              "boxName": "Eye Toy Play Hero (Solo Juego)",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 1.5,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Montijo",
-                "Vila Real Nosso",
-                "Alegro Sintra",
-                "Almada Forum",
-                "Ubbo",
-                "Lisboa Chiado",
-                "Barreiro B Planet",
-                "Rio Sul Shopping",
-                "Loures Shopping",
-                "Torres Vedras Arena Shopping",
-                "Maia Shopping",
-                "Parque Nascente",
-                "Oeiras Parque",
-                "Centro Vasco Da Gama",
-                "Forum Coimbra",
-                "Telheiras",
-                "Glicínias Plaza",
-                "Serra Shopping"
-              ],
-              "score": 74.4,
-              "titleScore": 0.444,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=711719759652"
-            },
-            {
-              "boxId": "711719760757",
-              "boxName": "Eye Toy Play Pom Pom Party (Solo Juego)",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 1,
-              "cashPrice": 0.1,
-              "exchangePrice": 0.3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Ubbo",
+                "Braga Avenida Central",
                 "Lisboa Almirante",
+                "Forum Coimbra",
+                "Vila Real Nosso",
                 "Estacao Viana",
                 "Olhao Algarve Outlet",
-                "Guimaraes Shopping",
-                "Lisboa Chiado",
-                "Barreiro B Planet",
+                "LA Vie Guarda",
+                "Forum Viseu",
+                "Ubbo",
+                "La Vie Funchal",
+                "Leiria Shopping",
                 "Rio Sul Shopping",
-                "Leiria Shopping"
+                "Oeiras Parque",
+                "Forum Algarve",
+                "Telheiras",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Maia Shopping",
+                "Forum Castelo Branco",
+                "Forum Madeira"
               ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
+              "score": 40,
+              "titleScore": 0.8,
+              "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -371994,9 +373241,11 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
+              "numberingExact": false,
               "wantedNumbering": [],
-              "resultNumbering": [],
+              "resultNumbering": [
+                "7"
+              ],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -372016,34 +373265,34 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "loose",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=711719760757"
+              "url": "https://pt.webuy.com/product-detail?id=045496521264"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 1,
+      "cexTargetCount": 4,
       "cexMatchedCount": 1,
-      "cexSellTotal": 4,
-      "cexCashTotal": 0.6,
-      "cexVoucherTotal": 1.2,
-      "cexBaselineSellTotal": 4,
-      "cexDiscountPct": 25.2,
-      "cexBaselineDiscountPct": 25.2,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
+      "cexSellTotal": 28,
+      "cexCashTotal": 9,
+      "cexVoucherTotal": 13,
+      "cexBaselineSellTotal": 28,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
       "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": false,
+      "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 2.99,
+        "askPrice": 60,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -372051,30 +373300,44 @@
           "looseEur": null,
           "cibEur": null,
           "newEur": null,
-          "selectedCondition": "Unknown",
+          "selectedCondition": "Loose",
           "selectedReferenceEur": null,
-          "localReferenceCount": 0,
+          "localReferenceCount": 1,
           "remoteFallbackCount": 0,
-          "references": [],
+          "references": [
+            {
+              "key": null,
+              "source": "local-pal-catalog",
+              "identitySource": "cex-high",
+              "title": "Mario Kart DS",
+              "url": "https://www.pricecharting.com/game/pal-nintendo-ds/mario-kart-ds",
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "looseEur": 9.61,
+              "cibEur": 11.59,
+              "newEur": 67.28,
+              "selectedCondition": "Loose"
+            }
+          ],
           "fxRate": 0.93659
         },
         "pricechartingLocalShadow": {
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
+          "targetCount": 4,
+          "matchedCount": 1,
+          "usableCount": 1,
           "fullMatchCoverage": false,
           "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
+          "selectedCondition": "Loose",
           "selectedReferenceEur": null,
           "currentSelectedReferenceEur": null,
           "differencePct": null,
           "references": [
             {
-              "platform": "PS2",
-              "queryTitle": "Jeu PlayStation 2 eye toy play",
+              "platform": "DS",
+              "queryTitle": "Nintendo DS Lite AC Adapter",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -372087,55 +373350,128 @@
               "looseEur": null,
               "cibEur": null,
               "newEur": null,
-              "selectedCondition": "Unknown",
+              "selectedCondition": "Loose",
               "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "DS",
+              "queryTitle": "Nintendo DS Lite Carrying Case",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "DS",
+              "queryTitle": "Nintendo DS Lite",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "DS",
+              "queryTitle": "Mario Kart DS",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Mario Kart DS",
+              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-ds/mario-kart-ds",
+              "looseUsd": 10.26,
+              "cibUsd": 12.38,
+              "newUsd": 71.84,
+              "looseEur": 9.61,
+              "cibEur": 11.59,
+              "newEur": 67.28,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": 9.61,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
             }
           ]
         },
         "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": 4,
-          "identityCashTotal": 0.6,
-          "identityVoucherTotal": 1.2
+          "sellTotal": 28,
+          "cashTotal": 9,
+          "voucherTotal": 13,
+          "identitySellTotal": 28,
+          "identityCashTotal": 9,
+          "identityVoucherTotal": 13
         },
         "coverage": {
-          "targetCount": 1,
+          "targetCount": 4,
           "cexIdentityExactCount": 1,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
+          "pricechartingUsableCount": 1,
           "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
+          "pricechartingLocalCount": 1,
           "pricechartingRemoteFallbackCount": 0
         },
         "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "Jeu PlayStation 2 eye toy play",
-              "platform": "PS2",
+              "query": "Nintendo DS Lite AC Adapter",
+              "platform": "DS",
               "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 1,
-          "cexConditionMismatches": [
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
             {
-              "query": "Jeu PlayStation 2 eye toy play",
-              "boxName": "Eye Toy Play + Camara",
+              "query": "Nintendo DS Lite Carrying Case",
+              "platform": "DS",
               "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Nintendo DS Lite",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Mario Kart DS",
+              "platform": "DS",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
             }
           ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -372153,8 +373489,840 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
+          "targetCount": 4,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": 0,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/4",
+          "cexIdentityMatchCoverage": "1/4",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "1/4",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11352112292",
+      "url": "https://www.vinted.pt/items/11352112292-pack-nintendo-gameboy-zelda-tetris-ttbe",
+      "title": "Pack Nintendo Gameboy Zelda Tetris - Ttbe",
+      "description": "Lote completo confirmado por análise visual\n• Nintendo Game Boy Console\n• Tetris",
+      "platform": "Game Boy",
+      "price": 795,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "gameboy",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Game Boy is explicit in title",
+          "Bundle/lot signal in title",
+          "Game Boy is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Game Boy Console",
+            "quantity": 1,
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Tetris",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 795,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 397.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 795,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11352112292",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Nintendo Game Boy Console",
+          "platform": "Game Boy",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T07:29:19.688Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SGBPC010C",
+              "boxName": "Game Boy Pocket Console Amarillo, Descontada",
+              "categoryName": "Game Boy Consolas",
+              "sellPrice": 65,
+              "cashPrice": 35,
+              "exchangePrice": 44,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "game-boy"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBPC010C"
+            },
+            {
+              "boxId": "SGBACC001",
+              "boxName": "Nintendo Official Game Boy/Game Boy Color Camera",
+              "categoryName": "Game Boy Acessórios",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra"
+              ],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "game-boy"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBACC001"
+            },
+            {
+              "boxId": "SGBOC004C",
+              "boxName": "Game Boy Original Console Gris, Descontada",
+              "categoryName": "Game Boy Consolas",
+              "sellPrice": 100,
+              "cashPrice": 55,
+              "exchangePrice": 68,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "game-boy"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOC004C"
+            },
+            {
+              "boxId": "SGBPC011C",
+              "boxName": "Game Boy Pocket Console Rosa, Descontada",
+              "categoryName": "Game Boy Consolas",
+              "sellPrice": 82,
+              "cashPrice": 45,
+              "exchangePrice": 55,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "game-boy"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBPC011C"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Tetris",
+          "platform": "Game Boy",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-29T10:30:14.591Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "SGBOS410C",
+            "boxName": "Tetris, Sem Caixa",
+            "categoryName": "Game Boy Jogos",
+            "sellPrice": 18,
+            "cashPrice": 4,
+            "exchangePrice": 6,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Madeira Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "loose",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=SGBOS410C"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496521127",
+              "boxName": "Tetris",
+              "categoryName": "3DS Jogos",
+              "sellPrice": 12,
+              "cashPrice": 4,
+              "exchangePrice": 5,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496521127"
+            },
+            {
+              "boxId": "045496630539C",
+              "boxName": "Tetris, Sem Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 28,
+              "cashPrice": 12,
+              "exchangePrice": 16,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "LA Vie Guarda"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496630539C"
+            },
+            {
+              "boxId": "SGBOS408C",
+              "boxName": "Tetris Blast, Sem Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [],
+              "stores": [],
+              "score": 111.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS408C"
+            },
+            {
+              "boxId": "SGBOS410B",
+              "boxName": "Tetris, Sem Manual, Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 55,
+              "cashPrice": 30,
+              "exchangePrice": 37,
+              "availability": [],
+              "stores": [],
+              "score": 111.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS410B"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 18,
+      "cexCashTotal": 4,
+      "cexVoucherTotal": 6,
+      "cexBaselineSellTotal": 18,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 795,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93659
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Game Boy",
+              "queryTitle": "Nintendo Game Boy Console",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Game Boy",
+              "queryTitle": "Tetris, Sem Caixa",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 18,
+          "cashTotal": 4,
+          "voucherTotal": 6,
+          "identitySellTotal": 18,
+          "identityCashTotal": 4,
+          "identityVoucherTotal": 6
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Nintendo Game Boy Console",
+              "platform": "Game Boy",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Tetris",
+              "platform": "Game Boy",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 1,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
           "cashEur": null,
@@ -372181,28 +374349,28 @@
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
           "condition": -3,
-          "bundle": 0,
-          "targetPriority": 2,
+          "bundle": -5,
+          "targetPriority": 6,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
+          "other Zelda priority contributes 6 points.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "game",
+          "kind": "mixed-bundle",
           "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
         },
         "signals": {
           "conservativeReferenceAvailable": false,
@@ -372212,1141 +374380,22 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
+          "targetPriority": "other Zelda",
           "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "1/1",
-          "cexConditionMismatchCount": 1,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJBKju",
-      "url": "https://www.olx.pt/d/anuncio/capas-jogos-ps2-IDJBKju.html",
-      "title": "Capas jogos PS2",
-      "description": "Vendo capas de jogos com manuais em alguns deles (ver imagem). 4€ preço individual, 9€ o conjunto. Aceito trocas do meu interesse. Entrego em mãos na estação de comboios de Leiria segunda a sexta às 17:40 e não envio.",
-      "platform": "PS2",
-      "price": 9,
-      "currency": "EUR",
-      "isBundle": true,
-      "sourceTriage": {
-        "dealType": "Bundle",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": [],
-        "visualEvidenceBundleDerived": true
-      },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Crazy Frog Racer 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster Jam Urban Assault",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monsters vs Aliens",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "olx",
-        "effectiveListingPrice": 9,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        },
-        "visualComponents": [
-          {
-            "label": "Crazy Frog Racer 2",
-            "type": "game",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "label": "Monster Jam Urban Assault",
-            "type": "game",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "label": "Monsters vs Aliens",
-            "type": "game",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ]
-      },
-      "queueKey": "olx:IDJBKju",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Crazy Frog Racer 2",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-29T05:31:14.319Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "5060127630127",
-            "boxName": "Crazy Frog Racer 2",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 6,
-            "cashPrice": 1.4,
-            "exchangePrice": 2,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Madeira Shopping",
-              "La Vie Funchal",
-              "Barreiro B Planet",
-              "Glicínias Plaza",
-              "Oeiras Parque"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "2"
-            ],
-            "resultNumbering": [
-              "2"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5060127630127"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5060127630141",
-              "boxName": "Crazy Frog Race 2",
-              "categoryName": "PC Jogos",
-              "sellPrice": 1.5,
-              "cashPrice": 0.01,
-              "exchangePrice": 0.1,
-              "availability": [],
-              "stores": [],
-              "score": 75,
-              "titleScore": 0.75,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5060127630141"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Monster Jam Urban Assault",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-29T05:31:15.524Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "5030917060762",
-            "boxName": "Monster Jam - Urban Assault",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 3,
-            "cashPrice": 0.4,
-            "exchangePrice": 0.9,
-            "availability": [],
-            "stores": [],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5030917060762"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5030917060700",
-              "boxName": "Monster Jam: Urban Assault",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 8,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Rio Sul Shopping",
-                "Oeiras Parque",
-                "Estacao Viana"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917060700"
-            },
-            {
-              "boxId": "5603625249448",
-              "boxName": "Monster Jam - Urban Assault",
-              "categoryName": "PSP Jogos",
-              "sellPrice": 6,
-              "cashPrice": 1.4,
-              "exchangePrice": 2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5603625249448"
-            },
-            {
-              "boxId": "5030917060649",
-              "boxName": "Monster Jam Urban Assault",
-              "categoryName": "DS Jogos",
-              "sellPrice": 6,
-              "cashPrice": 2,
-              "exchangePrice": 2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917060649"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Monsters vs Aliens",
-          "platform": "PS2",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-29T05:31:15.923Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "5603625249899",
-            "boxName": "Monsters vs Aliens",
-            "categoryName": "Playstation2 Jogos",
-            "sellPrice": 2,
-            "cashPrice": 0.3,
-            "exchangePrice": 0.6,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Oeiras Parque",
-              "Glicínias Plaza",
-              "Torres Vedras Arena Shopping",
-              "Forum Castelo Branco",
-              "Loures Shopping",
-              "Forum Madeira",
-              "Rio Sul Shopping",
-              "Barreiro B Planet",
-              "Estacao Viana",
-              "Coimbra"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5603625249899"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5603625249905",
-              "boxName": "Monsters Vs Aliens",
-              "categoryName": "DS Jogos",
-              "sellPrice": 5,
-              "cashPrice": 1.7,
-              "exchangePrice": 2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Almada Forum",
-                "Ubbo",
-                "Barra Shopping",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5603625249905"
-            },
-            {
-              "boxId": "5030917062162",
-              "boxName": "Monsters Vs Aliens",
-              "categoryName": "Playstation3 Jogos",
-              "sellPrice": 5,
-              "cashPrice": 1.7,
-              "exchangePrice": 2,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque",
-                "Telheiras",
-                "Alegro Sintra"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917062162"
-            },
-            {
-              "boxId": "5603625249875",
-              "boxName": "Monsters Vs Aliens",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 3,
-              "cashPrice": 0.4,
-              "exchangePrice": 0.9,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Vila Nova de Gaia Republica",
-                "Olhao Algarve Outlet",
-                "Forum Madeira",
-                "Loures Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping"
-              ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5603625249875"
-            },
-            {
-              "boxId": "5030917062285",
-              "boxName": "Monsters vs. Aliens",
-              "categoryName": "Xbox 360 Jogos",
-              "sellPrice": 8,
-              "cashPrice": 3,
-              "exchangePrice": 4,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030917062285"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 3,
-      "cexMatchedCount": 3,
-      "cexSellTotal": 11,
-      "cexCashTotal": 2.1,
-      "cexVoucherTotal": 3.5,
-      "cexBaselineSellTotal": 11,
-      "cexDiscountPct": 18.2,
-      "cexBaselineDiscountPct": 18.2,
-      "valuationQueueAttempts": 2,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 9,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.93659
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
-          "matchedCount": 3,
-          "usableCount": 0,
-          "fullMatchCoverage": true,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "PS2",
-              "queryTitle": "Crazy Frog Racer 2",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Crazy Frog Racer 2",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/crazy-frog-racer-2",
-              "looseUsd": 3.8,
-              "cibUsd": 6.43,
-              "newUsd": 22.65,
-              "looseEur": 3.56,
-              "cibEur": 6.02,
-              "newEur": 21.21,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "Monster Jam - Urban Assault",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Monster Jam: Urban Assault",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/monster-jam-urban-assault",
-              "looseUsd": 13.77,
-              "cibUsd": 20.34,
-              "newUsd": 49,
-              "looseEur": 12.9,
-              "cibEur": 19.05,
-              "newEur": 45.89,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "PS2",
-              "queryTitle": "Monsters vs Aliens",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Monsters vs. Aliens",
-              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/monsters-vs-aliens",
-              "looseUsd": 3.9,
-              "cibUsd": 7.79,
-              "newUsd": 13.49,
-              "looseEur": 3.65,
-              "cibEur": 7.3,
-              "newEur": 12.63,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": 11,
-          "identityCashTotal": 2.1,
-          "identityVoucherTotal": 3.5
-        },
-        "coverage": {
-          "targetCount": 3,
-          "cexIdentityExactCount": 3,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 3,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "Crazy Frog Racer 2",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Monster Jam Urban Assault",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Monsters vs Aliens",
-              "platform": "PS2",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 3,
-          "cexConditionMismatches": [
-            {
-              "query": "Crazy Frog Racer 2",
-              "boxName": "Crazy Frog Racer 2",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "Monster Jam Urban Assault",
-              "boxName": "Monster Jam - Urban Assault",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "Monsters vs Aliens",
-              "boxName": "Monsters vs Aliens",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            }
-          ],
-          "provisionalReferenceEur": 11,
-          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 3,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": -5,
-          "targetPriority": 2,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "PS1/PS2 priority contributes 2 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "3 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "PS1/PS2",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/3",
-          "cexIdentityMatchCoverage": "3/3",
-          "cexConditionMismatchCount": 3,
-          "pricechartingCoverage": "0/3",
+          "cexMatchCoverage": "1/2",
+          "cexIdentityMatchCoverage": "1/2",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/2",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
@@ -373359,9 +374408,9 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "with-accessory"
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "complete"
         }
       },
       "pricechartingDeferred": false,
@@ -373370,5 +374419,5 @@
     }
   ],
   "errors": [],
-  "generationId": "c3afa9bc-1ee5-4188-8d24-059947f29883"
+  "generationId": "254ae757-8ccb-4593-8508-75b98b1be349"
 }

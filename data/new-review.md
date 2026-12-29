@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T09:29:16.198Z
+Generated: 2026-12-29T10:29:31.038Z
 Detail provider: direct-browser
-New candidates received: 153
+New candidates received: 238
 Carried from previous queue: 299
-Review queue considered: 452
-Uncached candidates before retention: 449
+Review queue considered: 537
+Uncached candidates before retention: 536
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 149 (0 stale + 149 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 236 (0 stale + 236 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection | 30.00 EUR | — | GameCube explicit/inferred in search listing | Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection - 🔥 SUPERBE OCCASION POUR COLLECTIONNEUR 🔥 🔥 PIÈCE DE COLLECTION - DRAGON BALL Z BUDOKAI (GAMECUBE) 🔥 Je vends le jeu cultissime Dr… | — | [Open on Vinted](https://www.vinted.pt/items/10415190173-jeu-nintendo-gamecube-dragon-ball-z-budokai-etat-collection) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +322,12 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube nera originale + gioco Disney Topolino + scatola e manuali — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu PlayStation 2 eye toy play — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 volants officiel Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
+- Starter Pack accessoires Bigben Play 3ds xI — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de jeux Gamecube PAL FR — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire bon état — Obvious non-game/accessory/packaging listing
-- Chargeur gris neuf compatible Nintendo 3DS 2DS DSi XL n°D004 — Obvious non-game/accessory/packaging listing
+- Lot accessoires Wii — Obvious non-game/accessory/packaging listing
