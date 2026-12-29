@@ -72,10 +72,10 @@ assert.ok(enrich.indexOf('node scripts/vinted-visual-enrich.mjs') < enrich.index
 assert.doesNotMatch(enrich, /search-with-retry\.mjs|node scripts\/search-vinted\.mjs/, 'heavy job never spends a second discovery search budget');
 assert.match(enrich, /VINTED_ENRICH_PUBLISH_BASIS_SHA="\$\(git rev-parse HEAD\)"/,
   'heavy Vinted publisher captures the generation basis before creating its result commit');
-assert.match(enrich, /git commit -m "Update Vinted search results"[\s\S]*git fetch origin main[\s\S]*PUBLISH_BASIS_PROFILE=vinted-enrich node scripts\/publish-basis-guard\.mjs "\$VINTED_ENRICH_PUBLISH_BASIS_SHA" origin\/main[\s\S]*git rebase origin\/main/,
-  'successful heavy Vinted output must fetch, validate its generation basis, then rebase');
-assert.ok(enrich.indexOf('PUBLISH_BASIS_PROFILE=vinted-enrich') < enrich.indexOf('git rebase origin/main'),
-  'heavy Vinted stale-output validation must happen before rebase');
+assert.match(enrich, /git commit -m "Update Vinted search results"[\s\S]*PUBLISH_BASIS_PROFILE=vinted-enrich PUBLISH_BASIS_SHA="\$VINTED_ENRICH_PUBLISH_BASIS_SHA" \\\s+bash scripts\/pull-rebase-notification-state\.sh/,
+  'successful heavy Vinted output must validate its generation basis, rebase and merge the notification ledger');
+assert.doesNotMatch(enrich, /git rebase origin\/main/, 'a plain rebase loses the run when the ledger conflicts (#70)');
+assert.match(enrich, /bash -n scripts\/pull-rebase-notification-state\.sh/, 'heavy enrichment preflight validates the rebase helper');
 
 assert.match(workflow, /inputs\.force[\s\S]*Scan decision: execute \(forced manual dispatch\)/, 'forced dispatch bypasses deduplication');
 assert.match(workflow, /VINTED_DECISION_MODE=.*native_fallback.*external_retry/, 'source-specific policy distinguishes fallback and retries');

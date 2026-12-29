@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 
 export const PRODUCTION_UTC_HOURS = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23];
 export const EXTERNAL_RETRY_DEDUP_MINUTES = 20;
+const ACTIVE_RUN_STATUSES = ['queued', 'waiting', 'pending', 'requested', 'in_progress'];
 
 export function latestProductionSlot(now) {
   const candidate = new Date(now);
@@ -30,6 +31,11 @@ export function decideRun({ state, workflowRuns = [], now = new Date(), mode = '
   const freshnessBoundary = mode === 'external_retry'
     ? Math.max(latestSlot.getTime(), now.getTime() - EXTERNAL_RETRY_DEDUP_MINUTES * 60_000)
     : latestSlot.getTime();
+  // The external scheduler already started this slot and is still working: a second scan would only
+  // repeat it and race it to publish (#70). If it fails, the next hourly slot covers it.
+  const activeDispatch = mode === 'native_fallback' && workflowRuns.some((run) => run?.event === 'workflow_dispatch' &&
+    ACTIVE_RUN_STATUSES.includes(run?.status) && Date.parse(run?.created_at) >= latestSlot.getTime());
+  if (activeDispatch) return { execute: false, reason: 'a dispatch for the latest slot is still running', ...evidence };
   if (!Number.isFinite(completedAt) || ageMinutes < 0 || completedAt < freshnessBoundary) {
     return { execute: true, reason: 'successful production state is missing, invalid, or stale', ...evidence };
   }
