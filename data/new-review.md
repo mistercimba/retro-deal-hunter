@@ -1,32 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T15:24:10.495Z
+Generated: 2026-12-29T16:23:22.412Z
 Detail provider: direct-browser
-New candidates received: 285
+New candidates received: 266
 Carried from previous queue: 299
-Review queue considered: 584
-Uncached candidates before retention: 582
+Review queue considered: 565
+Uncached candidates before retention: 563
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 282 (0 stale + 282 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 263 (0 stale + 263 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot GameCube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot GameCube - Lot comprenant une manette big Ben non testé et la protection du câble abîmée Rainbow six 3 complet Iss soccer sans cd Mx superfly complet DVD hits gamecube | — | [Open on Vinted](https://www.vinted.pt/items/11324842395-lot-gamecube) |
 
 ## Deferred
 
 - Lot de 3 connecteurs / ports manette pour Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Micro Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Game cube japonais — remains in bounded persistent queue; detail budget exhausted for this run
@@ -243,8 +244,10 @@ No queued candidates have item details available yet.
 - Spider-Man 2 – Nintendo GameCube (PAL / Player's Choice) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed most wanted Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu SSX 3 (EA Sports BIG) sur Nintendo GameCube (version PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu rogue leader sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 cartes mémoire gamecube Nintendo 251 blocks d’origine noires — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -256,7 +259,6 @@ No queued candidates have item details available yet.
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty : Le Jour de Gloire – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spartan GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -278,6 +280,8 @@ No queued candidates have item details available yet.
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - DragonBall Z Budokai Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ace golf Nintendo GameCube ita/ted — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia Warrior Within - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
+- Sims2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,14 +325,8 @@ No queued candidates have item details available yet.
 - Jeux gamecube r racing — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube men in black 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube red faction 2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux gamecube power rangers — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Nintendo Game cube lego star Ward 2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 2 carte mémoires GameCube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia Nintendo switch pokemom — Obvious non-game/accessory/packaging listing
-- Support Nintendo Switch 2 / Switch – Plante Piranha 3D (40 cm) — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo Switch prise anglaise — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo Switch — Obvious non-game/accessory/packaging listing
