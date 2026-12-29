@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T13:28:34.212Z
+Generated: 2026-12-29T14:23:32.239Z
 Detail provider: direct-browser
-New candidates received: 182
+New candidates received: 222
 Carried from previous queue: 299
-Review queue considered: 481
-Uncached candidates before retention: 480
+Review queue considered: 521
+Uncached candidates before retention: 519
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 180 (0 stale + 180 over capacity)
+Evicted by queue retention: 219 (0 stale + 219 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -26,7 +26,6 @@ No queued candidates have item details available yet.
 
 - Lot de 3 connecteurs / ports manette pour Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Micro Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,13 @@ No queued candidates have item details available yet.
 - Jeux gamecube men in black 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube red faction 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube power rangers — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Nintendo Game cube lego star Ward 2 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot de 4 jeux Gamecube version US — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Soporte mando Nintendo switch 2 pro de chicle — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Custodia originale Nintendo Switch edizione Splatoon 2 — Obvious non-game/accessory/packaging listing
