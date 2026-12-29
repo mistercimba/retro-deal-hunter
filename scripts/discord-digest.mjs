@@ -82,12 +82,24 @@ export function compileWishlist(targets = []) {
     .filter((t) => t.tokens.length > 0);
 }
 
-/** Conservative: every significant word of the Wishlist title must appear, and platforms must agree when both are known. */
+// A number right after the whole title names another game: «Dino Crisis 2» is not the wanted «Dino Crisis».
+// Only when every mention has one, so a lot with both games still counts, and not when it counts things («2 discos»).
+const SERIES_NUMBER = /^(?:[2-9]|ii|iii|iv|vi|vii|viii|ix)$/;
+const COUNTED = /^(?:cds?|dvds?|dis[ckq]\w*|dischi|jo[ug]\w*|jeux|juegos|giochi|games|players?|spelers?|spieler|manettes?|comandos?|mandos?|controllers?)$/;
+export function isOtherNumber(wanted, title) {
+  const words = normalize(title).split(' ');
+  const own = normalize(wanted).replace(/^(?:the|a) /, '').split(' ');
+  const ends = words.flatMap((_, at) => (own.every((word, index) => words[at + index] === word) ? [at + own.length] : []));
+  return own[0] !== '' && ends.length > 0 && ends.every((end) => SERIES_NUMBER.test(words[end] ?? '') && !COUNTED.test(words[end + 1] ?? ''));
+}
+
+/** Conservative: every significant word of the Wishlist title must appear, no other number of the series, and platforms must agree when both are known. */
 export function wishlistMatch(wishlist, title, platform) {
   if (!wishlist?.length) return null;
   const words = new Set(normalize(title).split(' '));
   const listingPlatform = platformKey(platform);
-  return wishlist.find((t) => t.tokens.every((token) => words.has(token)) && !(t.platform && listingPlatform && t.platform !== listingPlatform)) ?? null;
+  return wishlist.find((t) => t.tokens.every((token) => words.has(token)) && !(t.platform && listingPlatform && t.platform !== listingPlatform)
+    && !isOtherNumber(t.title, title)) ?? null;
 }
 
 /** 'hit' | 'confirm' (title does not name the console) | null */
