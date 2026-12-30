@@ -1,6 +1,252 @@
 {
   "version": 1,
   "entries": {
+    "b871a429dcfa9efc411271276a197392dd13aacd148c1f1f32e9b94924081248": {
+      "createdAt": "2026-12-30T09:23:53.282Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Game Boy Advance SP Custom Ancient Mew Edition",
+          "platform": "Game Boy Advance SP",
+          "edition": "Custom",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "574bb9d5b0849f5f145e6d4abf8c2acb4a72009bddc7feb004af378e6226e71a": {
+      "createdAt": "2026-12-30T09:23:47.739Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tamagotchi",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tamagotchi 2",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Final Fantasy Legend / Seiken Densetsu",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "SaGa 3 / Final Fantasy Legend III",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Game Boy cartridges lot",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 18,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b6f689fe2328b685c00cba0e698ae3d4cd9bf54babfb02bf6b591a6de1cf3fb8": {
+      "createdAt": "2026-12-30T09:23:36.816Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii U Premium Pack 32GB",
+          "platform": "Wii U",
+          "edition": "Premium Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "24d066da0b1b62a272b16699e4df80ae99bbe1fd968a6313d881aae5e0b799fc": {
+      "createdAt": "2026-12-30T09:23:31.242Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Nunchuk Controller",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "4 Nunchuk Controllers",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8b5776f513b49aa6b2ca259ea2cf1ac4b7e116fb94c77f641015c40eac4f951b": {
+      "createdAt": "2026-12-30T09:23:22.369Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo 3DS Ice White",
+          "platform": "Nintendo 3DS",
+          "edition": "Ice White Super Mario 3D Land Pack",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "7d194a33e0429c9bd16b5cb3e41e6737f25bcbce9e132f1fe909453c031429a2": {
+      "createdAt": "2026-12-30T09:23:18.965Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sonic Mega Collection",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 1,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Sonic Mega Collection",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 1,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Sonic Mega Collection",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 1,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Sonic Mega Collection",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 1,
+          "sourceImageIndex": 4,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "770795d92cc9d951578cf57b17abf4cbff12f2f1b0fad0e6e31368c29b2a7fd7": {
       "createdAt": "2026-12-30T07:24:03.223Z",
       "model": "gemini-3.5-flash-lite",
@@ -83677,253 +83923,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "94481884ed8f93e1577d3e03cfca6698109ead51f420ec5a5be2d347fff709b4": {
-      "createdAt": "2026-12-09T18:23:11.592Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Zelda II: The Adventure of Link",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo NES Protective Sleeve",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "ed6d3d55247e0c4e58a8aa85f257dfd5e3d3034977f51678fa3686fe3cee21ae": {
-      "createdAt": "2026-12-09T17:24:43.674Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "PlayStation 2 Slim Console Bundle",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "2e1e2c061479543b1147a6b47216bea48ba1ca52e196bfe702770476fd5fa598": {
-      "createdAt": "2026-12-09T17:24:38.973Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Boy Color Yellow",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario Bros. Deluxe",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario Tennis",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Harry Potter and the Philosopher's Stone",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Oracle of Seasons",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Total bundle items",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "e46593b8f6d13c7563f0bee800d75ccc3fa8d9701ebec997b8b2c56ac5c134b6": {
-      "createdAt": "2026-12-09T17:24:26.000Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "Pokemon Red & Green Game Music Collection with Game Boy-Style Player",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "0ee0de1fb6104ee54d15e968c8662c152d2c7fe49f1fb1c44cd4d478c927a3a8": {
-      "createdAt": "2026-12-09T16:23:26.781Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Pro Evolution Soccer 4",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Pro Evolution Soccer 2009",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 items",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "cd6ab2124fa3e539430a6a3c6857cc60c64a59489d82924b42cc031ac353345f": {
-      "createdAt": "2026-12-09T16:23:20.463Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Toy Story 3 Complete + Retro Roundup Double Pack",
-          "platform": "Nintendo Switch",
-          "edition": "Double Pack",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-30T07:24:03.223Z"
+  "updatedAt": "2026-12-30T09:23:53.282Z"
 }
