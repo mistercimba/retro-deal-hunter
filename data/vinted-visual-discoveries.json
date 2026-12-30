@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T21:23:19.834Z",
-    "sourceReviewGeneratedAt": "2026-12-30T21:22:39.725Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T21:21:21.608Z",
+    "generatedAt": "2026-12-30T22:23:53.519Z",
+    "sourceReviewGeneratedAt": "2026-12-30T22:23:03.642Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T22:21:20.323Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 18,
-    "visualInputCount": 19,
+    "freshCandidateInputCount": 9,
+    "visualInputCount": 10,
     "enabled": true,
-    "eligibleCount": 19,
+    "eligibleCount": 10,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 17,
+      "bundle": 9,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
+      "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 5,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 13,
+      "bundle": 4,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 13,
+    "deferredByBudget": 4,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,106 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11297463045",
-      "title": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
-      "price": "1.00",
+      "listingId": "11377748046",
+      "title": "Lot 4 jeux game boy advance",
+      "price": "25.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11297463045-fascicule-notice-de-securite-et-dinformation-nintendo-gamecube",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11377748046-lot-4-jeux-game-boy-advance",
       "components": [
         {
-          "label": "Nintendo GameCube Consumer Information and Precaution Booklet",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "Mario Party Advance",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Consumer Information and Precaution Booklet",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 1,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e0a4ca6852b7e0fe0b22fee8036b65bd5c1af55853647457b3d74ddd50401a73"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11375120063",
-      "title": "Lot de 3 jeux - Gameboy Advance #6501",
-      "price": "3.50",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11375120063-lot-de-3-jeux-gameboy-advance-6501",
-      "components": [
-        {
-          "label": "Deutschland sucht den Superstar",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -182,11 +101,11 @@
           ]
         },
         {
-          "label": "Harry Potter and the Goblet of Fire",
+          "label": "NES Classics: Super Mario Bros.",
           "type": "game",
           "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
+          "edition": "NES Classics",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -194,12 +113,24 @@
           ]
         },
         {
-          "label": "Harry Potter: Quidditch World Cup",
+          "label": "Scooby-Doo! Mystery Mayhem",
           "type": "game",
           "platform": "GBA",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Advance 4: Super Mario Bros. 3",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -212,7 +143,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Deutschland sucht den Superstar",
+            "title": "Mario Party Advance",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -226,7 +157,22 @@
             ]
           },
           {
-            "title": "Harry Potter and the Goblet of Fire",
+            "title": "NES Classics: Super Mario Bros.",
+            "platform": "GBA",
+            "edition": "NES Classics",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scooby-Doo! Mystery Mayhem",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -240,34 +186,34 @@
             ]
           },
           {
-            "title": "Harry Potter: Quidditch World Cup",
+            "title": "Super Mario Advance 4: Super Mario Bros. 3",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3.5,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.17,
+          "bundleUnitPrice": 6.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.8571
+          "identifiedValueDensity": 0.16
         },
         "evidence": {
           "positive": {
@@ -276,242 +222,411 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.5,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bf5916739772ca0d875b62aaca166cd32c77b599374759970310c0f12c55da93"
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "52684425b9ea3400433ced5533bc02470e172a53a2e84b7dd313b2b875ae821f"
     },
     {
       "source": "vinted",
-      "listingId": "11377435646",
-      "title": "Lot boîtes vides et notices Nintendo gamecube",
-      "price": "80.00",
+      "listingId": "11377663143",
+      "title": "Lot de jeux game boy advance",
+      "price": "90.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11377435646-lot-boites-vides-et-notices-nintendo-gamecube",
-      "components": [],
-      "risks": [
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11377663143-lot-de-jeux-game-boy-advance",
+      "components": [
         {
-          "type": "packaging-only",
-          "label": "Desert Storm",
-          "platform": "GameCube",
+          "label": "Astérix & Obélix PAF! Par Toutatis!",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "F1 2002",
-          "platform": "GameCube",
+          "label": "Finding Nemo",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Taxi 3",
-          "platform": "GameCube",
+          "label": "La Famille Delapierre",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Luigi's Mansion",
-          "platform": "GameCube",
+          "label": "Les Indestructibles",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Bomberman Generation",
-          "platform": "GameCube",
+          "label": "The Lion King",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Fifa Street 2",
-          "platform": "GameCube",
+          "label": "The Lord of the Rings: The Return of the King",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "TimeSplitters 2",
-          "platform": "GameCube",
+          "label": "The Muppets: On With The Show!",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
-          "platform": "GameCube",
+          "label": "NES Classics",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Star Wars Rogue Squadron III: Rebel Strike",
-          "platform": "GameCube",
+          "label": "Scooby-Doo 2: Monsters Unleashed",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Super Smash Bros. Melee",
-          "platform": "GameCube",
+          "label": "Shark Tale",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "Need for Speed Underground 2",
-          "platform": "GameCube",
+          "label": "Shrek 2",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "LEGO Star Wars: The Video Game",
-          "platform": "GameCube",
+          "label": "Teenage Mutant Ninja Turtles",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         },
         {
-          "type": "packaging-only",
-          "label": "The Legend of Zelda: Twilight Princess",
-          "platform": "Wii",
+          "label": "Worms World Party",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        },
-        {
-          "type": "packaging-only",
-          "label": "Mario Party 9",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "847e51fd684ee20c72feca0185712ad54b868c88c9aded6acc525747af894423"
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Astérix & Obélix PAF! Par Toutatis!",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Finding Nemo",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "La Famille Delapierre",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Indestructibles",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lion King",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lord of the Rings: The Return of the King",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Muppets: On With The Show!",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NES Classics",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scooby-Doo 2: Monsters Unleashed",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shark Tale",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek 2",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Teenage Mutant Ninja Turtles",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Worms World Party",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 13,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 13,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6.92,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1444
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2a70846430aa243affc3b08adeab281c396755ad782015c6a25ce67509d92286"
     }
   ]
 }

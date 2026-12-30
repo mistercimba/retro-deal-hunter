@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T21:22:39.725Z",
+    "generatedAt": "2026-12-30T22:23:03.642Z",
     "country": "PT",
     "detailProvider": "direct-browser",
-    "inputCount": 160,
+    "inputCount": 141,
     "carriedInputCount": 299,
-    "queueInputCount": 459,
+    "queueInputCount": 440,
     "feedbackSuppressedCount": 0,
-    "eligibleCount": 454,
-    "queueBeforeRetentionCount": 454,
+    "eligibleCount": 435,
+    "queueBeforeRetentionCount": 435,
     "retainedForDetailCount": 300,
     "queueRetentionMaxItems": 300,
-    "queueEvictedCount": 154,
+    "queueEvictedCount": 135,
     "queueStaleEvictedCount": 0,
-    "queueCapEvictedCount": 154,
+    "queueCapEvictedCount": 135,
     "selectedCount": 1,
     "reviewedCount": 1,
     "enrichedNowCount": 1,
@@ -28,31 +28,31 @@
     "detailAttemptsUsed": 1,
     "reviewVersion": 1,
     "visualAnalysis": {
-      "generatedAt": "2026-12-30T21:23:19.834Z",
+      "generatedAt": "2026-12-30T22:23:53.519Z",
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 25000,
-      "sourceCandidatesGeneratedAt": "2026-12-30T21:21:21.608Z",
+      "sourceCandidatesGeneratedAt": "2026-12-30T22:21:20.323Z",
       "detailBackedInputCount": 1,
-      "freshCandidateInputCount": 18,
-      "visualInputCount": 19,
+      "freshCandidateInputCount": 9,
+      "visualInputCount": 10,
       "enabled": true,
-      "eligibleCount": 19,
+      "eligibleCount": 10,
       "selectedCount": 6,
       "cachedReuseCount": 0,
       "rankedByBucket": {
         "zelda-nes": 0,
         "zelda-other": 0,
-        "gamecube": 2,
+        "gamecube": 1,
         "ps1-ps2": 0,
-        "bundle": 17,
+        "bundle": 9,
         "other": 0
       },
       "selectedByBucket": {
         "zelda-nes": 0,
         "zelda-other": 0,
-        "gamecube": 2,
+        "gamecube": 1,
         "ps1-ps2": 0,
-        "bundle": 4,
+        "bundle": 5,
         "other": 0
       },
       "deferredByBucket": {
@@ -60,14 +60,14 @@
         "zelda-other": 0,
         "gamecube": 0,
         "ps1-ps2": 0,
-        "bundle": 13,
+        "bundle": 4,
         "other": 0
       },
-      "completedCount": 4,
+      "completedCount": 5,
       "failedCount": 0,
-      "deferredCount": 2,
+      "deferredCount": 1,
       "notConfiguredCount": 0,
-      "deferredByBudget": 13,
+      "deferredByBudget": 4,
       "maxListings": 6,
       "maxImages": 6,
       "provider": "gemini-vinted-visual-resilient",
@@ -86,8 +86,8 @@
         "primaryApiRequests": 1,
         "fallbackApiRequests": 6,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 1,
+        "transientRetries": 1,
         "maxTransientRetries": 2,
         "retryBaseMs": 1500,
         "fallbackOn429": true,
@@ -102,24 +102,24 @@
         "listingCalls": 6,
         "listingTimeouts": 0
       },
-      "discoveryCount": 3,
+      "discoveryCount": 2,
       "promotedVisualOnlyReviewCount": 2
     }
   },
   "items": [
     {
       "candidate": {
-        "id": "11297463045",
-        "title": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
-        "price": "1.00",
+        "id": "11361057514",
+        "title": "Lot jeux GameCube",
+        "price": "20.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
         "condition": "Bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/03_019e8_Tt3tyqe16eo163BpVaN35dyq/310x430/71a8a0ae.webp?s=7a712fd86c93d10fce51382cced61b4bc92a8f1f",
-        "url": "https://www.vinted.pt/items/11297463045-fascicule-notice-de-securite-et-dinformation-nintendo-gamecube",
+        "photoUrl": "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/310x430/30a5d049.webp?s=040f22577589ad49d35e868dd9f4511de5bf2d5a",
+        "url": "https://www.vinted.pt/items/11361057514-lot-jeux-gamecube",
         "seller": {
           "username": null,
           "rating": null,
@@ -132,30 +132,28 @@
           "category": "gamecube",
           "label": "GameCube",
           "platform": "GameCube",
-          "isBundle": false,
+          "isBundle": true,
           "isConsoleLead": false,
-          "score": 70,
+          "score": 108,
           "confidence": "high",
           "reasons": [
             "GameCube is explicit in title",
-            "GameCube is explicit in title evidence",
-            "GameCube is explicit in visual evidence"
+            "Bundle/lot signal in title",
+            "GameCube is explicit in title evidence"
           ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 143
+          "warnings": [],
+          "sourceIndex": 186
         },
         "_reviewQueue": {
-          "deferredRuns": 140
+          "deferredRuns": 21
         }
       },
       "detail": {
-        "id": "11297463045",
-        "enrichedAt": "2026-12-30T21:22:39.723Z",
-        "title": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
-        "description": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube - Bonjour,\n\nA vendre petit fascicule Nintendo Gamecube ou comme son nom l'indique : Notice de sécurité et d'information pour les consommateurs. Référence : IM-DOL-DOC-EUR-1.\n\nIdéal pour collectionneur qui souhaite compléter un jeu. \n\nRemise en mains propres ou envoi. Merci.\n\nBonne journée.",
-        "price": "1.00",
+        "id": "11361057514",
+        "enrichedAt": "2026-12-30T22:23:03.636Z",
+        "title": "Lot jeux GameCube",
+        "description": "Lot jeux GameCube - Bon état.",
+        "price": "20.00",
         "currency": "EUR",
         "totalItemPrice": null,
         "shippingPrice": null,
@@ -165,14 +163,13 @@
         "size": null,
         "condition": "Bom",
         "availability": null,
-        "url": "https://www.vinted.pt/items/11297463045-fascicule-notice-de-securite-et-dinformation-nintendo-gamecube",
-        "imageUrl": "https://images1.vinted.net/t/03_019e8_Tt3tyqe16eo163BpVaN35dyq/f800/71a8a0ae.webp?s=20b851644aa7599aaa03c1d65e88c727f0bac2bb",
+        "url": "https://www.vinted.pt/items/11361057514-lot-jeux-gamecube",
+        "imageUrl": "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/f800/30a5d049.webp?s=821a62613b3ed49b607f92d1f2c11aee320144d4",
         "photoUrls": [
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/03_019e8_Tt3tyqe16eo163BpVaN35dyq/f800/71a8a0ae.webp?s=20b851644aa7599aaa03c1d65e88c727f0bac2bb",
-          "https://images1.vinted.net/t/05_02602_2UMUNFs9Ck13oKFNrPAUtoR7/f800/2ca0def8.webp?s=034ad662d07ef11f3070cdef94b548c21baff3ec",
+          "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/f800/30a5d049.webp?s=821a62613b3ed49b607f92d1f2c11aee320144d4",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/05_01f51_CcyR2kQn2h85qhDPogcUq8T7/f800/a8da9537.webp?s=b4dc18de16901f612ac65651d43914197e09888c",
+          "https://images1.vinted.net/t/06_01b1d_B8fmDvLaio4PZ5YL1sXwsZjL/f800/5661b556.webp?s=e89b496e57234682aa6bc1070965109ac4bb66ce",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
@@ -192,179 +189,23 @@
       "platformCheck": "GameCube explicit/inferred in search listing",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
+        "advertisedTitle": "Lot jeux GameCube",
         "advertisedPlatform": "GameCube",
-        "advertisedPrice": "1.00",
+        "advertisedPrice": "20.00",
         "currency": "EUR",
-        "description": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube - Bonjour,\n\nA vendre petit fascicule Nintendo Gamecube ou comme son nom l'indique : Notice de sécurité et d'information pour les consommateurs. Référence : IM-DOL-DOC-EUR-1.\n\nIdéal pour collectionneur qui souhaite compléter un jeu. \n\nRemise en mains propres ou envoi. Merci.\n\nBonne journée.",
+        "description": "Lot jeux GameCube - Bon état.",
         "images": [
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/03_019e8_Tt3tyqe16eo163BpVaN35dyq/f800/71a8a0ae.webp?s=20b851644aa7599aaa03c1d65e88c727f0bac2bb",
-          "https://images1.vinted.net/t/05_02602_2UMUNFs9Ck13oKFNrPAUtoR7/f800/2ca0def8.webp?s=034ad662d07ef11f3070cdef94b548c21baff3ec",
+          "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/f800/30a5d049.webp?s=821a62613b3ed49b607f92d1f2c11aee320144d4",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/05_01f51_CcyR2kQn2h85qhDPogcUq8T7/f800/a8da9537.webp?s=b4dc18de16901f612ac65651d43914197e09888c",
+          "https://images1.vinted.net/t/06_01b1d_B8fmDvLaio4PZ5YL1sXwsZjL/f800/5661b556.webp?s=e89b496e57234682aa6bc1070965109ac4bb66ce",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/instagram.1xa1-xs5e184p.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.20-tvfo1f72cd.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/pt.0b9c25uc5513t.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/immutable/media/privacy-options.31zplui0izilm.svg",
-          "https://images1.vinted.net/t/03_019e8_Tt3tyqe16eo163BpVaN35dyq/310x430/71a8a0ae.webp?s=7a712fd86c93d10fce51382cced61b4bc92a8f1f"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "Nintendo GameCube Consumer Information and Precaution Booklet",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Consumer Information and Precaution Booklet",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 1,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      }
-    },
-    {
-      "candidate": {
-        "id": "11375120063",
-        "title": "Lot de 3 jeux - Gameboy Advance #6501",
-        "price": "3.50",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Muito bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/06_02463_wZswMmmq4PjzYuwnyEwpA26w/310x430/32700e5e.webp?s=4849d30d54b54d3f2a32a0f94d59404a1ae9715c",
-        "url": "https://www.vinted.pt/items/11375120063-lot-de-3-jeux-gameboy-advance-6501",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "GBA"
-        ],
-        "triage": {
-          "category": "gba",
-          "label": "GBA bundle",
-          "platform": "GBA",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 108,
-          "confidence": "high",
-          "reasons": [
-            "GBA is explicit in title",
-            "Bundle/lot signal in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 2
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 3 jeux - Gameboy Advance #6501",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": "3.50",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/06_02463_wZswMmmq4PjzYuwnyEwpA26w/310x430/32700e5e.webp?s=4849d30d54b54d3f2a32a0f94d59404a1ae9715c"
+          "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/310x430/30a5d049.webp?s=040f22577589ad49d35e868dd9f4511de5bf2d5a"
         ],
         "textEvidence": {
           "bundle": true,
@@ -379,12 +220,12 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Deutschland sucht den Superstar",
-            "platform": "GBA",
+            "label": "Final Fantasy Crystal Chronicles",
+            "platform": "GameCube",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -394,12 +235,12 @@
           },
           {
             "type": "game",
-            "label": "Harry Potter: Quidditch World Cup",
-            "platform": "GBA",
+            "label": "I Love My Little Pony",
+            "platform": "3DS",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -409,12 +250,42 @@
           },
           {
             "type": "game",
-            "label": "Harry Potter and the Goblet of Fire",
-            "platform": "GBA",
+            "label": "Programme d Entraînement Cérébral Avancé du Dr Kawashima",
+            "platform": "DS",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "I Love My Little Girl",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Programme d Entraînement Cérébral du Dr Kawashima",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -424,13 +295,13 @@
           },
           {
             "type": "item-count",
-            "label": "Lot of 3 Game Boy Advance games",
-            "platform": "GBA",
+            "label": "Total items overview",
+            "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
+            "sourceImageIndex": 1,
+            "count": 9,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -447,7 +318,169 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 3 jeux - Gameboy Advance #6501",
+          "advertisedTitle": "Lot jeux GameCube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11377748046",
+        "title": "Lot 4 jeux game boy advance",
+        "price": "25.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Muito bom",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/02_0202e_1qtN7vjhcBTGaLCeoSNuHjys/310x430/10c8df06.webp?s=bedeaadd04d9948b22c88fb7214f28d7faa8f79c",
+        "url": "https://www.vinted.pt/items/11377748046-lot-4-jeux-game-boy-advance",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "GBA"
+        ],
+        "triage": {
+          "category": "nes",
+          "label": "NES",
+          "platform": "NES",
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 108,
+          "confidence": "high",
+          "reasons": [
+            "GBA is explicit in title",
+            "Bundle/lot signal in title",
+            "Platform corrected from GBA to NES using visual evidence"
+          ],
+          "warnings": [],
+          "sourceIndex": 16
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot 4 jeux game boy advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "25.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/02_0202e_1qtN7vjhcBTGaLCeoSNuHjys/310x430/10c8df06.webp?s=bedeaadd04d9948b22c88fb7214f28d7faa8f79c"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Scooby-Doo! Mystery Mayhem",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Advance 4: Super Mario Bros. 3",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "NES Classics: Super Mario Bros.",
+            "platform": "GBA",
+            "edition": "NES Classics",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Party Advance",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "4 jeux game boy advance",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 1,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot 4 jeux game boy advance",
           "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
@@ -464,7 +497,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Deutschland sucht den Superstar",
+            "title": "Mario Party Advance",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -478,7 +511,22 @@
             ]
           },
           {
-            "title": "Harry Potter and the Goblet of Fire",
+            "title": "NES Classics: Super Mario Bros.",
+            "platform": "GBA",
+            "edition": "NES Classics",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scooby-Doo! Mystery Mayhem",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -492,34 +540,34 @@
             ]
           },
           {
-            "title": "Harry Potter: Quidditch World Cup",
+            "title": "Super Mario Advance 4: Super Mario Bros. 3",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3.5,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.17,
+          "bundleUnitPrice": 6.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.8571
+          "identifiedValueDensity": 0.16
         },
         "evidence": {
           "positive": {
@@ -528,7 +576,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.5,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -536,54 +584,60 @@
         }
       },
       "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      }
     },
     {
       "candidate": {
-        "id": "11377435646",
-        "title": "Lot boîtes vides et notices Nintendo gamecube",
-        "price": "80.00",
+        "id": "11377663143",
+        "title": "Lot de jeux game boy advance",
+        "price": "90.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
         "condition": "Muito bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_00e23_1R8gCthk5YiZg9N5LmYUM2ek/310x430/e3796831.webp?s=5afb4bdda9ae3b8737851eaae87a755b3304491a",
-        "url": "https://www.vinted.pt/items/11377435646-lot-boites-vides-et-notices-nintendo-gamecube",
+        "photoUrl": "https://images1.vinted.net/t/05_015c5_c4KSFFCAG1yeyWm3LT6FphZV/310x430/7d01f1ea.webp?s=a34aeda741aaaa5fa7a37c689dad8f4cce3fda46",
+        "url": "https://www.vinted.pt/items/11377663143-lot-de-jeux-game-boy-advance",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "Wii"
+          "GBA"
         ],
         "triage": {
-          "category": "gamecube",
-          "label": "GameCube bundle",
-          "platform": "GameCube",
+          "category": "nes",
+          "label": "NES",
+          "platform": "NES",
           "isBundle": true,
           "isConsoleLead": false,
           "score": 108,
           "confidence": "high",
           "reasons": [
-            "GameCube is explicit in title",
-            "Bundle/lot signal in title"
+            "GBA is explicit in title",
+            "Bundle/lot signal in title",
+            "Platform corrected from GBA to NES using visual evidence"
           ],
           "warnings": [],
-          "sourceIndex": 200
+          "sourceIndex": 19
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lot boîtes vides et notices Nintendo gamecube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "80.00",
+        "advertisedTitle": "Lot de jeux game boy advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "90.00",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/05_00e23_1R8gCthk5YiZg9N5LmYUM2ek/310x430/e3796831.webp?s=5afb4bdda9ae3b8737851eaae87a755b3304491a"
+          "https://images1.vinted.net/t/05_015c5_c4KSFFCAG1yeyWm3LT6FphZV/310x430/7d01f1ea.webp?s=a34aeda741aaaa5fa7a37c689dad8f4cce3fda46"
         ],
         "textEvidence": {
           "bundle": true,
@@ -597,26 +651,26 @@
         },
         "visualEvidence": [
           {
-            "type": "packaging-only",
-            "label": "Desert Storm",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "The Muppets: On With The Show!",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "F1 2002",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "La Famille Delapierre",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
@@ -624,59 +678,59 @@
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Taxi 3",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Les Indestructibles",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Luigi's Mansion",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Shrek 2",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Bomberman Generation",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Shark Tale",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Fifa Street 2",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Worms World Party",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
@@ -684,74 +738,74 @@
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "TimeSplitters 2",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "The Lion King",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Le Seigneur des Anneaux : Le Retour du Roi",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "The Lord of the Rings: The Return of the King",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Star Wars Rogue Squadron III: Rebel Strike",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Finding Nemo",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Super Smash Bros. Melee",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Astérix & Obélix PAF! Par Toutatis!",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Need for Speed Underground 2",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "NES Classics",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
@@ -759,52 +813,52 @@
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "LEGO Star Wars: The Video Game",
-            "platform": "GameCube",
+            "type": "game",
+            "label": "Teenage Mutant Ninja Turtles",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "The Legend of Zelda: Twilight Princess",
-            "platform": "Wii",
+            "type": "game",
+            "label": "Scooby-Doo 2: Monsters Unleashed",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "packaging-only",
-            "label": "Mario Party 9",
-            "platform": "Wii",
+            "type": "item-count",
+            "label": "13 GBA cartridges",
+            "platform": "GBA",
             "edition": null,
             "region": null,
-            "confidence": 0.9,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 0,
+            "count": 13,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           }
         ],
         "visualTitle": null,
@@ -816,8 +870,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot boîtes vides et notices Nintendo gamecube",
-          "advertisedPlatform": "GameCube",
+          "advertisedTitle": "Lot de jeux game boy advance",
+          "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -826,185 +880,246 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "visualBundleParse": null,
-      "skipAutomatedValuation": true,
-      "visualPlatformCorrection": null
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Astérix & Obélix PAF! Par Toutatis!",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Finding Nemo",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "La Famille Delapierre",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Indestructibles",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lion King",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lord of the Rings: The Return of the King",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Muppets: On With The Show!",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NES Classics",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scooby-Doo 2: Monsters Unleashed",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shark Tale",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek 2",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Teenage Mutant Ninja Turtles",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Worms World Party",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 13,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 13,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6.92,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1444
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      }
     }
   ],
   "skipped": [
     {
-      "id": "11376958925",
-      "title": "Lot accessoire gba",
-      "price": "40.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_008ac_Ezug6XbgbraZvZfBD4BvypcE/310x430/271d4033.webp?s=ccef6ae5e7479b421877713103d91ef99a5df3c1",
-      "url": "https://www.vinted.pt/items/11376958925-lot-accessoire-gba",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GBA"
-      ],
-      "triage": {
-        "category": "gba",
-        "label": "GBA bundle",
-        "platform": "GBA",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 108,
-        "confidence": "high",
-        "reasons": [
-          "GBA is explicit in title",
-          "Bundle/lot signal in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 13
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11377424382",
-      "title": "Support pour console nintendo wii",
-      "price": "1.99",
+      "id": "11377677106",
+      "title": "Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire",
+      "price": "36.00",
       "currency": "EUR",
       "brand": "Nintendo",
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_0219d_BL13ugneEqcR7za7TwLWEHCX/310x430/c2e49697.webp?s=a53ac973d1617f2617858b72c8f1c30c116d37ca",
-      "url": "https://www.vinted.pt/items/11377424382-support-pour-console-nintendo-wii",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 190
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11376795474",
-      "title": "Nunchuk para Nintendo Wii",
-      "price": "4.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00a80_BxBFmrGrzk1oarkKrDPptq8w/310x430/01cbe651.webp?s=c7c4f0a3265c536671de22fcfa7c24a84a3c9820",
-      "url": "https://www.vinted.pt/items/11376795474-nunchuk-para-nintendo-wii",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 230
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11376878194",
-      "title": "Wiimote Wii motion plus + nunchuk + protection wii",
-      "price": "18.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_017d2_5L4gHjPajv9wqRgVPjfiKWYE/310x430/783803f9.webp?s=55147d93c8bd6aaf10528d19e58e6e222ffbaad9",
-      "url": "https://www.vinted.pt/items/11376878194-wiimote-wii-motion-plus-nunchuk-protection-wii",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Wii"
-      ],
-      "triage": {
-        "category": "wii",
-        "label": "Wii",
-        "platform": "Wii",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "Wii is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 227
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11376978662",
-      "title": "Gamepad Wii U",
-      "price": "40.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_01cf2_QeVjJ31xk8FPUiRCCpF1U2WP/310x430/6c6fa193.webp?s=c56bff64599507a57340148e3cd7c180e22dfcdd",
-      "url": "https://www.vinted.pt/items/11376978662-gamepad-wii-u",
+      "photoUrl": "https://images1.vinted.net/t/02_01580_3p3ADVxgcLa6AkimcDFAGYpo/310x430/de7b2ec7.webp?s=e936bd608bf037ac3d57e6091c89e32af0f1c5f8",
+      "url": "https://www.vinted.pt/items/11377677106-lot-de-2-manettes-wiimotes-nintendo-wii-wii-u-officielle-noire",
       "seller": {
         "username": null,
         "rating": null,
@@ -1016,62 +1131,173 @@
       ],
       "triage": {
         "category": "wii-u",
-        "label": "Wii U",
+        "label": "Wii U bundle",
         "platform": "Wii U",
-        "isBundle": false,
+        "isBundle": true,
         "isConsoleLead": false,
-        "score": 70,
+        "score": 108,
         "confidence": "high",
         "reasons": [
-          "Wii U is explicit in title"
+          "Wii U is explicit in title",
+          "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 218
+        "sourceIndex": 170
       },
       "skipReason": "Obvious non-game/accessory/packaging listing"
-    }
-  ],
-  "deferred": [
+    },
     {
-      "id": "11361057514",
-      "title": "Lot jeux GameCube",
-      "price": "20.00",
+      "id": "11377892240",
+      "title": "custodia nintendo ds",
+      "price": "1.20",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00bb2_V9BoCbS7PiXTTCJSnLvxgnTv/310x430/30a5d049.webp?s=040f22577589ad49d35e868dd9f4511de5bf2d5a",
-      "url": "https://www.vinted.pt/items/11361057514-lot-jeux-gamecube",
+      "photoUrl": "https://images1.vinted.net/t/06_02291_CAjeLePHwY5aacBGNsuAhNvp/310x430/26634514.webp?s=4a5715a251c5804a55aa8287cf3762c5553e8ec2",
+      "url": "https://www.vinted.pt/items/11377892240-custodia-nintendo-ds",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "GameCube"
+        "DS"
       ],
       "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": true,
+        "category": "ds",
+        "label": "DS",
+        "platform": "DS",
+        "isBundle": false,
         "isConsoleLead": false,
-        "score": 108,
+        "score": 70,
         "confidence": "high",
         "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title",
-          "GameCube is explicit in title evidence"
+          "DS is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 61
+      },
+      "skipReason": "Obvious non-game/accessory/packaging listing"
+    },
+    {
+      "id": "11378055416",
+      "title": "Chargeur Nintendo ds lite",
+      "price": "5.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_018e3_pdHCrJAHufr445w7UadTcCnK/310x430/8dd38d8c.webp?s=f20ae26d46868df14138c35ffd0fe493356961bb",
+      "url": "https://www.vinted.pt/items/11378055416-chargeur-nintendo-ds-lite",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "DS"
+      ],
+      "triage": {
+        "category": "ds",
+        "label": "DS",
+        "platform": "DS",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "DS is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 44
+      },
+      "skipReason": "Obvious non-game/accessory/packaging listing"
+    },
+    {
+      "id": "11377512967",
+      "title": "Accessoires pour Wii",
+      "price": "10.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02343_eyT2uNgZh4W31Y2yAJThm6Bc/310x430/f5cb6df9.webp?s=28571d6521986976febd0ca50acb7a782cd4097b",
+      "url": "https://www.vinted.pt/items/11377512967-accessoires-pour-wii",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 179
+      },
+      "skipReason": "Obvious non-game/accessory/packaging listing"
+    },
+    {
+      "id": "11377784015",
+      "title": "accessoire nintendo wii",
+      "price": "30.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_021e1_X7Y33LPN5daK7X2YiEogMVki/310x430/d83bca3b.webp?s=b612c3dda4a2035dcd4920573c7ac7e3381c33c2",
+      "url": "https://www.vinted.pt/items/11377784015-accessoire-nintendo-wii",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 186
+        "sourceIndex": 178
       },
-      "_reviewQueue": {
-        "deferredRuns": 20
-      }
-    },
+      "skipReason": "Obvious non-game/accessory/packaging listing"
+    }
+  ],
+  "deferred": [
     {
       "id": "11355642627",
       "title": "Lot de carte memoires gamecube",
@@ -1109,7 +1335,7 @@
         "sourceIndex": 103
       },
       "_reviewQueue": {
-        "deferredRuns": 28
+        "deferredRuns": 29
       }
     },
     {
@@ -1149,7 +1375,7 @@
         "sourceIndex": 91
       },
       "_reviewQueue": {
-        "deferredRuns": 234
+        "deferredRuns": 235
       }
     },
     {
@@ -1191,7 +1417,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 336
+        "deferredRuns": 337
       }
     },
     {
@@ -1232,7 +1458,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -1273,7 +1499,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -1314,7 +1540,7 @@
         "sourceIndex": 201
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -1356,7 +1582,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 47
+        "deferredRuns": 48
       }
     },
     {
@@ -1397,7 +1623,7 @@
         "sourceIndex": 359
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -1438,7 +1664,7 @@
         "sourceIndex": 156
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -1480,7 +1706,7 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -1521,7 +1747,7 @@
         "sourceIndex": 175
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -1562,7 +1788,7 @@
         "sourceIndex": 195
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -1603,7 +1829,7 @@
         "sourceIndex": 200
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -1644,7 +1870,7 @@
         "sourceIndex": 82
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -1685,7 +1911,7 @@
         "sourceIndex": 220
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -1726,7 +1952,7 @@
         "sourceIndex": 295
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -1767,7 +1993,7 @@
         "sourceIndex": 299
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -1808,7 +2034,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -1849,7 +2075,7 @@
         "sourceIndex": 252
       },
       "_reviewQueue": {
-        "deferredRuns": 109
+        "deferredRuns": 110
       }
     },
     {
@@ -1890,7 +2116,7 @@
         "sourceIndex": 197
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -1931,7 +2157,7 @@
         "sourceIndex": 264
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -1971,7 +2197,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 235
+        "deferredRuns": 236
       }
     },
     {
@@ -2013,7 +2239,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 246
+        "deferredRuns": 247
       }
     },
     {
@@ -2054,7 +2280,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -2095,7 +2321,7 @@
         "sourceIndex": 161
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -2137,7 +2363,7 @@
         "sourceIndex": 173
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -2178,7 +2404,7 @@
         "sourceIndex": 176
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -2219,7 +2445,7 @@
         "sourceIndex": 196
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -2260,7 +2486,7 @@
         "sourceIndex": 182
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -2301,7 +2527,7 @@
         "sourceIndex": 227
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -2342,7 +2568,7 @@
         "sourceIndex": 292
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -2383,7 +2609,7 @@
         "sourceIndex": 310
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -2424,7 +2650,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -2465,7 +2691,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 94
+        "deferredRuns": 95
       }
     },
     {
@@ -2506,7 +2732,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 113
+        "deferredRuns": 114
       }
     },
     {
@@ -2547,7 +2773,7 @@
         "sourceIndex": 165
       },
       "_reviewQueue": {
-        "deferredRuns": 138
+        "deferredRuns": 139
       }
     },
     {
@@ -2589,7 +2815,7 @@
         "sourceIndex": 257
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -2630,7 +2856,7 @@
         "sourceIndex": 279
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -2671,7 +2897,7 @@
         "sourceIndex": 47
       },
       "_reviewQueue": {
-        "deferredRuns": 148
+        "deferredRuns": 149
       }
     },
     {
@@ -2712,7 +2938,7 @@
         "sourceIndex": 144
       },
       "_reviewQueue": {
-        "deferredRuns": 17
+        "deferredRuns": 18
       }
     },
     {
@@ -2753,7 +2979,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -2794,7 +3020,7 @@
         "sourceIndex": 220
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -2835,7 +3061,7 @@
         "sourceIndex": 258
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -2876,7 +3102,7 @@
         "sourceIndex": 229
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -2917,7 +3143,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 59
+        "deferredRuns": 60
       }
     },
     {
@@ -2958,7 +3184,7 @@
         "sourceIndex": 386
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -2999,7 +3225,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -3040,7 +3266,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -3081,7 +3307,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -3122,7 +3348,7 @@
         "sourceIndex": 265
       },
       "_reviewQueue": {
-        "deferredRuns": 106
+        "deferredRuns": 107
       }
     },
     {
@@ -3163,7 +3389,7 @@
         "sourceIndex": 114
       },
       "_reviewQueue": {
-        "deferredRuns": 115
+        "deferredRuns": 116
       }
     },
     {
@@ -3204,7 +3430,7 @@
         "sourceIndex": 146
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -3245,7 +3471,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -3286,7 +3512,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -3327,7 +3553,7 @@
         "sourceIndex": 171
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -3368,7 +3594,7 @@
         "sourceIndex": 137
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -3409,7 +3635,7 @@
         "sourceIndex": 270
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -3450,7 +3676,7 @@
         "sourceIndex": 308
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -3490,7 +3716,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 173
+        "deferredRuns": 174
       }
     },
     {
@@ -3530,7 +3756,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 176
+        "deferredRuns": 177
       }
     },
     {
@@ -3570,7 +3796,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 177
+        "deferredRuns": 178
       }
     },
     {
@@ -3610,7 +3836,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 310
+        "deferredRuns": 311
       }
     },
     {
@@ -3652,7 +3878,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 311
+        "deferredRuns": 312
       }
     },
     {
@@ -3692,7 +3918,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 342
+        "deferredRuns": 343
       }
     },
     {
@@ -3732,7 +3958,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 446
+        "deferredRuns": 447
       }
     },
     {
@@ -3774,7 +4000,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 472
+        "deferredRuns": 473
       }
     },
     {
@@ -3815,7 +4041,7 @@
         "sourceIndex": 65
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -3856,7 +4082,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -3897,7 +4123,7 @@
         "sourceIndex": 162
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -3938,7 +4164,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -3979,7 +4205,7 @@
         "sourceIndex": 138
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -4020,7 +4246,7 @@
         "sourceIndex": 169
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -4061,7 +4287,7 @@
         "sourceIndex": 181
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -4102,7 +4328,7 @@
         "sourceIndex": 217
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -4142,7 +4368,7 @@
         "sourceIndex": 242
       },
       "_reviewQueue": {
-        "deferredRuns": 71
+        "deferredRuns": 72
       }
     },
     {
@@ -4183,7 +4409,7 @@
         "sourceIndex": 252
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -4224,7 +4450,7 @@
         "sourceIndex": 297
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -4265,7 +4491,7 @@
         "sourceIndex": 259
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -4306,7 +4532,7 @@
         "sourceIndex": 392
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -4347,7 +4573,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -4388,7 +4614,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -4428,7 +4654,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -4468,7 +4694,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 93
+        "deferredRuns": 94
       }
     },
     {
@@ -4510,7 +4736,7 @@
         "sourceIndex": 29
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -4551,7 +4777,7 @@
         "sourceIndex": 57
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -4593,7 +4819,7 @@
         "sourceIndex": 163
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -4634,7 +4860,7 @@
         "sourceIndex": 285
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -4674,7 +4900,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 164
+        "deferredRuns": 165
       }
     },
     {
@@ -4714,7 +4940,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 231
+        "deferredRuns": 232
       }
     },
     {
@@ -4754,7 +4980,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 365
+        "deferredRuns": 366
       }
     },
     {
@@ -4794,7 +5020,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 433
+        "deferredRuns": 434
       }
     },
     {
@@ -4835,7 +5061,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -4876,7 +5102,7 @@
         "sourceIndex": 206
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -4917,7 +5143,7 @@
         "sourceIndex": 171
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -4958,7 +5184,7 @@
         "sourceIndex": 183
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -4999,7 +5225,7 @@
         "sourceIndex": 257
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -5040,7 +5266,7 @@
         "sourceIndex": 268
       },
       "_reviewQueue": {
-        "deferredRuns": 72
+        "deferredRuns": 73
       }
     },
     {
@@ -5081,7 +5307,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -5122,7 +5348,7 @@
         "sourceIndex": 166
       },
       "_reviewQueue": {
-        "deferredRuns": 137
+        "deferredRuns": 138
       }
     },
     {
@@ -5163,7 +5389,7 @@
         "sourceIndex": 168
       },
       "_reviewQueue": {
-        "deferredRuns": 137
+        "deferredRuns": 138
       }
     },
     {
@@ -5204,7 +5430,7 @@
         "sourceIndex": 146
       },
       "_reviewQueue": {
-        "deferredRuns": 141
+        "deferredRuns": 142
       }
     },
     {
@@ -5245,7 +5471,7 @@
         "sourceIndex": 165
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -5286,7 +5512,7 @@
         "sourceIndex": 271
       },
       "_reviewQueue": {
-        "deferredRuns": 148
+        "deferredRuns": 149
       }
     },
     {
@@ -5326,7 +5552,7 @@
         "sourceIndex": 308
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -5367,7 +5593,7 @@
         "sourceIndex": 190
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -5408,7 +5634,7 @@
         "sourceIndex": 67
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -5449,7 +5675,7 @@
         "sourceIndex": 414
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -5490,7 +5716,7 @@
         "sourceIndex": 321
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -5532,7 +5758,7 @@
         "sourceIndex": 152
       },
       "_reviewQueue": {
-        "deferredRuns": 16
+        "deferredRuns": 17
       }
     },
     {
@@ -5573,7 +5799,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -5614,7 +5840,7 @@
         "sourceIndex": 184
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -5655,7 +5881,7 @@
         "sourceIndex": 219
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -5696,7 +5922,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 38
+        "deferredRuns": 39
       }
     },
     {
@@ -5737,7 +5963,7 @@
         "sourceIndex": 281
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -5778,7 +6004,7 @@
         "sourceIndex": 289
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -5819,7 +6045,7 @@
         "sourceIndex": 180
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -5860,7 +6086,7 @@
         "sourceIndex": 235
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -5901,7 +6127,7 @@
         "sourceIndex": 245
       },
       "_reviewQueue": {
-        "deferredRuns": 71
+        "deferredRuns": 72
       }
     },
     {
@@ -5942,7 +6168,7 @@
         "sourceIndex": 290
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -5983,7 +6209,7 @@
         "sourceIndex": 366
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -6024,7 +6250,7 @@
         "sourceIndex": 375
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -6065,7 +6291,7 @@
         "sourceIndex": 396
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -6106,7 +6332,7 @@
         "sourceIndex": 404
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -6147,7 +6373,7 @@
         "sourceIndex": 91
       },
       "_reviewQueue": {
-        "deferredRuns": 80
+        "deferredRuns": 81
       }
     },
     {
@@ -6188,7 +6414,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -6229,7 +6455,7 @@
         "sourceIndex": 196
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -6270,7 +6496,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -6311,7 +6537,7 @@
         "sourceIndex": 136
       },
       "_reviewQueue": {
-        "deferredRuns": 145
+        "deferredRuns": 146
       }
     },
     {
@@ -6352,7 +6578,7 @@
         "sourceIndex": 271
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -6393,7 +6619,7 @@
         "sourceIndex": 282
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -6434,7 +6660,7 @@
         "sourceIndex": 286
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -6475,7 +6701,7 @@
         "sourceIndex": 144
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -6516,7 +6742,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -6558,7 +6784,7 @@
         "sourceIndex": 198
       },
       "_reviewQueue": {
-        "deferredRuns": 23
+        "deferredRuns": 24
       }
     },
     {
@@ -6599,7 +6825,7 @@
         "sourceIndex": 285
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -6640,7 +6866,7 @@
         "sourceIndex": 287
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -6681,7 +6907,7 @@
         "sourceIndex": 176
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -6722,7 +6948,7 @@
         "sourceIndex": 293
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -6763,7 +6989,7 @@
         "sourceIndex": 316
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -6804,7 +7030,7 @@
         "sourceIndex": 268
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -6845,7 +7071,7 @@
         "sourceIndex": 376
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -6886,7 +7112,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -6927,7 +7153,7 @@
         "sourceIndex": 113
       },
       "_reviewQueue": {
-        "deferredRuns": 115
+        "deferredRuns": 116
       }
     },
     {
@@ -6968,7 +7194,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -7009,7 +7235,7 @@
         "sourceIndex": 290
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -7050,7 +7276,7 @@
         "sourceIndex": 314
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -7091,7 +7317,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 113
+        "deferredRuns": 114
       }
     },
     {
@@ -7132,7 +7358,7 @@
         "sourceIndex": 167
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -7173,7 +7399,7 @@
         "sourceIndex": 207
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -7214,7 +7440,7 @@
         "sourceIndex": 378
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -7255,7 +7481,7 @@
         "sourceIndex": 173
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -7296,7 +7522,7 @@
         "sourceIndex": 310
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -7337,7 +7563,7 @@
         "sourceIndex": 72
       },
       "_reviewQueue": {
-        "deferredRuns": 33
+        "deferredRuns": 34
       }
     },
     {
@@ -7378,7 +7604,7 @@
         "sourceIndex": 247
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -7419,7 +7645,7 @@
         "sourceIndex": 300
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -7460,7 +7686,7 @@
         "sourceIndex": 301
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -7501,7 +7727,7 @@
         "sourceIndex": 304
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -7542,7 +7768,7 @@
         "sourceIndex": 313
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -7583,7 +7809,7 @@
         "sourceIndex": 415
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -7624,7 +7850,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -7665,7 +7891,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -7706,7 +7932,7 @@
         "sourceIndex": 151
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -7747,7 +7973,7 @@
         "sourceIndex": 153
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -7788,7 +8014,7 @@
         "sourceIndex": 319
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -7830,7 +8056,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 17
+        "deferredRuns": 18
       }
     },
     {
@@ -7871,7 +8097,7 @@
         "sourceIndex": 127
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -7912,7 +8138,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -7953,7 +8179,7 @@
         "sourceIndex": 141
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -7994,7 +8220,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -8035,7 +8261,7 @@
         "sourceIndex": 166
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -8076,7 +8302,7 @@
         "sourceIndex": 186
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -8117,7 +8343,7 @@
         "sourceIndex": 201
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -8158,7 +8384,7 @@
         "sourceIndex": 182
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -8199,7 +8425,7 @@
         "sourceIndex": 126
       },
       "_reviewQueue": {
-        "deferredRuns": 25
+        "deferredRuns": 26
       }
     },
     {
@@ -8240,7 +8466,7 @@
         "sourceIndex": 129
       },
       "_reviewQueue": {
-        "deferredRuns": 25
+        "deferredRuns": 26
       }
     },
     {
@@ -8281,7 +8507,7 @@
         "sourceIndex": 177
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -8322,7 +8548,7 @@
         "sourceIndex": 180
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -8363,7 +8589,7 @@
         "sourceIndex": 241
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -8404,7 +8630,7 @@
         "sourceIndex": 243
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -8445,7 +8671,7 @@
         "sourceIndex": 87
       },
       "_reviewQueue": {
-        "deferredRuns": 40
+        "deferredRuns": 41
       }
     },
     {
@@ -8486,7 +8712,7 @@
         "sourceIndex": 261
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -8527,7 +8753,7 @@
         "sourceIndex": 266
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -8568,7 +8794,7 @@
         "sourceIndex": 268
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -8609,7 +8835,7 @@
         "sourceIndex": 276
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -8651,7 +8877,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -8693,7 +8919,7 @@
         "sourceIndex": 230
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -8734,7 +8960,7 @@
         "sourceIndex": 172
       },
       "_reviewQueue": {
-        "deferredRuns": 67
+        "deferredRuns": 68
       }
     },
     {
@@ -8775,7 +9001,7 @@
         "sourceIndex": 209
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -8816,7 +9042,7 @@
         "sourceIndex": 211
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -8857,7 +9083,7 @@
         "sourceIndex": 301
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -8898,7 +9124,7 @@
         "sourceIndex": 295
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -8939,7 +9165,7 @@
         "sourceIndex": 348
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -8980,7 +9206,7 @@
         "sourceIndex": 394
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -9021,7 +9247,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -9063,7 +9289,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 87
+        "deferredRuns": 88
       }
     },
     {
@@ -9104,7 +9330,7 @@
         "sourceIndex": 26
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -9145,7 +9371,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -9186,7 +9412,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -9227,7 +9453,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -9268,7 +9494,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -9309,7 +9535,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -9350,7 +9576,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -9391,7 +9617,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 93
+        "deferredRuns": 94
       }
     },
     {
@@ -9432,7 +9658,7 @@
         "sourceIndex": 98
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -9474,7 +9700,7 @@
         "sourceIndex": 105
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -9515,7 +9741,7 @@
         "sourceIndex": 107
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -9556,7 +9782,7 @@
         "sourceIndex": 109
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -9597,7 +9823,7 @@
         "sourceIndex": 112
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -9638,7 +9864,7 @@
         "sourceIndex": 101
       },
       "_reviewQueue": {
-        "deferredRuns": 115
+        "deferredRuns": 116
       }
     },
     {
@@ -9679,7 +9905,7 @@
         "sourceIndex": 116
       },
       "_reviewQueue": {
-        "deferredRuns": 135
+        "deferredRuns": 136
       }
     },
     {
@@ -9720,7 +9946,7 @@
         "sourceIndex": 145
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -9761,7 +9987,7 @@
         "sourceIndex": 161
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -9802,7 +10028,7 @@
         "sourceIndex": 194
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -9843,7 +10069,7 @@
         "sourceIndex": 169
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -9884,7 +10110,7 @@
         "sourceIndex": 276
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -9925,7 +10151,7 @@
         "sourceIndex": 277
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -9965,7 +10191,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 151
+        "deferredRuns": 152
       }
     },
     {
@@ -10005,7 +10231,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -10047,7 +10273,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 209
+        "deferredRuns": 210
       }
     },
     {
@@ -10087,7 +10313,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 270
+        "deferredRuns": 271
       }
     },
     {
@@ -10127,7 +10353,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 310
+        "deferredRuns": 311
       }
     },
     {
@@ -10167,7 +10393,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 414
+        "deferredRuns": 415
       }
     },
     {
@@ -10208,7 +10434,7 @@
         "sourceIndex": 279
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -10249,7 +10475,7 @@
         "sourceIndex": 26
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -10290,7 +10516,7 @@
         "sourceIndex": 159
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -10331,7 +10557,7 @@
         "sourceIndex": 153
       },
       "_reviewQueue": {
-        "deferredRuns": 16
+        "deferredRuns": 17
       }
     },
     {
@@ -10372,7 +10598,7 @@
         "sourceIndex": 151
       },
       "_reviewQueue": {
-        "deferredRuns": 17
+        "deferredRuns": 18
       }
     },
     {
@@ -10413,7 +10639,7 @@
         "sourceIndex": 135
       },
       "_reviewQueue": {
-        "deferredRuns": 34
+        "deferredRuns": 35
       }
     },
     {
@@ -10454,7 +10680,7 @@
         "sourceIndex": 262
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -10494,7 +10720,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 93
+        "deferredRuns": 94
       }
     },
     {
@@ -10535,7 +10761,7 @@
         "sourceIndex": 140
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -10576,7 +10802,7 @@
         "sourceIndex": 122
       },
       "_reviewQueue": {
-        "deferredRuns": 145
+        "deferredRuns": 146
       }
     },
     {
@@ -10617,7 +10843,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 145
+        "deferredRuns": 146
       }
     },
     {
@@ -10657,7 +10883,7 @@
         "sourceIndex": 294
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -10697,7 +10923,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 165
+        "deferredRuns": 166
       }
     },
     {
@@ -10737,7 +10963,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 299
+        "deferredRuns": 300
       }
     },
     {
@@ -10777,7 +11003,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 334
+        "deferredRuns": 335
       }
     },
     {
@@ -10817,7 +11043,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 398
+        "deferredRuns": 399
       }
     },
     {
@@ -10857,7 +11083,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 433
+        "deferredRuns": 434
       }
     },
     {
@@ -10898,7 +11124,7 @@
         "sourceIndex": 416
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -10939,7 +11165,7 @@
         "sourceIndex": 270
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -10981,7 +11207,7 @@
         "sourceIndex": 157
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -11022,7 +11248,7 @@
         "sourceIndex": 208
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -11063,7 +11289,7 @@
         "sourceIndex": 164
       },
       "_reviewQueue": {
-        "deferredRuns": 139
+        "deferredRuns": 140
       }
     },
     {
@@ -11104,7 +11330,7 @@
         "sourceIndex": 410
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -11145,7 +11371,7 @@
         "sourceIndex": 117
       },
       "_reviewQueue": {
-        "deferredRuns": 135
+        "deferredRuns": 136
       }
     },
     {
@@ -11186,7 +11412,7 @@
         "sourceIndex": 123
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -11227,7 +11453,7 @@
         "sourceIndex": 124
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -11268,7 +11494,7 @@
         "sourceIndex": 145
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -11309,7 +11535,7 @@
         "sourceIndex": 197
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -11350,7 +11576,7 @@
         "sourceIndex": 148
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -11391,7 +11617,7 @@
         "sourceIndex": 185
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -11432,7 +11658,7 @@
         "sourceIndex": 179
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -11473,7 +11699,7 @@
         "sourceIndex": 188
       },
       "_reviewQueue": {
-        "deferredRuns": 27
+        "deferredRuns": 28
       }
     },
     {
@@ -11514,7 +11740,7 @@
         "sourceIndex": 256
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -11555,7 +11781,7 @@
         "sourceIndex": 303
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -11596,7 +11822,7 @@
         "sourceIndex": 367
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -11637,7 +11863,7 @@
         "sourceIndex": 372
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -11678,7 +11904,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -11719,7 +11945,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -11760,7 +11986,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -11801,7 +12027,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -11842,7 +12068,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 135
+        "deferredRuns": 136
       }
     },
     {
@@ -11883,7 +12109,7 @@
         "sourceIndex": 119
       },
       "_reviewQueue": {
-        "deferredRuns": 135
+        "deferredRuns": 136
       }
     },
     {
@@ -11924,7 +12150,7 @@
         "sourceIndex": 246
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -11965,7 +12191,7 @@
         "sourceIndex": 284
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -12006,7 +12232,7 @@
         "sourceIndex": 293
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12047,7 +12273,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 111
+        "deferredRuns": 112
       }
     },
     {
@@ -12089,7 +12315,7 @@
         "sourceIndex": 119
       },
       "_reviewQueue": {
-        "deferredRuns": 145
+        "deferredRuns": 146
       }
     },
     {
@@ -12130,7 +12356,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -12171,7 +12397,7 @@
         "sourceIndex": 305
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -12212,7 +12438,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 19
+        "deferredRuns": 20
       }
     },
     {
@@ -12253,7 +12479,7 @@
         "sourceIndex": 170
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -12294,7 +12520,7 @@
         "sourceIndex": 179
       },
       "_reviewQueue": {
-        "deferredRuns": 67
+        "deferredRuns": 68
       }
     },
     {
@@ -12335,7 +12561,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -12376,7 +12602,7 @@
         "sourceIndex": 315
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -12417,7 +12643,7 @@
         "sourceIndex": 397
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -12458,7 +12684,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 93
+        "deferredRuns": 94
       }
     },
     {
@@ -12499,7 +12725,7 @@
         "sourceIndex": 124
       },
       "_reviewQueue": {
-        "deferredRuns": 145
+        "deferredRuns": 146
       }
     },
     {
@@ -12540,7 +12766,7 @@
         "sourceIndex": 242
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -12581,7 +12807,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 98
+        "deferredRuns": 99
       }
     },
     {
@@ -12622,7 +12848,7 @@
         "sourceIndex": 376
       },
       "_reviewQueue": {
-        "deferredRuns": 149
+        "deferredRuns": 150
       }
     },
     {
@@ -12663,7 +12889,7 @@
         "sourceIndex": 173
       },
       "_reviewQueue": {
-        "deferredRuns": 137
+        "deferredRuns": 138
       }
     },
     {
@@ -12703,7 +12929,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 177
+        "deferredRuns": 178
       }
     },
     {
@@ -12744,7 +12970,7 @@
         "sourceIndex": 62
       },
       "_reviewQueue": {
-        "deferredRuns": 95
+        "deferredRuns": 96
       }
     },
     {
@@ -12785,7 +13011,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12826,7 +13052,7 @@
         "sourceIndex": 295
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12867,7 +13093,7 @@
         "sourceIndex": 249
       },
       "_reviewQueue": {
-        "deferredRuns": 5
+        "deferredRuns": 6
       }
     },
     {
@@ -12908,7 +13134,7 @@
         "sourceIndex": 257
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12949,7 +13175,7 @@
         "sourceIndex": 241
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -12988,7 +13214,7 @@
         "sourceIndex": 273
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -13027,7 +13253,7 @@
         "sourceIndex": 67
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -13066,7 +13292,7 @@
         "sourceIndex": 240
       },
       "_reviewQueue": {
-        "deferredRuns": 5
+        "deferredRuns": 6
       }
     },
     {
@@ -13105,7 +13331,7 @@
         "sourceIndex": 252
       },
       "_reviewQueue": {
-        "deferredRuns": 5
+        "deferredRuns": 6
       }
     },
     {
@@ -13143,6 +13369,9 @@
         ],
         "warnings": [],
         "sourceIndex": 200
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -13182,7 +13411,7 @@
         "sourceIndex": 233
       },
       "_reviewQueue": {
-        "deferredRuns": 3
+        "deferredRuns": 4
       }
     },
     {
@@ -13223,7 +13452,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -13265,10 +13494,49 @@
         "sourceIndex": 234
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
+      }
+    },
+    {
+      "id": "11378058613",
+      "title": "Lot de 2 pistolets blancs pour Nintendo Wii",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": "Bigben",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01501_3e6smonrieUAcv748gwGFRbD/310x430/c988c5cd.webp?s=00a241c611f34f3a31c88973f56481b219e08aa3",
+      "url": "https://www.vinted.pt/items/11378058613-lot-de-2-pistolets-blancs-pour-nintendo-wii",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Wii"
+      ],
+      "triage": {
+        "category": "wii",
+        "label": "Wii",
+        "platform": "Wii",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "Wii is explicit in title",
+          "Bundle/lot signal in title",
+          "Wii is explicit in title evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 152
       }
     }
   ],
   "errors": [],
-  "generationId": "12d2f231-7201-43cb-b617-7139ea82356e"
+  "generationId": "4d2157f6-247b-46c1-9399-ac00b72bacda"
 }
