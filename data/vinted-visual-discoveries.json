@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T20:24:10.750Z",
-    "sourceReviewGeneratedAt": "2026-12-30T20:23:23.940Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T20:21:36.993Z",
+    "generatedAt": "2026-12-30T21:23:19.834Z",
+    "sourceReviewGeneratedAt": "2026-12-30T21:22:39.725Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T21:21:21.608Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 10,
-    "visualInputCount": 10,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 18,
+    "visualInputCount": 19,
     "enabled": true,
-    "eligibleCount": 10,
+    "eligibleCount": 19,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 1,
-      "bundle": 9,
+      "gamecube": 2,
+      "ps1-ps2": 0,
+      "bundle": 17,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 1,
-      "bundle": 5,
+      "gamecube": 2,
+      "ps1-ps2": 0,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 13,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 4,
+    "deferredByBudget": 13,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,118 +75,68 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 6
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11359892193",
-      "title": "Lot 3 Game Boy Advance GBA games eur esp Lord of Rings Harry Potter",
-      "price": "23.95",
+      "listingId": "11297463045",
+      "title": "Fascicule / Notice de sécurité et d'information Nintendo Gamecube",
+      "price": "1.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11359892193-lot-3-game-boy-advance-gba-games-eur-esp-lord-of-rings-harry-potter",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11297463045-fascicule-notice-de-securite-et-dinformation-nintendo-gamecube",
       "components": [
         {
-          "label": "Disney Princess",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Nintendo GameCube Consumer Information and Precaution Booklet",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "ESP",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lord of the Rings: The Two Towers",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Disney Princess",
-            "platform": "GBA",
+            "title": "Nintendo GameCube Consumer Information and Precaution Booklet",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Lord of the Rings: The Two Towers",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 23.95,
+        "effectiveListingPrice": 1,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.98,
+          "bundleUnitPrice": 1,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1253
+          "identifiedValueDensity": 1
         },
         "evidence": {
           "positive": {
@@ -195,27 +145,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 23.95,
+            "listingWideAskingPrice": 1,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "33f29d598586c12acd8ab4f00fb1bef841a7ffe8916f9bb4272a0e0b65e90ca0"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e0a4ca6852b7e0fe0b22fee8036b65bd5c1af55853647457b3d74ddd50401a73"
     },
     {
       "source": "vinted",
-      "listingId": "11375935227",
-      "title": "Pack 6 juegos Game boy Advance",
-      "price": "25.00",
+      "listingId": "11375120063",
+      "title": "Lot de 3 jeux - Gameboy Advance #6501",
+      "price": "3.50",
       "currency": "EUR",
       "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11375935227-pack-6-juegos-game-boy-advance",
+      "url": "https://www.vinted.pt/items/11375120063-lot-de-3-jeux-gameboy-advance-6501",
       "components": [
         {
-          "label": "Duel Masters: Sempiternal Legends",
+          "label": "Deutschland sucht den Superstar",
           "type": "game",
           "platform": "GBA",
           "edition": null,
@@ -227,7 +182,7 @@
           ]
         },
         {
-          "label": "FIFA 07",
+          "label": "Harry Potter and the Goblet of Fire",
           "type": "game",
           "platform": "GBA",
           "edition": null,
@@ -249,42 +204,6 @@
           "sourceImageIndexes": [
             0
           ]
-        },
-        {
-          "label": "Hey Arnold! The Movie",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Simpsons: Road Rage",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spider-Man: Battle for New York",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
         }
       ],
       "risks": [],
@@ -293,7 +212,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Duel Masters: Sempiternal Legends",
+            "title": "Deutschland sucht den Superstar",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -307,7 +226,7 @@
             ]
           },
           {
-            "title": "FIFA 07",
+            "title": "Harry Potter and the Goblet of Fire",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -333,216 +252,22 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Hey Arnold! The Movie",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Simpsons: Road Rage",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spider-Man: Battle for New York",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 3.5,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.17,
+          "bundleUnitPrice": 1.17,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.24
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e7fea49519ec4bb042f760a7b8665daae0aaf7ad741b019528e2e99e5f4769d3"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11376236407",
-      "title": "Lot de 4 jeux Wii U – Super Mario Maker, Wii Party U, Splatoon, New Super Mario Bros. U",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11376236407-lot-de-4-jeux-wii-u-super-mario-maker-wii-party-u-splatoon-new-super-mario-bros-u",
-      "components": [
-        {
-          "label": "New Super Mario Bros. U",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Splatoon",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Maker",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Party U",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "New Super Mario Bros. U",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Splatoon",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario Maker",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Party U",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.8571
         },
         "evidence": {
           "positive": {
@@ -551,377 +276,242 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 3.5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "27b8ce8832014b5ef4ffee2217d02af5310eb0a350326968e8371382f82205c8"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "bf5916739772ca0d875b62aaca166cd32c77b599374759970310c0f12c55da93"
     },
     {
       "source": "vinted",
-      "listingId": "11376338662",
-      "title": "Lote Nintendo Wii U 32GB + Caja + Juegos + Batería 3600mAh + Extras",
-      "price": "170.00",
+      "listingId": "11377435646",
+      "title": "Lot boîtes vides et notices Nintendo gamecube",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11376338662-lote-nintendo-wii-u-32gb-caja-juegos-bateria-3600mah-extras",
-      "components": [
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11377435646-lot-boites-vides-et-notices-nintendo-gamecube",
+      "components": [],
+      "risks": [
         {
-          "label": "Wii Remote and Nunchuk",
-          "type": "accessory",
+          "type": "packaging-only",
+          "label": "Desert Storm",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "F1 2002",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Taxi 3",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Luigi's Mansion",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Bomberman Generation",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Fifa Street 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "TimeSplitters 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Star Wars Rogue Squadron III: Rebel Strike",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Super Smash Bros. Melee",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "Need for Speed Underground 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "LEGO Star Wars: The Video Game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "packaging-only",
+          "label": "The Legend of Zelda: Twilight Princess",
           "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii U GamePad",
-          "type": "accessory",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii U 32GB Console",
-          "type": "console",
-          "platform": "Wii U",
-          "edition": "Premium Pack",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Assassin's Creed III",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Land",
-          "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Wii Remote and Nunchuk",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii U GamePad",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii U 32GB Console",
-            "platform": "Wii U",
-            "edition": "Premium Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Assassin's Creed III",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Land",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 170,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 34,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0294
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 170,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9983ce9e25afde2d0ca4958712ac770bf056c989b4d73a960bfc3975d77571f6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11376116081",
-      "title": "Pack Pokémon Rubí y Zafiro GBA – Completo – PAL",
-      "price": "350.00",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11376116081-pack-pokemon-rubi-y-zafiro-gba-completo-pal",
-      "components": [
-        {
-          "label": "Pokémon Edición Rubí",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
         },
         {
-          "label": "Pokémon Edición Zafiro",
-          "type": "game",
-          "platform": "GBA",
+          "type": "packaging-only",
+          "label": "Mario Party 9",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
         }
       ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pokémon Edición Rubí",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Edición Zafiro",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 350,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 175,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0057
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 350,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9dcd04b53e127649cb2573a623c3dbd3c41d8b1ea732f09fb9e944eb7987aae7"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11368616408",
-      "title": "Jeu PlayStation 2 ps2 rare X-men the official game (le jeu officiel)",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11368616408-jeu-playstation-2-ps2-rare-x-men-the-official-game-le-jeu-officiel",
-      "components": [
-        {
-          "label": "X-Men The Official Game",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
+      "blockingAutomatedValuation": true,
       "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "X-Men The Official Game",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
+      "visualBundleParse": null,
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "965e03bd04d04cf27f7459f200430a5ccdb5194627c7c3d0da81bd72e5cb4fce"
+      "visualInputFingerprint": "847e51fd684ee20c72feca0185712ad54b868c88c9aded6acc525747af894423"
     }
   ]
 }

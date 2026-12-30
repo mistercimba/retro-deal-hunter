@@ -1,32 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T20:23:23.940Z
+Generated: 2026-12-30T21:22:39.725Z
 Detail provider: direct-browser
-New candidates received: 186
+New candidates received: 160
 Carried from previous queue: 299
-Review queue considered: 485
-Uncached candidates before retention: 485
+Review queue considered: 459
+Uncached candidates before retention: 454
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 185 (0 stale + 185 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 154 (0 stale + 154 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Fascicule / Notice de sécurité et d'information Nintendo Gamecube | 1.00 EUR | — | GameCube explicit/inferred in search listing | Fascicule / Notice de sécurité et d'information Nintendo Gamecube - Bonjour, A vendre petit fascicule Nintendo Gamecube ou comme son nom l'indique : Notice de sécurité et d'information pour les conso… | — | [Open on Vinted](https://www.vinted.pt/items/11297463045-fascicule-notice-de-securite-et-dinformation-nintendo-gamecube) |
 
 ## Deferred
 
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de carte memoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Fascicule / Notice de sécurité et d'information Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,10 +321,15 @@ No queued candidates have item details available yet.
 - Nintendo GameCube, super Mario Sunshine — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Eternal darkness sanity's requiem Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Mando original Nintendo GameCube negro con cable — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot console Nintendo GameCube noire + câbles + manette + Resident Evil (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu PlayStation 2 ps2 rare X-men the official game (le jeu officiel) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot deux consoles wii — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Sonic Mega Collection Nintendo GameCube — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot accessoire gba — Obvious non-game/accessory/packaging listing
+- Support pour console nintendo wii — Obvious non-game/accessory/packaging listing
+- Nunchuk para Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Wiimote Wii motion plus + nunchuk + protection wii — Obvious non-game/accessory/packaging listing
+- Gamepad Wii U — Obvious non-game/accessory/packaging listing

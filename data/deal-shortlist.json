@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T20:36:34.162Z",
-    "sourceGeneratedAt": "2026-12-30T20:36:33.310Z",
+    "generatedAt": "2026-12-30T21:23:33.926Z",
+    "sourceGeneratedAt": "2026-12-30T21:23:33.348Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 671,
+    "evaluatedCount": 670,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "52832864513",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "52842308179",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -38,6 +38,117 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11376947917",
+      "url": "https://www.vinted.pt/items/11376947917-jeu-nintendo-ds-advance-wars-dark-conflict",
+      "title": "🎮 Jeu Nintendo DS Advance wars Dark conflict 🎮",
+      "platform": "DS",
+      "askPrice": 7,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 25,
+        "cashEur": 8,
+        "voucherEur": 12
+      },
+      "conservativeReferenceEur": 25,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.28,
+      "absoluteSpreadEur": 18,
+      "score": 87,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 28% of the conservative reference (18.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11376947917",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-30T21:23:33.348Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "nds:advance-wars-dark-conflict",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Advance Wars: Dark Conflict",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 17,
+              "dealTargetEur": 14,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "nds:advance-wars-dark-conflict",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Advance Wars: Dark Conflict",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 17,
+                "dealTargetEur": 14,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "source": "olx",
       "id": "IDJfyML",
@@ -509,115 +620,6 @@
           "kind": "game",
           "specialHardware": false
         }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11330114697",
-      "url": "https://www.vinted.pt/items/11330114697-kirby-planet-robobot-nintendo-3ds",
-      "title": "Kirby Planet Robobot Nintendo 3ds",
-      "platform": "3DS",
-      "askPrice": 8,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 34.26
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 15,
-        "voucherEur": 21
-      },
-      "conservativeReferenceEur": 34.26,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2335,
-      "absoluteSpreadEur": 26.26,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 23.4% of the conservative reference (26.26 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11330114697",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T12:25:27.809Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:kirby-planet-robobot",
-          "priority": "P2",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "region-unverified"
-          ],
-          "matchedName": "Kirby: Planet Robobot",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 34,
-              "dealTargetEur": 27,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:kirby-planet-robobot",
-            "priority": "P2",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "region-unverified"
-            ],
-            "matchedName": "Kirby: Planet Robobot",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 34,
-                "dealTargetEur": 27,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     }
   ]
