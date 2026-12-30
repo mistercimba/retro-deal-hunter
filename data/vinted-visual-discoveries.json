@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T17:23:24.978Z",
-    "sourceReviewGeneratedAt": "2026-12-30T17:22:43.854Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T17:21:17.106Z",
+    "generatedAt": "2026-12-30T18:24:12.140Z",
+    "sourceReviewGeneratedAt": "2026-12-30T18:23:31.506Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T18:21:45.078Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 34,
-    "visualInputCount": 35,
+    "freshCandidateInputCount": 25,
+    "visualInputCount": 26,
     "enabled": true,
-    "eligibleCount": 35,
+    "eligibleCount": 26,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 10,
-      "ps1-ps2": 3,
-      "bundle": 22,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 23,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
+      "gamecube": 2,
       "ps1-ps2": 1,
-      "bundle": 1,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 6,
-      "ps1-ps2": 2,
-      "bundle": 21,
+      "gamecube": 0,
+      "ps1-ps2": 0,
+      "bundle": 20,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 29,
+    "deferredByBudget": 20,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,38 +75,50 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11245111483",
-      "title": "lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan",
-      "price": "19.70",
+      "listingId": "11365401562",
+      "title": "Lot 3 jeux game cube",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11245111483-lot-jeux-game-cube-naruto-4-et-bloody-roar-etreme-hs-gamecube-japan",
+      "url": "https://www.vinted.pt/items/11365401562-lot-3-jeux-game-cube",
       "components": [
         {
-          "label": "Bloody Roar Extreme",
+          "label": "Le Monde de Nemo",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-J",
+          "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 2,
           "sourceImageIndexes": [
-            1
+            2
           ]
         },
         {
-          "label": "Naruto: Gekitō Ninja Taisen! 4",
+          "label": "Le Roi Scorpion: L'Ascension de l'Akkadien",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "sourceImageIndexes": [
+            2
+          ]
+        },
+        {
+          "label": "Les Sims",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 2,
           "sourceImageIndexes": [
             2
@@ -119,7 +131,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bloody Roar Extreme",
+            "title": "Le Monde de Nemo",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -127,40 +139,54 @@
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 2,
             "sourceImageIndexes": [
-              1
+              2
             ]
           },
           {
-            "title": "Naruto: Gekitō Ninja Taisen! 4",
+            "title": "Le Roi Scorpion: L'Ascension de l'Akkadien",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 2,
+            "sourceImageIndexes": [
+              2
+            ]
+          },
+          {
+            "title": "Les Sims",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 2,
             "sourceImageIndexes": [
               2
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19.7,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.85,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1015
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -169,7 +195,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.7,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,23 +203,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2fea8c314ca1b893fdccf851360eec2e423ab293b133bb513b9801de20a3bd71"
+      "visualInputFingerprint": "7250c075ebcef9d34cbf36d8f3408a953b5c73e238395ce664090560c2bf030c"
     },
     {
       "source": "vinted",
-      "listingId": "11347601822",
-      "title": "Lot jeux ds et 3ds",
-      "price": "22.00",
+      "listingId": "11359847139",
+      "title": "Nintendo DS game lot 5 cartridges EUR Ridge Racer Project Rub 42 Classics",
+      "price": "17.95",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11347601822",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11359847139-nintendo-ds-game-lot-5-cartridges-eur-ridge-racer-project-rub-42-classics",
       "components": [
         {
-          "label": "Beyblade Metal Fusion - Cyber Pegasus",
+          "label": "42 All-Time Classics",
           "type": "game",
           "platform": "DS",
           "edition": null,
-          "region": "PAL",
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -201,48 +227,48 @@
           ]
         },
         {
-          "label": "Code de la Route Edition Deluxe",
-          "type": "game",
-          "platform": "DS",
-          "edition": "Edition Deluxe",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Style Boutique",
+          "label": "French Buddy",
           "type": "game",
           "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Super Mario 3D Land",
+          "label": "Imagine Babies",
           "type": "game",
-          "platform": "3DS",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Yoshi's New Island",
+          "label": "Project Rub",
           "type": "game",
-          "platform": "3DS",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
+          "region": "EUR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ridge Racer DS",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -255,7 +281,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Beyblade Metal Fusion - Cyber Pegasus",
+            "title": "42 All-Time Classics",
             "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -269,57 +295,56 @@
             ]
           },
           {
-            "title": "Code de la Route Edition Deluxe",
-            "platform": "DS",
-            "edition": "Edition Deluxe",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Style Boutique",
+            "title": "French Buddy",
             "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Super Mario 3D Land",
-            "platform": "3DS",
+            "title": "Imagine Babies",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Yoshi's New Island",
-            "platform": "3DS",
+            "title": "Project Rub",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ridge Racer DS",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -333,13 +358,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22,
+        "effectiveListingPrice": 17.95,
         "signals": {
           "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.4,
+          "bundleUnitPrice": 3.59,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2273
+          "identifiedValueDensity": 0.2786
         },
         "evidence": {
           "positive": {
@@ -348,7 +373,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22,
+            "listingWideAskingPrice": 17.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -356,19 +381,55 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b1150740bdfc2311802159678f6c0935662126bb579ffad3d7dd72df98878a55"
+      "visualInputFingerprint": "4e9ca0e0632221b6702ae06f67e4f1b6524933dae4ac5d307945342ac70fca7a"
     },
     {
       "source": "vinted",
-      "listingId": "11166246037",
-      "title": "🇫🇷 Harvest moon a wonderful life Nintendo game cube Pal fr",
-      "price": "12.00",
+      "listingId": "11374410556",
+      "title": "Lot console Nintendo GameCube noire + câbles + manette + Resident Evil (PAL)",
+      "price": "100.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11166246037-harvest-moon-a-wonderful-life-nintendo-game-cube-pal-fr",
+      "url": "https://www.vinted.pt/items/11374410556-lot-console-nintendo-gamecube-noire-cables-manette-resident-evil-pal",
       "components": [
         {
-          "label": "Harvest Moon: A Wonderful Life",
+          "label": "Nintendo GameCube AC Adapter and AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Resident Evil",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -382,11 +443,53 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harvest Moon: A Wonderful Life",
+            "title": "Nintendo GameCube AC Adapter and AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Resident Evil",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -400,24 +503,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 100,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0833
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -426,106 +525,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 100,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "58c659ae34fae57209edee86c30f08b7361104f2c8a4af42e758c20a0510cd18"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11166225798",
-      "title": "🇫🇷 Resident evil zero Nintendo game cube Pal fr",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11166225798-resident-evil-zero-nintendo-game-cube-pal-fr",
-      "components": [
-        {
-          "label": "Resident Evil Zero",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil Zero",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cf47953ce8e34b80a081eff28e41ca8f3f2827e42dafe66689e04d149a04034e"
+      "visualInputFingerprint": "215069d59545ee597fab5bb8f5f650122f746079098a395a589a9a94d5f21051"
     },
     {
       "source": "vinted",
-      "listingId": "11373769014",
-      "title": "Resident evi 4 ps2",
-      "price": "30.00",
+      "listingId": "11113676788",
+      "title": "Jogo PS2 Harry Potter: Quidditch World Cup",
+      "price": "11.90",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11373769014-resident-evi-4-ps2",
+      "url": "https://www.vinted.pt/items/11113676788",
       "components": [
         {
-          "label": "Resident Evil 4",
+          "label": "Harry Potter: Quidditch World Cup",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -543,7 +568,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Resident Evil 4",
+            "title": "Harry Potter: Quidditch World Cup",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -568,13 +593,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 11.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 11.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.084
         },
         "evidence": {
           "positive": {
@@ -583,7 +608,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 11.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -591,7 +616,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "231a0e90f47f10b3c3b208bb24dc395ed75464e3ec3af2e07b6595f0bbb081d9"
+      "visualInputFingerprint": "07d610cf567c71e24a4308f05b9285a521a1556798f9e965de791a3c53fdf50b"
     }
   ]
 }

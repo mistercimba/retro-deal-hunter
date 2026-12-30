@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T17:22:43.854Z
+Generated: 2026-12-30T18:23:31.506Z
 Detail provider: direct-browser
-New candidates received: 204
+New candidates received: 205
 Carried from previous queue: 299
-Review queue considered: 503
-Uncached candidates before retention: 499
+Review queue considered: 504
+Uncached candidates before retention: 496
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 199 (0 stale + 199 over capacity)
+Evicted by queue retention: 196 (0 stale + 196 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 8
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan | 19.70 EUR | — | GameCube explicit/inferred in search listing | lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan - lot de 2 jeux game cube jap attention les cd sont rayés, ils ne fonctionnent pas | — | [Open on Vinted](https://www.vinted.pt/items/11245111483-lot-jeux-game-cube-naruto-4-et-bloody-roar-etreme-hs-gamecube-japan) |
+| GameCube | Lot 3 jeux game cube | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot 3 jeux game cube - Lot 3 jeux game cube en bon état général et sans notice Les sims (micro rayures sur cd) Le monde de nemo (micro rayures sur cd) Le roi scorpion (micro rayures sur cd) | — | [Open on Vinted](https://www.vinted.pt/items/11365401562-lot-3-jeux-game-cube) |
 
 ## Deferred
 
-- Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,10 +324,15 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube, super Mario Sunshine — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Eternal darkness sanity's requiem Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Mando original Nintendo GameCube negro con cable — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot console Nintendo GameCube noire + câbles + manette + Resident Evil (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 3 supports Gameboy — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes pro Nintendo Wii officielle blanche — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes Nintendo wii — Obvious non-game/accessory/packaging listing
-- Lot manette Wii — Obvious non-game/accessory/packaging listing
+- Lot de 4 accessoires Wii - raquette tennis . gants box . club golf . batte baseball — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 3ds cœurs bleu — Obvious non-game/accessory/packaging listing
+- Chargeur original Nintendo ds lite — Obvious non-game/accessory/packaging listing
+- Nunchuk Wii Nintendo RVL-004 + Nunchuk non-officiel — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
