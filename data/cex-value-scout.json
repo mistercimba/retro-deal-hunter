@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T21:49:38.428Z",
+    "generatedAt": "2026-12-30T01:44:51.688Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -346,23 +346,50 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-29T21:49:38.428Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-30T01:44:51.688Z",
     "cexLocalCatalogGameCount": 16537,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-29T21:45:02.148Z",
+      "previousGeneratedAt": "2026-12-29T21:49:38.428Z",
       "addedOnlineCount": 0,
       "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 26,
+      "changedProductCount": 26,
       "addedOnlineKeys": [],
       "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "Game Boy|SGBOS306C",
+        "GBA|SNINGBAG110C",
+        "GBC|SGBCG289C",
+        "GBC|SGBCG293C",
+        "PS1|SPS1G1451AB",
+        "PS2|023272655358",
+        "PS2|3307210201539",
+        "PS2|5026555301855",
+        "PS2|5030930042875",
+        "PS2|5030944047880",
+        "PS2|5030944067369",
+        "PS2|5055060920107",
+        "PS2|5055060923320",
+        "PS2|5060138440296",
+        "PS2|5603625272262",
+        "PS2|711719348221",
+        "PS2|711719672975",
+        "Switch|045496421489",
+        "Switch|045496424473",
+        "Switch|4020628764777",
+        "Wii|3348542220478",
+        "Wii|5051892113922",
+        "Wii|5055377602178",
+        "Wii|5060288220267",
+        "Wii|8023171024776",
+        "Wii|SWIIPARE001"
+      ]
     },
     "pricechartingLookups": 5097,
     "pricechartingHttpRequests": 0,
@@ -376,7 +403,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.93791,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-29T21:45:50.401Z",
+    "fxFetchedAt": "2026-12-30T01:41:01.692Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +411,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 846,
+      "observationCount": 574,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -393,11 +420,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-29T21:21:25.027Z",
-        "2026-12-29T21:21:26.892Z"
+        "2026-12-29T23:21:33.463Z",
+        "2026-12-29T23:21:35.439Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-29T20:27:37.396Z"
+        "2026-12-29T23:28:12.955Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -4780,32 +4807,21 @@
       "verdict": "PASS",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 34,
-      "marketplaceMedian": 34,
-      "marketplaceP25": 34,
-      "priceChartingVsMarketRatio": 4.33,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11363412084"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11363412084",
-          "title": "Klonoa Door to Phantomile ps1",
-          "price": 34,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11363412084-klonoa-door-to-phantomile-ps1"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "3546430137017",
