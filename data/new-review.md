@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T10:22:44.623Z
+Generated: 2026-12-30T11:23:30.545Z
 Detail provider: direct-browser
-New candidates received: 153
+New candidates received: 183
 Carried from previous queue: 299
-Review queue considered: 452
-Uncached candidates before retention: 450
+Review queue considered: 482
+Uncached candidates before retention: 479
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 150 (0 stale + 150 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 179 (0 stale + 179 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 4 jeux nintendo game cube 13 braquage fifa | 18.99 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux nintendo game cube 13 braquage fifa - Nintendo game cube | — | [Open on Vinted](https://www.vinted.pt/items/11355052967-lot-de-4-jeux-nintendo-game-cube-13-braquage-fifa) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -30,7 +28,6 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -202,6 +199,7 @@ Terminal detail failures evicted: 0
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu SSX 3 (EA Sports BIG) sur Nintendo GameCube (version PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed most wanted Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Heroes Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -251,7 +249,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu SSX 3 (EA Sports BIG) sur Nintendo GameCube (version PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Naruto: Gekitou Ninja Taisen! 3 - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube super monkey ball — remains in bounded persistent queue; detail budget exhausted for this run
 - Wwe Day of Reckoning - Nintendo GameCube - Complet avec notice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -283,6 +280,8 @@ Terminal detail failures evicted: 0
 - Puntos VIP F-Zero GX Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – Nintendo GameCube – Occasion — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia Warrior Within - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
+- Sims2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - DragonBall Z Budokai Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ace golf Nintendo GameCube ita/ted — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeremy McGrath Supercross World Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -297,8 +296,6 @@ Terminal detail failures evicted: 0
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia Warrior Within - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
-- Sims2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - X-Men Next Dimension - Nintendo GameCube - Complet avec Notice Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Rayman 3 Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Harry Potter et la chambre des secrets Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +322,14 @@ Terminal detail failures evicted: 0
 - Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja y Manual Need for Speed Carbono PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu PS1 Top Gun Fire At Will ! US Complet Super état PlayStation One — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack completo funda + accesorios Nintendo Switch Lite (Color lila) 💜 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- 2 cartes mémoire pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia switch 2 nuova — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo Switch 2 40^ Anniversario Zelda originale — Obvious non-game/accessory/packaging listing
+- Lot de 4 accessoires pour manettes Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing

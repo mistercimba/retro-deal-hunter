@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T10:25:29.377Z",
-    "sourceGeneratedAt": "2026-12-30T10:25:28.629Z",
+    "generatedAt": "2026-12-30T11:25:12.440Z",
+    "sourceGeneratedAt": "2026-12-30T11:25:11.471Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 633,
+    "evaluatedCount": 640,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52729685842",
+      "runId": "52739289324",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,11 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11368516338",
-      "url": "https://www.vinted.pt/items/11368516338-super-mario-nes",
-      "title": "Super Mario nes",
-      "platform": "NES",
-      "askPrice": 5,
+      "id": "11333487808",
+      "url": "https://www.vinted.pt/items/11333487808-pokemon-trading-card-game-game-boy-color",
+      "title": "Pokémon Trading Card Game - Game Boy Color",
+      "platform": "GBC",
+      "askPrice": 9,
       "condition": "Loose",
       "listingText": {
         "completeness": "Loose",
@@ -56,18 +56,18 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 18,
+        "sellEur": 20,
         "cashEur": 4,
-        "voucherEur": 6
+        "voucherEur": 7
       },
-      "conservativeReferenceEur": 18,
+      "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2778,
-      "absoluteSpreadEur": 13,
-      "score": 82,
+      "askReferenceRatio": 0.45,
+      "absoluteSpreadEur": 11,
+      "score": 65,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
+        "Ask is 45% of the conservative reference (11.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -75,13 +75,13 @@
       "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11368516338",
+        "key": "vinted:11333487808",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-30T10:25:28.629Z",
+        "notifiedAt": "2026-12-30T11:25:11.471Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
