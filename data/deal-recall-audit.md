@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-30T02:31:32.341Z
+Generated: 2026-12-30T05:30:34.131Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 40; selected 40; deferred 0
+Queue selection: eligible 12; selected 12; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -56,7 +56,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Vários jogos PlayStation 1](https://www.olx.pt/d/anuncio/vrios-jogos-playstation-1-IDJFiRD.html) | PS1/PS2, Bundles, High Priority | 2026-10-24T11:23:52.423Z | 2026-12-24T17:32:30.124Z | 1470.144 | 331 | — | detail-queue-capacity |
 | [PlayStation 2 / PS2 - jogos](https://www.olx.pt/d/anuncio/playstation-2-ps2-jogos-IDJFqbo.html) | PS1/PS2, Bundles, High Priority | 2026-10-25T23:24:00.032Z | 2026-12-24T20:31:02.504Z | 1437.117 | 327 | — | detail-queue-capacity |
 | [Poster Welcome Pack Demo Disc (SCED-02417) PlayStation 1](https://www.olx.pt/d/anuncio/poster-welcome-pack-demo-disc-sced-02417-playstation-1-IDJFrYX.html) | PS1/PS2, Bundles, High Priority | 2026-10-26T11:23:54.401Z | 2026-12-24T20:31:02.504Z | 1425.119 | 325 | — | detail-queue-capacity |
-| [Jogos ps2 varios](https://www.olx.pt/d/anuncio/jogos-ps2-varios-IDJtEZh.html) | PS1/PS2, Bundles, High Priority | 2026-10-28T05:23:59.532Z | 2026-12-24T20:31:02.504Z | 1383.117 | 318 | Pass | partial-bundle-coverage |
+| [Jogos ps2 varios](https://www.olx.pt/d/anuncio/jogos-ps2-varios-IDJtEZh.html) | PS1/PS2, Bundles, High Priority | 2026-10-28T05:23:59.532Z | 2026-12-24T20:31:02.504Z | 1383.117 | 318 | Pass | detail-queue-capacity |
 | [PS1 - Vários Jogos](https://www.olx.pt/d/anuncio/ps1-vrios-jogos-IDIXwgQ.html) | PS1/PS2, Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [Vários jogos Nintendo Switch](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJFWmK.html) | Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation](https://www.olx.pt/d/anuncio/promoo-jogos-originais-wii-nintendo-wii-wii-u-gamecube-nintendo-ds-playstation-IDJFVml.html) | GameCube, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | Pass | detail-queue-capacity |
@@ -653,11 +653,11 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 30
+- **Current known timing rows:** 9
 - **Current post-deploy instrumented rows:** 3
-- **Persisted snapshot/history rows considered:** 1699
-- **Known timing timelines (historical + rigorous):** 1318
-- **Excluded pre-deploy timing timelines:** 205
+- **Persisted snapshot/history rows considered:** 1731
+- **Known timing timelines (historical + rigorous):** 1328
+- **Excluded pre-deploy timing timelines:** 215
 - **Unique post-deploy instrumented timelines:** 1113
 - **Complete T0 → T4 timelines:** 133 / 30 minimum
 - **Volume gate:** MET
@@ -675,11 +675,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 40
-- **selected_total:** 40
+- **eligible_total:** 12
+- **selected_total:** 12
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 28
-- **fresh_unattempted_selected:** 28
+- **fresh_unattempted_total:** 6
+- **fresh_unattempted_selected:** 6
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -693,20 +693,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 6
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 12
+- **eligible_retry_state_partial_bundle:** 6
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 12
-- **retry_selected_share:** 0.3
+- **retry_selected_total:** 6
+- **retry_selected_share:** 0.5
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 35 | 0.03 | 0.04 | 0.05 | 3.03 |
-| queue_to_first_valuation_attempt | 40 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 9 | 0.02 | 0.05 | 5.97 | 5.97 |
+| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 133 | 5.01 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1113 | 6.13 | 75.97 | 1215.11 | 2444.9 |
