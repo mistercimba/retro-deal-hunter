@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T16:24:17.294Z",
-    "sourceReviewGeneratedAt": "2026-12-30T16:23:26.451Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T16:21:37.300Z",
+    "generatedAt": "2026-12-30T17:23:24.978Z",
+    "sourceReviewGeneratedAt": "2026-12-30T17:22:43.854Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T17:21:17.106Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 24,
-    "visualInputCount": 24,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 34,
+    "visualInputCount": 35,
     "enabled": true,
-    "eligibleCount": 24,
+    "eligibleCount": 35,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 0,
-      "bundle": 21,
+      "gamecube": 10,
+      "ps1-ps2": 3,
+      "bundle": 22,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 0,
-      "bundle": 3,
+      "gamecube": 4,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 18,
+      "gamecube": 6,
+      "ps1-ps2": 2,
+      "bundle": 21,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 18,
+    "deferredByBudget": 29,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -76,69 +76,91 @@
       "listingTimeouts": 0
     },
     "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11351138105",
-      "title": "wii u wii fit u jeu video boite bleue pal pegi 3 bundle",
-      "price": "10.00",
+      "listingId": "11245111483",
+      "title": "lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan",
+      "price": "19.70",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11351138105-wii-u-wii-fit-u-jeu-video-boite-bleue-pal-pegi-3-bundle",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11245111483-lot-jeux-game-cube-naruto-4-et-bloody-roar-etreme-hs-gamecube-japan",
       "components": [
         {
-          "label": "Wii Fit U",
+          "label": "Bloody Roar Extreme",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "NTSC-J",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Naruto: Gekitō Ninja Taisen! 4",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 2,
+          "sourceImageIndexes": [
+            2
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Fit U",
-            "platform": "Wii U",
+            "title": "Bloody Roar Extreme",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Naruto: Gekitō Ninja Taisen! 4",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
             "sourceImageIndexes": [
-              0
+              2
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 10,
+        "effectiveListingPrice": 19.7,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 9.85,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.1015
         },
         "evidence": {
           "positive": {
@@ -147,36 +169,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
+            "listingWideAskingPrice": 19.7,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fffd3fb25e058e35c636166bdf2df05bf5d0a12860fd776d5541c23ecdf921c6"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2fea8c314ca1b893fdccf851360eec2e423ab293b133bb513b9801de20a3bd71"
     },
     {
       "source": "vinted",
-      "listingId": "11368507949",
-      "title": "Jeux Nintendo Wii au détail ou en lot",
-      "price": "433.00",
+      "listingId": "11347601822",
+      "title": "Lot jeux ds et 3ds",
+      "price": "22.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11368507949-jeux-nintendo-wii-au-detail-ou-en-lot",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11347601822",
       "components": [
         {
-          "label": "Agatha Christie: Dix Petits Nègres",
+          "label": "Beyblade Metal Fusion - Cyber Pegasus",
           "type": "game",
-          "platform": "Wii",
+          "platform": "DS",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -184,204 +201,48 @@
           ]
         },
         {
-          "label": "Alien Syndrome",
+          "label": "Code de la Route Edition Deluxe",
           "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "platform": "DS",
+          "edition": "Edition Deluxe",
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Bust-a-Move",
+          "label": "Style Boutique",
           "type": "game",
-          "platform": "Wii",
+          "platform": "DS",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Guitar Hero World Tour",
+          "label": "Super Mario 3D Land",
           "type": "game",
-          "platform": "Wii",
+          "platform": "3DS",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "The Legend of Zelda: Skyward Sword",
+          "label": "Yoshi's New Island",
           "type": "game",
-          "platform": "Wii",
+          "platform": "3DS",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Aventures de Tintin: Le Secret de la Licorne",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Simpson Le Jeu",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Link's Crossbow Training",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Party 9",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Power Tennis",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic aux Jeux Olympiques",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario & Sonic aux Jeux Olympiques de Londres 2012",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Strikers Charged Football",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monster Hunter Tri",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monster Lab",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mystery Case Files: l'affaire Malgrave",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed ProStreet",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros. Wii",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -394,8 +255,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Agatha Christie: Dix Petits Nègres",
-            "platform": "Wii",
+            "title": "Beyblade Metal Fusion - Cyber Pegasus",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -408,258 +269,77 @@
             ]
           },
           {
-            "title": "Alien Syndrome",
-            "platform": "Wii",
+            "title": "Code de la Route Edition Deluxe",
+            "platform": "DS",
+            "edition": "Edition Deluxe",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Bust-a-Move",
-            "platform": "Wii",
+            "title": "Style Boutique",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Guitar Hero World Tour",
-            "platform": "Wii",
+            "title": "Super Mario 3D Land",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "The Legend of Zelda: Skyward Sword",
-            "platform": "Wii",
+            "title": "Yoshi's New Island",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Aventures de Tintin: Le Secret de la Licorne",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Simpson Le Jeu",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Link's Crossbow Training",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party 9",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Power Tennis",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic aux Jeux Olympiques",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario & Sonic aux Jeux Olympiques de Londres 2012",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Strikers Charged Football",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster Hunter Tri",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster Lab",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mystery Case Files: l'affaire Malgrave",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed ProStreet",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros. Wii",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 18,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 433,
+        "effectiveListingPrice": 22,
         "signals": {
-          "totalUnits": 18,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24.06,
+          "bundleUnitPrice": 4.4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0416
+          "identifiedValueDensity": 0.2273
         },
         "evidence": {
           "positive": {
@@ -668,32 +348,27 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 433,
+            "listingWideAskingPrice": 22,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "59ae188a3ac00cf13a7ffe586fa5bdbd74dfe1c6fca1101572fbc00919c766e7"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b1150740bdfc2311802159678f6c0935662126bb579ffad3d7dd72df98878a55"
     },
     {
       "source": "vinted",
-      "listingId": "11166166544",
-      "title": "🇫🇷 Second sight Nintendo game cube Pal fr complet",
-      "price": "16.00",
+      "listingId": "11166246037",
+      "title": "🇫🇷 Harvest moon a wonderful life Nintendo game cube Pal fr",
+      "price": "12.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11166166544-second-sight-nintendo-game-cube-pal-fr-complet",
+      "url": "https://www.vinted.pt/items/11166246037-harvest-moon-a-wonderful-life-nintendo-game-cube-pal-fr",
       "components": [
         {
-          "label": "Second Sight",
+          "label": "Harvest Moon: A Wonderful Life",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -711,7 +386,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Second Sight",
+            "title": "Harvest Moon: A Wonderful Life",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -736,13 +411,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 16,
+        "effectiveListingPrice": 12,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16,
+          "bundleUnitPrice": 12,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0625
+          "identifiedValueDensity": 0.0833
         },
         "evidence": {
           "positive": {
@@ -751,7 +426,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -759,21 +434,100 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "366072e4467a5755ef795ca5fd146377f6a6d438bc0b07d9ad874ca73abb3504"
+      "visualInputFingerprint": "58c659ae34fae57209edee86c30f08b7361104f2c8a4af42e758c20a0510cd18"
     },
     {
       "source": "vinted",
-      "listingId": "11166193605",
-      "title": "🇫🇷 Eternal darkness sanity's requiem Nintendo game cube Pal fr complet",
-      "price": "40.00",
+      "listingId": "11166225798",
+      "title": "🇫🇷 Resident evil zero Nintendo game cube Pal fr",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11166193605-eternal-darkness-sanitys-requiem-nintendo-game-cube-pal-fr-complet",
+      "url": "https://www.vinted.pt/items/11166225798-resident-evil-zero-nintendo-game-cube-pal-fr",
       "components": [
         {
-          "label": "Eternal Darkness: Sanity's Requiem",
+          "label": "Resident Evil Zero",
           "type": "game",
           "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Resident Evil Zero",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "cf47953ce8e34b80a081eff28e41ca8f3f2827e42dafe66689e04d149a04034e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11373769014",
+      "title": "Resident evi 4 ps2",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11373769014-resident-evi-4-ps2",
+      "components": [
+        {
+          "label": "Resident Evil 4",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -789,8 +543,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Eternal Darkness: Sanity's Requiem",
-            "platform": "GameCube",
+            "title": "Resident Evil 4",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -814,13 +568,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -829,7 +583,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -837,90 +591,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5a7060d2b0a1d193c4479a5312055ee87bf2e27144efd079a6116bc731d59d3e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11373035390",
-      "title": "Mando original Nintendo GameCube negro con cable",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11373035390-mando-original-nintendo-gamecube-negro-con-cable",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "c41cdc8b72f70e1360adf652248a7bc5253fb1050b3130fa6ac28125bd1dd5f8"
+      "visualInputFingerprint": "231a0e90f47f10b3c3b208bb24dc395ed75464e3ec3af2e07b6595f0bbb081d9"
     }
   ]
 }
