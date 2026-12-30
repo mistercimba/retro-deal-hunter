@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-30T14:34:16.053Z
+Generated: 2026-12-30T15:25:22.367Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 26; selected 26; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -60,6 +60,8 @@ Reconciled: eligible true; selected true; deferred true
 | [PS1 - Vários Jogos](https://www.olx.pt/d/anuncio/ps1-vrios-jogos-IDIXwgQ.html) | PS1/PS2, Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [Vários jogos Nintendo Switch](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJFWmK.html) | Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation](https://www.olx.pt/d/anuncio/promoo-jogos-originais-wii-nintendo-wii-wii-u-gamecube-nintendo-ds-playstation-IDJFVml.html) | GameCube, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | Pass | detail-queue-capacity |
+| [Jogos Nintendo Switch (2) e Nintendo Wii](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-2-e-nintendo-wii-IDJCodg.html) | Bundles, High Priority | 2026-10-31T11:24:17.178Z | 2026-12-24T20:31:02.504Z | 1305.113 | 305 | — | detail-queue-capacity |
+| [Jogos Nintendo Switch (2) e Nintendo Wii](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-2-e-nintendo-wii-IDJCodH.html) | Bundles, High Priority | 2026-10-31T11:24:17.178Z | 2026-12-24T20:31:02.504Z | 1305.113 | 305 | — | detail-queue-capacity |
 | [CTR Crash Team Racing + Plants vs Zombies GW2, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/ctr-crash-team-racing-plants-vs-zombies-gw2-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJG5j5.html) | PS1/PS2, Bundles, High Priority | 2026-10-31T23:24:41.142Z | 2026-12-24T20:31:02.504Z | 1293.106 | 303 | Pass | detail-queue-capacity |
 | [Parte frontal carcaças Nintendo Game Boy Color e Advance](https://www.olx.pt/d/anuncio/parte-frontal-carcaas-nintendo-game-boy-color-e-advance-IDJGVoe.html) | Bundles, High Priority | 2026-11-06T17:24:33.397Z | 2026-12-26T23:30:06.678Z | 1206.093 | 297 | — | detail-queue-capacity |
 | [Jogos Ps3 e ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps3-e-ps2-usados-IDJqS0W.html) | PS1/PS2, Bundles, High Priority | 2026-11-02T23:24:22.431Z | 2026-12-24T20:31:02.504Z | 1245.111 | 295 | — | detail-queue-capacity |
@@ -654,33 +656,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 19
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1740
-- **Known timing timelines (historical + rigorous):** 1347
-- **Excluded pre-deploy timing timelines:** 233
-- **Unique post-deploy instrumented timelines:** 1114
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1762
+- **Known timing timelines (historical + rigorous):** 1350
+- **Excluded pre-deploy timing timelines:** 234
+- **Unique post-deploy instrumented timelines:** 1116
 - **Complete T0 → T4 timelines:** 133 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1114 | 133 | 26.7% | 1215.111 | 1850.502 |
-| High Priority | 914 | 89 | 30.2% | 531.102 | 531.172 |
+| All eligible | 1116 | 133 | 26.6% | 1293.106 | 1850.502 |
+| High Priority | 916 | 89 | 30.1% | 597.105 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 230 | 74 | 60.4% | 6.144 | 12.128 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
 | PS1/PS2 | 371 | 0 | 21.3% | 1011.038 | 2184.125 |
-| Bundles | 617 | 17 | 23.5% | 453.092 | 51.194 |
+| Bundles | 619 | 17 | 23.4% | 453.092 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 26
-- **selected_total:** 26
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 25
-- **fresh_unattempted_selected:** 25
+- **fresh_unattempted_total:** 4
+- **fresh_unattempted_selected:** 4
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -694,24 +696,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 3
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.0385
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.4286
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 26 | 0.03 | 0.04 | 0.04 | 0.05 |
-| queue_to_first_valuation_attempt | 26 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 4 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 133 | 5.01 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1114 | 6.13 | 76.94 | 1215.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1114 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1116 | 6.13 | 76.94 | 1293.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1116 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 133 | 0.05 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 133 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 517 | 21.14 | 291.17 | 1850.5 | 2446.82 |

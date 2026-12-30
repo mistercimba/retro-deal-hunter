@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T14:24:20.473Z",
-    "sourceReviewGeneratedAt": "2026-12-30T14:23:35.149Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T14:21:40.739Z",
+    "generatedAt": "2026-12-30T15:25:02.793Z",
+    "sourceReviewGeneratedAt": "2026-12-30T15:24:05.312Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T15:22:00.215Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
+    "detailBackedInputCount": 0,
     "freshCandidateInputCount": 25,
-    "visualInputCount": 26,
+    "visualInputCount": 25,
     "enabled": true,
-    "eligibleCount": 26,
+    "eligibleCount": 25,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 7,
-      "bundle": 18,
+      "gamecube": 0,
+      "ps1-ps2": 1,
+      "bundle": 24,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "gamecube": 0,
+      "ps1-ps2": 1,
+      "bundle": 5,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 3,
-      "bundle": 17,
+      "ps1-ps2": 0,
+      "bundle": 19,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 20,
+    "deferredByBudget": 19,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,17 +56,17 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 0,
       "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -81,68 +81,32 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11371128911",
-      "title": "Lot de Jeux - Nintendo 3DS",
-      "price": "19.00",
+      "listingId": "11371985148",
+      "title": "Gros lot jeux Nintendo wii prix a l'unité 3 euros",
+      "price": "3.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11371128911-lot-de-jeux-nintendo-3ds",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11371985148-gros-lot-jeux-nintendo-wii-prix-a-lunite-3-euros",
       "components": [
         {
-          "label": "Disney Art Academy",
+          "label": "Epic Mickey 2",
           "type": "game",
-          "platform": "3DS",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Hello Kitty Happy Happy Family",
+          "label": "FIFA 13",
           "type": "game",
-          "platform": "3DS",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Schtroumpfs",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart 7",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendogs + Cats",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -155,90 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Disney Art Academy",
-            "platform": "3DS",
+            "title": "Epic Mickey 2",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Hello Kitty Happy Happy Family",
-            "platform": "3DS",
+            "title": "FIFA 13",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Schtroumpfs",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart 7",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendogs + Cats",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19,
+        "effectiveListingPrice": 3,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.8,
+          "bundleUnitPrice": 1.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2632
+          "identifiedValueDensity": 0.6667
         },
         "evidence": {
           "positive": {
@@ -247,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -255,24 +177,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "704c1675873f4021646feb6c5d7210bad32df87ef0c2d668393541f766a92e36"
+      "visualInputFingerprint": "5bf92baecd4047575fedb79f9536f3dafe9efa661abc7a3b94b1be437dc20758"
     },
     {
       "source": "vinted",
-      "listingId": "11370946807",
-      "title": "Conflict storm desert 2 mauvais CD PS2",
-      "price": "1.40",
+      "listingId": "11371915651",
+      "title": "Lot de 3 jeux Nintendo DS – Cars, Beyblade et Mon amoureux et moi",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11370946807-conflict-storm-desert-2-mauvais-cd-ps2",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11371915651-lot-de-3-jeux-nintendo-ds-cars-beyblade-et-mon-amoureux-et-moi",
       "components": [
         {
-          "label": "Conflict: Desert Storm II",
+          "label": "Beyblade Metal Fusion Cyber Pegasus",
           "type": "game",
-          "platform": "PS2",
+          "platform": "DS",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Cars",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mon amoureux et moi",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -281,42 +227,66 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Conflict: Desert Storm II",
-            "platform": "PS2",
+            "title": "Beyblade Metal Fusion Cyber Pegasus",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Cars",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mon amoureux et moi",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1.4,
+        "effectiveListingPrice": 12,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1.4,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7143
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -325,32 +295,44 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1.4,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4aa335139646aa66b6f018791ded83268a6f8db539b59001e229f0e9399c40c7"
+      "visualInputFingerprint": "70e1615ea2ab7ef21b1dd6c885272938ffe356a7993785d6d005dae4c2071dd1"
     },
     {
       "source": "vinted",
-      "listingId": "11371011252",
-      "title": "Energy AirForce - PS2",
-      "price": "4.40",
+      "listingId": "11254038952",
+      "title": "Pack Wii We Dance + Alfombrilla Dance Mat Star Mat Pack | Juego retro Nintendo Wii",
+      "price": "16.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11371011252-energy-airforce-ps2",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11254038952-pack-wii-we-dance-alfombrilla-dance-mat-star-mat-pack-juego-retro-nintendo-wii",
       "components": [
         {
-          "label": "Energy AirForce",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Star Mat Dance Mat",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "We Dance",
+          "type": "game",
+          "platform": "Wii",
+          "edition": "Star Mat Pack",
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -359,59 +341,70 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Energy AirForce",
-            "platform": "PS2",
+            "title": "Star Mat Dance Mat",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "We Dance",
+            "platform": "Wii",
+            "edition": "Star Mat Pack",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 4.4,
+        "effectiveListingPrice": 16,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.4,
+          "bundleUnitPrice": 8,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2273
+          "identifiedValueDensity": 0.125
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4.4,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bddddcd7c76bf047a3459096fb43fcd356f00750b009b9ff7b5857b0ab8327ca"
+      "visualInputFingerprint": "05972f7d5f37c4ce4e7590ac7b1d64c0b63f94793b123fff029ea39e57b238e7"
     }
   ]
 }

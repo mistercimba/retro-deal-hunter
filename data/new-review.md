@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T14:23:35.149Z
+Generated: 2026-12-30T15:24:05.312Z
 Detail provider: direct-browser
-New candidates received: 267
+New candidates received: 224
 Carried from previous queue: 299
-Review queue considered: 566
-Uncached candidates before retention: 560
+Review queue considered: 523
+Uncached candidates before retention: 519
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 260 (0 stale + 260 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 219 (0 stale + 219 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader | 35.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader - Vends un lot de 2 jeux Nintendo GameCube en version japonaise (NTSC-J) : • Super Mario Sunshine (JAP) : co… | — | [Open on Vinted](https://www.vinted.pt/items/11251364395-lot-2-jeux-gamecube-japonais-super-mario-sunshine-complet-pikmin-2-cartes-e-reader) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -104,6 +101,7 @@ Terminal detail failures evicted: 0
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - NBA Courtside Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Game Cube 007 quitte ou double — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 07 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia Chapitre 1 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -124,7 +122,6 @@ Terminal detail failures evicted: 0
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Game Cube 007 quitte ou double — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Star wars rebel strike gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -198,6 +195,7 @@ Terminal detail failures evicted: 0
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux nintendo gamecube Need For Speed Underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia Les Deux Royaumes – Nintendo GameCube – Version Française — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clamcy’s splintercell gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clancy’s ghost recon Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -254,7 +252,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux nintendo gamecube Need For Speed Underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Mission Impossible Operation Surma *gamecube* — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,12 +322,15 @@ Terminal detail failures evicted: 0
 - Eyetoy Play - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Trucks - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - ATV fury offroad 2 - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Crash Tag Team Racing PS2 Platinum (solo caja + manual, sin disco) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot jeux Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo ds — Obvious non-game/accessory/packaging listing
-- Accessoires Wii — Obvious non-game/accessory/packaging listing
-- Wiimote Plus noire + Nunchuk noir + housse + dragonne – Wii / Wii U — Obvious non-game/accessory/packaging listing
-- Custodia Pokemon Nintendo Ds — Obvious non-game/accessory/packaging listing
+- Chargeur secteur officiel Nintendo DS Lite (USG-002) — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS Lite — Obvious non-game/accessory/packaging listing
+- Support fan art 3ds — Obvious non-game/accessory/packaging listing
+- Pokémon Gold Version Oro Nintendo 3DS – Original Box Only – Italian Edition — Obvious non-game/accessory/packaging listing
