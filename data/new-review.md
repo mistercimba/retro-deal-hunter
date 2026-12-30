@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T07:23:25.689Z
+Generated: 2026-12-30T08:23:05.010Z
 Detail provider: direct-browser
-New candidates received: 226
+New candidates received: 115
 Carried from previous queue: 299
-Review queue considered: 525
-Uncached candidates before retention: 524
+Review queue considered: 414
+Uncached candidates before retention: 414
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 224 (0 stale + 224 over capacity)
+Evicted by queue retention: 114 (0 stale + 114 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot FIFA - Nintendo GameCube | 7.00 EUR | — | GameCube explicit/inferred in search listing | Lot FIFA - Nintendo GameCube - 🎮 Jeux pour Nintendo Gamecube 🎮 Fonctionne parfaitement 💿💿💿 en bon état N’hésitez pas regarder mon dressing pour faire un lot 😉 📦 envoi rapide et soigné 📍 remis… | — | [Open on Vinted](https://www.vinted.pt/items/11356651533-lot-fifa-nintendo-gamecube) |
+| GameCube | Lot de 2 jeux Nintendo Game cube japonais | 15.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 2 jeux Nintendo Game cube japonais - Bon état de fonctionnement Version japonaise | — | [Open on Vinted](https://www.vinted.pt/items/11356776887-lot-de-2-jeux-nintendo-game-cube-japonais) |
 
 ## Deferred
 
-- Lot de 2 jeux Nintendo Game cube japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes mémoire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -205,6 +204,8 @@ Terminal detail failures evicted: 0
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for speed underground 2 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for speed most wanted Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Heroes Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Robots – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -252,8 +253,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Need for speed underground 2 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Need for speed most wanted Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu SSX 3 (EA Sports BIG) sur Nintendo GameCube (version PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Naruto: Gekitou Ninja Taisen! 3 - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube super monkey ball — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +323,5 @@ Terminal detail failures evicted: 0
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube, super Mario Sunshine — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja y Manual Need for Speed Carbono PS2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 3 Accessoires Zelda Nintendo Switch — Obvious non-game/accessory/packaging listing
