@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T09:23:53.332Z",
-    "sourceReviewGeneratedAt": "2026-12-30T09:22:56.899Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T09:21:26.452Z",
+    "generatedAt": "2026-12-30T10:25:15.684Z",
+    "sourceReviewGeneratedAt": "2026-12-30T10:22:44.623Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T10:21:20.774Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 14,
-    "visualInputCount": 15,
+    "freshCandidateInputCount": 19,
+    "visualInputCount": 20,
     "enabled": true,
-    "eligibleCount": 15,
+    "eligibleCount": 20,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 14,
+      "gamecube": 2,
+      "ps1-ps2": 5,
+      "bundle": 13,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 0,
-      "bundle": 5,
+      "gamecube": 2,
+      "ps1-ps2": 3,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 0,
-      "bundle": 9,
+      "ps1-ps2": 2,
+      "bundle": 12,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 9,
+    "deferredByBudget": 14,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -73,345 +73,10 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 6
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11146920387",
-      "title": "Sonic Mega Collection sur Gamecube",
-      "price": "18.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11146920387-sonic-mega-collection-sur-gamecube",
-      "components": [
-        {
-          "label": "Sonic Mega Collection",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 1,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1,
-            2,
-            3,
-            4
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sonic Mega Collection",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "1",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1,
-              2,
-              3,
-              4
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 18,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 18,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "459fb19addf186481559679c6246aae085890a4f4775c6a7d60bf144bee6a065"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11368345056",
-      "title": "Console Nintendo Wii U Premium Pack 32 Go en boîte + Manette Pro (Non testée / Sans câbles)",
-      "price": "92.00",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11368345056-console-nintendo-wii-u-premium-pack-32-go-en-boite-manette-pro-non-testee-sans-cables",
-      "components": [
-        {
-          "label": "Nintendo Wii U Premium Pack 32GB",
-          "type": "console",
-          "platform": "Wii U",
-          "edition": "Premium Pack",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii U Premium Pack 32GB",
-            "platform": "Wii U",
-            "edition": "Premium Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 92,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 92,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0109
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 92,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a7564e8f8f54536338d763c20bc4cc86cd51b8cf87197728e5b48f559e578aac"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11368297130",
-      "title": "Nintendo 3DS ice white super Mario 3d land pack",
-      "price": "190.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11368297130-nintendo-3ds-ice-white-super-mario-3d-land-pack",
-      "components": [
-        {
-          "label": "Nintendo 3DS Ice White",
-          "type": "console",
-          "platform": "3DS",
-          "edition": "Ice White Super Mario 3D Land Pack",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo 3DS Ice White",
-            "platform": "3DS",
-            "edition": "Ice White Super Mario 3D Land Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 190,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 190,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0053
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 190,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "120e62fef8c452f8869438d6a7c5852b385b5df5b7c3819ea82cfd53c7fe438a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11368132422",
-      "title": "Console Nintendo game boy advance sp édition pokémon ancient mew",
-      "price": "200.00",
-      "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/11368132422-console-nintendo-game-boy-advance-sp-edition-pokemon-ancient-mew",
-      "components": [
-        {
-          "label": "Nintendo Game Boy Advance SP Custom Ancient Mew Edition",
-          "type": "console",
-          "platform": "GBA SP",
-          "edition": "Custom",
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Game Boy Advance SP Custom Ancient Mew Edition",
-            "platform": "GBA",
-            "edition": "Custom",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 200,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 200,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.005
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 200,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GBA SP",
-        "category": "gba-sp",
-        "label": "GBA SP",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e5fc3ba68c2589d8ceb99d808d1d6918ac7325c67d3e65aa80a0cb15967cd0a1"
-    }
-  ]
+  "items": []
 }

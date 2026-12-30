@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T09:22:56.899Z
+Generated: 2026-12-30T10:22:44.623Z
 Detail provider: direct-browser
-New candidates received: 157
+New candidates received: 153
 Carried from previous queue: 299
-Review queue considered: 456
-Uncached candidates before retention: 453
+Review queue considered: 452
+Uncached candidates before retention: 450
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 153 (0 stale + 153 over capacity)
+Evicted by queue retention: 150 (0 stale + 150 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Sonic Mega Collection sur Gamecube | 18.00 EUR | — | GameCube explicit/inferred in search listing | Sonic Mega Collection sur Gamecube - Jeu en très bon état ! Aucune micro rayure sur le disque. Envoi rapide et soigné ! Merci d’éviter Vinted Go pour le transport. | — | [Open on Vinted](https://www.vinted.pt/items/11146920387-sonic-mega-collection-sur-gamecube) |
+| GameCube | Lot de 4 jeux nintendo game cube 13 braquage fifa | 18.99 EUR | — | GameCube explicit/inferred in search listing | Lot de 4 jeux nintendo game cube 13 braquage fifa - Nintendo game cube | — | [Open on Vinted](https://www.vinted.pt/items/11355052967-lot-de-4-jeux-nintendo-game-cube-13-braquage-fifa) |
 
 ## Deferred
 
 - Lot cartes mémoire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux nintendo game cube 13 braquage fifa — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -172,6 +171,7 @@ Terminal detail failures evicted: 0
 - Jeu Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- True Crime New York City Nintendo GameCube Complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Les SIMS 2 Gamecube - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Coupe du monde de la FIFA 2002 - Gamecube - COB — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk American Wasteland GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -184,7 +184,6 @@ Terminal detail failures evicted: 0
 - Carte mémoire Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube Star Wars — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- True Crime New York City Nintendo GameCube Complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell - Nintendo GameCube (Compleet & getest) — remains in bounded persistent queue; detail budget exhausted for this run
 - Livret d'instructions et précautions Nintendo GameCube EUR-1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Pro Skater 4 GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,11 @@ Terminal detail failures evicted: 0
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube, super Mario Sunshine — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja y Manual Need for Speed Carbono PS2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lupa con luz para la consola portátil Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu PS1 Top Gun Fire At Will ! US Complet Super état PlayStation One — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de manette Wii — Obvious non-game/accessory/packaging listing
-- Accessoires wii — Obvious non-game/accessory/packaging listing
-- Support stand présentoir GameBoy fat — Obvious non-game/accessory/packaging listing
+- Custodia switch 2 nuova — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo Switch 2 40^ Anniversario Zelda originale — Obvious non-game/accessory/packaging listing
