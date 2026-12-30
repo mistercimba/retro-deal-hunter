@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T22:23:03.642Z
+Generated: 2026-12-30T23:22:56.433Z
 Detail provider: direct-browser
-New candidates received: 141
+New candidates received: 137
 Carried from previous queue: 299
-Review queue considered: 440
-Uncached candidates before retention: 435
+Review queue considered: 436
+Uncached candidates before retention: 436
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Evicted by queue retention: 136 (0 stale + 136 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 5
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot jeux GameCube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux GameCube - Bon état. | — | [Open on Vinted](https://www.vinted.pt/items/11361057514-lot-jeux-gamecube) |
+| GameCube | Lot de carte memoires gamecube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot de carte memoires gamecube - Lot de carte memoires gamecube deux officiel une adaptable | — | [Open on Vinted](https://www.vinted.pt/items/11355642627-lot-de-carte-memoires-gamecube) |
 
 ## Deferred
 
-- Lot de carte memoires gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,14 +321,7 @@ Terminal detail failures evicted: 0
 - Mando original Nintendo GameCube negro con cable — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot console Nintendo GameCube noire + câbles + manette + Resident Evil (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube en boite — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu PlayStation 2 ps2 rare X-men the official game (le jeu officiel) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot deux consoles wii — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 pistolets blancs pour Nintendo Wii — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire — Obvious non-game/accessory/packaging listing
-- custodia nintendo ds — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo ds lite — Obvious non-game/accessory/packaging listing
-- Accessoires pour Wii — Obvious non-game/accessory/packaging listing
-- accessoire nintendo wii — Obvious non-game/accessory/packaging listing
+- Pack d'accessoires violets Pure pour Nintendo 3DS — remains in bounded persistent queue; detail budget exhausted for this run

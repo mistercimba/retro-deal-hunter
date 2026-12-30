@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T22:23:53.519Z",
-    "sourceReviewGeneratedAt": "2026-12-30T22:23:03.642Z",
-    "sourceCandidatesGeneratedAt": "2026-12-30T22:21:20.323Z",
+    "generatedAt": "2026-12-30T23:23:52.984Z",
+    "sourceReviewGeneratedAt": "2026-12-30T23:22:56.433Z",
+    "sourceCandidatesGeneratedAt": "2026-12-30T23:21:26.046Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 9,
-    "visualInputCount": 10,
+    "freshCandidateInputCount": 16,
+    "visualInputCount": 17,
     "enabled": true,
-    "eligibleCount": 10,
+    "eligibleCount": 17,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 9,
+      "bundle": 15,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 11,
       "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 4,
+    "deferredByBudget": 11,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,10 +56,10 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 0,
       "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
@@ -73,64 +73,28 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11377748046",
-      "title": "Lot 4 jeux game boy advance",
-      "price": "25.00",
+      "listingId": "11378224555",
+      "title": "Pack d'accessoires gris Natural pour Nintendo 3DS",
+      "price": "4.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11377748046-lot-4-jeux-game-boy-advance",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11378224555-pack-daccessoires-gris-natural-pour-nintendo-3ds",
       "components": [
         {
-          "label": "Mario Party Advance",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NES Classics: Super Mario Bros.",
-          "type": "game",
-          "platform": "GBA",
-          "edition": "NES Classics",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Scooby-Doo! Mystery Mayhem",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Advance 4: Super Mario Bros. 3",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Pack d'accessoires Natural pour Nintendo 3DS",
+          "type": "accessory",
+          "platform": "3DS",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -139,81 +103,206 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Mario Party Advance",
-            "platform": "GBA",
+            "title": "Pack d'accessoires Natural pour Nintendo 3DS",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NES Classics: Super Mario Bros.",
-            "platform": "GBA",
-            "edition": "NES Classics",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Scooby-Doo! Mystery Mayhem",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario Advance 4: Super Mario Bros. 3",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 4,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.25,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.16
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 4,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2e236003d3de4d07a93b26450e2a4abfcf81533e91fc37f811ec523068ab6f4e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11378185518",
+      "title": "Pack d'accessoires pour Nintendo 3DS XL et New 3DS XL",
+      "price": "4.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11378185518-pack-daccessoires-pour-nintendo-3ds-xl-et-new-3ds-xl",
+      "components": [
+        {
+          "label": "Bigben Play 3DS XL Accessory Pack Union Jack",
+          "type": "accessory",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Bigben Play 3DS XL Accessory Pack Union Jack",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 4,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 4,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "7b80f9f0fd6a60effabd05d9cef9e37fc1d25bfc7bc102f765850e577e3023ea"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11378170259",
+      "title": "Castlevania Double Pack - Gameboy Advance - Bien lire l'annonce",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11378170259-castlevania-double-pack-gameboy-advance-bien-lire-lannonce",
+      "components": [
+        {
+          "label": "Castlevania Double Pack",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Castlevania Double Pack",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -222,36 +311,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "52684425b9ea3400433ced5533bc02470e172a53a2e84b7dd313b2b875ae821f"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5cba3db43a95208c05b5730763c404350050ff55b74fb053ccb3d78e202eac75"
     },
     {
       "source": "vinted",
-      "listingId": "11377663143",
-      "title": "Lot de jeux game boy advance",
-      "price": "90.00",
+      "listingId": "11378208025",
+      "title": "Lot de 2 manettes Wii (1 MotionPlus noire + 1 blanche) avec station de charge et batteries",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11377663143-lot-de-jeux-game-boy-advance",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11378208025-lot-de-2-manettes-wii-1-motionplus-noire-1-blanche-avec-station-de-charge-et-batteries",
       "components": [
         {
-          "label": "Astérix & Obélix PAF! Par Toutatis!",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Wii charging dock",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -259,11 +343,11 @@
           ]
         },
         {
-          "label": "Finding Nemo",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Wii Remote Black",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -271,132 +355,12 @@
           ]
         },
         {
-          "label": "La Famille Delapierre",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Wii Remote White",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Indestructibles",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lion King",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lord of the Rings: The Return of the King",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Muppets: On With The Show!",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NES Classics",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Scooby-Doo 2: Monsters Unleashed",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shark Tale",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shrek 2",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Teenage Mutant Ninja Turtles",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Worms World Party",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -409,8 +373,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Astérix & Obélix PAF! Par Toutatis!",
-            "platform": "GBA",
+            "title": "Wii charging dock",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -423,8 +387,8 @@
             ]
           },
           {
-            "title": "Finding Nemo",
-            "platform": "GBA",
+            "title": "Wii Remote Black",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -437,174 +401,117 @@
             ]
           },
           {
-            "title": "La Famille Delapierre",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Indestructibles",
-            "platform": "GBA",
+            "title": "Wii Remote White",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Lion King",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Lord of the Rings: The Return of the King",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Muppets: On With The Show!",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NES Classics",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Scooby-Doo 2: Monsters Unleashed",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shark Tale",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shrek 2",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Teenage Mutant Ninja Turtles",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Worms World Party",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 13,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4772dd26c798ef4a85c9e9fa3e23143fa782c44aded10735cd564c250f062c26"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11378428280",
+      "title": "Gamecube en boite",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11378428280-gamecube-en-boite",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console Boxed",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console Boxed",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
         "effectiveListingPrice": 90,
         "signals": {
-          "totalUnits": 13,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.92,
+          "bundleUnitPrice": 90,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1444
+          "identifiedValueDensity": 0.0111
         },
         "evidence": {
           "positive": {
@@ -615,18 +522,18 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 90,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "2a70846430aa243affc3b08adeab281c396755ad782015c6a25ce67509d92286"
+      "visualInputFingerprint": "9a87f55c99bdbd0bcaf72dc39bda051a67204881f305b8117c6e7798df81a8b4"
     }
   ]
 }
