@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-30T20:24:40.331Z
+Generated: 2026-12-30T20:36:33.310Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -58,8 +58,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Poster Welcome Pack Demo Disc (SCED-02417) PlayStation 1](https://www.olx.pt/d/anuncio/poster-welcome-pack-demo-disc-sced-02417-playstation-1-IDJFrYX.html) | PS1/PS2, Bundles, High Priority | 2026-10-26T11:23:54.401Z | 2026-12-24T20:31:02.504Z | 1425.119 | 325 | — | detail-queue-capacity |
 | [Jogos ps2 varios](https://www.olx.pt/d/anuncio/jogos-ps2-varios-IDJtEZh.html) | PS1/PS2, Bundles, High Priority | 2026-10-28T05:23:59.532Z | 2026-12-24T20:31:02.504Z | 1383.117 | 318 | Pass | detail-queue-capacity |
 | [PS1 - Vários Jogos](https://www.olx.pt/d/anuncio/ps1-vrios-jogos-IDIXwgQ.html) | PS1/PS2, Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
-| [Vários jogos Nintendo Switch](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJFWmK.html) | Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [PROMOÇÃO - Jogos Originais Wii Nintendo Wii,Wii U,GameCube,Nintendo DS,Playstation](https://www.olx.pt/d/anuncio/promoo-jogos-originais-wii-nintendo-wii-wii-u-gamecube-nintendo-ds-playstation-IDJFVml.html) | GameCube, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | Pass | detail-queue-capacity |
+| [Vários jogos Nintendo Switch](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-switch-IDJFWmK.html) | Bundles, High Priority | 2026-10-30T05:24:30.604Z | 2026-12-24T20:31:02.504Z | 1335.109 | 310 | — | detail-queue-capacity |
 | [Jogos Nintendo Switch (2) e Nintendo Wii](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-2-e-nintendo-wii-IDJCodg.html) | Bundles, High Priority | 2026-10-31T11:24:17.178Z | 2026-12-24T20:31:02.504Z | 1305.113 | 305 | — | detail-queue-capacity |
 | [Jogos Nintendo Switch (2) e Nintendo Wii](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-2-e-nintendo-wii-IDJCodH.html) | Bundles, High Priority | 2026-10-31T11:24:17.178Z | 2026-12-24T20:31:02.504Z | 1305.113 | 305 | — | detail-queue-capacity |
 | [CTR Crash Team Racing + Plants vs Zombies GW2, PS4 PlayStation 4 (aceito retoma de jogos PS1 PS2 e PS3)](https://www.olx.pt/d/anuncio/ctr-crash-team-racing-plants-vs-zombies-gw2-ps4-playstation-4-aceito-retoma-de-jogos-ps1-ps2-e-ps3-IDJG5j5.html) | PS1/PS2, Bundles, High Priority | 2026-10-31T23:24:41.142Z | 2026-12-24T20:31:02.504Z | 1293.106 | 303 | Pass | detail-queue-capacity |
@@ -635,6 +635,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote de Jogos Master System](https://www.olx.pt/d/anuncio/lote-de-jogos-master-system-IDJLBdu.html) | Bundles, High Priority | 2026-12-18T17:25:35.914Z | 2026-12-18T20:30:16.246Z | 3.078 | 1 | — | detail-queue-capacity |
 | [Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance](https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html) | Zelda, Bundles, High Priority | 2026-12-05T14:26:37.257Z | 2026-12-05T17:31:17.336Z | 3.078 | 1 | Pass | detail-queue-capacity |
 | [Jogos de Nintendo DS. Conjunto por 10€.](https://www.olx.pt/d/anuncio/jogos-de-nintendo-ds-conjunto-por-10-IDInrNS.html) | Bundles, High Priority | 2026-12-10T20:25:29.976Z | 2026-12-10T23:30:06.968Z | 3.077 | 1 | Pass | detail-queue-capacity |
+| [Jogos ps2 (Singstars e Eyetoys)](https://www.olx.pt/d/anuncio/jogos-ps2-singstars-e-eyetoys-IDJn5k2.html) | PS1/PS2, High Priority | 2026-12-30T17:27:23.234Z | 2026-12-30T20:31:57.739Z | 3.076 | 1 | Pass | detail-queue-capacity |
 | [Lote 4 Jogos Nintendo 3DS - Pokémon Sun, Pokémon Moon, Super Mario Maker e Bros 2](https://www.olx.pt/d/anuncio/lote-4-jogos-nintendo-3ds-pokmon-sun-pokmon-moon-super-mario-maker-e-bros-2-IDJKPFe.html) | Bundles, High Priority | 2026-12-08T23:24:47.770Z | 2026-12-09T02:29:01.204Z | 3.07 | 1 | — | detail-queue-capacity |
 | [Lote 17 jogos Nintendo DS e 3DS originais](https://www.olx.pt/d/anuncio/lote-17-jogos-nintendo-ds-e-3ds-originais-IDJLjQ4.html) | Bundles, High Priority | 2026-12-13T23:25:46.614Z | 2026-12-14T02:29:32.474Z | 3.063 | 1 | — | detail-queue-capacity |
 | [Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças](https://www.olx.pt/d/anuncio/consola-sega-mega-drive-1-16-bit-original-para-coleo-peas-IDJLsb3.html) | Bundles, High Priority | 2026-12-15T23:25:37.950Z | 2026-12-16T02:28:55.558Z | 3.055 | 1 | — | detail-queue-capacity |
@@ -656,33 +657,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
 - **Persisted snapshot/history rows considered:** 1763
-- **Known timing timelines (historical + rigorous):** 1351
+- **Known timing timelines (historical + rigorous):** 1352
 - **Excluded pre-deploy timing timelines:** 234
-- **Unique post-deploy instrumented timelines:** 1117
+- **Unique post-deploy instrumented timelines:** 1118
 - **Complete T0 → T4 timelines:** 133 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1117 | 133 | 26.7% | 1293.106 | 1850.502 |
-| High Priority | 917 | 89 | 30.2% | 597.105 | 531.172 |
+| All eligible | 1118 | 133 | 26.7% | 1293.106 | 1850.502 |
+| High Priority | 918 | 89 | 30.2% | 597.105 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 230 | 74 | 60.4% | 6.144 | 12.128 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
-| PS1/PS2 | 371 | 0 | 21.3% | 1011.038 | 2184.125 |
+| PS1/PS2 | 372 | 0 | 21.2% | 1011.038 | 2184.125 |
 | Bundles | 620 | 17 | 23.5% | 453.092 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 6
-- **fresh_unattempted_selected:** 6
+- **fresh_unattempted_total:** 4
+- **fresh_unattempted_selected:** 4
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -696,27 +697,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 6
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
 - **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
 - **retry_selected_total:** 3
-- **retry_selected_share:** 0.3333
+- **retry_selected_share:** 0.4286
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 9 | 0.01 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 7 | 0.07 | 0.07 | 3.07 | 3.07 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 133 | 5.01 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1117 | 6.13 | 76.94 | 1293.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1117 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1118 | 6.13 | 76.94 | 1293.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1118 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 133 | 0.05 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 133 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 517 | 21.14 | 291.17 | 1850.5 | 2446.82 |
+| t0_to_t4_time_to_deal | 518 | 21.11 | 291.17 | 1850.5 | 2446.82 |
 
 ## PriceCharting backlog / debt
 
