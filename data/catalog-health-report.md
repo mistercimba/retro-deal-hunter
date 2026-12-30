@@ -1,20 +1,20 @@
 # Local market catalog health
 
-Generated: 2026-12-30T01:49:29.466Z
+Generated: 2026-12-30T05:44:56.576Z
 
 ## Catalogs
 
 | Catalog | Products | Age | Freshness | Latest changes |
 |---|---:|---:|---|---|
-| CeX Portugal | 16537 | 0.00 h | fresh | 0 products |
-| PriceCharting PAL | 17034 | 652.49 h | age-observed-no-expiry-policy | supplement 0 |
+| CeX Portugal | 16537 | 0.00 h | fresh | 3 products |
+| PriceCharting PAL | 17034 | 656.42 h | age-observed-no-expiry-policy | supplement 0 |
 
 ### CeX local-first
 
-- Latest marketplace queries: 24
-- Live CeX API request rate: 41.7%
-- Cache hit rate: 58.3%
-- Current-catalog replay local hit rate: 85.0% (527/620)
+- Latest marketplace queries: 36
+- Live CeX API request rate: 19.4%
+- Cache hit rate: 80.6%
+- Current-catalog replay local hit rate: 84.7% (544/642)
 
 ### PriceCharting local coverage
 
@@ -25,11 +25,11 @@ Generated: 2026-12-30T01:49:29.466Z
 
 | Metric | Samples | P50 | P90 | Max |
 |---|---:|---:|---:|---:|
-| Fresh listing → first valuation attempt (latest run) | 11 | 0.04 h | 0.06 h | 3.04 h |
-| Queue → first valuation attempt (latest run) | 11 | 0.00 h | 0.01 h | 0.01 h |
-| First observation → safe reference (historical telemetry) | 658 | 1.04 h | 3.04 h | 986.03 h |
-| First observation → Watch+ (historical telemetry) | 402 | 1.04 h | 3.05 h | 1628.51 h |
-| First observation → notification (historical telemetry) | 29508 | 0.00 h | 0.00 h | 0.00 h |
+| Fresh listing → first valuation attempt (latest run) | 9 | 0.02 h | 5.97 h | 5.97 h |
+| Queue → first valuation attempt (latest run) | 12 | 0.00 h | 0.00 h | 0.00 h |
+| First observation → safe reference (historical telemetry) | 668 | 1.04 h | 3.04 h | 986.03 h |
+| First observation → Watch+ (historical telemetry) | 403 | 1.04 h | 3.05 h | 1628.51 h |
+| First observation → notification (historical telemetry) | 29506 | 0.00 h | 0.00 h | 0.00 h |
 | CeX detected event → alert | 0 | — | — | — |
 
 Tracked listing timelines: 30000.
