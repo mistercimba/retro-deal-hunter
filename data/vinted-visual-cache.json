@@ -1,6 +1,84 @@
 {
   "version": 1,
   "entries": {
+    "a163a7ebc043ce7daf93e7e3977a0b40b5171fce4059418fe4b5ac32cad00433": {
+      "createdAt": "2026-12-30T13:24:30.382Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tarzan Freeride",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "bc28e72916510bc2d2a53d982a10f5fa0ba9051426a967b8ce47b4ac71f26e73": {
+      "createdAt": "2026-12-30T13:24:21.198Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "AC Adapter for 3DS",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Battery Pack for 3DS",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "62c6ded30fde44ba9060bfedb30884bea49528e568c7c5af05fbfdd5ff051956": {
+      "createdAt": "2026-12-30T13:24:07.216Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Final Fantasy X-2",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "5cf9919d8ef403464c2517458da02095b4ec4b5ba1be5c7d50744d2284b86515": {
       "createdAt": "2026-12-30T12:24:43.820Z",
       "model": "gemini-3.5-flash-lite",
@@ -83785,85 +83863,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "04148677c4f26343d29806c44166a754489340912311b28d5cc267a04f6a413f": {
-      "createdAt": "2026-12-09T20:23:23.460Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "7cb7a78c34af7950ec63548c4ad15e11e5bf74b1079f11a9c2cd2ad4318efac3": {
-      "createdAt": "2026-12-09T20:23:21.752Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "NES Dust Sleeve",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "73a6e13e42fe530abbf82b5200ba0f0cedea64fcfab4c90d7a9c6b05849a7e67": {
-      "createdAt": "2026-12-09T19:23:42.968Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "packaging-only",
-          "label": "Zelda II The Adventure of Link NES Case",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-30T12:24:43.820Z"
+  "updatedAt": "2026-12-30T13:24:30.382Z"
 }
