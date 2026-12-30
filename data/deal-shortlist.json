@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T13:24:49.314Z",
-    "sourceGeneratedAt": "2026-12-30T13:24:48.548Z",
+    "generatedAt": "2026-12-30T14:24:38.088Z",
+    "sourceGeneratedAt": "2026-12-30T14:24:37.516Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 647,
+    "evaluatedCount": 648,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52758540611",
+      "runId": "52768724270",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -33,21 +33,21 @@
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
     {
       "source": "vinted",
-      "id": "11370613093",
-      "url": "https://www.vinted.pt/items/11370613093-luigis-mansion-2-nintendo-3ds",
-      "title": "Luigi’s Mansion 2 – Nintendo 3DS",
-      "platform": "3DS",
+      "id": "11371581834",
+      "url": "https://www.vinted.pt/items/11371581834-yoshis-island-super-mario-advance-3-game-boy-advance",
+      "title": "Yoshi’s Island – Super Mario Advance 3 – Game Boy Advance",
+      "platform": "GBA",
       "askPrice": 8,
-      "condition": "Loose",
+      "condition": "Unknown",
       "listingText": {
-        "completeness": "Loose",
+        "completeness": null,
         "authenticity": "unstated",
         "descriptionRead": true
       },
@@ -56,98 +56,41 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 20,
-        "cashEur": 7,
-        "voucherEur": 9
+        "sellEur": 22,
+        "cashEur": 9,
+        "voucherEur": 12
       },
-      "conservativeReferenceEur": 20,
+      "conservativeReferenceEur": 22,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4,
-      "absoluteSpreadEur": 12,
+      "askReferenceRatio": 0.3636,
+      "absoluteSpreadEur": 14,
       "score": 74,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 40% of the conservative reference (12.00 EUR spread).",
+        "Ask is 36.4% of the conservative reference (14.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
-      "warnings": [],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11370613093",
+        "key": "vinted:11371581834",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-30T13:24:48.548Z",
+        "notifiedAt": "2026-12-30T14:24:37.516Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
           "kind": "game",
           "specialHardware": false
         }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "alias",
-            "region-unverified"
-          ],
-          "matchedName": "Luigi's Mansion 2",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 10,
-              "dealTargetEur": 8,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:luigi-s-mansion-2-dark-moon",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "alias",
-              "region-unverified"
-            ],
-            "matchedName": "Luigi's Mansion 2",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 10,
-                "dealTargetEur": 8,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     },
     {

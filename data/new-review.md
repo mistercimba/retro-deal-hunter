@@ -1,32 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-30T13:23:25.829Z
+Generated: 2026-12-30T14:23:35.149Z
 Detail provider: direct-browser
-New candidates received: 233
+New candidates received: 267
 Carried from previous queue: 299
-Review queue considered: 532
-Uncached candidates before retention: 530
+Review queue considered: 566
+Uncached candidates before retention: 560
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 230 (0 stale + 230 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 260 (0 stale + 260 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader | 35.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader - Vends un lot de 2 jeux Nintendo GameCube en version japonaise (NTSC-J) : • Super Mario Sunshine (JAP) : co… | — | [Open on Vinted](https://www.vinted.pt/items/11251364395-lot-2-jeux-gamecube-japonais-super-mario-sunshine-complet-pikmin-2-cartes-e-reader) |
 
 ## Deferred
 
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 cartes mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux GameCube Japonais – Super Mario Sunshine (complet) & Pikmin 2 + cartes e-Reader — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan — remains in bounded persistent queue; detail budget exhausted for this run
@@ -141,6 +142,7 @@ No queued candidates have item details available yet.
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - GUN – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
+- Tom Clancy’s Splinter Cell – Nintendo GameCube – Complet avec Notice – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Die Hard Vendetta - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - présentoir Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -162,7 +164,6 @@ No queued candidates have item details available yet.
 - Les 4 fantastiques Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Tom Clancy’s Splinter Cell – Nintendo GameCube – Complet avec Notice – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -197,6 +198,7 @@ No queued candidates have item details available yet.
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Prince of Persia Les Deux Royaumes – Nintendo GameCube – Version Française — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clamcy’s splintercell gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom clancy’s ghost recon Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Naruto: Gekitou Ninja Taisen! 3 - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -252,7 +254,6 @@ No queued candidates have item details available yet.
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia Les Deux Royaumes – Nintendo GameCube – Version Française — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux nintendo gamecube Need For Speed Underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Mission Impossible Operation Surma *gamecube* — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -278,6 +279,9 @@ No queued candidates have item details available yet.
 - Puntos VIP F-Zero GX Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – Nintendo GameCube – Occasion — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Rayman 3 Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Harry Potter et la chambre des secrets Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- SoulCalibur II – Nintendo GameCube – Complet avec Notice – Version FR — remains in bounded persistent queue; detail budget exhausted for this run
 - X-Men Next Dimension - Nintendo GameCube - Complet avec Notice Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia Warrior Within - Nintendo GameCube - Complet Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Sims2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -295,13 +299,11 @@ No queued candidates have item details available yet.
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮Rayman 3 Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮Harry Potter et la chambre des secrets Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
-- SoulCalibur II – Nintendo GameCube – Complet avec Notice – Version FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - XIII – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Final Fantasy Crystal Chronicles – Nintendo GameCube – Complet – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Livre mode d'emploi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
@@ -310,7 +312,6 @@ No queued candidates have item details available yet.
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Final Fantasy Crystal Chronicles – Nintendo GameCube – Complet – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,16 +320,17 @@ No queued candidates have item details available yet.
 - Nintendo GameCube, super Mario Sunshine — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pokemon Colosseum + Pokemon Box Ruby Sapphire GameCube Pal Hol — remains in bounded persistent queue; detail budget exhausted for this run
+- Conflict storm desert 2 mauvais CD PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Eyetoy 3 Play - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Eyetoy Play - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Trucks - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - ATV fury offroad 2 - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- 2 cartes mémoires pour Nintendo gamecube — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- Accessoires violet Nintendo 3ds — Obvious non-game/accessory/packaging listing
-- Nunchuk Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo ds — Obvious non-game/accessory/packaging listing
+- Accessoires Wii — Obvious non-game/accessory/packaging listing
+- Wiimote Plus noire + Nunchuk noir + housse + dragonne – Wii / Wii U — Obvious non-game/accessory/packaging listing
+- Custodia Pokemon Nintendo Ds — Obvious non-game/accessory/packaging listing
