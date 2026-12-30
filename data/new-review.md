@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-29T23:23:18.175Z
+Generated: 2026-12-30T07:23:25.689Z
 Detail provider: direct-browser
-New candidates received: 142
+New candidates received: 226
 Carried from previous queue: 299
-Review queue considered: 441
-Uncached candidates before retention: 439
+Review queue considered: 525
+Uncached candidates before retention: 524
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 139 (0 stale + 139 over capacity)
+Evicted by queue retention: 224 (0 stale + 224 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot de 3 connecteurs / ports manette pour Nintendo GameCube | 5.00 EUR | — | GameCube explicit/inferred in search listing | Lot de 3 connecteurs / ports manette pour Nintendo GameCube - Vend lot de 3 connecteurs / ports de manette de remplacement pour console Nintendo GameCube (NGC). Idéal pour la réparation ou la remise … | — | [Open on Vinted](https://www.vinted.pt/items/11354260523-lot-de-3-connecteurs-ports-manette-pour-nintendo-gamecube) |
+| GameCube | Lot FIFA - Nintendo GameCube | 7.00 EUR | — | GameCube explicit/inferred in search listing | Lot FIFA - Nintendo GameCube - 🎮 Jeux pour Nintendo Gamecube 🎮 Fonctionne parfaitement 💿💿💿 en bon état N’hésitez pas regarder mon dressing pour faire un lot 😉 📦 envoi rapide et soigné 📍 remis… | — | [Open on Vinted](https://www.vinted.pt/items/11356651533-lot-fifa-nintendo-gamecube) |
 
 ## Deferred
 
-- Lot FIFA GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Game cube japonais — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes mémoire Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -311,6 +310,7 @@ Terminal detail failures evicted: 0
 - Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
 - Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - XIII – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Livre mode d'emploi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -318,15 +318,14 @@ Terminal detail failures evicted: 0
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Livre mode d'emploi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Final Fantasy Crystal Chronicles – Nintendo GameCube – Complet – FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed Underground sur Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 30 Jeux Vidéo PS3 PS4 Xbox 360 GameCube PC — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇪🇸 Caja y Manual Need for Speed Carbono PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Star Fox Adventures (USA) · GameCube · Boîte seule — Obvious non-game/accessory/packaging listing
-- Suporte Vertical Oficial Sony PS2 Slim (SCPH-70110 — Obvious non-game/accessory/packaging listing
+- Lot 3 Accessoires Zelda Nintendo Switch — Obvious non-game/accessory/packaging listing
