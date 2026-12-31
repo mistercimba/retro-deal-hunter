@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T13:24:57.436Z",
-    "sourceGeneratedAt": "2026-12-31T13:24:56.384Z",
+    "generatedAt": "2026-12-31T14:24:12.070Z",
+    "sourceGeneratedAt": "2026-12-31T14:24:11.248Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 691,
+    "evaluatedCount": 698,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "52972007694",
+      "runId": "52980659663",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 2,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,11 +40,11 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11382733144",
-      "url": "https://www.vinted.pt/items/11382733144-super-mario-bros-nintendo-nes",
-      "title": "Super Mario bros Nintendo nes",
-      "platform": "NES",
-      "askPrice": 15,
+      "id": "11383690498",
+      "url": "https://www.vinted.pt/items/11383690498-tetris-nintendo-gameboy",
+      "title": "Tetris Nintendo Gameboy",
+      "platform": "Game Boy",
+      "askPrice": 7.5,
       "condition": "Unknown",
       "listingText": {
         "completeness": null,
@@ -56,18 +56,18 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 30,
-        "cashEur": 13,
-        "voucherEur": 17
+        "sellEur": 18,
+        "cashEur": 4,
+        "voucherEur": 6
       },
-      "conservativeReferenceEur": 30,
+      "conservativeReferenceEur": 18,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 15,
+      "askReferenceRatio": 0.4167,
+      "absoluteSpreadEur": 10.5,
       "score": 60,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 50% of the conservative reference (15.00 EUR spread).",
+        "Ask is 41.7% of the conservative reference (10.50 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -77,67 +77,13 @@
       ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11382733144",
+        "key": "vinted:11383690498",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-12-31T13:24:56.384Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11383170493",
-      "url": "https://www.vinted.pt/items/11383170493-jeu-nes-super-mario-bros",
-      "title": "Jeu NES Super Mario Bros",
-      "platform": "NES",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 30,
-        "cashEur": 13,
-        "voucherEur": 17
-      },
-      "conservativeReferenceEur": 30,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 15,
-      "score": 60,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 50% of the conservative reference (15.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11383170493",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-31T13:24:56.384Z",
+        "notifiedAt": "2026-12-31T14:24:11.248Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -558,6 +504,59 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T12:21:24.515Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11271953734",
+      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
+      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11271953734",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-20T12:21:24.152Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

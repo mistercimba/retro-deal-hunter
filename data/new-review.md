@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T13:23:23.953Z
+Generated: 2026-12-31T14:23:20.423Z
 Detail provider: direct-browser
-New candidates received: 152
+New candidates received: 168
 Carried from previous queue: 299
-Review queue considered: 451
-Uncached candidates before retention: 445
+Review queue considered: 467
+Uncached candidates before retention: 466
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 145 (0 stale + 145 over capacity)
+Evicted by queue retention: 166 (0 stale + 166 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 2003 Gamecube | 2.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2003 Gamecube - Bon état, légères rayures sur le disque (voir photos) | — | [Open on Vinted](https://www.vinted.pt/items/11319428151-fifa-2003-gamecube) |
+| GameCube | FIFA Football 2005 Nintendo GameCube | 2.00 EUR | — | GameCube explicit/inferred in search listing | FIFA Football 2005 Nintendo GameCube - Werkt naar behoren | — | [Open on Vinted](https://www.vinted.pt/items/11295689205-fifa-football-2005-nintendo-gamecube) |
 
 ## Deferred
 
-- FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa 2006 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo GameCube - — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,12 +324,8 @@ Terminal detail failures evicted: 0
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby-Doo Le livre Des ténèbres Nintendo GameCube (GC) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube game boy player — remains in bounded persistent queue; detail budget exhausted for this run
+- CD Game Boy Player - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 2 Manettes officielle super famicom Nintendo snes (10) — Obvious non-game/accessory/packaging listing
-- Lot 2 Manettes officielles super famicom Nintendo snes très bon etat (9) — Obvious non-game/accessory/packaging listing
-- Support pokemon pour Nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch lite — Obvious non-game/accessory/packaging listing
-- 2 nunchuk wii — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch tema zelda — Obvious non-game/accessory/packaging listing
+- Custodia originale Nintendo NES – Porta cartucce — Obvious non-game/accessory/packaging listing
