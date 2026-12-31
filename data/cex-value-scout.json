@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T21:49:40.106Z",
+    "generatedAt": "2026-12-31T01:45:08.162Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5099,
+    "cexInStockCount": 5097,
     "cexReferenceCatalogCount": 16538,
     "cexCategoryStats": [
       {
@@ -346,28 +346,55 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-30T21:49:40.106Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-31T01:45:08.162Z",
     "cexLocalCatalogGameCount": 16538,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-30T21:44:53.201Z",
+      "previousGeneratedAt": "2026-12-30T21:49:40.106Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 2,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 23,
+      "changedProductCount": 23,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5060125481998",
+        "Switch|3701529506703"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "3DS|0045496524326",
+        "3DS|3307212811347",
+        "PS2|3307210165626",
+        "PS2|4012927123560",
+        "PS2|5030930031671",
+        "PS2|5030944040089",
+        "PS2|5030944049419",
+        "PS2|5060004765614",
+        "PS2|5060125481998",
+        "PS2|5060138435841",
+        "PS2|71171960354",
+        "PS2|711719637561",
+        "Switch|045496429065",
+        "Switch|3701529506703",
+        "Switch|3760156484433",
+        "Switch|5026555071116",
+        "Switch|5030917269806",
+        "Switch|5030930124052",
+        "Switch|5030949124289",
+        "Switch|5035223125129",
+        "Switch|5035228123465",
+        "Switch|5055277054305",
+        "Switch|5060528033466"
+      ]
     },
-    "pricechartingLookups": 5099,
+    "pricechartingLookups": 5097,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3795,
-    "pricechartingLocalMatchCount": 3820,
+    "pricechartingUsableCount": 3793,
+    "pricechartingLocalMatchCount": 3818,
     "pricechartingLocalMissCount": 1279,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
@@ -376,7 +403,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.94366,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-30T21:45:53.063Z",
+    "fxFetchedAt": "2026-12-31T01:41:16.812Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +411,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 677,
+      "observationCount": 678,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -393,11 +420,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-30T21:21:21.608Z",
-        "2026-12-30T21:21:23.134Z"
+        "2026-12-30T23:21:26.046Z",
+        "2026-12-30T23:21:27.915Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-30T20:27:51.605Z"
+        "2026-12-30T23:27:11.795Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
