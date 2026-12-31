@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T11:23:36.059Z
+Generated: 2026-12-31T12:23:59.695Z
 Detail provider: direct-browser
-New candidates received: 210
+New candidates received: 260
 Carried from previous queue: 299
-Review queue considered: 509
-Uncached candidates before retention: 507
+Review queue considered: 559
+Uncached candidates before retention: 558
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 207 (0 stale + 207 over capacity)
+Evicted by queue retention: 258 (0 stale + 258 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 2005 - Jeu Game Cube | 2.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2005 - Jeu Game Cube - En bon état général. Envoi soigné | — | [Open on Vinted](https://www.vinted.pt/items/11356033513-fifa-2005-jeu-game-cube) |
+| GameCube | Jeu Nintendo GameCube : FIFA Football 2005 | 2.00 EUR | — | GameCube explicit/inferred in search listing | Jeu Nintendo GameCube : FIFA Football 2005 - Jeu original Nintendo GameCube FIFA Football 2005 en bon état (compatible également sur les premières consoles Nintendo Wii). Disque propre et fonctionnel… | — | [Open on Vinted](https://www.vinted.pt/items/11341381320-jeu-nintendo-gamecube-fifa-football-2005) |
 
 ## Deferred
 
-- Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -196,6 +195,7 @@ Terminal detail failures evicted: 0
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇫🇷 Prince of Persia warrior within Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Mission Impossible Operation Surma *gamecube* — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux nintendo gamecube Need For Speed Underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia Les Deux Royaumes – Nintendo GameCube – Version Française — remains in bounded persistent queue; detail budget exhausted for this run
@@ -254,7 +254,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 Prince of Persia warrior within Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident evil 4 gamecube disc 1 loose — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de voiture, GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Naruto game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -282,6 +281,7 @@ Terminal detail failures evicted: 0
 - Puntos VIP F-Zero GX Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – Nintendo GameCube – Occasion — remains in bounded persistent queue; detail budget exhausted for this run
 - Need for Speed: Hot Pursuit 2 – Nintendo GameCube (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇫🇷 Harvest moon a wonderful life Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Rayman 3 Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Harry Potter et la chambre des secrets Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - SoulCalibur II – Nintendo GameCube – Complet avec Notice – Version FR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -302,7 +302,6 @@ Terminal detail failures evicted: 0
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 Harvest moon a wonderful life Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - [Jeux vidéo] Need For Speed Most Wanted (GameCube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,8 @@ Terminal detail failures evicted: 0
 - Kit de protection pour Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby-Doo Le livre Des ténèbres Nintendo GameCube (GC) — remains in bounded persistent queue; detail budget exhausted for this run
+- Pes 2008 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Support portable One Piece Konix pour Switch — Obvious non-game/accessory/packaging listing
-- Accessoires pour Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch 2 — Obvious non-game/accessory/packaging listing
