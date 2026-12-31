@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T22:23:44.821Z",
-    "sourceGeneratedAt": "2026-12-31T22:23:44.125Z",
+    "generatedAt": "2026-12-31T23:23:24.262Z",
+    "sourceGeneratedAt": "2026-12-31T23:23:23.246Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,32 +12,140 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 730,
+    "evaluatedCount": 721,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "53047590351",
+      "runId": "53054605507",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 2,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11119089933",
+      "url": "https://www.vinted.pt/items/11119089933-super-mario-64-nintendo-64n64-pal-eur",
+      "title": "Super mario 64 - nintendo 64/N64 PAL EUR",
+      "platform": "N64",
+      "askPrice": 12,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 28,
+        "cashEur": 12,
+        "voucherEur": 16
+      },
+      "conservativeReferenceEur": 28,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4286,
+      "absoluteSpreadEur": 16,
+      "score": 70,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 42.9% of the conservative reference (16.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11119089933",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-31T23:23:23.246Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11388026101",
+      "url": "https://www.vinted.pt/items/11388026101-mario-vs-donkey-kong-nintendo-gba",
+      "title": "Mario vs. Donkey Kong - Nintendo GBA",
+      "platform": "GBA",
+      "askPrice": 9,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 22,
+        "cashEur": 9,
+        "voucherEur": 12
+      },
+      "conservativeReferenceEur": 22,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4091,
+      "absoluteSpreadEur": 13,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 40.9% of the conservative reference (13.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11388026101",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-31T23:23:23.246Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "olx",
       "id": "IDJfyML",
@@ -456,168 +564,6 @@
           "kind": "game",
           "specialHardware": false
         }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11271953734",
-      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
-      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
-      "platform": "GBA",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 52,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1921,
-      "absoluteSpreadEur": 42.01,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11271953734",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-20T12:21:24.152Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11330114697",
-      "url": "https://www.vinted.pt/items/11330114697-kirby-planet-robobot-nintendo-3ds",
-      "title": "Kirby Planet Robobot Nintendo 3ds",
-      "platform": "3DS",
-      "askPrice": 8,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 34.26
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 15,
-        "voucherEur": 21
-      },
-      "conservativeReferenceEur": 34.26,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2335,
-      "absoluteSpreadEur": 26.26,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 23.4% of the conservative reference (26.26 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11330114697",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T12:25:27.809Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:kirby-planet-robobot",
-          "priority": "P2",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "region-unverified"
-          ],
-          "matchedName": "Kirby: Planet Robobot",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 34,
-              "dealTargetEur": 27,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:kirby-planet-robobot",
-            "priority": "P2",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "region-unverified"
-            ],
-            "matchedName": "Kirby: Planet Robobot",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 34,
-                "dealTargetEur": 27,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     }
   ]

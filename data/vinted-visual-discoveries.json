@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T22:23:18.262Z",
-    "sourceReviewGeneratedAt": "2026-12-31T22:22:38.433Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T22:21:35.128Z",
+    "generatedAt": "2026-12-31T23:23:07.258Z",
+    "sourceReviewGeneratedAt": "2026-12-31T23:22:36.196Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T23:21:20.401Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 7,
-    "visualInputCount": 8,
+    "freshCandidateInputCount": 4,
+    "visualInputCount": 5,
     "enabled": true,
-    "eligibleCount": 8,
-    "selectedCount": 6,
+    "eligibleCount": 5,
+    "selectedCount": 5,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 5,
+      "gamecube": 1,
+      "ps1-ps2": 0,
+      "bundle": 4,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 1,
-      "bundle": 3,
+      "gamecube": 1,
+      "ps1-ps2": 0,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 2,
+      "bundle": 0,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 2,
+    "deferredByBudget": 0,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,7 +57,7 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -72,32 +72,34 @@
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
-      "listingCalls": 6,
+      "listingCalls": 5,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11322460120",
-      "title": "Jeu GameCube NBA Live 2004",
+      "listingId": "11312932993",
+      "title": "FIFA 2004 Gamecube",
       "price": "3.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11322460120-jeu-gamecube-nba-live-2004",
+      "url": "https://www.vinted.pt/items/11312932993-fifa-2004-gamecube",
       "components": [
         {
-          "label": "NBA Live 2004",
+          "label": "FIFA Football 2004",
           "type": "game",
           "platform": "GameCube",
-          "edition": null,
+          "edition": "Le Choix des Joueurs",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            1
+            1,
+            2,
+            3
           ]
         }
       ],
@@ -107,8 +109,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "NBA Live 2004",
+            "title": "FIFA Football 2004",
             "platform": "GameCube",
+            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -117,16 +120,20 @@
             "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              1
+              1,
+              2,
+              3
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
@@ -153,35 +160,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "54fc3fd9f70e3987da7d7a3befb5abde3df622eddb32d6e75f7d0caebb32449d"
+      "visualInputFingerprint": "6e278ee4ba9bc267d8828513f565e2367a720dfd139c27e241476ad15c9eeaae"
     },
     {
       "source": "vinted",
-      "listingId": "11387637122",
-      "title": "Lot accessoires Nintendo Switch, dock officiel, hdmi, grip, sangles",
-      "price": "35.00",
+      "listingId": "11388049857",
+      "title": "Lot jeux game boy Pokémon japonais",
+      "price": "59.99",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11387637122-lot-accessoires-nintendo-switch-dock-officiel-hdmi-grip-sangles",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11388049857-lot-jeux-game-boy-pokemon-japonais",
       "components": [
         {
-          "label": "HDMI Cable",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Pokémon Gold Version (Japanese)",
+          "type": "game",
+          "platform": "Game Boy",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Dock",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -189,11 +184,11 @@
           ]
         },
         {
-          "label": "Nintendo Switch Joy-Con Grip",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Pokémon Red Version (Japanese)",
+          "type": "game",
+          "platform": "Game Boy",
           "edition": null,
-          "region": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -201,12 +196,24 @@
           ]
         },
         {
-          "label": "Nintendo Switch Joy-Con Straps",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Pokémon Silver Version (Japanese)",
+          "type": "game",
+          "platform": "Game Boy",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Yellow Version (Japanese)",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -219,22 +226,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "HDMI Cable",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Dock",
-            "platform": "Switch",
+            "title": "Pokémon Gold Version (Japanese)",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -247,8 +240,8 @@
             ]
           },
           {
-            "title": "Nintendo Switch Joy-Con Grip",
-            "platform": "Switch",
+            "title": "Pokémon Red Version (Japanese)",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -261,14 +254,28 @@
             ]
           },
           {
-            "title": "Nintendo Switch Joy-Con Straps",
-            "platform": "Switch",
+            "title": "Pokémon Silver Version (Japanese)",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Yellow Version (Japanese)",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -282,13 +289,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 59.99,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.75,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1143
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -297,399 +304,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "9adf08c6b345cdb8dee6a62bb1f2f970c01d9128f2dbb597e0f3ee43269c646f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11387759041",
-      "title": "Pack Nintendo Switch: Funda y 4 Juegos",
-      "price": "80.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11387759041-pack-nintendo-switch-funda-y-4-juegos",
-      "components": [
-        {
-          "label": "Nintendo Switch Carrying Case",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Agricultural Simulator",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball Xenoverse 2",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Hunting Simulator",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Minecraft",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Switch Carrying Case",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Agricultural Simulator",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball Xenoverse 2",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Hunting Simulator",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Minecraft",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 80,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 16,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0625
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8d642892411a1a43d7b4b24585b605be0f555f8c9b2cb75477781acd120d57ac"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11387842842",
-      "title": "Lote gamecube",
-      "price": "95.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11387842842-lote-gamecube",
-      "components": [
-        {
-          "label": "Enter the Matrix",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Los Increibles",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Madagascar",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spider-Man",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spyro: A Hero's Tail",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Splinter Cell",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Enter the Matrix",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Los Increibles",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Madagascar",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spider-Man",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spyro: A Hero's Tail",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 95,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15.83,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0632
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 95,
+            "listingWideAskingPrice": 59.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -697,123 +312,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4ec389c2aab367d98501402d5c0d4104e1f19e921ac04264615a0277d585521e"
+      "visualInputFingerprint": "ab47022d51e9d46d182554c01b88718f610fdd30b90cb65bb8af7a6810c11e3c"
     },
     {
       "source": "vinted",
-      "listingId": "11387725619",
-      "title": "Lot 2 Jeux Nintendo Switch – Super Smash Bros. Ultimate + Zelda Skyward Sword HD",
-      "price": "99.99",
+      "listingId": "11303912592",
+      "title": "Console Nintendo game boy rouge",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11387725619-lot-2-jeux-nintendo-switch-super-smash-bros-ultimate-zelda-skyward-sword-hd",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11303912592-console-nintendo-game-boy-rouge",
       "components": [
         {
-          "label": "The Legend of Zelda: Skyward Sword HD",
-          "type": "game",
-          "platform": "Switch",
+          "label": "Nintendo Game Boy",
+          "type": "console",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Smash Bros. Ultimate",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Skyward Sword HD",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Smash Bros. Ultimate",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 99.99,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 49.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 99.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dd4e018b9a34c0ca5dd49f03a78fd2af6f1b7c91e2c999dd7e0ae1a0dd2c3cc6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11387839456",
-      "title": "Starsky hutch ps2",
-      "price": "8.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11387839456-starsky-hutch-ps2",
-      "components": [
-        {
-          "label": "Starsky & Hutch",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -827,8 +342,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Starsky & Hutch",
-            "platform": "PS2",
+            "title": "Nintendo Game Boy",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -852,13 +367,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -867,7 +382,173 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2860d61e96c9d7d201052d436368c129789c67596dee0bf596ad2ffe3e23c4d5"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11388122463",
+      "title": "Nintendo Switch avec 2 jeux, carte SD 128 Go et accessoires",
+      "price": "210.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11388122463-nintendo-switch-avec-2-jeux-carte-sd-128-go-et-accessoires",
+      "components": [
+        {
+          "label": "Nintendo Switch Console Box",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Switch Console Box",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 210,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 210,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0048
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 210,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e4211f37025d027f2bd52a0d743823f816978446edf1a74a7acdaca044f5395b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "8044551284",
+      "title": "Winter Olympics Lillehammer 94 Sega Master System Game - Pal Cib",
+      "price": "19.99",
+      "currency": "EUR",
+      "platform": "Master System",
+      "url": "https://www.vinted.pt/items/8044551284",
+      "components": [
+        {
+          "label": "Winter Olympics: Lillehammer 94",
+          "type": "game",
+          "platform": "Master System",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Winter Olympics: Lillehammer 94",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 19.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 19.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 19.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -875,7 +556,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a3c97de99f1d792457ca52f4718a5fa5b1cb0507c36f87a40c8500a1429076fb"
+      "visualInputFingerprint": "8c5cd37eac30d9ef142e84e4f9dcb43a3ccc62793cec6f76dddd0c88ca0f1219"
     }
   ]
 }
