@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T05:49:43.671Z",
+    "generatedAt": "2026-12-31T09:45:02.827Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5097,
+    "cexInStockCount": 5096,
     "cexReferenceCatalogCount": 16538,
     "cexCategoryStats": [
       {
@@ -346,29 +346,33 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-31T05:49:43.671Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-31T09:45:02.827Z",
     "cexLocalCatalogGameCount": 16538,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-31T05:45:02.455Z",
+      "previousGeneratedAt": "2026-12-31T05:49:43.671Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 1,
+      "changedProductCount": 1,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5030942049190"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "PS2|5030942049190"
+      ]
     },
-    "pricechartingLookups": 5097,
+    "pricechartingLookups": 5096,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3793,
     "pricechartingLocalMatchCount": 3818,
-    "pricechartingLocalMissCount": 1279,
+    "pricechartingLocalMissCount": 1278,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,7 +380,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.94366,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-31T05:45:54.194Z",
+    "fxFetchedAt": "2026-12-31T09:41:05.888Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +388,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 654,
+      "observationCount": 512,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -393,11 +397,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-30T23:21:26.046Z",
-        "2026-12-30T23:21:27.915Z"
+        "2026-12-31T09:21:35.484Z",
+        "2026-12-31T09:21:37.427Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-31T05:23:57.921Z"
+        "2026-12-31T08:28:23.068Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -8568,11 +8572,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
@@ -9390,6 +9389,11 @@
     {
       "boxId": "4260650746390",
       "boxName": "Bud Spencer & Terence Hill: Slaps and Beans 2",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4260650745676",
+      "boxName": "Ninja JaJaMaru: The Great Yokai Battle + Hell",
       "platform": "Switch"
     }
   ],
