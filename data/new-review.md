@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T19:22:50.452Z
+Generated: 2026-12-31T20:22:38.263Z
 Detail provider: direct-browser
-New candidates received: 80
+New candidates received: 70
 Carried from previous queue: 299
-Review queue considered: 379
-Uncached candidates before retention: 378
+Review queue considered: 369
+Uncached candidates before retention: 368
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 78 (0 stale + 78 over capacity)
+Evicted by queue retention: 68 (0 stale + 68 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Manette game cube non officiel | 3.00 EUR | — | GameCube explicit/inferred in search listing | Manette game cube non officiel - Manette d’occasion snap Jamais testé | — | [Open on Vinted](https://www.vinted.pt/items/11335858954-manette-game-cube-non-officiel) |
+| GameCube | Charlie's angels - Gamecube | 3.00 EUR | — | GameCube explicit/inferred in search listing | Charlie's angels - Gamecube - Jeu Charlie's Angels sur GameCube Bon état général | — | [Open on Vinted](https://www.vinted.pt/items/11324835534-charlies-angels-gamecube) |
 
 ## Deferred
 
-- Charlie's angels - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube FIFA 2004 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube NBA Live 2004 — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2004 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,8 @@ Terminal detail failures evicted: 0
 - Lote gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pack Complet (Prêt à jouer) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube game boy player — remains in bounded persistent queue; detail budget exhausted for this run
+- Correa original negra para mando Joy-Con de Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- nunchuk blanc - Wii u — Obvious non-game/accessory/packaging listing
+- Custodia Rigida da Viaggio Nintendo Switch / OLED – Pokémon — Obvious non-game/accessory/packaging listing
