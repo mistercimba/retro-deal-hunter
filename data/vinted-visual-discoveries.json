@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T20:23:17.600Z",
-    "sourceReviewGeneratedAt": "2026-12-31T20:22:38.263Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T20:21:30.475Z",
+    "generatedAt": "2026-12-31T21:23:37.482Z",
+    "sourceReviewGeneratedAt": "2026-12-31T21:22:58.953Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T21:21:43.411Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 5,
-    "visualInputCount": 6,
+    "freshCandidateInputCount": 8,
+    "visualInputCount": 9,
     "enabled": true,
-    "eligibleCount": 6,
+    "eligibleCount": 9,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
@@ -17,7 +17,7 @@
       "zelda-other": 0,
       "gamecube": 1,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 8,
       "other": 0
     },
     "selectedByBucket": {
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 0,
+      "bundle": 3,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 0,
+    "deferredByBudget": 3,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,21 +75,21 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11324835534",
-      "title": "Charlie's angels - Gamecube",
+      "listingId": "11322481165",
+      "title": "Jeu GameCube FIFA 2004",
       "price": "3.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11324835534-charlies-angels-gamecube",
+      "url": "https://www.vinted.pt/items/11322481165-jeu-gamecube-fifa-2004",
       "components": [
         {
-          "label": "Charlie's Angels: Les Anges se Dechainent",
+          "label": "FIFA Football 2004",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -107,7 +107,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Charlie's Angels: Les Anges se Dechainent",
+            "title": "FIFA Football 2004",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -153,21 +153,33 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dc11a710a621d0520c9c19e7b95ef32e374fa1c718c01d604d0d85c75e0c8e5d"
+      "visualInputFingerprint": "9117d06710575c6e25b69c4755f8f81253a6a794aeb85333e3cf408bf677c478"
     },
     {
       "source": "vinted",
-      "listingId": "11386809997",
-      "title": "Nintendo Switch V2 Blu/Rossa | Bundle Completo con Accessori",
-      "price": "164.99",
+      "listingId": "11387333203",
+      "title": "Conjunto de acessórios Wii",
+      "price": "23.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11386809997-nintendo-switch-v2-blurossa-bundle-completo-con-accessori",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11387333203-conjunto-de-acessorios-wii",
       "components": [
         {
-          "label": "Nintendo Switch Carrying Case",
+          "label": "Wii Light Gun",
           "type": "accessory",
-          "platform": "Switch",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sports Attachments Set",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -177,7 +189,240 @@
           ]
         },
         {
-          "label": "Nintendo Switch Dock",
+          "label": "Wii Steering Wheel",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Light Gun",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports Attachments Set",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Steering Wheel",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 23,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1304
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 23,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "25093c7c91e35ba6d6baad5280001ef73890b6a3a70400e74e86c11478399d33"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11387195535",
+      "title": "Lot jeux Nintendo game boy advance Mario",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11387195535-lot-jeux-nintendo-game-boy-advance-mario",
+      "components": [
+        {
+          "label": "Thrustmaster Car Energy Pack",
+          "type": "accessory",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart: Super Circuit",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Advance 4: Super Mario Bros. 3",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Thrustmaster Car Energy Pack",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart: Super Circuit",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Advance 4: Super Mario Bros. 3",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.12
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d8ca9d71a804963eddfcf1c70ae795f2183099b38f3144bcb1c3c6c5e0493b90"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11387337526",
+      "title": "Nintendo Switch Bundle",
+      "price": "160.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11387337526-nintendo-switch-bundle",
+      "components": [
+        {
+          "label": "Nintendo Switch Dock and Power Supply",
           "type": "accessory",
           "platform": "Switch",
           "edition": null,
@@ -199,6 +444,66 @@
           "sourceImageIndexes": [
             0
           ]
+        },
+        {
+          "label": "Just Dance 2020",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Minecraft",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Minecraft Dungeons Hero Edition",
+          "type": "game",
+          "platform": "Switch",
+          "edition": "Hero Edition",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Mystery Dungeon: Rescue Team DX",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Splatoon 2",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
       "risks": [],
@@ -207,21 +512,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Switch Carrying Case",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Dock",
+            "title": "Nintendo Switch Dock and Power Supply",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -247,311 +538,9 @@
             "sourceImageIndexes": [
               0
             ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 164.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 55,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 164.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "11b323ab2f5811919790cc0d70578f1863be41e5b80c68f6b4ef6a4ce1f7586c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11386871221",
-      "title": "Lot nintendo 64 + jeux",
-      "price": "350.00",
-      "currency": "EUR",
-      "platform": "N64",
-      "url": "https://www.vinted.pt/items/11386871221-lot-nintendo-64-jeux",
-      "components": [
-        {
-          "label": "Nintendo 64 Controller",
-          "type": "accessory",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo 64 Console",
-          "type": "console",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo 64 Controller",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           },
           {
-            "title": "Nintendo 64 Console",
-            "platform": "N64",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 350,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 175,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0057
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 350,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "36f3271a37bf077fa47f8c7c2a08037a71bc5ddb1a027195da25db6b740c4d34"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11386939075",
-      "title": "Nintendo Switch spellen te koop – 12 games",
-      "price": "455.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11386939075-nintendo-switch-spellen-te-koop-12-games",
-      "components": [
-        {
-          "label": "Animal Crossing: New Horizons",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Captain Toad: Treasure Tracker",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Luigi's Mansion 3",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Super Mario Bros. U Deluxe",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Sports",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Paper Mario: The Thousand-Year Door",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Splatoon 2",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 3D All-Stars",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 3D Land",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 3D World + Bowser's Fury",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Maker 2",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Party",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Animal Crossing: New Horizons",
+            "title": "Just Dance 2020",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -565,7 +554,7 @@
             ]
           },
           {
-            "title": "Captain Toad: Treasure Tracker",
+            "title": "Minecraft",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -579,8 +568,9 @@
             ]
           },
           {
-            "title": "Luigi's Mansion 3",
+            "title": "Minecraft Dungeons Hero Edition",
             "platform": "Switch",
+            "edition": "Hero Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -593,35 +583,7 @@
             ]
           },
           {
-            "title": "New Super Mario Bros. U Deluxe",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Sports",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Paper Mario: The Thousand-Year Door",
+            "title": "Pokémon Mystery Dungeon: Rescue Team DX",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -647,9 +609,134 @@
             "sourceImageIndexes": [
               0
             ]
+          }
+        ],
+        "parsedComponentCount": 7,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 160,
+        "signals": {
+          "totalUnits": 7,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.86,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0437
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 160,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4bbbfd14a9095d17f553a7bebbff6fcfd27e4035c9fdff639abfbf9248f9e609"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11387269728",
+      "title": "Lot Nintendo Switch avec 4 Joy-Con, dock, câbles et 3 jeux",
+      "price": "250.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11387269728-lot-nintendo-switch-avec-4-joy-con-dock-cables-et-3-jeux",
+      "components": [
+        {
+          "label": "Joy-Con Controllers",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Dock",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Console",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: Breath of the Wild",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart 8 Deluxe",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokemon Legends: Arceus",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
           {
-            "title": "Super Mario 3D All-Stars",
+            "title": "Joy-Con Controllers",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -663,21 +750,7 @@
             ]
           },
           {
-            "title": "Super Mario 3D Land",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario 3D World + Bowser's Fury",
+            "title": "Nintendo Switch Dock",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -691,7 +764,7 @@
             ]
           },
           {
-            "title": "Super Mario Maker 2",
+            "title": "Nintendo Switch Console",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -705,7 +778,35 @@
             ]
           },
           {
-            "title": "Super Mario Party",
+            "title": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart 8 Deluxe",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokemon Legends: Arceus",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -719,20 +820,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 12,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 455,
+        "effectiveListingPrice": 250,
         "signals": {
-          "totalUnits": 12,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 37.92,
+          "bundleUnitPrice": 41.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0264
+          "identifiedValueDensity": 0.024
         },
         "evidence": {
           "positive": {
@@ -741,7 +842,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 455,
+            "listingWideAskingPrice": 250,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -754,21 +855,45 @@
         "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "90729d8ffbc8688b79154e96ff36f530050b187269cbb21dc0bbddb7d368b252"
+      "visualInputFingerprint": "2d6f91d39e7e2bc94973c21c937c5e8e1359e2d9bc0e152c88c0d9d08cb884ed"
     },
     {
       "source": "vinted",
-      "listingId": "11386945109",
-      "title": "Lot de quatre jeux Sega Master System",
-      "price": "90.00",
+      "listingId": "11387323051",
+      "title": "Lot Nintendo Switch complet + 2 docks + 11 jeux + 2 housses + 4 dragonnes",
+      "price": "350.00",
       "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/11386945109-lot-de-quatre-jeux-sega-master-system",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11387323051-lot-nintendo-switch-complet-2-docks-11-jeux-2-housses-4-dragonnes",
       "components": [
         {
-          "label": "Asterix",
+          "label": "Nintendo Switch Dock",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Console",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Animal Crossing: New Horizons",
           "type": "game",
-          "platform": "Master System",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -778,9 +903,9 @@
           ]
         },
         {
-          "label": "Ayrton Senna's Super Monaco GP II",
+          "label": "Mario Kart 8 Deluxe",
           "type": "game",
-          "platform": "Master System",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -790,21 +915,9 @@
           ]
         },
         {
-          "label": "Land of Illusion Starring Mickey Mouse",
+          "label": "Super Mario Party",
           "type": "game",
-          "platform": "Master System",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Le Roi Lion",
-          "type": "game",
-          "platform": "Master System",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -820,8 +933,36 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Asterix",
-            "platform": null,
+            "title": "Nintendo Switch Dock",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Console",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Animal Crossing: New Horizons",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -834,8 +975,8 @@
             ]
           },
           {
-            "title": "Ayrton Senna's Super Monaco GP II",
-            "platform": null,
+            "title": "Mario Kart 8 Deluxe",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -848,22 +989,8 @@
             ]
           },
           {
-            "title": "Land of Illusion Starring Mickey Mouse",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Le Roi Lion",
-            "platform": null,
+            "title": "Super Mario Party",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -876,20 +1003,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 350,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 22.5,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0444
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -898,15 +1025,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 350,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "abc94702a7bfbd361064350013fffdf933e17469869be04662ae5bdf8a84ed8a"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "cc9a35f4bcbe29055c5441bdca0f4b5b474f3751abc93454d8a1f156e0d6db89"
     }
   ]
 }
