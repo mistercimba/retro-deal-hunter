@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "ccfb4e15b9d8d34d7106331b8c2b95c4689a4fcff70a6cc66a330022d330b7db": {
+      "createdAt": "2026-12-31T08:35:07.070Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Bakugan Battle Brawlers",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Gumball 3000",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "1464e93b886f07abbc8370429f0fc615505f2c448fc6acafb36859f124cacaf6": {
       "createdAt": "2026-12-31T05:31:38.591Z",
       "model": "gemini-3.5-flash-lite",
@@ -114378,12 +114414,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "4507046f2984b9b472fdd82e050251ddf188d214bd90c1dd9ee658f3eafb47fc": {
-      "createdAt": "2026-10-17T11:35:55.094Z",
-      "model": "gemini-3.7-flash",
-      "findings": []
     }
   },
-  "updatedAt": "2026-12-31T05:31:38.591Z"
+  "updatedAt": "2026-12-31T08:35:07.070Z"
 }

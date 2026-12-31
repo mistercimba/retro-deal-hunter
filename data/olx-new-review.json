@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T05:23:57.921Z",
+    "generatedAt": "2026-12-31T08:28:23.068Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,68 +16,81 @@
       "secondaryEligibleCount": 21,
       "secondaryCapacity": 38,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83272,
-      "rotationOffset": 14,
+      "rotationSlot": 83273,
+      "rotationOffset": 10,
       "rotationCycles": 1,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 160,
+    "feedbackSuppressedCount": 161,
     "feedbackSuppressedReasons": {
       "terminal-card:per-item-catalogue": 12,
-      "terminal-card:standalone-accessory": 48,
-      "terminal-card:unsupported-platform": 98,
-      "terminal-card:wanted-only": 2
+      "terminal-card:standalone-accessory": 47,
+      "terminal-card:wanted-only": 2,
+      "terminal-card:unsupported-platform": 100
     },
-    "directLinksFound": 1193,
-    "candidates": 4,
-    "eligible": 204,
-    "newCandidates": 4,
+    "directLinksFound": 1197,
+    "candidates": 2,
+    "eligible": 153,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 85,
-    "detailFailures": 5,
-    "detailDeferred": 19167,
-    "reviewQueueRemaining": 19167,
-    "detailFailureDetails": [
-      {
-        "id": "IDJwQMT",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-famicom-nes-argus-jaleco-jf-07-original-ntsc-j-IDJwQMT.html"
-      },
-      {
-        "id": "IDJwQNR",
-        "status": 404,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-famicom-nes-famicom-jump-hero-retsuden-bandai-1989-original-ntsc-j-IDJwQNR.html"
-      },
-      {
-        "id": "IDJwQOB",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-famicom-nes-volguard-ii-db-soft-1985-original-ntsc-j-IDJwQOB.html"
-      },
-      {
-        "id": "IDJwQp4",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-famicom-nes-zunou-senkan-galg-volguard-db-soft-original-ntsc-j-IDJwQp4.html"
-      },
-      {
-        "id": "IDJwQPo",
-        "status": 404,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogo-famicom-nes-super-star-force-tecmo-1986-original-ntsc-j-IDJwQPo.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 19222,
+    "reviewQueueRemaining": 19222,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 41,
       "requestBudget": 60,
       "budgetExhausted": false,
       "queries": [
+        {
+          "label": "NES",
+          "query": "jogos nes",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "SNES",
+          "query": "jogos snes",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "N64",
+          "query": "jogos nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 64,
+          "seenStreak": 20,
+          "errors": [],
+          "stopReason": "seen-streak",
+          "truncated": false
+        },
         {
           "label": "GBC",
           "query": "jogos game boy color",
@@ -116,8 +129,8 @@
           "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "uniqueIds": 79,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -149,8 +162,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 1,
+          "uniqueIds": 87,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -227,7 +240,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -238,7 +251,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 99,
-          "seenStreak": 16,
+          "seenStreak": 11,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -248,7 +261,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 97,
+          "uniqueIds": 96,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
@@ -264,99 +277,54 @@
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 61,
-          "seenStreak": 20,
-          "errors": [],
-          "stopReason": "seen-streak",
-          "truncated": false
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 168,
-      "attemptedListings": 6,
-      "completedThisRun": 44,
-      "cacheHitsThisRun": 39,
+      "queuedForVisual": 133,
+      "attemptedListings": 5,
+      "completedThisRun": 46,
+      "cacheHitsThisRun": 45,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 124,
-      "noImagesThisRun": 0,
-      "imagesSelected": 29,
+      "deferredThisRun": 86,
+      "noImagesThisRun": 1,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": false,
-      "elapsedMs": 66571,
+      "phaseBudgetExhausted": true,
+      "elapsedMs": 180007,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 2,
-        "fallbackActive": true,
-        "fallbackActivations": 1,
+        "activeModel": "gemini-3.7-flash",
+        "primaryApiRequests": 5,
+        "fallbackApiRequests": 0,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
+        "fallbackActive": false,
+        "fallbackActivations": 0,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 124,
-        "completed": 98,
-        "no-images": 2,
-        "missing": 5
+        "completed": 87,
+        "deferred": 86,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -365,59 +333,57 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJBwpo",
-      "url": "https://www.olx.pt/d/anuncio/jogos-megadrive-excelente-estado-comix-zone-com-cd-raro-IDJBwpo.html",
-      "title": "Jogos Megadrive excelente estado , Comix Zone com CD raro",
-      "description": "Venda Colecção Jogos Mega Drive - Comix Zone (completo de colecionador, inclui manual PT, CD) Valor: 290EUR - Castlevania The New Generation (só cartucho) Valor: 100EUR - Rocket Knight Adventures (só cartucho) Valor: 30EUR - Sonic Spinball (completo) (vendido) - Agassi (caixa + cartucho) Valor: 10EUR - Alien 3 (completo) (vendido) - Alex Kidd in the Enchanted Castle (completo) (vendido) - Castle of Illusion (completo) (vendido) - Earthworm Jim (completo, inclui manual PT) (vendido) - Fantasia (completo) Valor: 40EUR - James Pond II (completo, com marca na frontal) Valor: 15EUR - Marsupilami (completo, inclui manual PT) (vendido) - Marko's Magic Football (completo) Valor: 55EUR - Pocahontas (completo) (vendido) - Puggsy (completo) Valor: 35EUR - Quackshot (completo) (vendido) - Sonic 1 (completo, inclui manual PT, com marca na label cartucho) (vendido) - Sonic 2 (caixa + cartucho) (vendido) - Sonic 3D (completo, inclui manual PT) Valor: 45EUR - Streets of Rage (completo) (vendido) - The Lion King (completo) Valor: 30EUR - Wiz n Liz (completo) valor: 45EUR - Aladdin (só cartucho) valor: 10EUR - Sonic & Knuckles (có cartucho) (vendido) OLX limita-me o número de fotografias, posso enviar mais, basta pedir esteja á vontade Todos os jogos incluem caixa de proteção plástico PET 0.4mm ou caixa de acrílico(com protecção UV) no caso do Comix Zone, grande Maioria dos jogos inclui também plástico de protecção para os manuais Entrega em mãos ou envio CTT correio registado/expresso Alguma dúvida ou questão não hesite em contactar",
-      "price": 1,
+      "id": "IDHUPM3",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-ps2-bakugan-battle-bawlers-gunball-3000-IDHUPM3.html",
+      "title": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
+      "description": "2 Jogos PS2 Bakugan battle brawlers/Gunball 3000 Gunball não tem um único risco, Bakugan em bom estado, tudo testado e totalmente funcional. Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
+      "price": 6,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/jc53lqi32n47-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jc53lqi32n47-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vngj2ighohde2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7y286gxi38oq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/05cijh0svyyb3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/e00jd8j1i9no-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jc53lqi32n47-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ie4hcr0up1d4-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/12dsobue6x9r-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s5btm1gw59022-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image;s=1200x0;r=90"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-31T05:29:57.559Z",
+      "fetchedAt": "2026-12-31T08:32:25.457Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Megadrive excelente estado , Comix Zone com CD raro",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 1,
+        "advertisedTitle": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 6,
         "currency": "EUR",
-        "description": "Venda Colecção Jogos Mega Drive - Comix Zone (completo de colecionador, inclui manual PT, CD) Valor: 290EUR - Castlevania The New Generation (só cartucho) Valor: 100EUR - Rocket Knight Adventures (só cartucho) Valor: 30EUR - Sonic Spinball (completo) (vendido) - Agassi (caixa + cartucho) Valor: 10EUR - Alien 3 (completo) (vendido) - Alex Kidd in the Enchanted Castle (completo) (vendido) - Castle of Illusion (completo) (vendido) - Earthworm Jim (completo, inclui manual PT) (vendido) - Fantasia (completo) Valor: 40EUR - James Pond II (completo, com marca na frontal) Valor: 15EUR - Marsupilami (completo, inclui manual PT) (vendido) - Marko's Magic Football (completo) Valor: 55EUR - Pocahontas (completo) (vendido) - Puggsy (completo) Valor: 35EUR - Quackshot (completo) (vendido) - Sonic 1 (completo, inclui manual PT, com marca na label cartucho) (vendido) - Sonic 2 (caixa + cartucho) (vendido) - Sonic 3D (completo, inclui manual PT) Valor: 45EUR - Streets of Rage (completo) (vendido) - The Lion King (completo) Valor: 30EUR - Wiz n Liz (completo) valor: 45EUR - Aladdin (só cartucho) valor: 10EUR - Sonic & Knuckles (có cartucho) (vendido) OLX limita-me o número de fotografias, posso enviar mais, basta pedir esteja á vontade Todos os jogos incluem caixa de proteção plástico PET 0.4mm ou caixa de acrílico(com protecção UV) no caso do Comix Zone, grande Maioria dos jogos inclui também plástico de protecção para os manuais Entrega em mãos ou envio CTT correio registado/expresso Alguma dúvida ou questão não hesite em contactar",
+        "description": "2 Jogos PS2 Bakugan battle brawlers/Gunball 3000 Gunball não tem um único risco, Bakugan em bom estado, tudo testado e totalmente funcional. Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jc53lqi32n47-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vngj2ighohde2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7y286gxi38oq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/05cijh0svyyb3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/e00jd8j1i9no-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jc53lqi32n47-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ie4hcr0up1d4-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/12dsobue6x9r-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s5btm1gw59022-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image;s=1200x0;r=90"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": true,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Comix Zone",
-            "platform": "Mega Drive",
+            "label": "Bakugan Battle Brawlers",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "confidence": 0.98,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -427,8 +393,8 @@
           },
           {
             "type": "game",
-            "label": "Castlevania The New Generation",
-            "platform": "Mega Drive",
+            "label": "Gumball 3000",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.98,
@@ -439,21 +405,6 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Earthworm Jim",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
           }
         ],
         "visualTitle": null,
@@ -465,920 +416,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Megadrive excelente estado , Comix Zone com CD raro",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 75,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "overlapTerms": [
-            "cd"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 75,
-      "dealScore": 45,
-      "effectivePrice": 1,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 1,
-        "effectivePrice": 1,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 1,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 1,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-26T23:23:57.497Z",
-        "detailSelectedAt": "2026-12-23T14:30:14.733Z",
-        "detailFetchedAt": "2026-12-31T05:29:57.559Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 394
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJeQ6C",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-wii-u-ler-descrio-IDJeQ6C.html",
-      "title": "Jogos Nintendo Wii U - Ler Descrição!",
-      "description": "Vendo Jogos Nintendo Wii U em excelente estado. Os preços variam conforme o jogo. Envie mensagem para mais informações, fotos e/ou preços. Lista de Jogos Disponíveis: Call Of Duty Black Ops II (2) Call Of Duty Ghosts Captain Toad Treasure Tracker Disney Infinity Disney Infinity Play Without Limits Donkey Kong Country Tropical Freeze Game Party Champions Guitar Hero Live Hyrule Warriors Just Dance 2015 Just Dance 2016 Just Dance Disney Party 2 LEGO Batman 2 DC Superheroes LEGO Jurassic World LEGO Marvel Avengers LEGO Marvel Super Heroes Legend of Zelda Breath Of The Wild Lego City Undercover Lego Dimensions Lego Movie The Videogame Mario & Sonic At The Rio 2016 Olympic Games Mario & Sonic Olympic Winter Games 2014 Mario Kart 8 Mario Party 10 Mario Tennis Ultra Smash Monster Hunter 3 Ultimate New Super Luigi U New Super Mario Bros U New Super Mario Bros U & New Super Luigi U Pokken Tournament Rabbids Land Sing Party Skylanders Superchargers Skylanders Swap Force Snoopys Grand Adventure Sonic All Stars Racing Transformed Sonic Boom Rise Of Lyric Splatoon Super Mario 3D World Super Mario Maker Super Smash Bros For Wii U The Amazing Spiderman 2 Wii Party U Yoshis Woolly World",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sgo5wmkbrccn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/068wplownugn2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m6476qyqqjkk3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7y7q79a4yqqa1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-31T05:30:04.183Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos Nintendo Wii U - Ler Descrição!",
-        "advertisedPlatform": "Wii U",
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Vendo Jogos Nintendo Wii U em excelente estado. Os preços variam conforme o jogo. Envie mensagem para mais informações, fotos e/ou preços. Lista de Jogos Disponíveis: Call Of Duty Black Ops II (2) Call Of Duty Ghosts Captain Toad Treasure Tracker Disney Infinity Disney Infinity Play Without Limits Donkey Kong Country Tropical Freeze Game Party Champions Guitar Hero Live Hyrule Warriors Just Dance 2015 Just Dance 2016 Just Dance Disney Party 2 LEGO Batman 2 DC Superheroes LEGO Jurassic World LEGO Marvel Avengers LEGO Marvel Super Heroes Legend of Zelda Breath Of The Wild Lego City Undercover Lego Dimensions Lego Movie The Videogame Mario & Sonic At The Rio 2016 Olympic Games Mario & Sonic Olympic Winter Games 2014 Mario Kart 8 Mario Party 10 Mario Tennis Ultra Smash Monster Hunter 3 Ultimate New Super Luigi U New Super Mario Bros U New Super Mario Bros U & New Super Luigi U Pokken Tournament Rabbids Land Sing Party Skylanders Superchargers Skylanders Swap Force Snoopys Grand Adventure Sonic All Stars Racing Transformed Sonic Boom Rise Of Lyric Splatoon Super Mario 3D World Super Mario Maker Super Smash Bros For Wii U The Amazing Spiderman 2 Wii Party U Yoshis Woolly World",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sgo5wmkbrccn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/068wplownugn2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m6476qyqqjkk3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7y7q79a4yqqa1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ovmh3qqyhie3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "limits donkey kong country tropical freeze game party champions guitar hero live hyrule warriors just dance 2015 just dance 2016 just dance disney party 2 lego batman 2 dc superheroes lego jurassic world lego marvel avengers lego marvel super heroes legend of zelda breath of the wild lego city undercover lego dimensions lego movie the videogame mario sonic at the rio 2016 olympic games mario sonic olympic winter games 2014 mario kart 8 mario party 10 mario tennis ultra smash monster hunter 3 ultimate new super luigi u new super mario bros u new super mario bros u new super luigi u pokken tournament rabbids land sing party skylanders superchargers skylanders swap force snoopys grand adventure sonic all stars racing transformed sonic boom rise of lyric splatoon super mario 3d world super mario maker super smash bros for wii u the amazing spiderman 2 wii party u yoshis woolly world"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "LEGO Batman 2: DC Super Heroes",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Just Dance 2016",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Monster Hunter 3 Ultimate",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "LEGO Marvel Avengers",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "New Super Mario Bros. U",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Call of Duty: Ghosts",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney Infinity",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Splatoon",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Kart 8",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Yoshi's Woolly World",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario Maker",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Skylanders SuperChargers",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sing Party",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Party 10",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Donkey Kong Country: Tropical Freeze",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokkén Tournament",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Hyrule Warriors",
-            "platform": "Wii U",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Nintendo Wii U - Ler Descrição!",
-          "advertisedPlatform": "Wii U",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii U",
-      "identifiedTarget": "Wii U",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 45,
-      "identifiedTargetPriority": 50,
-      "matchedQueryEvidence": [
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 50,
-      "dealScore": 45,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Wii U",
-          "query": "jogos wii u"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-27T17:23:57.023Z",
-        "detailSelectedAt": "2026-12-23T17:31:56.683Z",
-        "detailFetchedAt": "2026-12-31T05:30:04.183Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 392
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJn5qI",
-      "url": "https://www.olx.pt/d/anuncio/pack-playstation-2-IDJn5qI.html",
-      "title": "Pack PlayStation 2",
-      "description": "Vendo pack para PlayStation 2 constituído por: Recetor infravermelho Sony SCPH-1060 original PS2 Recetor comando sem fios 2 adaptadores para ligar comandos clássicos das consolas PlayStation 1 e 2 a dispositivos modernos que usem entradas USB 2 comandos compatíveis novos marca LEHUAI (a pilhas) Cabo USB para carregar comandos sem fios da marca LEHUAI ou outros periféricos semelhantes Cabo AV original SONY 55€ tudo, não vendo em separado. *Na compra do pack completo oferta de um jogo PS2 ou PS3.",
-      "price": 55,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vhw1lkqdvl363-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vhw1lkqdvl363-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/edc9lge15d161-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/25ly6lwklyg81-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pwzgtsdtnog82-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rg4mxm3uat7q-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vhw1lkqdvl363-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-31T02:28:53.428Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack PlayStation 2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 55,
-        "currency": "EUR",
-        "description": "Vendo pack para PlayStation 2 constituído por: Recetor infravermelho Sony SCPH-1060 original PS2 Recetor comando sem fios 2 adaptadores para ligar comandos clássicos das consolas PlayStation 1 e 2 a dispositivos modernos que usem entradas USB 2 comandos compatíveis novos marca LEHUAI (a pilhas) Cabo USB para carregar comandos sem fios da marca LEHUAI ou outros periféricos semelhantes Cabo AV original SONY 55€ tudo, não vendo em separado. *Na compra do pack completo oferta de um jogo PS2 ou PS3.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vhw1lkqdvl363-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/edc9lge15d161-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/25ly6lwklyg81-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pwzgtsdtnog82-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rg4mxm3uat7q-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vhw1lkqdvl363-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "fios 2 adaptadores para ligar comandos classicos das consolas playstation 1 e 2 a dispositivos modernos que usem entradas usb 2 comandos compativeis novos marca lehuai a pilhas cabo usb para carregar comandos sem fios da marca lehuai ou outros perifericos semelhantes cabo av original sony 55 tudo nao vendo em separado"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "Lehuai Wireless Controller for PS2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Lehuai Wireless Controller for PS2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Sony SCPH-1060 Infrared Receiver",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation to USB Controller Adapter",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation to USB Controller Adapter",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Sony PlayStation AV Cable",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack PlayStation 2",
+          "advertisedTitle": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
           "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 70,
-      "matchedQueryEvidence": [],
-      "dealType": "Bundle",
-      "priority": 70,
-      "dealScore": 40,
-      "effectivePrice": 55,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS1",
-          "query": "jogos ps1"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 55,
-            "status": "unknown",
-            "evidence": "Vendo pack para PlayStation 2 constituído por: Recetor infravermelho Sony SCPH-1060 original PS2 Recetor comando sem fios 2 adaptadores para ligar comandos clássicos das consolas PlayStation 1 e 2 a dispositivos modernos"
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-30T17:27:23.234Z",
-        "detailSelectedAt": "2026-12-30T17:31:15.242Z",
-        "detailFetchedAt": "2026-12-31T02:28:53.428Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJhkD3",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-gameboy-advance-IDJhkD3.html",
-      "title": "Lote Jogos Gameboy Advance",
-      "description": "Game Boy Advance • Sonic Advance — 25€ • Brother Bear — 9 € • X‑Games Skateboarding — 7€ • Shrek 2: Beg for Mercy! — 9€ • Corvette — 10€ • Madagascar — 8€ • The Incredibles — 7€ • Peter Pan: Return to Neverland 10€ Preço total individual - 85,00€ Preço do Lote - 60,00€",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zuyfgm00usvm-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zuyfgm00usvm-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zuyfgm00usvm-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-30T23:31:05.770Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos Gameboy Advance",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Game Boy Advance • Sonic Advance — 25€ • Brother Bear — 9 € • X‑Games Skateboarding — 7€ • Shrek 2: Beg for Mercy! — 9€ • Corvette — 10€ • Madagascar — 8€ • The Incredibles — 7€ • Peter Pan: Return to Neverland 10€ Preço total individual - 85,00€ Preço do Lote - 60,00€",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zuyfgm00usvm-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zuyfgm00usvm-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Corvette",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Advance",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Madagascar",
-            "platform": "GBA",
-            "edition": null,
-            "region": "UKV",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney's Brother Bear",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney Pixar The Incredibles",
-            "platform": "GBA",
-            "edition": null,
-            "region": "UKV",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "X-Games Skateboarding",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney Peter Pan Return to Neverland",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Shrek 2 Beg for Mercy!",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Game Boy Advance Game Cartridges",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 8,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos Gameboy Advance",
-          "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1391,45 +430,40 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 60,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
       "matchedQueryEvidence": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "gameboy",
-            "advance"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
-      "priority": 60,
-      "dealScore": 10,
-      "effectivePrice": 60,
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 6,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 60,
-        "effectivePrice": 60,
-        "saleMode": "whole-lot",
+        "advertisedPrice": 6,
+        "effectivePrice": 6,
+        "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance"
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -1441,75 +475,163 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 60,
+        "functionalStatus": "functional",
+        "headlinePriceEur": 6,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 60,
+        "effectivePriceEur": 6,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Sonic Advance — 25€"
-          },
-          {
-            "priceEur": 9,
-            "status": "unknown",
-            "evidence": "Brother Bear — 9 €"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "X‑Games Skateboarding — 7€"
-          },
-          {
-            "priceEur": 9,
-            "status": "unknown",
-            "evidence": "Shrek 2: Beg for Mercy! — 9€"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Corvette — 10€"
-          },
-          {
-            "priceEur": 8,
-            "status": "unknown",
-            "evidence": "Madagascar — 8€"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "The Incredibles — 7€"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Peter Pan: Return to Neverland 10€ Preço total individual - 85,00€ Preço do Lote - 60,00€"
-          },
-          {
-            "priceEur": 85,
-            "status": "unknown",
-            "evidence": "Peter Pan: Return to Neverland 10€ Preço total individual - 85,00€ Preço do Lote - 60,00€"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Peter Pan: Return to Neverland 10€ Preço total individual - 85,00€ Preço do Lote - 60,00€"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-30T23:27:11.795Z",
-        "detailSelectedAt": "2026-12-30T23:30:58.950Z",
-        "detailFetchedAt": "2026-12-30T23:31:05.770Z",
+        "firstDirectObservedAt": "2026-12-31T08:28:23.068Z",
+        "detailSelectedAt": "2026-12-31T08:32:09.526Z",
+        "detailFetchedAt": "2026-12-31T08:32:25.457Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJMjH6",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-lite-hyrule-edition-3-jogos-zelda-como-nova-IDJMjH6.html",
+      "title": "Nintendo Switch Lite Hyrule Edition + 3 Jogos | Zelda | Como Nova",
+      "description": "Vendo Nintendo Switch Lite Hyrule Edition, edição especial inspirada no universo The Legend of Zelda. Consola em estado impecável, praticamente como nova, muito bem estimada e sem sinais relevantes de utilização. Uma edição especial com acabamento dourado e detalhes alusivos a Zelda, ideal para fãs da saga e colecionadores. O conjunto inclui: * Nintendo Switch Lite Hyrule Edition (edição especial). * Carregador. * The Legend of Zelda: Breath of the Wild. * Mario Tennis (Nintendo Switch). * Castlevania: Belmont’s Curse. Estado de conservação: * Consola em excelente estado. * Totalmente funcional. * Muito bem estimada. * Jogos incluídos no negócio. Entrega em mão: Póvoa de Varzim ou Vila do Conde. Vendo o conjunto completo. Mais informações ou fotografias disponíveis mediante pedido.",
+      "price": 300,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/e266ar8x3xl93-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e266ar8x3xl93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n1tym5q2wpst-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/oe0h7n810b3d3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/spjl9akpmx9a2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3se6f9xff2q4-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e266ar8x3xl93-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T08:32:59.833Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo Switch Lite Hyrule Edition + 3 Jogos | Zelda | Como Nova",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 300,
+        "currency": "EUR",
+        "description": "Vendo Nintendo Switch Lite Hyrule Edition, edição especial inspirada no universo The Legend of Zelda. Consola em estado impecável, praticamente como nova, muito bem estimada e sem sinais relevantes de utilização. Uma edição especial com acabamento dourado e detalhes alusivos a Zelda, ideal para fãs da saga e colecionadores. O conjunto inclui: * Nintendo Switch Lite Hyrule Edition (edição especial). * Carregador. * The Legend of Zelda: Breath of the Wild. * Mario Tennis (Nintendo Switch). * Castlevania: Belmont’s Curse. Estado de conservação: * Consola em excelente estado. * Totalmente funcional. * Muito bem estimada. * Jogos incluídos no negócio. Entrega em mão: Póvoa de Varzim ou Vila do Conde. Vendo o conjunto completo. Mais informações ou fotografias disponíveis mediante pedido.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e266ar8x3xl93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n1tym5q2wpst-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/oe0h7n810b3d3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/spjl9akpmx9a2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3se6f9xff2q4-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e266ar8x3xl93-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "sinais relevantes de utilizacao"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo Switch Lite Hyrule Edition + 3 Jogos | Zelda | Como Nova",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 45,
+      "dealScore": 30,
+      "effectivePrice": 300,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 300,
+        "effectivePrice": 300,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 300,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 300,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T08:28:23.068Z",
+        "detailSelectedAt": "2026-12-31T08:32:09.526Z",
+        "detailFetchedAt": "2026-12-31T08:32:59.833Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1519,5 +641,5 @@
       }
     }
   ],
-  "generationId": "24baea07-e0fb-4c2b-b0a4-caefebebf2aa"
+  "generationId": "62ece179-cb05-4fca-a679-919923c2cbde"
 }
