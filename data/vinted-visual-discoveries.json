@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T15:24:06.098Z",
-    "sourceReviewGeneratedAt": "2026-12-31T15:23:24.841Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T15:21:41.292Z",
+    "generatedAt": "2026-12-31T16:24:08.585Z",
+    "sourceReviewGeneratedAt": "2026-12-31T16:23:28.826Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T16:21:38.963Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 13,
-    "visualInputCount": 14,
+    "freshCandidateInputCount": 14,
+    "visualInputCount": 15,
     "enabled": true,
-    "eligibleCount": 14,
+    "eligibleCount": 15,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 6,
-      "bundle": 7,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 12,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 2,
-      "bundle": 6,
+      "ps1-ps2": 0,
+      "bundle": 9,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 8,
+    "deferredByBudget": 9,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,15 +81,15 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11315573089",
-      "title": "Jeu les sims permis de sortir ( Game cube)",
-      "price": "2.50",
+      "listingId": "11360730966",
+      "title": "Fifa 2006 nintendo gamecube",
+      "price": "3.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11315573089-jeu-les-sims-permis-de-sortir-game-cube",
+      "url": "https://www.vinted.pt/items/11360730966-fifa-2006-nintendo-gamecube",
       "components": [
         {
-          "label": "Les Sims: Permis de Sortir",
+          "label": "FIFA 06",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -97,7 +97,8 @@
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            1
+            1,
+            3
           ]
         }
       ],
@@ -107,7 +108,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims: Permis de Sortir",
+            "title": "FIFA 06",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -117,26 +118,29 @@
             "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              1
+              1,
+              3
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2.5,
+        "effectiveListingPrice": 3,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -145,7 +149,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.5,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -153,23 +157,35 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d5cb35fa4a936b53a7ce7047905d69780239bcc166b9944db10fce95bd68d7ef"
+      "visualInputFingerprint": "d54d898702374da6ebaf022d75c9438ef118b9323629ed7998432ec1f6fe3cb6"
     },
     {
       "source": "vinted",
-      "listingId": "11384042774",
-      "title": "WRC world Championship Rugby - PS2",
-      "price": "2.20",
+      "listingId": "11385040081",
+      "title": "Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs",
+      "price": "22.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11384042774-wrc-world-championship-rugby-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11385040081-lot-2-cartes-memoire-officielles-nintendo-gamecube-251-59-blocs",
       "components": [
         {
-          "label": "WCR World Championship Rugby",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo GameCube Memory Card 251",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Memory Card 59",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -179,12 +195,26 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "WCR World Championship Rugby",
-            "platform": "PS2",
+            "title": "Nintendo GameCube Memory Card 251",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Memory Card 59",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -197,24 +227,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2.2,
+        "effectiveListingPrice": 22,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.2,
+          "bundleUnitPrice": 11,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4545
+          "identifiedValueDensity": 0.0909
         },
         "evidence": {
           "positive": {
@@ -223,29 +249,70 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.2,
+            "listingWideAskingPrice": 22,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d5cc59054828c24ad4b891a361fc4dfa70f4cd26e9eecd816b70ac30139f6f16"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6a5c5610bc6aab9aecba46e4f22e6935b0a577ff90104bc9291210a1a8a9a590"
     },
     {
       "source": "vinted",
-      "listingId": "11383937011",
-      "title": "Tom Clancy’s Ghost recon ps2",
-      "price": "2.90",
+      "listingId": "11384923341",
+      "title": "N64 games lot",
+      "price": "50.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11383937011-tom-clancys-ghost-recon-ps2",
+      "platform": "N64",
+      "url": "https://www.vinted.pt/items/11384923341-n64-games-lot",
       "components": [
         {
-          "label": "Tom Clancy's Ghost Recon",
+          "label": "Banjo-Kazooie",
           "type": "game",
-          "platform": "PS2",
+          "platform": "N64",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Bomberman Hero",
+          "type": "game",
+          "platform": "N64",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Lode Runner 3D",
+          "type": "game",
+          "platform": "N64",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Toy Story 2: Buzz Lightyear to the Rescue!",
+          "type": "game",
+          "platform": "N64",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -257,12 +324,54 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tom Clancy's Ghost Recon",
-            "platform": "PS2",
+            "title": "Banjo-Kazooie",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Bomberman Hero",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Lode Runner 3D",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Toy Story 2: Buzz Lightyear to the Rescue!",
+            "platform": "N64",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -275,24 +384,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2.9,
+        "effectiveListingPrice": 50,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.9,
+          "bundleUnitPrice": 12.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3448
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
@@ -301,107 +406,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.9,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dfcc037d3a902c137025a06a75c30331c6c0fbb3ae81ed8fa41d02c81dcec9f7"
+      "visualInputFingerprint": "9cef35757f1e11bc887fcb298945260a4d6038d4c2aad1df1aca1832f1468d13"
     },
     {
       "source": "vinted",
-      "listingId": "11384087206",
-      "title": "Bob l’éponge Silence on tourne ps2",
-      "price": "3.90",
+      "listingId": "11384868711",
+      "title": "Console Nintendo GameCube - Pack Complet (Prêt à jouer)",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11384087206-bob-leponge-silence-on-tourne-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11384868711-console-nintendo-gamecube-pack-complet-pret-a-jouer",
       "components": [
         {
-          "label": "Bob l'éponge: Silence on tourne !",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bob l'éponge: Silence on tourne !",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2564
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1eca8d4ce7d49ebae958b72aa36521b15b21662128ce0908eb9f677fdc786cb2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11383978859",
-      "title": "Metal gear solid 2 sons of Liberty PS2",
-      "price": "7.30",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11383978859-metal-gear-solid-2-sons-of-liberty-ps2",
-      "components": [
-        {
-          "label": "Metal Gear Solid 2: Sons of Liberty",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo GameCube AC Adapter",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -409,16 +436,52 @@
           "sourceImageIndexes": [
             0
           ]
+        },
+        {
+          "label": "Nintendo GameCube AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Metal Gear Solid 2: Sons of Liberty",
-            "platform": "PS2",
+            "title": "Nintendo GameCube AC Adapter",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -429,26 +492,64 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Nintendo GameCube AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7.3,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.3,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.137
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
@@ -457,15 +558,308 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7.3,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7dfaa054d7b2ccd0a1f323787454cf5af029d015f37e5e2cdc302d2e4666d43f"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "f2ee7a46b5c39d6511dea9124ebe849515671517b40c7d172811c453f14cd0f6"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11384977219",
+      "title": "Nintendo Switch grise + 4 jeux + housse Pokémon – Lot complet",
+      "price": "170.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11384977219-nintendo-switch-grise-4-jeux-housse-pokemon-lot-complet",
+      "components": [
+        {
+          "label": "Pokemon Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": "Pokemon",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch AC Adapter",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Dock",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Joy-Con Grip",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Console",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gigantosaurus The Game",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Golf: Super Rush",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ponies & Friends",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman Legends Definitive Edition",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pokemon Carrying Case",
+            "platform": "Switch",
+            "edition": "Pokemon",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch AC Adapter",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Dock",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Joy-Con Grip",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Console",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gigantosaurus The Game",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Golf: Super Rush",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ponies & Friends",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Rayman Legends Definitive Edition",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 9,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 170,
+        "signals": {
+          "totalUnits": 9,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18.89,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0529
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 170,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "745c0c9728e83b94a9ab056f88a1681bc7e1348ed6f85fcf44867019d441ae4a"
     }
   ]
 }

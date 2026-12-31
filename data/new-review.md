@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T15:23:24.841Z
+Generated: 2026-12-31T16:23:28.826Z
 Detail provider: direct-browser
-New candidates received: 143
+New candidates received: 151
 Carried from previous queue: 299
-Review queue considered: 442
-Uncached candidates before retention: 441
+Review queue considered: 450
+Uncached candidates before retention: 448
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 141 (0 stale + 141 over capacity)
+Evicted by queue retention: 148 (0 stale + 148 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu les sims permis de sortir ( Game cube) | 2.50 EUR | — | GameCube explicit/inferred in search listing | Jeu les sims permis de sortir ( Game cube) - Bonjour Je vends le jeu ( les sims : permis de sortir pour Nintendo GameCube. Version PAL Un jeu sympa pour retrouver l’univers des Sims sur GameCube ! En… | — | [Open on Vinted](https://www.vinted.pt/items/11315573089-jeu-les-sims-permis-de-sortir-game-cube) |
+| GameCube | Fifa 2006 nintendo gamecube | 3.00 EUR | — | GameCube explicit/inferred in search listing | Fifa 2006 nintendo gamecube - Jeu dans sa boîte d origine | — | [Open on Vinted](https://www.vinted.pt/items/11360730966-fifa-2006-nintendo-gamecube) |
 
 ## Deferred
 
-- Fifa 2006 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2003 - Nintendo GameCube - — remains in bounded persistent queue; detail budget exhausted for this run
 - Narnia sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube non officiel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -39,6 +38,7 @@ Terminal detail failures evicted: 0
 - Sim 2 Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 career challenge nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,10 +322,11 @@ Terminal detail failures evicted: 0
 - Kit de protection pour Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby-Doo Le livre Des ténèbres Nintendo GameCube (GC) — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo GameCube - Pack Complet (Prêt à jouer) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube game boy player — remains in bounded persistent queue; detail budget exhausted for this run
 - CD Game Boy Player - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- WRC world Championship Rugby - PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur Gameboy advance — Obvious non-game/accessory/packaging listing
+- Nunchuk wii — Obvious non-game/accessory/packaging listing
+- Accessoires complet pour switch 2 — Obvious non-game/accessory/packaging listing

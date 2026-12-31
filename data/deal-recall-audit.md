@@ -1,6 +1,6 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-31T15:24:17.828Z
+Generated: 2026-12-31T16:24:25.371Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
 Queue selection: eligible 12; selected 12; deferred 0
@@ -657,33 +657,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1812
-- **Known timing timelines (historical + rigorous):** 1396
+- **Known timing timelines (historical + rigorous):** 1397
 - **Excluded pre-deploy timing timelines:** 269
-- **Unique post-deploy instrumented timelines:** 1127
+- **Unique post-deploy instrumented timelines:** 1128
 - **Complete T0 → T4 timelines:** 135 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1127 | 135 | 27.2% | 1245.111 | 1850.502 |
-| High Priority | 926 | 90 | 30.8% | 531.102 | 531.172 |
+| All eligible | 1128 | 135 | 27.3% | 1245.111 | 1850.502 |
+| High Priority | 927 | 90 | 30.9% | 531.102 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 231 | 74 | 60.6% | 6.144 | 12.128 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
 | PS1/PS2 | 375 | 0 | 21.9% | 1011.038 | 2184.125 |
-| Bundles | 628 | 18 | 24.5% | 453.092 | 51.194 |
+| Bundles | 629 | 18 | 24.6% | 453.092 | 51.194 |
 
 ## Run metrics
 
 - **eligible_total:** 12
 - **selected_total:** 12
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 10
-- **fresh_unattempted_selected:** 10
+- **fresh_unattempted_total:** 8
+- **fresh_unattempted_selected:** 8
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -697,24 +697,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 4
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 2
-- **retry_selected_share:** 0.1667
+- **retry_selected_total:** 4
+- **retry_selected_share:** 0.3333
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
 | discovery_to_queue | 11 | 0 | 0 | 0.01 | 0.06 |
-| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 135 | 4.13 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1127 | 6.13 | 75.97 | 1245.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1127 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1128 | 6.13 | 75.97 | 1245.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1128 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 135 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 135 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 520 | 15.67 | 288.83 | 1850.5 | 2446.82 |
