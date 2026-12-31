@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-31T13:49:32.262Z",
-    "catalogGeneratedAt": "2026-12-31T13:49:30.811Z",
+    "generatedAt": "2026-12-31T17:44:52.499Z",
+    "catalogGeneratedAt": "2026-12-31T17:44:50.855Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5101,
+    "currentOnlineCount": 5106,
     "trackedProductCount": 16544,
-    "eventCount": 0,
+    "eventCount": 25,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 15,
+      "OUT_OF_STOCK": 10,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,256 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "RESTOCK",
+      "key": "3DS|5030930100247",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "5030930100247",
+      "boxName": "Madden Football 3D",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930100247"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "3DS|5603625296671",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "5603625296671",
+      "boxName": "Amazing Spider Man, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625296671"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5051892017251",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5051892017251",
+      "boxName": "Lord Of The Rings, Aragorn's Quest",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5051892017251"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|SLEGGCS165A",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS165A",
+      "boxName": "Legend of Zelda: Twilight Princess, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS165A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|SLEGGCS343A",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS343A",
+      "boxName": "Wario Ware Inc. Mega Party Games, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS343A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G534B",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G534B",
+      "boxName": "Superbike Masters, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G534B"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3348542190955",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3348542190955",
+      "boxName": "Simpsons - Hit and Run",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542190955"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|3348542196957",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3348542196957",
+      "boxName": "Red Ninja End of Honour (18)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542196957"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5024866332117",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5024866332117",
+      "boxName": "DTM Race Driver 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866332117"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5060112740008",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060112740008",
+      "boxName": "ATV Offroad Fury 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060112740008"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5603625149052",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5603625149052",
+      "boxName": "Pride Fighting Championships",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625149052"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|8023171007403",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "8023171007403",
+      "boxName": "Iron Sea",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8023171007403"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|9006113144113",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "9006113144113",
+      "boxName": "Alpine Ski Racing 2007",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9006113144113"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496830021A",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496830021A",
+      "boxName": "F Zero, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830021A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3499550370485",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550370485",
+      "boxName": "Rollercoaster Tycoon Adventures",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550370485"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3499550381313",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550381313",
+      "boxName": "Bee Simulator",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550381313"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3770017623727",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3770017623727",
+      "boxName": "Have a Nice Death",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3770017623727"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|4020628717131",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628717131",
+      "boxName": "Lets Sing 2021 (Só Jogo)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628717131"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5055277054305",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5055277054305",
+      "boxName": "Sonic x Shadow Generations",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5055277054305"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|810023039549",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "810023039549",
+      "boxName": "Kamiwaza: Way of the Thief",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=810023039549"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii U|045496333904",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "045496333904",
+      "boxName": "Bayonetta 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496333904"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|3546430144701",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3546430144701",
+      "boxName": "Ghostbusters",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430144701"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060102952183",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060102952183",
+      "boxName": "Ju-On The Grudge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952183"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|7340044301101M",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "7340044301101M",
+      "boxName": "We Dance (With Mat)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=7340044301101M"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|9006113166504",
+      "at": "2026-12-31T17:44:52.499Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "9006113166504",
+      "boxName": "Agatha Christies Evil Under The Sun",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9006113166504"
+    }
+  ]
 }
