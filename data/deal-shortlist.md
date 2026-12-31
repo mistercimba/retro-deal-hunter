@@ -1,7 +1,7 @@
 # Retro deal shortlist
 
-Generated: 2026-12-31T05:31:56.122Z
-Source valuation: 2026-12-31T05:31:55.504Z
+Generated: 2026-12-31T07:24:33.362Z
+Source valuation: 2026-12-31T07:24:32.762Z
 Opportunities: 10/674 evaluated
 Globally notifiable this run: 0
 
