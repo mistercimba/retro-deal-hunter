@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T16:23:28.826Z
+Generated: 2026-12-31T17:23:20.110Z
 Detail provider: direct-browser
-New candidates received: 151
+New candidates received: 148
 Carried from previous queue: 299
-Review queue considered: 450
-Uncached candidates before retention: 448
+Review queue considered: 447
+Uncached candidates before retention: 443
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 148 (0 stale + 148 over capacity)
+Evicted by queue retention: 143 (0 stale + 143 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Fifa 2006 nintendo gamecube | 3.00 EUR | — | GameCube explicit/inferred in search listing | Fifa 2006 nintendo gamecube - Jeu dans sa boîte d origine | — | [Open on Vinted](https://www.vinted.pt/items/11360730966-fifa-2006-nintendo-gamecube) |
+| GameCube | Fifa Football 2003 - Nintendo GameCube - | 3.00 EUR | — | GameCube explicit/inferred in search listing | Fifa Football 2003 - Nintendo GameCube - - État général : Bon Etat Version : PAL ALLEMAND Contenu inclus : Sans Notice Fonctionnement : Testé et 100 % fonctionnel. Envoi : Rapide et soigné (enveloppe… | — | [Open on Vinted](https://www.vinted.pt/items/11360233992-fifa-football-2003-nintendo-gamecube) |
 
 ## Deferred
 
-- Fifa Football 2003 - Nintendo GameCube - — remains in bounded persistent queue; detail budget exhausted for this run
 - Narnia sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube non officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - Charlie's angels - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,11 @@ Terminal detail failures evicted: 0
 - Console Nintendo GameCube - Pack Complet (Prêt à jouer) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo gamecube game boy player — remains in bounded persistent queue; detail budget exhausted for this run
 - CD Game Boy Player - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Custodie originali ps1 🔥9 euro al pezzo 🔥 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Nunchuk wii — Obvious non-game/accessory/packaging listing
-- Accessoires complet pour switch 2 — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS (USG-002) (7) — Obvious non-game/accessory/packaging listing
+- Custodia nintendo switch — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS (USG-002) (6) — Obvious non-game/accessory/packaging listing
+- Accesorios Nintendo Switch 1 — Obvious non-game/accessory/packaging listing
