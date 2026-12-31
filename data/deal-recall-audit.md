@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-31T14:24:11.248Z
+Generated: 2026-12-31T14:36:33.043Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 11; selected 11; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 27; selected 27; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -657,19 +657,19 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 13
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1797
-- **Known timing timelines (historical + rigorous):** 1381
-- **Excluded pre-deploy timing timelines:** 257
-- **Unique post-deploy instrumented timelines:** 1124
-- **Complete T0 → T4 timelines:** 134 / 30 minimum
+- **Known timing timelines (historical + rigorous):** 1394
+- **Excluded pre-deploy timing timelines:** 269
+- **Unique post-deploy instrumented timelines:** 1125
+- **Complete T0 → T4 timelines:** 135 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1124 | 134 | 27.1% | 1245.111 | 1850.502 |
+| All eligible | 1125 | 135 | 27.1% | 1245.111 | 1850.502 |
 | High Priority | 924 | 90 | 30.6% | 531.102 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 231 | 74 | 60.6% | 6.144 | 12.128 |
@@ -679,11 +679,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 11
-- **selected_total:** 11
+- **eligible_total:** 27
+- **selected_total:** 27
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 4
-- **fresh_unattempted_selected:** 4
+- **fresh_unattempted_total:** 22
+- **fresh_unattempted_selected:** 22
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -697,27 +697,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 7
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 7
-- **retry_selected_share:** 0.6364
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.1852
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0.01 |
-| queue_to_first_valuation_attempt | 11 | 0 | 0.01 | 0.01 | 0.01 |
-| discovery_to_first_reference_found | 134 | 4.13 | 36.16 | 1008.18 | 2446.82 |
+| discovery_to_queue | 22 | 0.05 | 0.05 | 0.05 | 0.06 |
+| queue_to_first_valuation_attempt | 27 | 0.01 | 0.01 | 0.01 | 0.01 |
+| discovery_to_first_reference_found | 135 | 4.13 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1124 | 6.13 | 75.97 | 1245.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1124 | 0.03 | 0.04 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 134 | 0.05 | 0.08 | 0.11 | 99.04 |
-| t3_to_t4_final_decision | 134 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 519 | 21.11 | 291.17 | 1850.5 | 2446.82 |
+| t0_to_t1_detail_selection | 1125 | 6.13 | 75.97 | 1245.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1125 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 135 | 0.06 | 0.08 | 0.11 | 99.04 |
+| t3_to_t4_final_decision | 135 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 520 | 15.67 | 288.83 | 1850.5 | 2446.82 |
 
 ## PriceCharting backlog / debt
 
