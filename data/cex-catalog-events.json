@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-31T01:45:09.416Z",
-    "catalogGeneratedAt": "2026-12-31T01:45:08.162Z",
+    "generatedAt": "2026-12-31T01:49:58.079Z",
+    "catalogGeneratedAt": "2026-12-31T01:49:56.375Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5097,
     "trackedProductCount": 16544,
-    "eventCount": 2,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 2,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,26 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5060125481998",
-      "at": "2026-12-31T01:45:09.416Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5060125481998",
-      "boxName": "Global Defence Force: Tactics",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481998"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3701529506703",
-      "at": "2026-12-31T01:45:09.416Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3701529506703",
-      "boxName": "Dino Ranch: Ride to the Rescue",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529506703"
-    }
-  ]
+  "events": []
 }
