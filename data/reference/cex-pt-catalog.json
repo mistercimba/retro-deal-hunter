@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T01:49:56.375Z",
+  "generatedAt": "2026-12-31T05:45:02.455Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -412174,13 +412174,9 @@
       "cashPrice": 1.2,
       "exchangePrice": 1.9,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Avenida Sao Joao Da Madeira"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719404323"
     },
     {
@@ -596969,7 +596965,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Avenida Sao Joao Da Madeira",
         "Barreiro B Planet",
         "Braga Avenida Central",
         "La Vie Funchal",
@@ -621936,13 +621931,9 @@
       "cashPrice": 4,
       "exchangePrice": 6,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Guimaraes Shopping"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060760881955"
     },
     {
@@ -695410,7 +695401,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
         "Lisboa Chiado",
         "Telheiras",
         "Torres Vedras Arena Shopping",
@@ -734871,19 +734861,24 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-31T01:45:08.162Z",
+    "previousGeneratedAt": "2026-12-31T01:49:56.375Z",
     "addedOnlineCount": 0,
     "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 4,
+    "changedProductCount": 4,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "PS2|711719404323",
+      "Switch|045496478483",
+      "Switch|5060760881955",
+      "Wii|23272005375"
+    ]
   }
 }
