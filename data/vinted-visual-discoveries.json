@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T14:23:58.793Z",
-    "sourceReviewGeneratedAt": "2026-12-31T14:23:20.423Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T14:21:30.126Z",
+    "generatedAt": "2026-12-31T15:24:06.098Z",
+    "sourceReviewGeneratedAt": "2026-12-31T15:23:24.841Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T15:21:41.292Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 22,
-    "visualInputCount": 23,
+    "freshCandidateInputCount": 13,
+    "visualInputCount": 14,
     "enabled": true,
-    "eligibleCount": 23,
+    "eligibleCount": 14,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 5,
-      "bundle": 16,
+      "gamecube": 1,
+      "ps1-ps2": 6,
+      "bundle": 7,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 3,
+      "gamecube": 1,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
@@ -33,14 +33,14 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 2,
-      "bundle": 15,
+      "bundle": 6,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 17,
+    "deferredByBudget": 8,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,24 +75,24 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11295689205",
-      "title": "FIFA Football 2005 Nintendo GameCube",
-      "price": "2.00",
+      "listingId": "11315573089",
+      "title": "Jeu les sims permis de sortir ( Game cube)",
+      "price": "2.50",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11295689205-fifa-football-2005-nintendo-gamecube",
+      "url": "https://www.vinted.pt/items/11315573089-jeu-les-sims-permis-de-sortir-game-cube",
       "components": [
         {
-          "label": "FIFA Football 2005",
+          "label": "Les Sims: Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
+          "edition": null,
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
@@ -107,9 +107,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA Football 2005",
+            "title": "Les Sims: Permis de Sortir",
             "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -125,21 +124,19 @@
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2,
+        "effectiveListingPrice": 2.5,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
@@ -148,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
+            "listingWideAskingPrice": 2.5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -156,150 +153,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "61a70cd36e4d382e40dfe933f2b7e84a9e2f3a05d97b025768e02b3b4b83fef6"
+      "visualInputFingerprint": "d5cb35fa4a936b53a7ce7047905d69780239bcc166b9944db10fce95bd68d7ef"
     },
     {
       "source": "vinted",
-      "listingId": "11383733761",
-      "title": "Lot Jeux Ps2 harry Potter",
-      "price": "22.80",
+      "listingId": "11384042774",
+      "title": "WRC world Championship Rugby - PS2",
+      "price": "2.20",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11383733761-lot-jeux-ps2-harry-potter",
+      "url": "https://www.vinted.pt/items/11384042774-wrc-world-championship-rugby-ps2",
       "components": [
         {
-          "label": "Harry Potter: Coupe du Monde de Quidditch",
+          "label": "WCR World Championship Rugby",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter et la Coupe de Feu",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter et le Prisonnier d'Azkaban",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Harry Potter: Coupe du Monde de Quidditch",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter et la Coupe de Feu",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter et le Prisonnier d'Azkaban",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 22.8,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7.6,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1316
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22.8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "16e81cbae1b23de169119e5b16c226ef6c959cdb0abe402e8ced458055815aa6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11293889858",
-      "title": "CD Game Boy Player - Gamecube",
-      "price": "95.00",
-      "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11293889858",
-      "components": [
-        {
-          "label": "Game Boy Player startup disc / case",
-          "type": "accessory",
-          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -312,14 +183,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Player startup disc / case",
-            "platform": "GameCube",
+            "title": "WCR World Championship Rugby",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -337,13 +208,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 95,
+        "effectiveListingPrice": 2.2,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 95,
+          "bundleUnitPrice": 2.2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0105
+          "identifiedValueDensity": 0.4545
         },
         "evidence": {
           "positive": {
@@ -352,20 +223,249 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 95,
+            "listingWideAskingPrice": 2.2,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d5cc59054828c24ad4b891a361fc4dfa70f4cd26e9eecd816b70ac30139f6f16"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11383937011",
+      "title": "Tom Clancy’s Ghost recon ps2",
+      "price": "2.90",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11383937011-tom-clancys-ghost-recon-ps2",
+      "components": [
+        {
+          "label": "Tom Clancy's Ghost Recon",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tom Clancy's Ghost Recon",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 2.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3448
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 2.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
       },
-      "visualInputFingerprint": "221139fd4763981af11da0f5b8f93dc456df8685fc33d4e2d9a21ffa86c2f13b"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "dfcc037d3a902c137025a06a75c30331c6c0fbb3ae81ed8fa41d02c81dcec9f7"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11384087206",
+      "title": "Bob l’éponge Silence on tourne ps2",
+      "price": "3.90",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11384087206-bob-leponge-silence-on-tourne-ps2",
+      "components": [
+        {
+          "label": "Bob l'éponge: Silence on tourne !",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Bob l'éponge: Silence on tourne !",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2564
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1eca8d4ce7d49ebae958b72aa36521b15b21662128ce0908eb9f677fdc786cb2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11383978859",
+      "title": "Metal gear solid 2 sons of Liberty PS2",
+      "price": "7.30",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11383978859-metal-gear-solid-2-sons-of-liberty-ps2",
+      "components": [
+        {
+          "label": "Metal Gear Solid 2: Sons of Liberty",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Metal Gear Solid 2: Sons of Liberty",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 7.3,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7.3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.137
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 7.3,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "7dfaa054d7b2ccd0a1f323787454cf5af029d015f37e5e2cdc302d2e4666d43f"
     }
   ]
 }
