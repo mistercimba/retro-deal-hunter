@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-31T11:24:56.670Z
+Generated: 2026-12-31T11:36:53.767Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 14; selected 14; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -452,11 +452,11 @@ Reconciled: eligible true; selected true; deferred true
 | [2 Jogos Ps2 - Pes6/Rugby](https://www.olx.pt/d/anuncio/2-jogos-ps2-pes6-rugby-IDHvIBT.html) | PS1/PS2, Bundles, High Priority | 2026-11-24T17:24:35.570Z | 2026-11-24T23:32:03.040Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Jogos DS conjunto 3 jogos](https://www.olx.pt/d/anuncio/jogos-ds-conjunto-3-jogos-IDCmVVa.html) | Bundles, High Priority | 2026-09-23T23:24:04.850Z | 2026-09-24T05:31:31.875Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Consola nes com 600 jogos](https://www.olx.pt/d/anuncio/consola-nes-com-600-jogos-IDJBkFj.html) | Bundles, High Priority | 2026-09-23T23:24:04.850Z | 2026-09-24T05:31:31.875Z | 6.124 | 1 | — | detail-queue-capacity |
-| [2 Jogos Nintendo DS Winx Rockstars e Kung Fu Panda](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-winx-rockstars-e-kung-fu-panda-IDHUPNp.html) | Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Pack de dois jogos para nintendo switch.](https://www.olx.pt/d/anuncio/pack-de-dois-jogos-para-nintendo-switch-IDJh45A.html) | Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Pack EyeToy PlayStation 2: Câmara USB + 2 Jogos (SpyToy & Play 2)](https://www.olx.pt/d/anuncio/pack-eyetoy-playstation-2-cmara-usb-2-jogos-spytoy-play-2-IDJqr9u.html) | PS1/PS2, Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR](https://www.olx.pt/d/anuncio/antigo-lote-de-jogos-nintendo-gameboy-color-unidade-12-eur-IDJBuNa.html) | Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Play Station - PS2/1 Jogos](https://www.olx.pt/d/anuncio/play-station-ps2-1-jogos-IDHb7Hr.html) | PS1/PS2, Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
+| [2 Jogos Nintendo DS Winx Rockstars e Kung Fu Panda](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-winx-rockstars-e-kung-fu-panda-IDHUPNp.html) | Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-09-26T17:31:27.669Z | 6.124 | 1 | — | detail-queue-capacity |
 | [Zelda Link Between Worlds 3DS](https://www.olx.pt/d/anuncio/zelda-link-between-worlds-3ds-IDHFVpe.html) | Zelda, High Priority | 2026-10-26T17:24:04.044Z | 2026-10-26T23:31:29.595Z | 6.124 | 1 | Pass | detail-queue-capacity |
 | [Câmara Eye Toy para Ps2 + 4 jogos Eye Toy](https://www.olx.pt/d/anuncio/cmara-eye-toy-para-ps2-4-jogos-eye-toy-IDJwXZR.html) | PS1/PS2, Bundles, High Priority | 2026-10-28T23:24:26.206Z | 2026-10-29T05:31:47.857Z | 6.123 | 1 | — | detail-queue-capacity |
 | [Pack 3 - Jogos PC PS1 e Vita](https://www.olx.pt/d/anuncio/pack-3-jogos-pc-ps1-e-vita-IDINIlU.html) | PS1/PS2, Bundles, High Priority | 2026-10-28T23:24:26.206Z | 2026-10-29T05:31:47.857Z | 6.123 | 1 | — | detail-queue-capacity |
@@ -657,33 +657,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
 - **Persisted snapshot/history rows considered:** 1792
-- **Known timing timelines (historical + rigorous):** 1377
+- **Known timing timelines (historical + rigorous):** 1379
 - **Excluded pre-deploy timing timelines:** 257
-- **Unique post-deploy instrumented timelines:** 1120
-- **Complete T0 → T4 timelines:** 133 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 1122
+- **Complete T0 → T4 timelines:** 134 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1120 | 133 | 26.8% | 1245.111 | 1850.502 |
-| High Priority | 920 | 89 | 30.3% | 531.102 | 531.172 |
+| All eligible | 1122 | 134 | 26.9% | 1245.111 | 1850.502 |
+| High Priority | 922 | 90 | 30.5% | 531.102 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 231 | 74 | 60.6% | 6.144 | 12.128 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
 | PS1/PS2 | 373 | 0 | 21.4% | 1011.038 | 2184.125 |
-| Bundles | 622 | 17 | 23.8% | 453.092 | 51.194 |
+| Bundles | 624 | 18 | 24.0% | 453.092 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 14
-- **selected_total:** 14
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 8
-- **fresh_unattempted_selected:** 8
+- **fresh_unattempted_total:** 2
+- **fresh_unattempted_selected:** 2
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -697,27 +697,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 7
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 0.4286
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.6
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 14 | 0 | 0 | 0 | 0.01 |
-| queue_to_first_valuation_attempt | 14 | 0.01 | 0.01 | 0.01 | 0.01 |
-| discovery_to_first_reference_found | 133 | 5.01 | 36.16 | 1008.18 | 2446.82 |
+| discovery_to_queue | 5 | 0 | 0.06 | 3.07 | 3.07 |
+| queue_to_first_valuation_attempt | 5 | 0.01 | 0.01 | 0.01 | 0.01 |
+| discovery_to_first_reference_found | 134 | 4.13 | 36.16 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1120 | 6.13 | 76.94 | 1245.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1120 | 0.03 | 0.04 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 133 | 0.05 | 0.08 | 0.11 | 99.04 |
-| t3_to_t4_final_decision | 133 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 518 | 21.11 | 291.17 | 1850.5 | 2446.82 |
+| t0_to_t1_detail_selection | 1122 | 6.13 | 76.94 | 1245.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1122 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 134 | 0.05 | 0.08 | 0.11 | 99.04 |
+| t3_to_t4_final_decision | 134 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 519 | 21.11 | 291.17 | 1850.5 | 2446.82 |
 
 ## PriceCharting backlog / debt
 

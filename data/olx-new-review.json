@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T08:28:23.068Z",
+    "generatedAt": "2026-12-31T11:28:39.849Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 39
     },
     "disabledByAcquiredTargetCount": 0,
-    "feedbackSuppressedCount": 161,
+    "feedbackSuppressedCount": 169,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 12,
+      "terminal-card:per-item-catalogue": 13,
+      "terminal-card:unsupported-platform": 107,
       "terminal-card:standalone-accessory": 47,
-      "terminal-card:wanted-only": 2,
-      "terminal-card:unsupported-platform": 100
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1197,
-    "candidates": 2,
-    "eligible": 153,
-    "newCandidates": 2,
+    "directLinksFound": 1175,
+    "candidates": 7,
+    "eligible": 155,
+    "newCandidates": 7,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
+    "detailSuccesses": 89,
     "detailFailures": 0,
-    "detailDeferred": 19222,
-    "reviewQueueRemaining": 19222,
+    "detailDeferred": 19236,
+    "reviewQueueRemaining": 19236,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,8 +52,8 @@
           "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 6,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -85,7 +85,7 @@
           "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 64,
+          "uniqueIds": 70,
           "seenStreak": 20,
           "errors": [],
           "stopReason": "seen-streak",
@@ -97,7 +97,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -118,8 +118,8 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 1,
+          "uniqueIds": 82,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -129,8 +129,8 @@
           "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -141,7 +141,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -162,8 +162,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 0,
+          "uniqueIds": 86,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -185,7 +185,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -207,7 +207,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 36,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -229,7 +229,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 99,
-          "seenStreak": 11,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -261,8 +261,8 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 96,
-          "seenStreak": 1,
+          "uniqueIds": 100,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -282,49 +282,50 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 133,
-      "attemptedListings": 5,
-      "completedThisRun": 46,
-      "cacheHitsThisRun": 45,
+      "queuedForVisual": 130,
+      "attemptedListings": 7,
+      "completedThisRun": 53,
+      "cacheHitsThisRun": 47,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 86,
-      "noImagesThisRun": 1,
-      "imagesSelected": 28,
+      "deferredThisRun": 77,
+      "noImagesThisRun": 0,
+      "imagesSelected": 34,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": true,
-      "elapsedMs": 180007,
+      "phaseBudgetExhausted": false,
+      "elapsedMs": 82834,
       "provider": {
-        "apiRequests": 5,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 5,
-        "fallbackApiRequests": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 87,
-        "deferred": 86,
-        "no-images": 1
+        "deferred": 77,
+        "completed": 95,
+        "no-images": 1,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
-    "qualityRejected": 0,
+    "qualityRefresh": 5,
+    "qualityRejected": 2,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 7,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -333,80 +334,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHUPM3",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-ps2-bakugan-battle-bawlers-gunball-3000-IDHUPM3.html",
-      "title": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
-      "description": "2 Jogos PS2 Bakugan battle brawlers/Gunball 3000 Gunball não tem um único risco, Bakugan em bom estado, tudo testado e totalmente funcional. Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
-      "price": 6,
+      "id": "IDCnVZE",
+      "url": "https://www.olx.pt/d/anuncio/vrios-jogos-para-ps2-IDCnVZE.html",
+      "title": "Vários Jogos para PS2",
+      "description": "Só tenho o Tube mania, o Smack Down e o de futebol.",
+      "price": 3,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/juaokh4atadh-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ie4hcr0up1d4-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/12dsobue6x9r-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s5btm1gw59022-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/juaokh4atadh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/juaokh4atadh-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-31T08:32:25.457Z",
+      "fetchedAt": "2026-12-31T11:33:39.260Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
+        "advertisedTitle": "Vários Jogos para PS2",
         "advertisedPlatform": "PS2",
-        "advertisedPrice": 6,
+        "advertisedPrice": 3,
         "currency": "EUR",
-        "description": "2 Jogos PS2 Bakugan battle brawlers/Gunball 3000 Gunball não tem um único risco, Bakugan em bom estado, tudo testado e totalmente funcional. Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
+        "description": "Só tenho o Tube mania, o Smack Down e o de futebol.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ie4hcr0up1d4-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/12dsobue6x9r-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s5btm1gw59022-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ql3le0sairh4-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/juaokh4atadh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/juaokh4atadh-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Bakugan Battle Brawlers",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gumball 3000",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -416,7 +380,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos PS2 Bakugan battle bawlers/Gunball 3000",
+          "advertisedTitle": "Vários Jogos para PS2",
           "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
@@ -427,8 +391,9 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
       "platform": "PS2",
       "identifiedTarget": "PS2",
@@ -447,14 +412,13 @@
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 75,
       "dealScore": 45,
-      "effectivePrice": 6,
+      "effectivePrice": 3,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 6,
-        "effectivePrice": 6,
+        "advertisedPrice": 3,
+        "effectivePrice": 3,
         "saleMode": "advertised",
         "note": null
       },
@@ -475,10 +439,178 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 6,
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 3,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 6,
+        "effectivePriceEur": 3,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T11:28:39.849Z",
+        "detailSelectedAt": "2026-12-31T11:32:40.946Z",
+        "detailFetchedAt": "2026-12-31T11:33:39.260Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHUPNp",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-winx-rockstars-e-kung-fu-panda-IDHUPNp.html",
+      "title": "2 Jogos Nintendo DS Winx Rockstars e Kung Fu Panda",
+      "description": "2 Jogos Nintendo DS Winx Rockstars e ofereço o Kung Fu Panda Jogos completos com manuais e em bom estado. Testado e a funcionar a 100% Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ijrugbw67qk91-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ijrugbw67qk91-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xjn359mn0qgy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nc4d1g1989ky2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2osyg5x8efzg1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ijrugbw67qk91-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T08:32:26.090Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "2 Jogos Nintendo DS Winx Rockstars e Kung Fu Panda",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "2 Jogos Nintendo DS Winx Rockstars e ofereço o Kung Fu Panda Jogos completos com manuais e em bom estado. Testado e a funcionar a 100% Se precisar de mais informações ou fotos estou disponível. Negócio feito pessoalmente na zona de Setúbal ou local a combinar. Envio por CTT após pagamento. Veja os meus outros anúncios!",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ijrugbw67qk91-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xjn359mn0qgy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nc4d1g1989ky2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2osyg5x8efzg1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ijrugbw67qk91-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Winx Club Rockstars",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Kung Fu Panda",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "2 Jogos Nintendo DS Winx Rockstars e Kung Fu Panda",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 55,
+      "matchedQueryEvidence": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -490,7 +622,531 @@
         "version": 1,
         "firstDirectObservedAt": "2026-12-31T08:28:23.068Z",
         "detailSelectedAt": "2026-12-31T08:32:09.526Z",
-        "detailFetchedAt": "2026-12-31T08:32:25.457Z",
+        "detailFetchedAt": "2026-12-31T08:32:26.090Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJMjLr",
+      "url": "https://www.olx.pt/d/anuncio/3-jogos-educativos-para-nintendo-ds-IDJMjLr.html",
+      "title": "3 Jogos educativos para Nintendo DS",
+      "description": "Conjunto de três jogos educativos para a consola Nintendo DS. - TouchMaster - Dr Kawashima's Brain Training - Gym des Yeux Tudo em excelente estado e prontos a jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga com pagamento em dinheiro; . pagamento prévio por transferência bancária, com envio via CTT ou transportadora; . Não efetuo envios à cobrança!!! . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas, apenas, a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem email. Façam as vossas propostas. AJMerchandiser é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos online, com entrega em mão ou por correio, a satisfação do cliente é primordial",
+      "price": 13,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/90svjvpj2cf7-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/90svjvpj2cf7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/488p7083jfyv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mtwftr07re1n-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a0mk5zssbq1b3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/90svjvpj2cf7-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T11:32:47.411Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "3 Jogos educativos para Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 13,
+        "currency": "EUR",
+        "description": "Conjunto de três jogos educativos para a consola Nintendo DS. - TouchMaster - Dr Kawashima's Brain Training - Gym des Yeux Tudo em excelente estado e prontos a jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga com pagamento em dinheiro; . pagamento prévio por transferência bancária, com envio via CTT ou transportadora; . Não efetuo envios à cobrança!!! . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas, apenas, a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem email. Façam as vossas propostas. AJMerchandiser é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos online, com entrega em mão ou por correio, a satisfação do cliente é primordial",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/90svjvpj2cf7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/488p7083jfyv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mtwftr07re1n-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a0mk5zssbq1b3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/90svjvpj2cf7-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "TouchMaster",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dr Kawashima's Brain Training: How Old Is Your Brain?",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gym des Yeux",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 Jogos educativos para Nintendo DS",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "3 Jogos educativos para Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 55,
+      "matchedQueryEvidence": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 13,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 13,
+        "effectivePrice": 13,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 13,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 13,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T11:28:39.849Z",
+        "detailSelectedAt": "2026-12-31T11:32:40.946Z",
+        "detailFetchedAt": "2026-12-31T11:32:47.411Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJMjL6",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-training-para-nintendo-ds-IDJMjL6.html",
+      "title": "4 Jogos Training para Nintendo DS",
+      "description": "Conjunto de quatro jogos educativos para a consola Nintendo DS. - Brain Training do Dr. Kawashima - English Training - Practise English! - More Brain Training do Dr. Kawashima Tudo em excelente estado e prontos a jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga com pagamento em dinheiro; . pagamento prévio por transferência bancária, com envio via CTT ou transportadora; . Não efetuo envios à cobrança!!! . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas, apenas, a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem email. Façam as vossas propostas. AJMerchandiser é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos online, com entrega em mão ou por correio, a satisfação do cliente é primordial",
+      "price": 14,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/nggcyn94oteq3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nggcyn94oteq3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zdqgw41jwdan3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lfwxnbecp27z1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x20onjzrgjbh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vt8zokpvahnv-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nggcyn94oteq3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T11:32:45.972Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "4 Jogos Training para Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 14,
+        "currency": "EUR",
+        "description": "Conjunto de quatro jogos educativos para a consola Nintendo DS. - Brain Training do Dr. Kawashima - English Training - Practise English! - More Brain Training do Dr. Kawashima Tudo em excelente estado e prontos a jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga com pagamento em dinheiro; . pagamento prévio por transferência bancária, com envio via CTT ou transportadora; . Não efetuo envios à cobrança!!! . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas, apenas, a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem email. Façam as vossas propostas. AJMerchandiser é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos online, com entrega em mão ou por correio, a satisfação do cliente é primordial",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nggcyn94oteq3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zdqgw41jwdan3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lfwxnbecp27z1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x20onjzrgjbh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vt8zokpvahnv-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nggcyn94oteq3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "4 Jogos Training para Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 55,
+      "matchedQueryEvidence": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 14,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 14,
+        "effectivePrice": 14,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 14,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 14,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T11:28:39.849Z",
+        "detailSelectedAt": "2026-12-31T11:32:40.946Z",
+        "detailFetchedAt": "2026-12-31T11:32:45.972Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDD1V4T",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps2-em-conjunto-ou-individualmente-IDD1V4T.html",
+      "title": "Jogos PS2 em conjunto ou individualmente",
+      "description": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€) - Eye Toy Sega Superstars (7€)",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2d2fqwwg65in2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2d2fqwwg65in2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g0m41nlshdfk1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/az93e93pfpxt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7k2432q121xy1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qar7wnypveh92-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2d2fqwwg65in2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T11:32:58.415Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos PS2 em conjunto ou individualmente",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€) - Eye Toy Sega Superstars (7€)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2d2fqwwg65in2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g0m41nlshdfk1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/az93e93pfpxt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7k2432q121xy1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qar7wnypveh92-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2d2fqwwg65in2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos PS2 em conjunto ou individualmente",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 75,
+      "dealScore": 40,
+      "effectivePrice": 60,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 60,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 60,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo jogos da PS2 em conjunto ou individualmente. Jogos para venda são: -God of War II Platinum (5€) -Smackdown VS RAW 2007 (5€) -Crash Nitro Kart (5€) -Truck Racing 2 (5€) -World Super Police (5€) - Eye Toy Play 2 (7€)"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T11:28:39.849Z",
+        "detailSelectedAt": "2026-12-31T11:32:40.946Z",
+        "detailFetchedAt": "2026-12-31T11:32:58.415Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -547,7 +1203,68 @@
             "sinais relevantes de utilizacao"
           ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Switch Lite Hyrule Edition",
+            "platform": "Switch",
+            "edition": "Hyrule Edition",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Power Adapter",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Tennis Aces",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -567,10 +1284,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
@@ -639,7 +1361,218 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDI0Ouc",
+      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-1-2-3-liquidao-IDI0Ouc.html",
+      "title": "Jogos Playstation 1, 2, 3 (liquidação)",
+      "description": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers orbs of doom: 1€ Alien VS predator: 3€ Wolfestein: 7€ Dante's inferno: 5€ Jogos Playstation (1, 2 e 3) SEM CAIXA conservados numa bolsa. Caso o comprador deseje todos o jogos ofereço a bolsa oficial Playstation 1. Jogos usados, apesar de marcas de uso todos se encontram em condições de jogar. Envio por correio com valor acrescentado ao transporte, ou entrego em mãos em Setúbal. Valor sem negociação.",
+      "price": 1,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/tfwibxasrwjc3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tfwibxasrwjc3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/47ynws6an7ut3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/08uwl3k4hzk63-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tne89navjsz42-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j1m1uz7t28yi-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tfwibxasrwjc3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-31T11:34:08.564Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Playstation 1, 2, 3 (liquidação)",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 1,
+        "currency": "EUR",
+        "description": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers orbs of doom: 1€ Alien VS predator: 3€ Wolfestein: 7€ Dante's inferno: 5€ Jogos Playstation (1, 2 e 3) SEM CAIXA conservados numa bolsa. Caso o comprador deseje todos o jogos ofereço a bolsa oficial Playstation 1. Jogos usados, apesar de marcas de uso todos se encontram em condições de jogar. Envio por correio com valor acrescentado ao transporte, ou entrego em mãos em Setúbal. Valor sem negociação.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tfwibxasrwjc3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/47ynws6an7ut3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/08uwl3k4hzk63-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tne89navjsz42-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j1m1uz7t28yi-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tfwibxasrwjc3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "caixa conservados numa bolsa",
+            "negociacao"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Playstation 1, 2, 3 (liquidação)",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 75,
+      "dealScore": 15,
+      "effectivePrice": 1,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 1,
+        "effectivePrice": 1,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 1,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 1,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 1,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Tekken 2: 7€ FIFA football 2005: 2€ Pes 2008: 2€ Need for speed underground 2: 5€ Need for speed carbon: 3€ Gran turismo A-Spec: 3€ Ford racing 3: 2€ Midnight club Dub edition Remix: 5€ Ratchet and clank: 7€ Myth makers "
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-31T11:28:39.849Z",
+        "detailSelectedAt": "2026-12-31T11:32:40.946Z",
+        "detailFetchedAt": "2026-12-31T11:34:08.564Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
     }
   ],
-  "generationId": "62ece179-cb05-4fca-a679-919923c2cbde"
+  "generationId": "66a1db3d-63b0-48ec-b876-0cdff9031def"
 }
