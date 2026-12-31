@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T12:24:58.866Z",
-    "sourceReviewGeneratedAt": "2026-12-31T12:23:59.695Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T12:21:32.578Z",
+    "generatedAt": "2026-12-31T13:24:38.661Z",
+    "sourceReviewGeneratedAt": "2026-12-31T13:23:23.953Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T13:21:42.805Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 27,
-    "visualInputCount": 28,
+    "freshCandidateInputCount": 21,
+    "visualInputCount": 22,
     "enabled": true,
-    "eligibleCount": 28,
+    "eligibleCount": 22,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 2,
-      "bundle": 25,
+      "gamecube": 3,
+      "ps1-ps2": 1,
+      "bundle": 18,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 2,
-      "bundle": 3,
+      "gamecube": 3,
+      "ps1-ps2": 1,
+      "bundle": 2,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 22,
+      "bundle": 16,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 22,
+    "deferredByBudget": 16,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,17 +56,17 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 4,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 5,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,25 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11306390413",
-      "title": "Lot 6 jeux Nintendo Game Boy Advance GBA Titeuf Shrek Nemo Disney",
-      "price": "22.00",
+      "listingId": "11382854831",
+      "title": "Lot jeux game boy",
+      "price": "42.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11306390413-lot-6-jeux-nintendo-game-boy-advance-gba-titeuf-shrek-nemo-disney",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11382854831-lot-jeux-game-boy",
       "components": [
         {
-          "label": "Finding Nemo",
+          "label": "Bubble Ghost",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,11 @@
           ]
         },
         {
-          "label": "Ice Age 2",
+          "label": "Dr. Mario",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -113,11 +113,11 @@
           ]
         },
         {
-          "label": "Les Indestructibles",
+          "label": "Game & Watch Gallery 2",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -125,11 +125,11 @@
           ]
         },
         {
-          "label": "Piglet's Big Game",
+          "label": "Kirby's Pinball Land",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -137,11 +137,11 @@
           ]
         },
         {
-          "label": "Shrek 2",
+          "label": "Mario & Yoshi",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -149,11 +149,11 @@
           ]
         },
         {
-          "label": "Titeuf Mega-Compet'",
+          "label": "The Sims 2",
           "type": "game",
           "platform": "GBA",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -167,8 +167,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Finding Nemo",
-            "platform": "GBA",
+            "title": "Bubble Ghost",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -181,8 +181,8 @@
             ]
           },
           {
-            "title": "Ice Age 2",
-            "platform": "GBA",
+            "title": "Dr. Mario",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -195,8 +195,8 @@
             ]
           },
           {
-            "title": "Les Indestructibles",
-            "platform": "GBA",
+            "title": "Game & Watch Gallery 2",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -209,8 +209,8 @@
             ]
           },
           {
-            "title": "Piglet's Big Game",
-            "platform": "GBA",
+            "title": "Kirby's Pinball Land",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -223,8 +223,8 @@
             ]
           },
           {
-            "title": "Shrek 2",
-            "platform": "GBA",
+            "title": "Mario & Yoshi",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,7 +237,7 @@
             ]
           },
           {
-            "title": "Titeuf Mega-Compet'",
+            "title": "The Sims 2",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -258,13 +258,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22,
+        "effectiveListingPrice": 42,
         "signals": {
           "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.67,
+          "bundleUnitPrice": 7,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2727
+          "identifiedValueDensity": 0.1429
         },
         "evidence": {
           "positive": {
@@ -273,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22,
+            "listingWideAskingPrice": 42,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -281,246 +281,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6a6025413ebe2dcdae310ffb023b562c467369a8f6264af40d2fca073d45873f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11375611781",
-      "title": "Grand lot neuf d'accessoires Nintendo Switch (Joy-Con) - Jamais utilisé",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11375611781-grand-lot-neuf-daccessoires-nintendo-switch-joy-con-jamais-utilise",
-      "components": [
-        {
-          "label": "Nintendo Switch Joy-Con Grips / Wheels / Skins Lot",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Switch Joy-Con Grips / Wheels / Skins Lot",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 35,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "05de2667159ee0244dbdc923705772ba615b6992c9647f2f37a2d37cff7f433d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11382559054",
-      "title": "Pes 2008 PS2",
-      "price": "3.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11382559054-pes-2008-ps2",
-      "components": [
-        {
-          "label": "PES 2008 Pro Evolution Soccer",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PES 2008 Pro Evolution Soccer",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "474bdf1c85945e89f6bbf6dda3dd386c443cd7f8434dbcdcd1189c95858ccbcb"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11382417501",
-      "title": "Jeu Video Retro playstation 2 / ps2 tekken 4 avec Dvd bonus",
-      "price": "21.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11382417501-jeu-video-retro-playstation-2-ps2-tekken-4-avec-dvd-bonus",
-      "components": [
-        {
-          "label": "Tekken 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Tekken 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 21.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 21.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0455
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 21.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f00cfbabbfafe5d38c4239f02dfd9951692c559a3640c35e638a7a5fd431110f"
+      "visualInputFingerprint": "c2208f528a7b9e59f074cc500f512c6636e3c200cfe2cb5a221713bec2355d66"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T12:23:59.695Z
+Generated: 2026-12-31T13:23:23.953Z
 Detail provider: direct-browser
-New candidates received: 260
+New candidates received: 152
 Carried from previous queue: 299
-Review queue considered: 559
-Uncached candidates before retention: 558
+Review queue considered: 451
+Uncached candidates before retention: 445
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 258 (0 stale + 258 over capacity)
+Evicted by queue retention: 145 (0 stale + 145 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu Nintendo GameCube : FIFA Football 2005 | 2.00 EUR | — | GameCube explicit/inferred in search listing | Jeu Nintendo GameCube : FIFA Football 2005 - Jeu original Nintendo GameCube FIFA Football 2005 en bon état (compatible également sur les premières consoles Nintendo Wii). Disque propre et fonctionnel… | — | [Open on Vinted](https://www.vinted.pt/items/11341381320-jeu-nintendo-gamecube-fifa-football-2005) |
+| GameCube | FIFA 2003 Gamecube | 2.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2003 Gamecube - Bon état, légères rayures sur le disque (voir photos) | — | [Open on Vinted](https://www.vinted.pt/items/11319428151-fifa-2003-gamecube) |
 
 ## Deferred
 
-- FIFA 2003 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu les sims permis de sortir ( Game cube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa 2006 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -133,6 +132,7 @@ Terminal detail failures evicted: 0
 - VIP Gamecube Mario Party 7 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube, NBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Harry Potter, GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Harry potter et la chambre des secrets sur gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Vintage 2004 Nintendo Gamecube Players choice booklet — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +324,13 @@ Terminal detail failures evicted: 0
 - Kit de protection pour Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - WWE Day of Reckoning GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Scooby-Doo Le livre Des ténèbres Nintendo GameCube (GC) — remains in bounded persistent queue; detail budget exhausted for this run
-- Pes 2008 PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo gamecube game boy player — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia Nintendo switch 2 — Obvious non-game/accessory/packaging listing
+- Lot 2 Manettes officielle super famicom Nintendo snes (10) — Obvious non-game/accessory/packaging listing
+- Lot 2 Manettes officielles super famicom Nintendo snes très bon etat (9) — Obvious non-game/accessory/packaging listing
+- Support pokemon pour Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch lite — Obvious non-game/accessory/packaging listing
+- 2 nunchuk wii — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch tema zelda — Obvious non-game/accessory/packaging listing
