@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T07:24:32.762Z",
+    "generatedAt": "2026-12-31T08:25:03.317Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -14,9 +14,9 @@
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
     "listingCount": 674,
-    "queryCount": 37,
-    "newRequestCount": 19,
-    "cacheHitCount": 18,
+    "queryCount": 38,
+    "newRequestCount": 0,
+    "cacheHitCount": 38,
     "errorCount": 0,
     "freshVintedSelected": 0,
     "dealDescriptions": {
@@ -30,20 +30,19 @@
     "queueSelection": {
       "eligibleCount": 5,
       "selectedCount": 5,
-      "currentRunPriorityEligible": 4,
-      "currentRunPrioritySelected": 4,
+      "currentRunPriorityEligible": 0,
+      "currentRunPrioritySelected": 0,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 4,
+      "neverAttemptedSelected": 0,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 1,
-      "retrySelectedShare": 0.2,
+      "retrySelectedTotal": 5,
+      "retrySelectedShare": 1,
       "byRetryState": {
-        "pending": 4,
-        "partial-bundle-coverage": 1
+        "partial-bundle-coverage": 5
       },
       "bySource": {
-        "vinted": 4,
-        "olx": 1
+        "olx": 1,
+        "vinted": 4
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -53,9 +52,7 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {
-        "pending": 19
-      },
+      "cexHttpRequestsByRetryState": {},
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -67,7 +64,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 36,
+      "candidateCount": 37,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -76,8 +73,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 36,
-      "cacheSkips": 36,
+      "httpAttemptsSaved": 37,
+      "cacheSkips": 37,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -377130,12 +377127,12 @@
     },
     {
       "source": "olx",
-      "id": "IDGYqtZ",
-      "url": "https://www.olx.pt/d/anuncio/vendo-2-jogos-nintendo-ds-IDGYqtZ.html",
-      "title": "Vendo 2 jogos Nintendo DS",
-      "description": "Em separado os preços são: O incrível Hulk - 7,5€ Mario Kart - 15€ Faço negócio apenas em Torres Novas ou Lisboa",
-      "platform": "DS",
-      "price": 20,
+      "id": "IDtBgpQ",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-ps2-originais-IDtBgpQ.html",
+      "title": "4 jogos ps2 originais",
+      "description": "4 Jogos para playsation2, originais. Todos estão em bom estado e a funcionar em perfeitas condições",
+      "platform": "PS2",
+      "price": 30,
       "currency": "EUR",
       "isBundle": true,
       "sourceTriage": {
@@ -377150,74 +377147,86 @@
       "bundleParse": {
         "components": [
           {
-            "title": "The Incredible Hulk",
-            "platform": "DS",
+            "title": "Need for Speed Carbon",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
             ]
           },
           {
-            "title": "Mario Kart DS",
-            "platform": "DS",
+            "title": "Need for Speed ProStreet",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
             ]
           },
           {
-            "title": "Pokémon White Version",
-            "platform": "DS",
+            "title": "NHL 08",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
+            ]
+          },
+          {
+            "title": "Pro Evolution Soccer 5",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "olx",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
+          "bundleUnitPrice": 7.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
+          "identifiedValueDensity": 0.1333
         },
         "evidence": {
           "positive": {
             "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
+            "explicitQuantityInventory": 4,
+            "titleQuantityInventory": 4,
+            "descriptionQuantityInventory": 4,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -377225,79 +377234,230 @@
         },
         "visualComponents": [
           {
-            "label": "The Incredible Hulk",
+            "label": "Need for Speed Carbon",
             "type": "game",
-            "platform": "DS",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
             ]
           },
           {
-            "label": "Mario Kart DS",
+            "label": "Need for Speed ProStreet",
             "type": "game",
-            "platform": "DS",
+            "platform": "PS2",
             "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
             ]
           },
           {
-            "label": "Pokémon White Version",
+            "label": "NHL 08",
             "type": "game",
-            "platform": "DS",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              0,
-              1
+              0
+            ]
+          },
+          {
+            "label": "Pro Evolution Soccer 5",
+            "type": "game",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
             ]
           }
         ]
       },
-      "queueKey": "olx:IDGYqtZ",
+      "queueKey": "olx:IDtBgpQ",
       "availability": "https://schema.org/InStock",
       "lookups": [
         {
-          "query": "The Incredible Hulk",
-          "platform": "DS",
+          "query": "Need for Speed Carbon",
+          "platform": "PS2",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-31T02:31:24.626Z",
-          "confidence": "none",
-          "match": null,
+          "fetchedAt": "2026-12-30T23:34:04.774Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030944052334",
+            "boxName": "Need For Speed - Carbon",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 10,
+            "cashPrice": 2,
+            "exchangePrice": 3,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Porto Santa Catarina",
+              "Braga Avenida Central",
+              "Lisboa Almirante",
+              "Coimbra",
+              "Vila Real Nosso",
+              "Estacao Viana",
+              "Olhao Algarve Outlet",
+              "LA Vie Guarda",
+              "Alegro Sintra",
+              "Guimaraes Shopping",
+              "Almada Forum",
+              "Forum Montijo",
+              "Forum Viseu",
+              "Ubbo",
+              "Lisboa Chiado",
+              "Barreiro B Planet",
+              "Rio Sul Shopping",
+              "Avenida Sao Joao Da Madeira",
+              "Forum Madeira",
+              "Loures Shopping",
+              "Forum Castelo Branco",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Braga Parque",
+              "Torres Vedras Arena Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Barra Shopping",
+              "Serra Shopping",
+              "Glicínias Plaza",
+              "Telheiras",
+              "Forum Coimbra",
+              "Forum Algarve",
+              "Centro Vasco Da Gama",
+              "Leiria Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030944052334"
+          },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "5060138437760",
-              "boxName": "Incredible Hulk",
+              "boxId": "5030930053840",
+              "boxName": "Need For Speed: Carbon Collectors Ed.",
               "categoryName": "Playstation2 Jogos",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
+              "sellPrice": 32,
+              "cashPrice": 7,
+              "exchangePrice": 12,
+              "availability": [],
+              "stores": [],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [
+                "collector"
+              ],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": true,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [
+                    "collector"
+                  ],
+                  "isStandard": false
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930053840"
+            },
+            {
+              "boxId": "5030930052836",
+              "boxName": "Need For Speed - Carbon",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 15,
+              "cashPrice": 5,
+              "exchangePrice": 7,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Vila Real Nosso",
-                "Lisboa Almirante",
-                "LA Vie Guarda",
+                "Braga Avenida Central",
                 "Almada Forum",
-                "Forum Viseu",
-                "Madeira Shopping",
-                "Forum Algarve",
-                "Barra Shopping"
+                "Forum Madeira"
               ],
               "score": 115,
               "titleScore": 1,
@@ -377341,13 +377501,234 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5060138437760"
+              "url": "https://pt.webuy.com/product-detail?id=5030930052836"
             },
             {
-              "boxId": "5060138439108",
-              "boxName": "Incredible Hulk",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 10,
+              "boxId": "5030930052843",
+              "boxName": "Need For Speed - Carbon",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Guimaraes Shopping",
+                "LA Vie Guarda",
+                "Porto Santa Catarina"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930052843"
+            },
+            {
+              "boxId": "5030930052355",
+              "boxName": "Need For Speed - Carbon",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 11,
+              "exchangePrice": 14,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Maia Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Porto Alameda"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930052355"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Need for Speed ProStreet",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-30T23:34:08.877Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030944059357",
+              "boxName": "Need for Speed Pro Street",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Avenida Sao Joao Da Madeira",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Montijo",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Coimbra",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Serra Shopping",
+                "Almada Forum",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Alegro Sintra"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944059357"
+            },
+            {
+              "boxId": "5030930059361",
+              "boxName": "Need For Speed - Pro Street",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 8,
               "cashPrice": 3,
               "exchangePrice": 4,
               "availability": [
@@ -377355,7 +377736,309 @@
                 "Disponível online"
               ],
               "stores": [
-                "Forum Castelo Branco"
+                "Telheiras",
+                "Porto Santa Catarina",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Aveiro",
+                "Olhao Algarve Outlet",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Ubbo",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Serra Shopping",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente"
+              ],
+              "score": 36.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930059361"
+            },
+            {
+              "boxId": "5030944068045",
+              "boxName": "Need for Speed Pro Street",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Coimbra",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Telheiras",
+                "Serra Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Madeira Shopping",
+                "Loures Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Ubbo",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra"
+              ],
+              "score": 36.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030944068045"
+            },
+            {
+              "boxId": "8414185035887",
+              "boxName": "Need For Speed: Pro Street",
+              "categoryName": "PC Jogos",
+              "sellPrice": 8,
+              "cashPrice": 1.9,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Aveiro",
+                "Porto Alameda",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 36.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8414185035887"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "NHL 08",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-30T23:34:09.280Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030930056254",
+            "boxName": "NHL 08",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 2,
+            "cashPrice": 0.3,
+            "exchangePrice": 0.6,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Torres Vedras Arena Shopping",
+              "Glicínias Plaza"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "08"
+            ],
+            "resultNumbering": [
+              "08"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030930056254"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030930059118",
+              "boxName": "NHL 08",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Telheiras",
+                "Porto Santa Catarina"
               ],
               "score": 115,
               "titleScore": 1,
@@ -377371,8 +378054,12 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
+              "wantedNumbering": [
+                "08"
+              ],
+              "resultNumbering": [
+                "08"
+              ],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -377399,293 +378086,19 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5060138439108"
+              "url": "https://pt.webuy.com/product-detail?id=5030930059118"
             },
             {
-              "boxId": "SSEGMASG214C",
-              "boxName": "Incredible Hulk, The, Sem Caixa",
-              "categoryName": "Master System Jogos",
-              "sellPrice": 42,
-              "cashPrice": 18,
-              "exchangePrice": 24,
-              "availability": [],
-              "stores": [],
-              "score": 100,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGMASG214C"
-            },
-            {
-              "boxId": "SSEGGAMG069C",
-              "boxName": "Incredible Hulk, The, Sem Caixa",
-              "categoryName": "Game Gear Jogos",
-              "sellPrice": 35,
-              "cashPrice": 15,
-              "exchangePrice": 20,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Parque Nascente"
-              ],
-              "score": 100,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SSEGGAMG069C"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Mario Kart DS",
-          "platform": "DS",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-31T02:31:25.448Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "045496462338",
-            "boxName": "Mario Kart DS",
-            "categoryName": "DS Jogos",
-            "sellPrice": 28,
-            "cashPrice": 9,
-            "exchangePrice": 13,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Alegro Sintra",
-              "Coimbra",
-              "Porto Santa Catarina",
-              "Avenida Sao Joao Da Madeira",
-              "Guimaraes Shopping",
-              "Forum Montijo",
-              "Forum Viseu",
-              "Ubbo",
-              "Barra Shopping",
-              "Centro Vasco Da Gama",
-              "Maia Shopping",
-              "Madeira Shopping",
-              "Lisboa Chiado"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=045496462338"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "045496510077",
-              "boxName": "Nintendo Mario Kart 7 Wheel",
-              "categoryName": "3DS Acessórios",
+              "boxId": "5030930059125",
+              "boxName": "NHL 08",
+              "categoryName": "Xbox 360 Jogos",
               "sellPrice": 2.5,
               "cashPrice": 0.4,
               "exchangePrice": 0.7,
               "availability": [],
               "stores": [],
-              "score": 66.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496510077"
-            },
-            {
-              "boxId": "045496521264",
-              "boxName": "Mario Kart 7",
-              "categoryName": "3DS Jogos",
-              "sellPrice": 18,
-              "cashPrice": 6,
-              "exchangePrice": 8,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Algarve",
-                "Telheiras",
-                "Forum Viseu",
-                "Serra Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Torres Vedras Arena Shopping",
-                "Braga Parque",
-                "Maia Shopping",
-                "Forum Castelo Branco",
-                "Forum Madeira",
-                "Rio Sul Shopping",
-                "La Vie Funchal",
-                "Ubbo",
-                "Forum Coimbra",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Vila Real Nosso",
-                "Lisboa Almirante",
-                "Braga Avenida Central",
-                "Porto Santa Catarina",
-                "Leiria Shopping",
-                "Oeiras Parque"
-              ],
-              "score": 40,
-              "titleScore": 0.8,
+              "score": 115,
+              "titleScore": 1,
               "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
@@ -377697,10 +378110,12 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [],
+              "numberingExact": true,
+              "wantedNumbering": [
+                "08"
+              ],
               "resultNumbering": [
-                "7"
+                "08"
               ],
               "variantSignals": {
                 "version": 1,
@@ -377728,118 +378143,86 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496521264"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Pokémon White Version",
-          "platform": "DS",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-31T02:31:25.842Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "045496471101",
-            "boxName": "Pokemon White Version",
-            "categoryName": "DS Jogos",
-            "sellPrice": 95,
-            "cashPrice": 42,
-            "exchangePrice": 55,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Torres Vedras Arena Shopping",
-              "Forum Viseu",
-              "Oeiras Parque",
-              "Forum Algarve",
-              "Forum Coimbra",
-              "Telheiras",
-              "Aqua Portimao Shopping Centre",
-              "LA Vie Guarda",
-              "Loures Shopping",
-              "Avenida Sao Joao Da Madeira",
-              "Barreiro B Planet",
-              "Ubbo",
-              "La Vie Funchal",
-              "Almada Forum",
-              "Guimaraes Shopping",
-              "Aveiro",
-              "Alegro Sintra",
-              "Vila Real Nosso"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
+              "url": "https://pt.webuy.com/product-detail?id=5030930059125"
             },
-            "url": "https://pt.webuy.com/product-detail?id=045496471101"
-          },
-          "baseline": null,
-          "alternatives": [
             {
-              "boxId": "045496465728",
-              "boxName": "Pokemon White Version 2",
-              "categoryName": "DS Jogos",
-              "sellPrice": 150,
-              "cashPrice": 82,
-              "exchangePrice": 102,
+              "boxId": "5030930064860",
+              "boxName": "NHL 08",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Ubbo",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Rio Sul Shopping",
-                "Forum Viseu",
-                "Almada Forum",
-                "Lisboa Almirante"
+                "Olhao Algarve Outlet"
               ],
-              "score": 90.7,
-              "titleScore": 0.857,
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "08"
+              ],
+              "resultNumbering": [
+                "08"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930064860"
+            },
+            {
+              "boxId": "5030941056229",
+              "boxName": "Madden NFL 08",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
               "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
@@ -377851,10 +378234,12 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": false,
-              "wantedNumbering": [],
+              "numberingExact": true,
+              "wantedNumbering": [
+                "08"
+              ],
               "resultNumbering": [
-                "2"
+                "08"
               ],
               "variantSignals": {
                 "version": 1,
@@ -377882,27 +378267,323 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496465728"
+              "url": "https://pt.webuy.com/product-detail?id=5030941056229"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Pro Evolution Soccer 5 (Platinum)",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-31T02:31:26.236Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927028001",
+              "boxName": "Pro Evolution Soccer 5",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "Forum Viseu",
+                "Almada Forum",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Estacao Viana",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Glicínias Plaza",
+                "Telheiras",
+                "Forum Algarve",
+                "Oeiras Parque",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 113.9,
+              "titleScore": 0.889,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [
+                "platinum"
+              ],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "5"
+              ],
+              "resultNumbering": [
+                "5"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927028001"
+            },
+            {
+              "boxId": "4012927060384",
+              "boxName": "Pro Evolution Soccer 5",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira",
+                "La Vie Funchal",
+                "Almada Forum",
+                "Leiria Shopping",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Telheiras"
+              ],
+              "score": 83.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [
+                "platinum"
+              ],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "5"
+              ],
+              "resultNumbering": [
+                "5"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927060384"
+            },
+            {
+              "boxId": "4012927071540",
+              "boxName": "Pro Evolution Soccer 5",
+              "categoryName": "PC Jogos",
+              "sellPrice": 0.75,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.01,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Olhao Algarve Outlet"
+              ],
+              "score": 83.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [
+                "platinum"
+              ],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "5"
+              ],
+              "resultNumbering": [
+                "5"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927071540"
+            },
+            {
+              "boxId": "4012927031643",
+              "boxName": "Pro Evolution Soccer 5",
+              "categoryName": "Xbox Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Estacao Viana"
+              ],
+              "score": 83.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [
+                "platinum"
+              ],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "5"
+              ],
+              "resultNumbering": [
+                "5"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927031643"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 3,
+      "cexTargetCount": 4,
       "cexMatchedCount": 2,
-      "cexSellTotal": 123,
-      "cexCashTotal": 51,
-      "cexVoucherTotal": 68,
-      "cexBaselineSellTotal": 123,
+      "cexSellTotal": 12,
+      "cexCashTotal": 2.3,
+      "cexVoucherTotal": 3.6,
+      "cexBaselineSellTotal": 12,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 2,
+      "valuationQueueAttempts": 3,
       "valuationQueueState": "partial-bundle-coverage",
       "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": true,
+      "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 20,
+        "askPrice": 30,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -377910,110 +378591,103 @@
           "looseEur": null,
           "cibEur": null,
           "newEur": null,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
-          "localReferenceCount": 2,
+          "localReferenceCount": 0,
           "remoteFallbackCount": 0,
-          "references": [
-            {
-              "key": null,
-              "source": "local-pal-catalog",
-              "identitySource": "marketplace-query",
-              "title": "The Incredible Hulk",
-              "url": "https://www.pricecharting.com/game/pal-nintendo-ds/the-incredible-hulk",
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "looseEur": 6.27,
-              "cibEur": 7.66,
-              "newEur": 14.15,
-              "selectedCondition": "Loose"
-            },
-            {
-              "key": null,
-              "source": "local-pal-catalog",
-              "identitySource": "cex-high",
-              "title": "Mario Kart DS",
-              "url": "https://www.pricecharting.com/game/pal-nintendo-ds/mario-kart-ds",
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "looseEur": 9.68,
-              "cibEur": 11.68,
-              "newEur": 67.79,
-              "selectedCondition": "Loose"
-            }
-          ],
+          "references": [],
           "fxRate": 0.94366
         },
         "pricechartingLocalShadow": {
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
-          "matchedCount": 2,
-          "usableCount": 2,
-          "fullMatchCoverage": false,
+          "targetCount": 4,
+          "matchedCount": 4,
+          "usableCount": 0,
+          "fullMatchCoverage": true,
           "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
           "currentSelectedReferenceEur": null,
           "differencePct": null,
           "references": [
             {
-              "platform": "DS",
-              "queryTitle": "The Incredible Hulk",
+              "platform": "PS2",
+              "queryTitle": "Need For Speed - Carbon",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Need for Speed Carbon",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/need-for-speed-carbon",
+              "looseUsd": 5.65,
+              "cibUsd": 7.95,
+              "newUsd": 84.82,
+              "looseEur": 5.33,
+              "cibEur": 7.5,
+              "newEur": 80.04,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Need for Speed ProStreet",
               "identitySource": "marketplace-query",
               "matchFound": true,
               "matchConfidence": "high",
               "matchedBy": "title",
-              "localTitle": "The Incredible Hulk",
-              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-ds/the-incredible-hulk",
-              "looseUsd": 6.64,
-              "cibUsd": 8.12,
-              "newUsd": 15,
-              "looseEur": 6.27,
-              "cibEur": 7.66,
-              "newEur": 14.15,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": 6.27,
+              "localTitle": "Need for Speed: ProStreet",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/need-for-speed-prostreet",
+              "looseUsd": 1.7,
+              "cibUsd": 3.55,
+              "newUsd": 18.23,
+              "looseEur": 1.6,
+              "cibEur": 3.35,
+              "newEur": 17.2,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
             },
             {
-              "platform": "DS",
-              "queryTitle": "Mario Kart DS",
+              "platform": "PS2",
+              "queryTitle": "NHL 08",
               "identitySource": "cex-high",
               "matchFound": true,
               "matchConfidence": "high",
               "matchedBy": "title",
-              "localTitle": "Mario Kart DS",
-              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-ds/mario-kart-ds",
-              "looseUsd": 10.26,
-              "cibUsd": 12.38,
-              "newUsd": 71.84,
-              "looseEur": 9.68,
-              "cibEur": 11.68,
-              "newEur": 67.79,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": 9.68,
+              "localTitle": "NHL 08",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/nhl-08",
+              "looseUsd": 6.39,
+              "cibUsd": 6.85,
+              "newUsd": 16,
+              "looseEur": 6.03,
+              "cibEur": 6.46,
+              "newEur": 15.1,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
             },
             {
-              "platform": "DS",
-              "queryTitle": "Pokemon White Version",
-              "identitySource": "cex-high",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 5 (Platinum)",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 5 [Platinum]",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-5-platinum",
+              "looseUsd": 5.13,
+              "cibUsd": 5.39,
+              "newUsd": 13,
+              "looseEur": 4.84,
+              "cibEur": 5.09,
+              "newEur": 12.27,
+              "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
@@ -378021,53 +378695,75 @@
           ]
         },
         "cex": {
-          "sellTotal": 123,
-          "cashTotal": 51,
-          "voucherTotal": 68,
-          "identitySellTotal": 123,
-          "identityCashTotal": 51,
-          "identityVoucherTotal": 68
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 12,
+          "identityCashTotal": 2.3,
+          "identityVoucherTotal": 3.6
         },
         "coverage": {
-          "targetCount": 3,
+          "targetCount": 4,
           "cexIdentityExactCount": 2,
-          "cexExactCount": 2,
-          "cexConditionCompatibleCount": 2,
-          "cexConditionMismatchCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 2,
           "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 2,
+          "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 2,
+          "pricechartingLocalCount": 0,
           "pricechartingRemoteFallbackCount": 0
         },
         "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "The Incredible Hulk",
-              "platform": "DS",
+              "query": "Need for Speed Carbon",
+              "platform": "PS2",
               "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
             },
             {
-              "query": "Mario Kart DS",
-              "platform": "DS",
+              "query": "Need for Speed ProStreet",
+              "platform": "PS2",
               "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
             },
             {
-              "query": "Pokémon White Version",
-              "platform": "DS",
+              "query": "NHL 08",
+              "platform": "PS2",
               "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Pro Evolution Soccer 5 (Platinum)",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
+          "cexConditionMismatchCount": 2,
+          "cexConditionMismatches": [
+            {
+              "query": "Need for Speed Carbon",
+              "boxName": "Need For Speed - Carbon",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "NHL 08",
+              "boxName": "NHL 08",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -378085,8 +378781,8 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 3,
-          "compatibleCount": 2,
+          "targetCount": 4,
+          "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
           "cashEur": null,
@@ -378109,24 +378805,25 @@
           "identification": 4,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
-          "pricechartingCoverage": 0,
+          "pricechartingCoverage": -1,
           "pricechartingMatchConfidence": 0,
-          "liquidity": 5,
+          "liquidity": 0,
           "condition": -3,
           "bundle": -5,
-          "targetPriority": 1,
+          "targetPriority": 2,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "supported Nintendo priority contributes 1 point.",
+          "PS1/PS2 priority contributes 2 points.",
           "Identification confidence: medium.",
-          "Identity confirmation: not-explicit.",
-          "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+          "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
@@ -378144,25 +378841,25 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
+          "targetPriority": "PS1/PS2",
           "inferredCondition": "Unknown",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "2/3",
-          "cexIdentityMatchCoverage": "2/3",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "2/3",
+          "cexMatchCoverage": "0/4",
+          "cexIdentityMatchCoverage": "2/4",
+          "cexConditionMismatchCount": 2,
+          "pricechartingCoverage": "0/4",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": true,
+          "cexCashSupportsAsk": false,
           "realBundle": true,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
@@ -383179,9 +383876,9 @@
       "cexBaselineSellTotal": 99,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 7,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 30,
@@ -384390,9 +385087,9 @@
       "cexBaselineSellTotal": 0,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 2,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
         "askPrice": 199,
@@ -388193,9 +388890,9 @@
       "cexBaselineSellTotal": 128,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 7,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 300,
@@ -389960,9 +390657,9 @@
       "cexBaselineSellTotal": 86,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 3,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 449,
@@ -390256,5 +390953,5 @@
     }
   ],
   "errors": [],
-  "generationId": "cc8f9e7d-b279-4a0d-8c40-9110b30e6452"
+  "generationId": "c4a8b326-217b-4afa-8f05-842351a0ce61"
 }

@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T07:23:31.884Z
+Generated: 2026-12-31T08:22:50.323Z
 Detail provider: direct-browser
-New candidates received: 253
+New candidates received: 102
 Carried from previous queue: 299
-Review queue considered: 552
-Uncached candidates before retention: 551
+Review queue considered: 401
+Uncached candidates before retention: 400
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 251 (0 stale + 251 over capacity)
+Evicted by queue retention: 100 (0 stale + 100 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice | 20.00 EUR | — | GameCube explicit/inferred in search listing | Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice - Jeu Mario Kart Double Dash!! sur Nintendo GameCube, version PAL FR. Nintendo, 2003. Texte en français. Boît… | — | [Open on Vinted](https://www.vinted.pt/items/11241749236-mario-kart-double-dash-gamecube-pal-fr-version-pack-boite-disque-sans-notice) |
+| GameCube | Lot jeux gamecube en loose Résident Evil + Tales of symphonia | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux gamecube en loose Résident Evil + Tales of symphonia - Bonjour, je vends ces 2 jeux gamecube en loose. Comprend les 2 cds de Resident evil et les 2 cds de Tales of Symphonia, tout est en ass… | — | [Open on Vinted](https://www.vinted.pt/items/11170474032-lot-jeux-gamecube-en-loose-resident-evil-tales-of-symphonia) |
 
 ## Deferred
 
-- Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 06 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2005 - Jeu Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,8 @@ Terminal detail failures evicted: 0
 - Résident evil 1 nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Final Fantasy Crystal Chronicles Nintendo GameCube Videojuego — remains in bounded persistent queue; detail budget exhausted for this run
 - Bob l'éponge le film GameCube. — remains in bounded persistent queue; detail budget exhausted for this run
+- PlayStation 2 games — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Accessoire housse kit écouteurs produit officiel sport Nintendo Switch Paris Saint-Germain — Obvious non-game/accessory/packaging listing
+- Accessoires switch — Obvious non-game/accessory/packaging listing
