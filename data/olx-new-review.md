@@ -1,26 +1,17 @@
 # New OLX retro candidates
 
-Generated: 2026-12-31T17:28:07.723Z
-Candidates: 17
+Generated: 2026-12-31T20:26:40.733Z
+Candidates: 8
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | PS2 | Jogo PS2 Singstar Pop Hits Português | 7,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-singstar-pop-hits-portugus-IDIkoZO.html) |
-| Single | PS2 | PS2 enter Theo matrix | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-enter-theo-matrix-IDIMyV2.html) |
-| Single | PS2 | Ps2 Black &Bruised | 13,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-black-bruised-IDIMyWJ.html) |
-| Single | PS2 | PS2 - Prostroke Golf | 13,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-prostroke-golf-IDJnLoT.html) |
-| Bundle | Mega Drive | Jogos SEGA MEGA DRIVE - Pack m6 | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-sega-mega-drive-pack-m6-IDI8M5X.html) |
-| Single | PS2 | Jogos PlayStation 2 - PS2 | 25,00 EUR (Descrição indica 25 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-2-ps2-IDIZl3h.html) |
-| Single | Mega Drive | Jogo Arcade Classics para SEGA Mega Drive | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-arcade-classics-para-sega-mega-drive-IDIRm9L.html) |
-| Single | DS | Jogo Nintendo DS | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-nintendo-ds-IDIRkGe.html) |
-| Bundle | DS | 4 Jogos Training para Nintendo DS | 14,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/4-jogos-training-para-nintendo-ds-IDJMjL6.html) |
-| Single | Switch | Blazing Strike Nintendo Switch Novo | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/blazing-strike-nintendo-switch-novo-IDJ5qT4.html) |
-| Single | Switch | Satisfye Grip Pro para Nintendo Switch - Conforto e Estabilidade! | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/satisfye-grip-pro-para-nintendo-switch-conforto-e-estabilidade-IDIJPNL.html) |
-| Bundle | PS2 | Lote - 11 Jogos Playstation 2 | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-11-jogos-playstation-2-IDGeP8Z.html) |
-| Single | Switch | Jogo Switch 2 Legend of Zelda: Ocarina of Time + Poster | 45,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-switch-2-legend-of-zelda-ocarina-of-time-poster-IDJMkV0.html) |
-| Single | PS1 | JOGOS PLAYSTATION 1 / PS1 (COMPLETOS) \|\| Preços na Descrição \|\| Ler Descrição↓ | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-ps1-completos-preos-na-descrio-ler-descrio-IDF7l08.html) |
-| Single | GBC | Harry Potter and the Chamber of Secrets (Game Boy Color) – Original EUR | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/harry-potter-and-the-chamber-of-secrets-game-boy-color-original-eur-IDJMkAC.html) |
-| Single | GBC | Yu-Gi-Oh! Duelo en las Tinieblas (Game Boy Color) – Original ESP | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/yu-gi-oh-duelo-en-las-tinieblas-game-boy-color-original-esp-IDJMkAO.html) |
-| Bundle | DS | 4 Jogos de acção para Nintendo DS | 24,00 EUR (Descrição indica preços desde 2012 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/4-jogos-de-aco-para-nintendo-ds-IDJMkbt.html) |
+| Single | PS2 | Capas de jogos PS2 vazias com manuais | 1,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-vazias-com-manuais-IDJ5er1.html) |
+| Bundle | PS1 | Jogos PS1 e PS2 usados | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps1-e-ps2-usados-IDJMl2Y.html) |
+| Bundle | PS2 | 4 jogos para a PS2 | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/4-jogos-para-a-ps2-IDHOEuk.html) |
+| Bundle | PS2 | Jogos PS One PS2 PSP | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps-one-ps2-psp-IDIEUBJ.html) |
+| Bundle | PS2 | 2 jogos para PS2 | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-para-ps2-IDJGaF9.html) |
+| Bundle | Wii U | PROMOÇÃO - Jogos Wii Nintendo Wii (Originais/Testados/Wii/Wii U) | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/promoo-jogos-wii-nintendo-wii-originais-testados-wii-wii-u-IDJpnC6.html) |
+| Bundle | PS1 | 2 jogos ps1 sem capa | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-ps1-sem-capa-IDIvQk2.html) |
+| Bundle | Wii | Vários Jogos Nintendo Wii | 5,00 EUR (Descrição indica 5 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-nintendo-wii-IDH8FeK.html) |
