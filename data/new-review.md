@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-31T09:23:24.055Z
+Generated: 2026-12-31T10:23:16.815Z
 Detail provider: direct-browser
-New candidates received: 165
+New candidates received: 238
 Carried from previous queue: 299
-Review queue considered: 464
-Uncached candidates before retention: 463
+Review queue considered: 537
+Uncached candidates before retention: 536
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 163 (0 stale + 163 over capacity)
+Evicted by queue retention: 236 (0 stale + 236 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 06 gamecube | 1.50 EUR | — | GameCube explicit/inferred in search listing | FIFA 06 gamecube - Jacquette notice jeu pas de boîte | — | [Open on Vinted](https://www.vinted.pt/items/11314904010-fifa-06-gamecube) |
+| GameCube | les sims gamecube | 1.99 EUR | — | GameCube explicit/inferred in search listing | les sims gamecube - Bon état complet | — | [Open on Vinted](https://www.vinted.pt/items/11297646228-les-sims-gamecube) |
 
 ## Deferred
 
-- les sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2005 - Jeu Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube : FIFA Football 2005 — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -59,6 +58,8 @@ Terminal detail failures evicted: 0
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - VIP Gamecube Mario Party 6 — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 2005 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- FIFA 2003 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube – Worms 3D — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -115,6 +116,7 @@ Terminal detail failures evicted: 0
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Mega Collection Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Star wars rebel strike gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,13 +321,11 @@ Terminal detail failures evicted: 0
 - 🇫🇷 Starfox adventure Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Resident evil zero Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube game — remains in bounded persistent queue; detail budget exhausted for this run
+- Need for Speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Second sight Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Super smash bros melee Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia Les Deux Royaumes Francais Complet - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 Mario kart double dash Nintendo game cube Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 Tak et le pouvoir de Juju Nintendo game cube Pal fr complet — remains in bounded persistent queue; detail budget exhausted for this run
-- Résident evil 1 nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur switch Nintendo — Obvious non-game/accessory/packaging listing
+- Custodia rigida per Nintendo Switch 2 — Obvious non-game/accessory/packaging listing

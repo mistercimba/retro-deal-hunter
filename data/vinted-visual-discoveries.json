@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T09:24:42.375Z",
-    "sourceReviewGeneratedAt": "2026-12-31T09:23:24.055Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T09:21:35.484Z",
+    "generatedAt": "2026-12-31T10:24:37.294Z",
+    "sourceReviewGeneratedAt": "2026-12-31T10:23:16.815Z",
+    "sourceCandidatesGeneratedAt": "2026-12-31T10:21:29.286Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 92,
-    "visualInputCount": 93,
+    "freshCandidateInputCount": 126,
+    "visualInputCount": 127,
     "enabled": true,
-    "eligibleCount": 93,
+    "eligibleCount": 127,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 10,
-      "ps1-ps2": 81,
+      "gamecube": 13,
+      "ps1-ps2": 112,
       "bundle": 2,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 9,
-      "ps1-ps2": 77,
+      "gamecube": 11,
+      "ps1-ps2": 109,
       "bundle": 1,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 87,
+    "deferredByBudget": 121,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 2
     },
     "itemCount": 3,
     "promotedVisualOnlyReviewCount": 3
@@ -81,68 +81,44 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11381192876",
-      "title": "Lot de 5 jeu sony ps1 jap complet",
-      "price": "4.99",
+      "listingId": "11381387270",
+      "title": "Lot de 3 jeux PS2 complets : NBA 2K9, FIFA 06, Pro Evolution Soccer 3 (PES 3)",
+      "price": "5.95",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11381192876-lot-de-5-jeu-sony-ps1-jap-complet",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11381387270-lot-de-3-jeux-ps2-complets-nba-2k9-fifa-06-pro-evolution-soccer-3-pes-3",
       "components": [
         {
-          "label": "The Game of Life DX",
+          "label": "FIFA 06",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Pachislot Kanzen Kouryaku: Ultimate Guide Vol. 4",
+          "label": "NBA 2K9",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "SuperLite 1500 Series: Lode Runner 2",
+          "label": "Pro Evolution Soccer 3",
           "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SuperLite 1500 Series: Nankuro 2",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SuperLite 1500 Series: Sudoku 3",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -155,90 +131,63 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Game of Life DX",
-            "platform": null,
+            "title": "FIFA 06",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Pachislot Kanzen Kouryaku: Ultimate Guide Vol. 4",
-            "platform": null,
+            "title": "NBA 2K9",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "SuperLite 1500 Series: Lode Runner 2",
-            "platform": null,
+            "title": "Pro Evolution Soccer 3",
+            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SuperLite 1500 Series: Nankuro 2",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SuperLite 1500 Series: Sudoku 3",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 4.99,
+        "effectiveListingPrice": 5.95,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1,
+          "bundleUnitPrice": 1.98,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 1.002
+          "identifiedValueDensity": 0.5042
         },
         "evidence": {
           "positive": {
@@ -247,7 +196,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4.99,
+            "listingWideAskingPrice": 5.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -255,21 +204,178 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0b6a273eb59ecfdaa048d65871d43ed3961c60fbdfad08f3af5d827f5cb3f173"
+      "visualInputFingerprint": "449d1e15208efa7bf36231bdf6a650de7d967087b02b1e27a6794f6db4dab709"
     },
     {
       "source": "vinted",
-      "listingId": "11381034723",
-      "title": "Lote juegos ps2",
-      "price": "12.00",
+      "listingId": "11381608103",
+      "title": "Lot Nintendo GameCube + Manette officielle Skeleton + Jeu Ratatouille complet",
+      "price": "90.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11381034723-lote-juegos-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11381608103-lot-nintendo-gamecube-manette-officielle-skeleton-jeu-ratatouille-complet",
       "components": [
         {
-          "label": "Brian Lara International Cricket 2007",
+          "label": "Nintendo AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller Indigo Clear / Skeleton",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Spice Orange",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ratatouille",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller Indigo Clear / Skeleton",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Spice Orange",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ratatouille",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0444
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d1df32ed4b183b9f2f633ad016f3aa2741a63afacc61dc995a37c6f63c487503"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11373179673",
+      "title": "Pack Tomb Raider PS1 FR complet",
+      "price": "109.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11373179673-pack-tomb-raider-ps1-fr-complet",
+      "components": [
+        {
+          "label": "Pack 2 Jeux Tomb Raider III + Tomb Raider La Révélation Finale",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.9,
@@ -279,9 +385,21 @@
           ]
         },
         {
-          "label": "LMA Manager 2003",
+          "label": "Tomb Raider III: Les Aventures de Lara Croft",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tomb Raider: La Révélation Finale",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -297,8 +415,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Brian Lara International Cricket 2007",
-            "platform": "PS2",
+            "title": "Pack 2 Jeux Tomb Raider III + Tomb Raider La Révélation Finale",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -311,8 +429,22 @@
             ]
           },
           {
-            "title": "LMA Manager 2003",
-            "platform": "PS2",
+            "title": "Tomb Raider III: Les Aventures de Lara Croft",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tomb Raider: La Révélation Finale",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -325,20 +457,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 109,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 36.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.0275
         },
         "evidence": {
           "positive": {
@@ -347,7 +479,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 109,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -355,86 +487,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e3f7315bb7601beebfcd361c70a7f9237d88a0063eaeabbd6ddcc2c4b48fd362"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11381008094",
-      "title": "The Silent Hill Collection PS2 version française",
-      "price": "299.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11381008094-the-silent-hill-collection-ps2-version-francaise",
-      "components": [
-        {
-          "label": "The Silent Hill Collection",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Silent Hill Collection",
-            "platform": "PS2",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 299,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 299,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0033
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 299,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "06e49a6320e039ae40c4766bf68ae7c034f6cae76740f53080692f1b1079aed0"
+      "visualInputFingerprint": "19287130cb5f157764ccac59ca1d6d70d5beac1f33dec0666a75fa382d8174ac"
     }
   ]
 }
