@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T17:22:46.882Z
+Generated: 2027-01-01T18:23:08.301Z
 Detail provider: direct-browser
-New candidates received: 190
+New candidates received: 206
 Carried from previous queue: 299
-Review queue considered: 489
-Uncached candidates before retention: 489
+Review queue considered: 505
+Uncached candidates before retention: 505
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 189 (0 stale + 189 over capacity)
+Evicted by queue retention: 205 (0 stale + 205 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | VIP Gamecube Mario Party 6 | 4.00 EUR | — | GameCube explicit/inferred in search listing | VIP Gamecube Mario Party 6 - Vends point VIP Gamecube Mario Party 6 gratté | — | [Open on Vinted](https://www.vinted.pt/items/11378844128-vip-gamecube-mario-party-6) |
+| GameCube | F1 career challenge nintendo gamecube | 4.00 EUR | — | GameCube explicit/inferred in search listing | F1 career challenge nintendo gamecube - Jeu dans sa boîte d origine | — | [Open on Vinted](https://www.vinted.pt/items/11360751867-f1-career-challenge-nintendo-gamecube) |
 
 ## Deferred
 
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
-- F1 career challenge nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa 2004 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -276,6 +275,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – GameCube complet VF – non testé — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty : Le Jour de Gloire – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spartan GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Final Fantasy Crystal Chronicles - Nintendo gamecube Japon - IDXB20 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +323,5 @@ Terminal detail failures evicted: 0
 - Lot jeux PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
-- Quake 2 collection légendes PS1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+- PlayStation 2 games bundel - 12 verschillende games — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux sport PS2 Roland Garros Rugby Euro 2004 — remains in bounded persistent queue; detail budget exhausted for this run
