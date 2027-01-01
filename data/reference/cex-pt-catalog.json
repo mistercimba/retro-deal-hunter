@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T17:49:38.306Z",
+  "generatedAt": "2027-01-01T21:44:36.318Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -425989,11 +425989,10 @@
       "sellPrice": 15,
       "cashPrice": 3,
       "exchangePrice": 5,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Leiria Shopping"
@@ -463198,7 +463197,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Barreiro B Planet",
         "Braga Avenida Central",
@@ -470038,13 +470036,9 @@
       "cashPrice": 10,
       "exchangePrice": 15,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Alegro Sintra"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
     },
     {
@@ -612478,7 +612472,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Almada Forum",
         "Aqua Portimao Shopping Centre",
         "Braga Avenida Central",
@@ -626212,7 +626205,6 @@
       ],
       "stores": [
         "Aveiro",
-        "Barra Shopping",
         "Braga Parque",
         "Coimbra",
         "Forum Castelo Branco",
@@ -734365,19 +734357,27 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2027-01-01T17:44:57.866Z",
+    "previousGeneratedAt": "2027-01-01T17:49:38.306Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 5,
+    "changedProductCount": 5,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|5603625273207"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "PS2|4012927022061",
+      "PS2|5030942049190",
+      "PS2|5603625273207",
+      "Switch|5030949124289",
+      "Switch|5051892210331"
+    ]
   }
 }

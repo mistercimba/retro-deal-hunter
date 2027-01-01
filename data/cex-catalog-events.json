@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2027-01-01T17:49:39.538Z",
-    "catalogGeneratedAt": "2027-01-01T17:49:38.306Z",
+    "generatedAt": "2027-01-01T21:44:38.149Z",
+    "catalogGeneratedAt": "2027-01-01T21:44:36.318Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5101,
+    "currentOnlineCount": 5100,
     "trackedProductCount": 16544,
-    "eventCount": 0,
+    "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,16 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5603625273207",
+      "at": "2027-01-01T21:44:38.149Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5603625273207",
+      "boxName": "Dancing Stage Supernova With Mat",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625273207"
+    }
+  ]
 }
