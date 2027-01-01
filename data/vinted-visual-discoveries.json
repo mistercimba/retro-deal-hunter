@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T22:23:57.814Z",
-    "sourceReviewGeneratedAt": "2027-01-01T22:23:19.396Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T22:21:34.979Z",
+    "generatedAt": "2027-01-01T23:23:30.873Z",
+    "sourceReviewGeneratedAt": "2027-01-01T23:22:51.526Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T23:21:21.787Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 130,
-    "visualInputCount": 131,
+    "freshCandidateInputCount": 80,
+    "visualInputCount": 81,
     "enabled": true,
-    "eligibleCount": 131,
+    "eligibleCount": 81,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 128,
+      "gamecube": 1,
+      "ps1-ps2": 79,
       "bundle": 1,
       "other": 0
     },
@@ -31,16 +31,16 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 124,
+      "gamecube": 0,
+      "ps1-ps2": 75,
       "bundle": 0,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 125,
+    "deferredByBudget": 75,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,26 +75,26 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11389935824",
-      "title": "Les Sims Permis de sortir – GameCube – boîtier cassé – non testé",
-      "price": "2.00",
+      "listingId": "11390090668",
+      "title": "FIFA 06 Nintendo GameCube pal fr",
+      "price": "4.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11389935824-les-sims-permis-de-sortir-gamecube-boitier-casse-non-teste",
+      "url": "https://www.vinted.pt/items/11390090668-fifa-06-nintendo-gamecube-pal-fr",
       "components": [
         {
-          "label": "Les Sims Permis de Sortir",
+          "label": "FIFA 06",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
+          "edition": null,
           "region": "PAL",
-          "confidence": 1,
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -107,15 +107,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims Permis de Sortir",
+            "title": "FIFA 06",
             "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "1",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
@@ -125,21 +124,19 @@
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2,
+        "effectiveListingPrice": 4,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -148,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
+            "listingWideAskingPrice": 4,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -156,136 +153,36 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ce0e3cd6ec817efaf85dcbf84f8fc7896027a2346bdaacb3bb4b8be7420f8864"
+      "visualInputFingerprint": "12dd3bab85a399e14808d5a25f389e80b0939d74fafa856bf5c8759693b9881e"
     },
     {
       "source": "vinted",
-      "listingId": "11398849737",
-      "title": "Lot 2 jeux PS2 : NBA Live 2004 + 07",
-      "price": "6.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11398849737-lot-2-jeux-ps2-nba-live-2004-07",
-      "components": [
-        {
-          "label": "NBA Live 07",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 2004",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NBA Live 07",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 2004",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 6,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b86839c3e99a7aac9ed7241540f37a7e47cdd340c1b5073391cae90781b57b80"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11398518832",
-      "title": "Lote 2 juegos conducción PS2",
+      "listingId": "11399634246",
+      "title": "Lote Batería Y Cargador Para Game Boy Advance SP",
       "price": "12.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11398518832-lote-2-juegos-conduccion-ps2",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/11399634246-lote-bateria-y-cargador-para-game-boy-advance-sp",
       "components": [
         {
-          "label": "F1 04",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Game Boy Advance SP Battery Pack",
+          "type": "accessory",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Need for Speed Carbon",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Game Boy Advance SP Charger",
+          "type": "accessory",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -298,28 +195,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "F1 04",
-            "platform": "PS2",
+            "title": "Game Boy Advance SP Battery Pack",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Need for Speed Carbon",
-            "platform": "PS2",
+            "title": "Game Boy Advance SP Charger",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -355,24 +252,29 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b7bffc9f494da9463e5af8719ed281232b2b66825ad4dfc6f57608db98d77fe6"
+      "visualPlatformCorrection": {
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a59fb54c153bf521405b9b00f8f1ebab33657132cfa293910d5248b497a9f6e4"
     },
     {
       "source": "vinted",
-      "listingId": "11398929694",
-      "title": "Lot de deux de PS2- Spiderman 1 & Spiderman 2",
-      "price": "16.00",
+      "listingId": "11399425423",
+      "title": "ps2 fifa football 2002 2003 2005 game bundle",
+      "price": "19.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11398929694-lot-de-deux-de-ps2-spiderman-1-spiderman-2",
+      "url": "https://www.vinted.pt/items/11399425423-ps2-fifa-football-2002-2003-2005-game-bundle",
       "components": [
         {
-          "label": "Spider-Man",
+          "label": "FIFA Football 2002",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -380,11 +282,23 @@
           ]
         },
         {
-          "label": "Spider-Man 2",
+          "label": "FIFA Football 2003",
           "type": "game",
           "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2005",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -398,7 +312,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Spider-Man",
+            "title": "FIFA Football 2002",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -412,9 +326,22 @@
             ]
           },
           {
-            "title": "Spider-Man 2",
+            "title": "FIFA Football 2003",
             "platform": "PS2",
-            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Football 2005",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -427,20 +354,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 16,
+        "effectiveListingPrice": 19,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 6.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.1579
         },
         "evidence": {
           "positive": {
@@ -449,7 +376,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
+            "listingWideAskingPrice": 19,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -457,7 +384,342 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5e293aaa1a9e79d8a5487a5397ab33eceafb41f11c9c02660db8b37cd2d85a78"
+      "visualInputFingerprint": "9ad53445eb2efa491398c9405f01a5b2d651742dd10828e490e083989d4bf875"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11399471419",
+      "title": "Lote 5 Juegos Buzz! Junior para PS2",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11399471419-lote-5-juegos-buzz-junior-para-ps2",
+      "components": [
+        {
+          "label": "Buzz! Junior: Carreras",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! Junior: Dinos",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! Junior: Locura en la Granja",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! Junior: Monsters",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! Junior: Robot Mania",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Buzz! Junior: Carreras",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! Junior: Dinos",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! Junior: Locura en la Granja",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! Junior: Monsters",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! Junior: Robot Mania",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 14,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0714
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4316196c1e1f0aee41ed696f19cf868ab65312a3a550865640868a2a5203a362"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11289260716",
+      "title": "Lot Rétrogaming Sony PS1 + PSone fonctionnelles + 3 manettes + sacoche PS3",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11289260716-lot-retrogaming-sony-ps1-psone-fonctionnelles-3-manettes-sacoche-ps3",
+      "components": [
+        {
+          "label": "PlayStation Controller",
+          "type": "accessory",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PS3 Carrying Bag",
+          "type": "accessory",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation",
+          "type": "console",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation One",
+          "type": "console",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation Controller",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PS3 Carrying Bag",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation One",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0444
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "9b97ee656567e147d668f573c2c1a6009ac698c8f818c9ae83193b190423197a"
     }
   ]
 }
