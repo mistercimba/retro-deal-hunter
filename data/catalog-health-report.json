@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T05:49:27.597Z",
+  "generatedAt": "2027-01-01T09:44:52.791Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
-      "generatedAt": "2027-01-01T05:49:25.372Z",
-      "lastSuccessfulRefresh": "2027-01-01T05:49:25.372Z",
-      "ageHours": 0.000618,
+      "generatedAt": "2027-01-01T09:44:50.405Z",
+      "lastSuccessfulRefresh": "2027-01-01T09:44:50.405Z",
+      "ageHours": 0.000663,
       "freshnessState": "fresh",
       "freshnessLimitHours": 4,
       "productCount": 16538,
@@ -36,7 +36,7 @@
         "changedProducts": 0
       },
       "latestEventScan": {
-        "generatedAt": "2027-01-01T05:49:27.023Z",
+        "generatedAt": "2027-01-01T09:44:52.191Z",
         "freshnessState": "live-confirmed",
         "bootstrap": false,
         "eventCount": 0,
@@ -51,20 +51,20 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2027-01-01T05:31:04.832Z",
-        "queryCount": 30,
-        "liveApiRequests": 2,
-        "liveApiRequestRate": 0.0667,
-        "cacheHits": 28,
-        "cacheHitRate": 0.9333,
+        "generatedAt": "2027-01-01T09:24:54.540Z",
+        "queryCount": 4,
+        "liveApiRequests": 4,
+        "liveApiRequestRate": 1,
+        "cacheHits": 0,
+        "cacheHitRate": 0,
         "localReplay": {
           "scope": "current-catalog-vs-latest-review-queries",
-          "targetCount": 715,
-          "localHits": 617,
-          "localMisses": 98,
+          "targetCount": 695,
+          "localHits": 611,
+          "localMisses": 84,
           "staleTargets": 0,
           "unavailableTargets": 0,
-          "localHitRate": 0.8629
+          "localHitRate": 0.8791
         }
       }
     },
@@ -72,7 +72,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 704.490444,
+      "ageHours": 708.414109,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
@@ -361,10 +361,10 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2027-01-01T05:31:04.832Z",
-        "candidateCount": 25,
+        "generatedAt": "2027-01-01T09:24:54.540Z",
+        "candidateCount": 4,
         "httpAttempts": 0,
-        "httpAttemptsSaved": 25,
+        "httpAttemptsSaved": 4,
         "cacheHits": 0,
         "successfulFills": 0,
         "completedNegatives": 0,
@@ -375,46 +375,46 @@
     }
   },
   "timeToDeal": {
-    "latestMarketplaceRunGeneratedAt": "2027-01-01T05:31:04.832Z",
+    "latestMarketplaceRunGeneratedAt": "2027-01-01T09:24:54.540Z",
     "freshListingToFirstValuationAttemptHours": {
-      "count": 7,
-      "p50": 0.029665,
-      "p75": 0.054801,
-      "p90": 5.977879,
-      "max": 5.977879
+      "count": 4,
+      "p50": 0.003644,
+      "p75": 0.003644,
+      "p90": 0.03377,
+      "max": 0.03377
     },
     "valuationQueueWaitHours": {
-      "count": 8,
-      "p50": 0.001322,
-      "p75": 0.002594,
-      "p90": 0.006789,
-      "max": 0.006789
+      "count": 4,
+      "p50": 0.003644,
+      "p75": 0.003644,
+      "p90": 0.003644,
+      "max": 0.003644
     },
     "discoveryToQueueHours": {
-      "count": 7,
-      "p50": 0.028876,
-      "p75": 0.052207,
-      "p90": 5.97709,
-      "max": 5.97709
+      "count": 4,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0.030126,
+      "max": 0.030126
     },
     "historicalTimeline": {
       "trackedListings": 30000,
       "firstObservationToReferenceHours": {
-        "count": 757,
+        "count": 761,
         "p50": 1.043321,
-        "p75": 2.05564,
-        "p90": 3.046906,
+        "p75": 2.055395,
+        "p90": 3.045712,
         "max": 986.032261
       },
       "firstObservationToWatchOrBetterHours": {
-        "count": 463,
+        "count": 467,
         "p50": 1.045184,
         "p75": 2.061748,
         "p90": 3.057062,
         "max": 1628.513281
       },
       "firstObservationToNotificationHours": {
-        "count": 29497,
+        "count": 29493,
         "p50": 0,
         "p75": 0,
         "p90": 0,
