@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2027-01-01T09:49:49.034Z",
-    "catalogGeneratedAt": "2027-01-01T09:49:47.830Z",
+    "generatedAt": "2027-01-01T13:44:48.739Z",
+    "catalogGeneratedAt": "2027-01-01T13:44:46.987Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5106,
+    "currentOnlineCount": 5105,
     "trackedProductCount": 16544,
-    "eventCount": 0,
+    "eventCount": 5,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 2,
+      "OUT_OF_STOCK": 3,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,56 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|SLEGGCS165A",
+      "at": "2027-01-01T13:44:48.739Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS165A",
+      "boxName": "Legend of Zelda: Twilight Princess, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS165A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2027-01-01T13:44:48.739Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496330347C",
+      "at": "2027-01-01T13:44:48.739Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496330347C",
+      "boxName": "Super Mario All Stars, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496330347C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|045496429065",
+      "at": "2027-01-01T13:44:48.739Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "045496429065",
+      "boxName": "Grand Theft Auto: The Trilogy - Definitive Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429065"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5060102952183",
+      "at": "2027-01-01T13:44:48.739Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060102952183",
+      "boxName": "Ju-On The Grudge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952183"
+    }
+  ]
 }

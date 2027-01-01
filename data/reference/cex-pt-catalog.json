@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T09:49:47.830Z",
+  "generatedAt": "2027-01-01T13:44:46.987Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -162852,15 +162852,10 @@
       "sellPrice": 165,
       "cashPrice": 103,
       "exchangePrice": 120,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Maia Shopping"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS165A"
     },
     {
@@ -442012,7 +442007,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Aqua Portimao Shopping Centre",
         "Barreiro B Planet",
         "Estacao Viana",
         "Forum Castelo Branco",
@@ -470051,10 +470045,15 @@
       "sellPrice": 42,
       "cashPrice": 10,
       "exchangePrice": 15,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Alegro Sintra"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
     },
     {
@@ -574650,15 +574649,10 @@
       "sellPrice": 18,
       "cashPrice": 4,
       "exchangePrice": 6,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Vila Nova de Gaia Republica"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496330347C"
     },
     {
@@ -616773,10 +616767,15 @@
       "sellPrice": 50,
       "cashPrice": 24,
       "exchangePrice": 30,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Aqua Portimao Shopping Centre"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496429065"
     },
     {
@@ -691465,11 +691464,10 @@
       "sellPrice": 40,
       "cashPrice": 14,
       "exchangePrice": 19,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Aveiro"
@@ -734382,19 +734380,33 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2027-01-01T09:44:50.405Z",
-    "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "previousGeneratedAt": "2027-01-01T09:49:47.830Z",
+    "addedOnlineCount": 2,
+    "removedOnlineCount": 3,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
-    "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "availabilityChangedCount": 6,
+    "changedProductCount": 6,
+    "addedOnlineKeys": [
+      "PS2|5030942049190",
+      "Switch|045496429065"
+    ],
+    "removedOnlineKeys": [
+      "GameCube|SLEGGCS165A",
+      "SNES|045496330347C",
+      "Wii|5060102952183"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "GameCube|SLEGGCS165A",
+      "PS2|5030942049190",
+      "PS2|711719674856",
+      "SNES|045496330347C",
+      "Switch|045496429065",
+      "Wii|5060102952183"
+    ]
   }
 }
