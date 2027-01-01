@@ -1,13 +1,13 @@
 # Local market catalog health
 
-Generated: 2027-01-01T17:45:00.241Z
+Generated: 2027-01-01T17:49:39.954Z
 
 ## Catalogs
 
 | Catalog | Products | Age | Freshness | Latest changes |
 |---|---:|---:|---|---|
-| CeX Portugal | 16538 | 0.00 h | fresh | 7 products |
-| PriceCharting PAL | 17034 | 716.42 h | age-observed-no-expiry-policy | supplement 0 |
+| CeX Portugal | 16538 | 0.00 h | fresh | 0 products |
+| PriceCharting PAL | 17034 | 716.49 h | age-observed-no-expiry-policy | supplement 0 |
 
 ### CeX local-first
 
