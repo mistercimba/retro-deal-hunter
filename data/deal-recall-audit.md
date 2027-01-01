@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2027-01-01T02:32:10.688Z
+Generated: 2027-01-01T05:31:04.832Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 33; selected 33; deferred 0
+Queue selection: eligible 8; selected 8; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -657,9 +657,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 19
+- **Current known timing rows:** 1
 - **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1848
+- **Persisted snapshot/history rows considered:** 1866
 - **Known timing timelines (historical + rigorous):** 1449
 - **Excluded pre-deploy timing timelines:** 316
 - **Unique post-deploy instrumented timelines:** 1133
@@ -679,11 +679,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 33
-- **selected_total:** 33
+- **eligible_total:** 8
+- **selected_total:** 8
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 20
-- **fresh_unattempted_selected:** 20
+- **fresh_unattempted_total:** 3
+- **fresh_unattempted_selected:** 3
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -697,20 +697,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 5
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 13
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 13
-- **retry_selected_share:** 0.3939
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.625
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 29 | 0.02 | 0.03 | 0.05 | 6 |
-| queue_to_first_valuation_attempt | 33 | 0 | 0 | 0 | 0.01 |
+| discovery_to_queue | 7 | 0.03 | 0.05 | 5.98 | 5.98 |
+| queue_to_first_valuation_attempt | 8 | 0 | 0 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 136 | 3.29 | 30.23 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1133 | 6.13 | 75.59 | 1215.11 | 2444.9 |
