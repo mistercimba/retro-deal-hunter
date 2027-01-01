@@ -1,17 +1,17 @@
 # CeX Portugal vs PriceCharting value scout
 
-Generated: 2027-01-01T13:49:36.331Z
+Generated: 2027-01-01T17:44:57.866Z
 CeX category source: live-facet
 CeX fetch completeness: 16619/16619 (complete)
-CeX online-stock games: 5105
+CeX online-stock games: 5101
 CeX local catalog: refreshed
-CeX local catalog changes: +0 / -0 / 0 changed products
+CeX local catalog changes: +0 / -4 / 7 changed products
 PriceCharting source: local PAL catalog
-PriceCharting local matches: 3821
-PriceCharting local misses: 1284
+PriceCharting local matches: 3820
+PriceCharting local misses: 1281
 PriceCharting HTTP requests: 0
 Marketplace reality policy: market-reality-v2
-Marketplace current observations: 698
+Marketplace current observations: 692
 Marketplace suppressed CeX opportunities: 100
 Marketplace suppressed for missing comparable coverage: 99
 Marketplace suppressed because a cheaper Vinted/OLX alternative exists: 1
@@ -25,5 +25,5 @@ USD→EUR: 0.94473
 
 | CeX target | Platform | CeX | Source | Marketplace price | Listing |
 |---|---|---:|---|---:|---|
-| Obscure | PS2 | 42,00 € | vinted | 39,90 € | [obscure playstation 2](https://www.vinted.pt/items/11368127874) |
+| Jackie Chan Adventures | PS2 | 15,00 € | vinted | 14,90 € | [Jackie Chan Adventures PS2](https://www.vinted.pt/items/11358277622) |
 

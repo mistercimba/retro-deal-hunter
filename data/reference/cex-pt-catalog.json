@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:49:36.331Z",
+  "generatedAt": "2027-01-01T17:44:57.866Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -424934,7 +424934,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
         "Barreiro B Planet",
         "Forum Castelo Branco",
         "Forum Montijo",
@@ -428741,11 +428740,10 @@
       "sellPrice": 2.5,
       "cashPrice": 0.4,
       "exchangePrice": 0.7,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Montijo",
@@ -448067,15 +448065,10 @@
       "sellPrice": 18,
       "cashPrice": 4,
       "exchangePrice": 6,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Serra Shopping"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030944067086"
     },
     {
@@ -463207,7 +463200,6 @@
         "Almada Forum",
         "Aqua Portimao Shopping Centre",
         "Aveiro",
-        "Barra Shopping",
         "Barreiro B Planet",
         "Braga Avenida Central",
         "Braga Parque",
@@ -470045,11 +470037,10 @@
       "sellPrice": 42,
       "cashPrice": 10,
       "exchangePrice": 15,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Alegro Sintra"
@@ -491839,7 +491830,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Almada Forum",
         "Barra Shopping",
         "Braga Avenida Central",
@@ -633449,15 +633439,10 @@
       "sellPrice": 25,
       "cashPrice": 12,
       "exchangePrice": 15,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Lisboa Almirante"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060997481959"
     },
     {
@@ -734380,19 +734365,32 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2027-01-01T13:44:46.987Z",
+    "previousGeneratedAt": "2027-01-01T13:49:36.331Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 4,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 7,
+    "changedProductCount": 7,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|5030942049190",
+      "PS2|5030944067086",
+      "PS2|8717418216948",
+      "Switch|5060997481959"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "PS2|3307210262967",
+      "PS2|4012927022061",
+      "PS2|5030942049190",
+      "PS2|5030944058749",
+      "PS2|5030944067086",
+      "PS2|8717418216948",
+      "Switch|5060997481959"
+    ]
   }
 }

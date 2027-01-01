@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T13:49:36.331Z",
+    "generatedAt": "2027-01-01T17:44:57.866Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5105,
+    "cexInStockCount": 5101,
     "cexReferenceCatalogCount": 16538,
     "cexCategoryStats": [
       {
@@ -346,29 +346,42 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2027-01-01T13:49:36.331Z",
+    "cexLocalCatalogGeneratedAt": "2027-01-01T17:44:57.866Z",
     "cexLocalCatalogGameCount": 16538,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2027-01-01T13:44:46.987Z",
+      "previousGeneratedAt": "2027-01-01T13:49:36.331Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 4,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 7,
+      "changedProductCount": 7,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5030942049190",
+        "PS2|5030944067086",
+        "PS2|8717418216948",
+        "Switch|5060997481959"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "PS2|3307210262967",
+        "PS2|4012927022061",
+        "PS2|5030942049190",
+        "PS2|5030944058749",
+        "PS2|5030944067086",
+        "PS2|8717418216948",
+        "Switch|5060997481959"
+      ]
     },
-    "pricechartingLookups": 5105,
+    "pricechartingLookups": 5101,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3796,
-    "pricechartingLocalMatchCount": 3821,
-    "pricechartingLocalMissCount": 1284,
+    "pricechartingUsableCount": 3795,
+    "pricechartingLocalMatchCount": 3820,
+    "pricechartingLocalMissCount": 1281,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,7 +389,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.94473,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2027-01-01T13:45:40.321Z",
+    "fxFetchedAt": "2027-01-01T17:41:02.452Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +397,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 698,
+      "observationCount": 692,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 99,
@@ -393,11 +406,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2027-01-01T13:21:16.037Z",
-        "2027-01-01T13:21:17.415Z"
+        "2027-01-01T17:21:18.557Z",
+        "2027-01-01T17:21:19.974Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2027-01-01T11:28:34.232Z"
+        "2027-01-01T17:27:21.412Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -1483,21 +1496,32 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 14.9,
+      "marketplaceMedian": 14.9,
+      "marketplaceP25": 14.9,
+      "priceChartingVsMarketRatio": 4.41,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11358277622"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11358277622",
+          "title": "Jackie Chan Adventures PS2",
+          "price": 14.9,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11358277622"
+        }
+      ]
     },
     {
       "boxId": "8023171033914",
@@ -5312,32 +5336,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 39.9,
-      "marketplaceMedian": 39.9,
-      "marketplaceP25": 39.9,
-      "priceChartingVsMarketRatio": 1.58,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11368127874"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11368127874",
-          "title": "obscure playstation 2",
-          "price": 39.9,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11368127874"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "711719653073",
@@ -7473,11 +7486,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717418216948",
-      "boxName": "Disney's G-force",
-      "platform": "PS2"
-    },
-    {
       "boxId": "8717249595960",
       "boxName": "Kiddie Party Pack",
       "platform": "PS2"
@@ -7923,11 +7931,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3455192331918",
-      "boxName": "Beach Volleyball Summer Heat",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5030930060954",
       "boxName": "Rock Band - Solus",
       "platform": "PS2"
@@ -8183,6 +8186,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "3455192331918",
+      "boxName": "Beach Volleyball Summer Heat",
+      "platform": "PS2"
+    },
+    {
       "boxId": "3455192325412",
       "boxName": "Jeremy McGrath's Supercross World",
       "platform": "PS2"
@@ -8310,11 +8318,6 @@
     {
       "boxId": "8011642014753",
       "boxName": "SCAR - Squadra Curse Alfa Romeo",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030944067086",
-      "boxName": "Harry Potter E O Principe Misterioso",
       "platform": "PS2"
     },
     {
@@ -8473,6 +8476,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5603625187825",
+      "boxName": "Final Fantasy VII (7): Dirge Of Cerberus",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5055060920749",
       "boxName": "Devil May Cry 2 (2 Disc)",
       "platform": "PS2"
@@ -8568,18 +8576,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5603625187825",
-      "boxName": "Final Fantasy VII (7): Dirge Of Cerberus",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5060050940829",
       "boxName": "SVC Chaos: SNK vs. Capcom",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
       "platform": "PS2"
     },
     {
@@ -9401,6 +9399,21 @@
       "boxId": "4260650745676",
       "boxName": "Ninja JaJaMaru: The Great Yokai Battle + Hell",
       "platform": "Switch"
+    },
+    {
+      "boxId": "4020628694920",
+      "boxName": "Big Rumble Boxing - Creed Champions",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4012927086650",
+      "boxName": "Suikoden 1 & 2 HD Remaster",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3760415190075",
+      "boxName": "Metal Slugs Tactics",
+      "platform": "Switch"
     }
   ],
   "errors": {
@@ -9776,21 +9789,32 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 14.9,
+      "marketplaceMedian": 14.9,
+      "marketplaceP25": 14.9,
+      "priceChartingVsMarketRatio": 4.41,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11358277622"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11358277622",
+          "title": "Jackie Chan Adventures PS2",
+          "price": 14.9,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11358277622"
+        }
+      ]
     },
     {
       "boxId": "3391892022278",
@@ -15694,32 +15718,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 39.9,
-      "marketplaceMedian": 39.9,
-      "marketplaceP25": 39.9,
-      "priceChartingVsMarketRatio": 1.58,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "11368127874"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "11368127874",
-          "title": "obscure playstation 2",
-          "price": 39.9,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/11368127874"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "711719653073",
@@ -15916,16 +15929,16 @@
   ],
   "marketplaceAlternatives": [
     {
-      "cexBoxId": "5603625231467",
-      "cexTarget": "Obscure",
+      "cexBoxId": "711719674542",
+      "cexTarget": "Jackie Chan Adventures",
       "platform": "PS2",
-      "cexPrice": 42,
+      "cexPrice": 15,
       "source": "vinted",
-      "id": "11368127874",
-      "title": "obscure playstation 2",
-      "price": 39.9,
+      "id": "11358277622",
+      "title": "Jackie Chan Adventures PS2",
+      "price": 14.9,
       "currency": "EUR",
-      "url": "https://www.vinted.pt/items/11368127874"
+      "url": "https://www.vinted.pt/items/11358277622"
     }
   ]
 }
