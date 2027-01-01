@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T11:24:09.323Z",
+    "generatedAt": "2027-01-01T11:36:39.051Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,10 +13,10 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 724,
-    "queryCount": 7,
-    "newRequestCount": 1,
-    "cacheHitCount": 6,
+    "listingCount": 726,
+    "queryCount": 6,
+    "newRequestCount": 5,
+    "cacheHitCount": 1,
     "errorCount": 0,
     "freshVintedSelected": 1,
     "dealDescriptions": {
@@ -28,21 +28,20 @@
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 3,
-      "selectedCount": 3,
-      "currentRunPriorityEligible": 1,
-      "currentRunPrioritySelected": 1,
+      "eligibleCount": 5,
+      "selectedCount": 5,
+      "currentRunPriorityEligible": 5,
+      "currentRunPrioritySelected": 5,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 1,
+      "neverAttemptedSelected": 5,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 2,
-      "retrySelectedShare": 0.6666666666666666,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "pending": 1,
-        "partial-bundle-coverage": 2
+        "pending": 5
       },
       "bySource": {
-        "vinted": 3
+        "olx": 5
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -53,7 +52,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 1
+        "pending": 5
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -66,7 +65,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 7,
+      "candidateCount": 4,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -75,8 +74,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 7,
-      "cacheSkips": 7,
+      "httpAttemptsSaved": 4,
+      "cacheSkips": 4,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -264206,6 +264205,619 @@
     },
     {
       "source": "olx",
+      "id": "IDJKhjl",
+      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-nintendo-switch-completo-com-caixa-IDJKhjl.html",
+      "title": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+      "description": "Jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original e cartucho - Versão física (cartucho) Recolha em mão na zona de Oeiras.",
+      "platform": "Switch",
+      "price": 40,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "dealType": "Single",
+        "confidence": null,
+        "score": 40,
+        "verdict": "REVIEW",
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "olx:IDJKhjl",
+      "availability": "https://schema.org/InStock",
+      "lookups": [
+        {
+          "query": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T11:36:26.037Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "0045496478766",
+            "boxName": "Legend of Zelda: Tears of the Kingdom",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 50,
+            "cashPrice": 24,
+            "exchangePrice": 30,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Alegro Sintra",
+              "Almada Forum",
+              "Aqua Portimao Shopping Centre",
+              "Barra Shopping",
+              "Barreiro B Planet",
+              "Braga Parque",
+              "Coimbra",
+              "Forum Algarve",
+              "Forum Montijo",
+              "Forum Viseu",
+              "Guimaraes Shopping",
+              "La Vie Funchal",
+              "Lisboa Almirante",
+              "Lisboa Chiado",
+              "Loures Shopping",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Oeiras Parque",
+              "Olhao Algarve Outlet",
+              "Parque Nascente",
+              "Porto Alameda",
+              "Porto Santa Catarina",
+              "Rio Sul Shopping",
+              "Serra Shopping",
+              "Telheiras",
+              "Torres Vedras Arena Shopping",
+              "Vila Nova de Gaia Republica",
+              "Vila Real Nosso"
+            ],
+            "score": 105,
+            "titleScore": 0.75,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=0045496478766"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4020628600082",
+              "boxName": "Kingdom Come Deliverance: Royal Edition",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 28,
+              "cashPrice": 13,
+              "exchangePrice": 16,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Maia Shopping",
+                "Olhao Algarve Outlet"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4020628600082"
+            },
+            {
+              "boxId": "045496420079",
+              "boxName": "Legend of Zelda: Breath of the Wild",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 55,
+              "cashPrice": 26,
+              "exchangePrice": 33,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Aveiro",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Braga Avenida Central",
+                "Braga Parque",
+                "Centro Vasco Da Gama",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "La Vie Funchal",
+                "LA Vie Guarda",
+                "Leiria Shopping",
+                "Lisboa Almirante",
+                "Lisboa Chiado",
+                "Loures Shopping",
+                "Oeiras Parque",
+                "Ubbo",
+                "Vila Nova de Gaia Republica",
+                "Vila Real Nosso"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496420079"
+            },
+            {
+              "boxId": "045496424473",
+              "boxName": "Legend of Zelda: Link's Awakening",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 50,
+              "cashPrice": 24,
+              "exchangePrice": 30,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Braga Parque",
+                "Forum Algarve",
+                "Glicínias Plaza",
+                "Maia Shopping",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Telheiras",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496424473"
+            },
+            {
+              "boxId": "045496512446",
+              "boxName": "Legend of Zelda, The: Echoes of Wisdom",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 40,
+              "cashPrice": 19,
+              "exchangePrice": 24,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Coimbra",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Forum Viseu",
+                "La Vie Funchal",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Olhao Algarve Outlet",
+                "Rio Sul Shopping",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 55,
+              "titleScore": 0.25,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496512446"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 50,
+      "cexCashTotal": 24,
+      "cexVoucherTotal": 30,
+      "cexBaselineSellTotal": 50,
+      "cexDiscountPct": 20,
+      "cexBaselineDiscountPct": 20,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 40,
+        "currency": "EUR",
+        "inferredCondition": "CIB",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": 34.99,
+          "cibEur": 37.32,
+          "newEur": 39.17,
+          "selectedCondition": "CIB",
+          "selectedReferenceEur": 37.32,
+          "localReferenceCount": 1,
+          "remoteFallbackCount": 0,
+          "references": [
+            {
+              "key": null,
+              "source": "local-pal-catalog",
+              "identitySource": "cex-high",
+              "title": "Zelda: Tears Of The Kingdom",
+              "url": "https://www.pricecharting.com/game/pal-nintendo-switch/zelda-tears-of-the-kingdom",
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "looseEur": 34.99,
+              "cibEur": 37.32,
+              "newEur": 39.17,
+              "selectedCondition": "CIB"
+            }
+          ],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 1,
+          "usableCount": 1,
+          "fullMatchCoverage": true,
+          "fullPriceCoverage": true,
+          "selectedCondition": "CIB",
+          "selectedReferenceEur": 37.32,
+          "currentSelectedReferenceEur": 36.39,
+          "differencePct": 2.56,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "Legend of Zelda: Tears of the Kingdom",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "localTitle": "Zelda: Tears Of The Kingdom",
+              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/zelda-tears-of-the-kingdom",
+              "looseUsd": 37.04,
+              "cibUsd": 39.5,
+              "newUsd": 41.46,
+              "looseEur": 34.99,
+              "cibEur": 37.32,
+              "newEur": 39.17,
+              "selectedCondition": "CIB",
+              "selectedLocalEur": 37.32,
+              "selectedCurrentEur": 36.39,
+              "selectedDifferencePct": 2.56
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 50,
+          "cashTotal": 24,
+          "voucherTotal": 30,
+          "identitySellTotal": 50,
+          "identityCashTotal": 24,
+          "identityVoucherTotal": 30
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 1,
+          "pricechartingFullCoverage": true,
+          "pricechartingLocalCount": 1,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+              "platform": "Switch",
+              "condition": "CIB",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "CIB"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 37.32,
+        "conservativeReferenceSource": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
+        "marketValue": {
+          "referenceEur": 37.32,
+          "source": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
+          "askSpreadEur": -2.68,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 24,
+          "voucherEur": 30,
+          "cashSpreadEur": -16,
+          "voucherSpreadEur": -10,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 24.6,
+        "class": "Pass",
+        "askReferenceRatio": 1.0718,
+        "absoluteSpreadEur": -2.68,
+        "components": {
+          "economics": -1.4,
+          "identification": 4,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": 3,
+          "pricechartingMatchConfidence": 1,
+          "liquidity": 0,
+          "condition": 2,
+          "bundle": 0,
+          "targetPriority": 6,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 107.2% of the conservative reference (negative spread).",
+          "other Zelda priority contributes 6 points.",
+          "Identification confidence: medium.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "medium",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "other Zelda",
+          "inferredCondition": "CIB",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "1/1",
+          "pricechartingMatchConfidence": "medium/mixed",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "olx",
       "id": "IDJKjtg",
       "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-phantom-hourglass-nintendo-ds-completo-IDJKjtg.html",
       "title": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
@@ -270633,656 +271245,6 @@
           "buyerProfileKind": "game",
           "buyerProfileAllowsAlert": true,
           "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDJKhjl",
-      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-nintendo-switch-completo-com-caixa-IDJKhjl.html",
-      "title": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
-      "description": "Jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original e cartucho - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
-      "platform": "Switch",
-      "price": 42,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 40,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDJKhjl",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
-          "platform": "Switch",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-03T02:31:39.122Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "0045496478766",
-            "boxName": "Legend of Zelda: Tears of the Kingdom",
-            "categoryName": "Switch Jogos",
-            "sellPrice": 50,
-            "cashPrice": 24,
-            "exchangePrice": 30,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Alegro Sintra",
-              "Almada Forum",
-              "Aqua Portimao Shopping Centre",
-              "Aveiro",
-              "Avenida Sao Joao Da Madeira",
-              "Barra Shopping",
-              "Barreiro B Planet",
-              "Braga Avenida Central",
-              "Braga Parque",
-              "Coimbra",
-              "Estacao Viana",
-              "Forum Algarve",
-              "Forum Madeira",
-              "Forum Montijo",
-              "Forum Viseu",
-              "Glicínias Plaza",
-              "Guimaraes Shopping",
-              "La Vie Funchal",
-              "LA Vie Guarda",
-              "Leiria Shopping",
-              "Lisboa Almirante",
-              "Lisboa Chiado",
-              "Loures Shopping",
-              "Madeira Shopping",
-              "Maia Shopping",
-              "Olhao Algarve Outlet",
-              "Parque Nascente",
-              "Porto Alameda",
-              "Porto Santa Catarina",
-              "Rio Sul Shopping",
-              "Serra Shopping",
-              "Telheiras",
-              "Torres Vedras Arena Shopping",
-              "Vila Nova de Gaia Republica",
-              "Vila Real Nosso"
-            ],
-            "score": 105,
-            "titleScore": 0.75,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=0045496478766"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "4020628600082",
-              "boxName": "Kingdom Come Deliverance: Royal Edition",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 28,
-              "cashPrice": 13,
-              "exchangePrice": 16,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Glicínias Plaza",
-                "Maia Shopping",
-                "Olhao Algarve Outlet"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4020628600082"
-            },
-            {
-              "boxId": "045496420079",
-              "boxName": "Legend of Zelda: Breath of the Wild",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 55,
-              "cashPrice": 26,
-              "exchangePrice": 33,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Alegro Sintra",
-                "Almada Forum",
-                "Aqua Portimao Shopping Centre",
-                "Avenida Sao Joao Da Madeira",
-                "Barra Shopping",
-                "Barreiro B Planet",
-                "Braga Avenida Central",
-                "Braga Parque",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Forum Castelo Branco",
-                "Forum Coimbra",
-                "Forum Madeira",
-                "Forum Montijo",
-                "Glicínias Plaza",
-                "La Vie Funchal",
-                "LA Vie Guarda",
-                "Leiria Shopping",
-                "Lisboa Almirante",
-                "Loures Shopping",
-                "Madeira Shopping",
-                "Maia Shopping",
-                "Oeiras Parque",
-                "Olhao Algarve Outlet",
-                "Parque Nascente",
-                "Porto Alameda",
-                "Rio Sul Shopping",
-                "Telheiras",
-                "Torres Vedras Arena Shopping",
-                "Ubbo",
-                "Vila Nova de Gaia Republica",
-                "Vila Real Nosso"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496420079"
-            },
-            {
-              "boxId": "045496424473",
-              "boxName": "Legend of Zelda: Link's Awakening",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 50,
-              "cashPrice": 24,
-              "exchangePrice": 30,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Alegro Sintra",
-                "Almada Forum",
-                "Avenida Sao Joao Da Madeira",
-                "Barra Shopping",
-                "Centro Vasco Da Gama",
-                "Estacao Viana",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Leiria Shopping",
-                "Lisboa Almirante",
-                "Lisboa Chiado",
-                "Oeiras Parque",
-                "Porto Alameda",
-                "Porto Santa Catarina",
-                "Rio Sul Shopping",
-                "Torres Vedras Arena Shopping",
-                "Vila Nova de Gaia Republica"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496424473"
-            },
-            {
-              "boxId": "045496512446",
-              "boxName": "Legend of Zelda, The: Echoes of Wisdom",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 40,
-              "cashPrice": 19,
-              "exchangePrice": 24,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Almada Forum",
-                "Barreiro B Planet",
-                "Coimbra",
-                "Forum Algarve",
-                "Forum Castelo Branco",
-                "Forum Coimbra",
-                "Forum Montijo",
-                "Forum Viseu",
-                "Glicínias Plaza",
-                "La Vie Funchal",
-                "LA Vie Guarda",
-                "Leiria Shopping",
-                "Maia Shopping",
-                "Oeiras Parque",
-                "Olhao Algarve Outlet",
-                "Porto Alameda",
-                "Rio Sul Shopping",
-                "Serra Shopping",
-                "Torres Vedras Arena Shopping",
-                "Vila Nova de Gaia Republica",
-                "Vila Real Nosso"
-              ],
-              "score": 55,
-              "titleScore": 0.25,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496512446"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 1,
-      "cexSellTotal": 50,
-      "cexCashTotal": 24,
-      "cexVoucherTotal": 30,
-      "cexBaselineSellTotal": 50,
-      "cexDiscountPct": 16,
-      "cexBaselineDiscountPct": 16,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 42,
-        "currency": "EUR",
-        "inferredCondition": "CIB",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": 34.12,
-          "cibEur": 36.39,
-          "newEur": 38.19,
-          "selectedCondition": "CIB",
-          "selectedReferenceEur": 36.39,
-          "localReferenceCount": 1,
-          "remoteFallbackCount": 0,
-          "references": [
-            {
-              "key": null,
-              "source": "local-pal-catalog",
-              "identitySource": "cex-high",
-              "title": "Zelda: Tears Of The Kingdom",
-              "url": "https://www.pricecharting.com/game/pal-nintendo-switch/zelda-tears-of-the-kingdom",
-              "matchConfidence": "medium",
-              "matchedBy": "token-boundary-equivalent",
-              "looseEur": 34.12,
-              "cibEur": 36.39,
-              "newEur": 38.19,
-              "selectedCondition": "CIB"
-            }
-          ],
-          "fxRate": 0.92115
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 1,
-          "usableCount": 1,
-          "fullMatchCoverage": true,
-          "fullPriceCoverage": true,
-          "selectedCondition": "CIB",
-          "selectedReferenceEur": 36.39,
-          "currentSelectedReferenceEur": 35.48,
-          "differencePct": 2.56,
-          "references": [
-            {
-              "platform": "Switch",
-              "queryTitle": "Legend of Zelda: Tears of the Kingdom",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "medium",
-              "matchedBy": "token-boundary-equivalent",
-              "localTitle": "Zelda: Tears Of The Kingdom",
-              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-switch/zelda-tears-of-the-kingdom",
-              "looseUsd": 37.04,
-              "cibUsd": 39.5,
-              "newUsd": 41.46,
-              "looseEur": 34.12,
-              "cibEur": 36.39,
-              "newEur": 38.19,
-              "selectedCondition": "CIB",
-              "selectedLocalEur": 36.39,
-              "selectedCurrentEur": 35.48,
-              "selectedDifferencePct": 2.56
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": 50,
-          "cashTotal": 24,
-          "voucherTotal": 30,
-          "identitySellTotal": 50,
-          "identityCashTotal": 24,
-          "identityVoucherTotal": 30
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 1,
-          "cexExactCount": 1,
-          "cexConditionCompatibleCount": 1,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": true,
-          "pricechartingUsableCount": 1,
-          "pricechartingFullCoverage": true,
-          "pricechartingLocalCount": 1,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
-              "platform": "Switch",
-              "condition": "CIB",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "CIB"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": 36.39,
-        "conservativeReferenceSource": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
-        "marketValue": {
-          "referenceEur": 36.39,
-          "source": "PriceCharting CIB component mix (lower of CeX/PriceCharting)",
-          "askSpreadEur": -5.61,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "full-high-confidence",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 1,
-          "fullCompatibleCoverage": true,
-          "allHighConfidence": true,
-          "cashEur": 24,
-          "voucherEur": 30,
-          "cashSpreadEur": -18,
-          "voucherSpreadEur": -12,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 22.9,
-        "class": "Pass",
-        "askReferenceRatio": 1.1542,
-        "absoluteSpreadEur": -5.61,
-        "components": {
-          "economics": -3.1,
-          "identification": 4,
-          "valuationCoverage": 7,
-          "cexMatchConfidence": 3,
-          "pricechartingCoverage": 3,
-          "pricechartingMatchConfidence": 1,
-          "liquidity": 0,
-          "condition": 2,
-          "bundle": 0,
-          "targetPriority": 6,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "Ask is 115.4% of the conservative reference (negative spread).",
-          "other Zelda priority contributes 6 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: confirmed via triage+high-cex."
-        ],
-        "warnings": [],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": true,
-          "realizableReference": true,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": true,
-          "identityConfirmationSource": "triage+high-cex",
-          "identityMismatch": false,
-          "targetPriority": "other Zelda",
-          "inferredCondition": "CIB",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "1/1",
-          "cexIdentityMatchCoverage": "1/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "1/1",
-          "pricechartingMatchConfidence": "medium/mixed",
-          "cexMatchesAllHighConfidence": true,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "complete"
         }
       },
       "pricechartingDeferred": false,
@@ -404584,559 +404546,139 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "vinted",
-      "id": "11384823002",
-      "url": "https://www.vinted.pt/items/11384823002-nintendo-gamecube-silver-argentee-manette-2-jeux-need-for-speed",
-      "title": "Nintendo GameCube Silver argentée + manette + 2 jeux Need for Speed",
-      "description": "Lote completo confirmado por análise visual\n• Nintendo GameCube Controller\n• Nintendo GameCube\n• Need for Speed Underground 2",
-      "platform": "GameCube",
-      "price": 79.99,
+      "source": "olx",
+      "id": "IDI0V71",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-para-ps2-IDI0V71.html",
+      "title": "2 jogos para ps2",
+      "description": "2 jogos para a consola playstation2 usados",
+      "platform": "PS2",
+      "price": 5,
       "currency": "EUR",
       "isBundle": true,
       "sourceTriage": {
-        "category": "gamecube",
-        "confidence": "high",
-        "score": 108,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title",
-          "GameCube is explicit in visual evidence"
-        ],
-        "warnings": []
+        "dealType": "Bundle",
+        "confidence": null,
+        "score": 45,
+        "verdict": "REVIEW",
+        "reasons": [],
+        "warnings": [],
+        "visualEvidenceBundleDerived": true
       },
       "bundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "quantity": 1,
-            "platform": "GameCube",
+            "title": "Buzz! Junior: Dino Mania",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "confidence": "low"
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           },
           {
-            "title": "Nintendo GameCube",
-            "quantity": 1,
-            "platform": "GameCube",
+            "title": "Buzz! Junior: Monstromania",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Need for Speed Underground 2",
             "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "bullet",
+        "format": "visual-evidence",
         "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 79.99,
+        "marketplace": "olx",
+        "effectiveListingPrice": 5,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.66,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0375
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
             "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
+            "explicitQuantityInventory": 2,
+            "titleQuantityInventory": 2,
+            "descriptionQuantityInventory": 2,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 79.99,
-            "componentListMatchesTitle": true
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
           "negative": []
-        }
+        },
+        "visualComponents": [
+          {
+            "label": "Buzz! Junior: Dino Mania",
+            "type": "game",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "label": "Buzz! Junior: Monstromania",
+            "type": "game",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ]
       },
-      "queueKey": "vinted:11384823002",
-      "availability": null,
+      "queueKey": "olx:IDI0V71",
+      "availability": "https://schema.org/InStock",
       "lookups": [
         {
-          "query": "Nintendo GameCube Controller",
-          "platform": "GameCube",
-          "expectedProductKind": "accessory",
-          "quantity": 1,
-          "fetchedAt": "2026-12-31T20:23:26.126Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454969500WBC",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
-            },
-            {
-              "boxId": "0454969500WBA",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 165,
-              "cashPrice": 103,
-              "exchangePrice": 120,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBA"
-            },
-            {
-              "boxId": "0454969500WB",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 150,
-              "cashPrice": 94,
-              "exchangePrice": 109,
-              "availability": [],
-              "stores": [],
-              "score": 63.3,
-              "titleScore": 0.333,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WB"
-            },
-            {
-              "boxId": "0454969500WYC",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 58.6,
-              "titleScore": 0.286,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo GameCube",
-          "platform": "GameCube",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2027-01-01T07:24:33.127Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454969500WYC",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
-            },
-            {
-              "boxId": "0454969500WYA",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 165,
-              "cashPrice": 103,
-              "exchangePrice": 120,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WYA"
-            },
-            {
-              "boxId": "0454969500WY",
-              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 150,
-              "cashPrice": 94,
-              "exchangePrice": 109,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WY"
-            },
-            {
-              "boxId": "0454969500WBC",
-              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 135,
-              "cashPrice": 85,
-              "exchangePrice": 98,
-              "availability": [],
-              "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Need for Speed Underground 2",
-          "platform": "GameCube",
+          "query": "Buzz! Junior: Dino Mania",
+          "platform": "PS2",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2027-01-01T07:24:33.943Z",
-          "confidence": "high",
+          "fetchedAt": "2027-01-01T11:36:37.279Z",
+          "confidence": "low",
           "match": {
-            "boxId": "5030931046223",
-            "boxName": "Need For Speed Underground 2",
-            "categoryName": "GameCube Jogos",
-            "sellPrice": 15,
-            "cashPrice": 3,
-            "exchangePrice": 5,
-            "availability": [],
-            "stores": [],
-            "score": 145,
-            "titleScore": 1,
+            "boxId": "711719672975",
+            "boxName": "Buzz! Junior Festa Na Selva",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 35,
+            "cashPrice": 8,
+            "exchangePrice": 13,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Estacao Viana",
+              "Aveiro",
+              "LA Vie Guarda",
+              "Torres Vedras Arena Shopping"
+            ],
+            "score": 74.4,
+            "titleScore": 0.444,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -405149,12 +404691,8 @@
             "cameraVariantExact": true,
             "cameraVariantReason": null,
             "numberingExact": true,
-            "wantedNumbering": [
-              "2"
-            ],
-            "resultNumbering": [
-              "2"
-            ],
+            "wantedNumbering": [],
+            "resultNumbering": [],
             "variantSignals": {
               "version": 1,
               "edition": {
@@ -405181,50 +404719,35 @@
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=5030931046223"
+            "url": "https://pt.webuy.com/product-detail?id=711719672975"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "5030944046357",
-              "boxName": "Need For Speed Underground 2",
+              "boxId": "711719610892",
+              "boxName": "Buzz Junior Robo Jam (Sem Campainhas)",
               "categoryName": "Playstation2 Jogos",
-              "sellPrice": 28,
-              "cashPrice": 6,
-              "exchangePrice": 10,
+              "sellPrice": 18,
+              "cashPrice": 4,
+              "exchangePrice": 6,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Lisboa Almirante",
-                "La Vie Funchal",
-                "Ubbo",
-                "Almada Forum",
-                "Guimaraes Shopping",
                 "Alegro Sintra",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Aveiro",
-                "Vila Nova de Gaia Republica",
-                "Oeiras Parque",
-                "Lisboa Chiado",
-                "Barreiro B Planet",
-                "Rio Sul Shopping",
-                "Forum Castelo Branco",
-                "Madeira Shopping",
-                "Maia Shopping",
-                "Braga Parque",
-                "Serra Shopping",
+                "Porto Santa Catarina",
+                "Braga Avenida Central",
+                "Vila Real Nosso",
+                "Guimaraes Shopping",
+                "La Vie Funchal",
+                "Avenida Sao Joao Da Madeira",
                 "Telheiras",
-                "Forum Coimbra",
-                "Forum Algarve",
-                "Barra Shopping"
+                "Oeiras Parque"
               ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
+              "score": 74.4,
+              "titleScore": 0.444,
+              "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -405236,12 +404759,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -405268,12 +404787,65 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5030944046357"
+              "url": "https://pt.webuy.com/product-detail?id=711719610892"
             },
             {
-              "boxId": "5030944039632",
-              "boxName": "Need For Speed Underground 2",
-              "categoryName": "Xbox Jogos",
+              "boxId": "711719612414",
+              "boxName": "Buzz Junior Robo Jam (Com Campainhas)",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 28,
+              "cashPrice": 6,
+              "exchangePrice": 10,
+              "availability": [],
+              "stores": [],
+              "score": 74.4,
+              "titleScore": 0.444,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719612414"
+            },
+            {
+              "boxId": "711719648093",
+              "boxName": "Buzz Dinomania",
+              "categoryName": "Playstation2 Jogos",
               "sellPrice": 20,
               "cashPrice": 4,
               "exchangePrice": 7,
@@ -405282,13 +404854,23 @@
                 "Disponível online"
               ],
               "stores": [
-                "Rio Sul Shopping",
-                "Barreiro B Planet",
-                "Oeiras Parque"
+                "LA Vie Guarda",
+                "Braga Avenida Central",
+                "Aveiro",
+                "Coimbra",
+                "Estacao Viana",
+                "La Vie Funchal",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Parque",
+                "Serra Shopping",
+                "Telheiras",
+                "Leiria Shopping"
               ],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -405300,12 +404882,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -405332,94 +404910,39 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5030944039632"
+              "url": "https://pt.webuy.com/product-detail?id=711719648093"
             },
             {
-              "boxId": "5030930043667",
-              "boxName": "Need for Speed Underground 2",
-              "categoryName": "DS Jogos",
-              "sellPrice": 10,
-              "cashPrice": 3,
-              "exchangePrice": 4,
-              "availability": [],
-              "stores": [],
-              "score": 115,
-              "titleScore": 1,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030930043667"
-            },
-            {
-              "boxId": "5030930036164",
-              "boxName": "Need For Speed - Underground (2 Disc) (SN)",
-              "categoryName": "PC Jogos",
-              "sellPrice": 12,
-              "cashPrice": 2,
-              "exchangePrice": 4,
+              "boxId": "711719720751",
+              "boxName": "Buzz - Corridas Loucas",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 5,
+              "cashPrice": 0.8,
+              "exchangePrice": 1.5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Lisboa Chiado",
-                "Porto Santa Catarina",
-                "Porto Alameda",
-                "Olhao Algarve Outlet",
-                "Guimaraes Shopping",
-                "Almada Forum",
-                "Forum Montijo",
-                "Forum Viseu",
-                "Madeira Shopping",
-                "Torres Vedras Arena Shopping",
-                "Glicínias Plaza",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
                 "Telheiras",
-                "Centro Vasco Da Gama"
+                "Vila Real Nosso",
+                "Estacao Viana",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "La Vie Funchal",
+                "Rio Sul Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Braga Parque",
+                "Glicínias Plaza",
+                "Forum Algarve",
+                "Leiria Shopping"
               ],
-              "score": 98.3,
-              "titleScore": 0.833,
-              "platformMatch": false,
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -405431,12 +404954,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -405463,27 +404982,102 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5030930036164"
+              "url": "https://pt.webuy.com/product-detail?id=711719720751"
             }
           ],
           "error": null,
           "deferred": false
+        },
+        {
+          "query": "Buzz! Junior: Monstromania",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T11:36:38.724Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "711719656395",
+            "boxName": "Buzz Junior! Monstromania",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 20,
+            "cashPrice": 4,
+            "exchangePrice": 7,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Braga Avenida Central",
+              "LA Vie Guarda",
+              "Guimaraes Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Forum Castelo Branco",
+              "Serra Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=711719656395"
+          },
+          "baseline": null,
+          "alternatives": [],
+          "error": null,
+          "deferred": false
         }
       ],
-      "cexTargetCount": 3,
+      "cexTargetCount": 2,
       "cexMatchedCount": 1,
-      "cexSellTotal": 15,
-      "cexCashTotal": 3,
-      "cexVoucherTotal": 5,
-      "cexBaselineSellTotal": 15,
+      "cexSellTotal": 20,
+      "cexCashTotal": 4,
+      "cexVoucherTotal": 7,
+      "cexBaselineSellTotal": 55,
       "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 2,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
+      "cexBaselineDiscountPct": 90.9,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 2,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 79.99,
+        "askPrice": 5,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -405502,7 +405096,7 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
+          "targetCount": 2,
           "matchedCount": 1,
           "usableCount": 0,
           "fullMatchCoverage": false,
@@ -405513,60 +405107,40 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo GameCube Controller",
+              "platform": "PS2",
+              "queryTitle": "Buzz! Junior: Dino Mania",
               "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo GameCube",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Need For Speed Underground 2",
-              "identitySource": "cex-high",
               "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Need for Speed Underground 2",
-              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/need-for-speed-underground-2",
-              "looseUsd": 13.04,
-              "cibUsd": 19.4,
-              "newUsd": 104.41,
-              "looseEur": 12.32,
-              "cibEur": 18.33,
-              "newEur": 98.64,
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "localTitle": "Buzz! Junior: Dinomania",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/buzz-junior-dinomania",
+              "looseUsd": null,
+              "cibUsd": 28.13,
+              "newUsd": 68,
+              "looseEur": null,
+              "cibEur": 26.58,
+              "newEur": 64.24,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Buzz Junior! Monstromania",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
               "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
@@ -405578,12 +405152,12 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 15,
-          "identityCashTotal": 3,
-          "identityVoucherTotal": 5
+          "identitySellTotal": 20,
+          "identityCashTotal": 4,
+          "identityVoucherTotal": 7
         },
         "coverage": {
-          "targetCount": 3,
+          "targetCount": 2,
           "cexIdentityExactCount": 1,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
@@ -405599,22 +405173,15 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Nintendo GameCube Controller",
-              "platform": "GameCube",
+              "query": "Buzz! Junior: Dino Mania",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             },
             {
-              "query": "Nintendo GameCube",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Need for Speed Underground 2",
-              "platform": "GameCube",
+              "query": "Buzz! Junior: Monstromania",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
@@ -405623,8 +405190,8 @@
           "cexConditionMismatchCount": 1,
           "cexConditionMismatches": [
             {
-              "query": "Need for Speed Underground 2",
-              "boxName": "Need For Speed Underground 2",
+              "query": "Buzz! Junior: Monstromania",
+              "boxName": "Buzz Junior! Monstromania",
               "condition": "Unknown",
               "variant": "standard",
               "reason": "optical-condition-unknown"
@@ -405647,7 +405214,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 3,
+          "targetCount": 2,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -405668,7 +405235,7 @@
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 8,
+          "identification": 4,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
@@ -405676,12 +405243,12 @@
           "liquidity": 0,
           "condition": -3,
           "bundle": -5,
-          "targetPriority": 4,
+          "targetPriority": 2,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: high.",
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: medium.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
@@ -405703,12 +405270,12 @@
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "high",
+          "identificationConfidence": "medium",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "GameCube",
+          "targetPriority": "PS1/PS2",
           "inferredCondition": "Unknown",
           "mediaType": "optical",
           "conditionCompatible": false,
@@ -405720,10 +405287,10 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/3",
-          "cexIdentityMatchCoverage": "1/3",
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "1/2",
           "cexConditionMismatchCount": 1,
-          "pricechartingCoverage": "0/3",
+          "pricechartingCoverage": "0/2",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
@@ -405738,7 +405305,7 @@
           "gameCubeCollectorWatch": false,
           "buyerProfileKind": "mixed-bundle",
           "buyerProfileAllowsAlert": false,
-          "listingContents": "complete"
+          "listingContents": "unknown"
         }
       },
       "pricechartingDeferred": false,
@@ -405746,721 +405313,47 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "vinted",
-      "id": "11384577635",
-      "url": "https://www.vinted.pt/items/11384577635-console-nintendo-gamecube-violette-en-boite-2-manettes-3-cartes-memoire",
-      "title": "Console Nintendo GameCube Violette en boîte + 2 manettes + 3 cartes mémoire",
-      "description": "Lote completo confirmado por análise visual\n• Nintendo GameCube Controller (Black)\n• Nintendo GameCube Controller (Indigo)\n• Nintendo GameCube Console (Indigo)",
-      "platform": "GameCube",
-      "price": 170,
+      "source": "olx",
+      "id": "IDJEunz",
+      "url": "https://www.olx.pt/d/anuncio/sega-saturn-jogos-dragon-ball-IDJEunz.html",
+      "title": "Sega saturn jogos Dragon Ball",
+      "description": "Jogos para a sega saturn a funcionar. Não envio à cobrança Sega touring car - 25eur Virtua Fighter 2 - 12eur Worldwide soccer 97 - 5 Dragon ball Z Legends - vendido",
+      "platform": "Saturn",
+      "price": 5,
       "currency": "EUR",
-      "isBundle": true,
+      "isBundle": false,
       "sourceTriage": {
-        "category": "gamecube",
-        "confidence": "high",
-        "score": 108,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "GameCube is explicit in title",
-          "Bundle/lot signal in title",
-          "GameCube is explicit in visual evidence"
-        ],
+        "dealType": "Single",
+        "confidence": null,
+        "score": 15,
+        "verdict": "REVIEW",
+        "reasons": [],
         "warnings": []
       },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller (Black)",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo GameCube Controller (Indigo)",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo GameCube Console (Indigo)",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 170,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 56.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0176
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 170,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11384577635",
-      "availability": null,
+      "bundleParse": null,
+      "queueKey": "olx:IDJEunz",
+      "availability": "https://schema.org/InStock",
       "lookups": [
         {
-          "query": "Nintendo GameCube Controller (Black)",
-          "platform": "GameCube",
-          "expectedProductKind": "accessory",
+          "query": "Sega saturn jogos Dragon Ball",
+          "platform": "Saturn",
+          "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2027-01-01T07:24:32.706Z",
+          "fetchedAt": "2027-01-01T11:36:37.638Z",
           "confidence": "low",
           "match": {
-            "boxId": "0454969500BLC",
-            "boxName": "Official Gamecube Preto Controller, C",
-            "categoryName": "GameCube Comandos",
+            "boxId": "SSEGSATG061B",
+            "boxName": "Dragon Ball Z: The Legend, Sem Manual, Caixa",
+            "categoryName": "Sega Saturn Jogos",
             "sellPrice": 38,
             "cashPrice": 17,
             "exchangePrice": 22,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Forum Algarve",
-              "Porto Alameda",
-              "Forum Viseu",
-              "Maia Shopping",
-              "Serra Shopping"
-            ],
-            "score": 80,
-            "titleScore": 0.5,
-            "platformMatch": true,
-            "productKind": "accessory",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=0454969500BLC"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "0454969500BL",
-              "boxName": "Official Gamecube Preto Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 48,
-              "cashPrice": 21,
-              "exchangePrice": 27,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque",
-                "Forum Algarve",
-                "Maia Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Braga Avenida Central"
-              ],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500BL"
-            },
-            {
-              "boxId": "0454969500BLA",
-              "boxName": "Official Gamecube Preto Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 50,
-              "cashPrice": 22,
-              "exchangePrice": 29,
-              "availability": [],
-              "stores": [],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500BLA"
-            },
-            {
-              "boxId": "045496860073BLA",
-              "boxName": "Nintendo 64 Official Black Controller",
-              "categoryName": "Nintendo 64 Acessórios",
-              "sellPrice": 25,
-              "cashPrice": 11,
-              "exchangePrice": 14,
-              "availability": [],
-              "stores": [],
-              "score": 80,
-              "titleScore": 0.8,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496860073BLA"
-            },
-            {
-              "boxId": "045496321260",
-              "boxName": "Official Nintendo GameCube Controller Adapter (Switch/Wii U)",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 40,
-              "cashPrice": 18,
-              "exchangePrice": 23,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Barra Shopping",
-                "Aqua Portimao Shopping Centre"
-              ],
-              "score": 33.3,
-              "titleScore": 0.333,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496321260"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo GameCube Controller (Indigo)",
-          "platform": "GameCube",
-          "expectedProductKind": "accessory",
-          "quantity": 1,
-          "fetchedAt": "2027-01-01T07:24:33.540Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "4902370505559C",
-            "boxName": "Oficial Gamecube Indigo Controller, C",
-            "categoryName": "GameCube Comandos",
-            "sellPrice": 48,
-            "cashPrice": 26,
-            "exchangePrice": 32,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Porto Alameda",
-              "Alegro Sintra",
-              "Torres Vedras Arena Shopping"
-            ],
-            "score": 110,
-            "titleScore": 0.8,
-            "platformMatch": true,
-            "productKind": "accessory",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=4902370505559C"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "4902370505559",
-              "boxName": "Oficial Gamecube Indigo Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 50,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Maia Shopping",
-                "Torres Vedras Arena Shopping",
-                "Parque Nascente"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4902370505559"
-            },
-            {
-              "boxId": "4902370505559A",
-              "boxName": "Oficial Gamecube Indigo Controller, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 55,
-              "cashPrice": 30,
-              "exchangePrice": 37,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Maia Shopping"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4902370505559A"
-            },
-            {
-              "boxId": "0454969500IC",
-              "boxName": "Oficial Gamecube Indigo/Clear Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 42,
-              "cashPrice": 23,
-              "exchangePrice": 28,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Coimbra",
-                "Torres Vedras Arena Shopping",
-                "LA Vie Guarda"
-              ],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500IC"
-            },
-            {
-              "boxId": "0454969500ICC",
-              "boxName": "Oficial Gamecube Indigo/Clear Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 40,
-              "cashPrice": 22,
-              "exchangePrice": 27,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Alegro Sintra",
-                "LA Vie Guarda"
-              ],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500ICC"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo GameCube Console (Indigo)",
-          "platform": "GameCube",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2027-01-01T07:24:34.362Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "045496370008",
-            "boxName": "Gamecube, Indigo (Sem Jogo), Sem Caixa",
-            "categoryName": "GameCube Consolas",
-            "sellPrice": 180,
-            "cashPrice": 99,
-            "exchangePrice": 122,
             "availability": [],
             "stores": [],
-            "score": 110,
-            "titleScore": 0.8,
+            "score": 74.4,
+            "titleScore": 0.444,
             "platformMatch": true,
-            "productKind": "hardware",
+            "productKind": "game",
             "productKindMatch": true,
             "hardwareModelMatch": true,
             "mediumIdentityCoherent": true,
@@ -406492,38 +405385,37 @@
                 "premium": [],
                 "isStandard": true
               },
-              "packaging": "loose",
+              "packaging": "boxed-no-manual",
               "accessory": {
                 "camera": "unspecified",
-                "withoutGame": true
+                "withoutGame": false
               },
-              "hardwareModel": "gamecube"
+              "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=045496370008"
+            "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061B"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "0454969500IC",
-              "boxName": "Oficial Gamecube Indigo/Clear Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 42,
-              "cashPrice": 23,
-              "exchangePrice": 28,
+              "boxId": "SSEGSATG061AB",
+              "boxName": "Dragon Ball Z: The Legend, + Manual, Caixa",
+              "categoryName": "Sega Saturn Jogos",
+              "sellPrice": 70,
+              "cashPrice": 38,
+              "exchangePrice": 47,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Forum Coimbra",
-                "Torres Vedras Arena Shopping",
-                "LA Vie Guarda"
+                "Barreiro B Planet",
+                "Almada Forum"
               ],
-              "score": 110,
-              "titleScore": 0.8,
+              "score": 74.4,
+              "titleScore": 0.444,
               "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -406554,88 +405446,28 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "standard",
+                "packaging": "boxed",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": "gamecube"
+                "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=0454969500IC"
+              "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061AB"
             },
             {
-              "boxId": "4902370505559C",
-              "boxName": "Oficial Gamecube Indigo Controller, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 48,
-              "cashPrice": 26,
-              "exchangePrice": 32,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Alameda",
-                "Alegro Sintra",
-                "Torres Vedras Arena Shopping"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=4902370505559C"
-            },
-            {
-              "boxId": "045496370039",
-              "boxName": "Gamecube, Indigo (Sem Jogo), Caja",
-              "categoryName": "GameCube Consolas",
-              "sellPrice": 195,
-              "cashPrice": 107,
-              "exchangePrice": 132,
+              "boxId": "SSEGSATG061A",
+              "boxName": "Dragon Ball Z: The Legend, Perfeito",
+              "categoryName": "Sega Saturn Jogos",
+              "sellPrice": 80,
+              "cashPrice": 44,
+              "exchangePrice": 54,
               "availability": [],
               "stores": [],
-              "score": 110,
-              "titleScore": 0.8,
+              "score": 74.4,
+              "titleScore": 0.444,
               "platformMatch": true,
-              "productKind": "hardware",
+              "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
@@ -406670,91 +405502,536 @@
                 "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
-                  "withoutGame": true
-                },
-                "hardwareModel": "gamecube"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496370039"
-            },
-            {
-              "boxId": "4902370505559",
-              "boxName": "Oficial Gamecube Indigo Controller, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 50,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Maia Shopping",
-                "Torres Vedras Arena Shopping",
-                "Parque Nascente"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
                   "withoutGame": false
                 },
-                "hardwareModel": "gamecube"
+                "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=4902370505559"
+              "url": "https://pt.webuy.com/product-detail?id=SSEGSATG061A"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 3,
-      "cexMatchedCount": 2,
-      "cexSellTotal": 228,
-      "cexCashTotal": 125,
-      "cexVoucherTotal": 154,
-      "cexBaselineSellTotal": 266,
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 38,
       "cexDiscountPct": null,
-      "cexBaselineDiscountPct": 36.1,
-      "valuationQueueAttempts": 2,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
+      "cexBaselineDiscountPct": 86.8,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 5,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Saturn",
+              "queryTitle": "Sega saturn jogos Dragon Ball",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "other",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Sega saturn jogos Dragon Ball",
+              "platform": "Saturn",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 4,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 0,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "other supported target priority contributes 0 points.",
+          "Identification confidence: medium.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "medium",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other supported target",
+          "inferredCondition": "Unknown",
+          "mediaType": "other",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "olx",
+      "id": "IDJH02W",
+      "url": "https://www.olx.pt/d/anuncio/jogos-playstation-1-lista-e-valores-na-descrio-IDJH02W.html",
+      "title": "Jogos PlayStation 1 (lista e valores na descrição)",
+      "description": "Jogos PlayStation 1 Entrego em mão na zona de Almada ou via correio A Adidas Power Soccer 2 (com manual) - 25 Adidas Power Soccer (manual) - 12.50 Alien Trilogy (com manual) - 20 ATV Quad Power Racing (manual) - 7 Action Bass - 6 007 Racing (manual) - 10 B Bio Freaks (com manual) - 20 Bust-A-Move 4 (manual) -12.50 Big Air - 5 BLAM Machinehead (incompleto) - 10 C Corridas Malucas (com manual) - 35 Colin McRae Rally (manual) - 10 Colin Mcrae Rally Bestsellers (com manual) - 15 Colin Mcarae Rally 2.0 (manual)(x1) - 25 Castrol Honda Superbike Racing (manual) - 15 Championship Bass (manual) - 10 euros Canal+ Premier Manager (Best Of Inforgames ) (manual) -15 China (sem capa frontal) (manual) - 20 D Dragstars (manual)- 20 Demo 1 - 15 E Excalibur (manual) - 20 F Final Fantasy IX Platinium (com manual) - 40 FIFA 99 (manual) - 12.50 FIFA 2000 (Manual) - 15 FIFA Football 2003 (com manual) - 7.50 Firebugs (manual) - 20 Formula One 99 (manual) - 12.50 G Gekioh: Shooting King (com manual) - 200 Gekido Urban Fighters (com manual) - 25 Guilty Gear (White Label) (com manual) - 35 Gran Turismo 2 [Platinum] (manual) - 22.50 H Hugo Black Diamond Fever (manual) -10 Hugo Frog Fighter (sem capa frontal) (manual) - 5 I Inspector Gadget : Gadgets Crzay Maze (com manual) - 20 J Junior Sports Football (com manual) - 15 K Kart Challenge ( manual) - 7 L Louvre - A Maldicao (com manual) - 25 M Moto Racer World Tour [Platinum] (manual) - 12.50 N Nightmare Creatures (com manual) - 45 NHL 2000 (Clássicos ) (manual) - 20 O P Porsche Challenge (manual) - 15 Q R Rayman Rush (com manual) - 17.50 S Spyro: Year of the Dragon, Platinum Ed (com manual) 20 Superbike 2000 (Classics ) (com manual)(x1) - 20 Soul Blade [Platinum] (manual) - 20 Stuart Little 2 [Platinum] (manual) - 12.50 Shadowman - 15 Sled Storm [Série Value] (manual) - 12.50 T Toshiden 4 (com manual) 25 Tomb Raider: Chronicles (com manual) - 35 Tekken Platinium ( com manual) - 40 Tintin: Destino Aventura(com manual) - 35 Terracon (sem manual) - 15 Theme Park World (com manual) - 10 Tony Hawks Skateboarding (manual) - 15 Tekken 3 (Platinium) (manual) - 30 The Sword Of Camelot (manual)- 12.50 U Uefa Champions League Season 2000/2001(completo) - 15 V Virtual Pool - 5 Viva Football (manual) - 17.50 W Worms (best of inforgames ) (manual) - 10 WarGames Defcon 1 (manual) -30 Wild 9 ( manual) - 10 X X'treme Roller (manual) - 12 Y Z",
+      "platform": "PS1",
+      "price": 5,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "dealType": "Single",
+        "confidence": null,
+        "score": 15,
+        "verdict": "REVIEW",
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "olx:IDJH02W",
+      "availability": "https://schema.org/InStock",
+      "lookups": [
+        {
+          "query": "Jogos PlayStation 1 (lista e valores na descrição)",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T11:36:38.004Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SSONPSACCMEM14",
+              "boxName": "Sony Playstation Official Memory Card, Cinzento Ardosia",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 18,
+              "cashPrice": 4,
+              "exchangePrice": 6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Rio Sul Shopping",
+                "Alegro Sintra",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Barra Shopping"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCMEM14"
+            },
+            {
+              "boxId": "SSONPSACCCON01",
+              "boxName": "Sony Playstation Oficial Comando (SCPH-1080), Cinzento",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 18,
+              "cashPrice": 4,
+              "exchangePrice": 6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Maia Shopping",
+                "Coimbra",
+                "Estacao Viana",
+                "Forum Viseu",
+                "Forum Castelo Branco",
+                "Serra Shopping",
+                "Telheiras",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON01"
+            },
+            {
+              "boxId": "SSONPSCON700003",
+              "boxName": "Sony PlayStation Consola, Cinzento, Dualshock Comando, Descontada",
+              "categoryName": "PS1 Consolas",
+              "sellPrice": 75,
+              "cashPrice": 33,
+              "exchangePrice": 43,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra",
+                "Aveiro",
+                "Olhao Algarve Outlet",
+                "Leiria Shopping",
+                "Forum Castelo Branco"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSCON700003"
+            },
+            {
+              "boxId": "SSONPSACCCON07",
+              "boxName": "Sony Playstation Oficial Dual Shock Comando (SCPH-1200), Cinzento",
+              "categoryName": "PS1 Acessórios",
+              "sellPrice": 22,
+              "cashPrice": 9,
+              "exchangePrice": 12,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Lisboa Almirante",
+                "Aveiro",
+                "LA Vie Guarda",
+                "Ubbo",
+                "Telheiras",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Leiria Shopping"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSONPSACCCON07"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 170,
+        "askPrice": 5,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -406773,7 +406050,7 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
+          "targetCount": 1,
           "matchedCount": 0,
           "usableCount": 0,
           "fullMatchCoverage": false,
@@ -406784,49 +406061,9 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo GameCube Controller (Black)",
+              "platform": "PS1",
+              "queryTitle": "Jogos PlayStation 1 (lista e valores na descrição)",
               "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Oficial Gamecube Indigo Controller, C",
-              "identitySource": "cex-high",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Gamecube, Indigo (Sem Jogo), Sem Caixa",
-              "identitySource": "cex-high",
               "matchFound": false,
               "matchConfidence": null,
               "matchedBy": null,
@@ -406849,16 +406086,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 228,
-          "identityCashTotal": 125,
-          "identityVoucherTotal": 154
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
         },
         "coverage": {
-          "targetCount": 3,
-          "cexIdentityExactCount": 2,
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 2,
+          "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -406870,44 +406107,15 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Nintendo GameCube Controller (Black)",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Nintendo GameCube Controller (Indigo)",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Nintendo GameCube Console (Indigo)",
-              "platform": "GameCube",
+              "query": "Jogos PlayStation 1 (lista e valores na descrição)",
+              "platform": "PS1",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 2,
-          "cexConditionMismatches": [
-            {
-              "query": "Nintendo GameCube Controller (Indigo)",
-              "boxName": "Oficial Gamecube Indigo Controller, C",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            },
-            {
-              "query": "Nintendo GameCube Console (Indigo)",
-              "boxName": "Gamecube, Indigo (Sem Jogo), Sem Caixa",
-              "condition": "Unknown",
-              "variant": "loose",
-              "reason": "optical-condition-unknown"
-            }
-          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
           "provisionalReferenceEur": null,
           "provisionalReferenceSource": null
         },
@@ -406925,7 +406133,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 3,
+          "targetCount": 1,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -406946,47 +406154,44 @@
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 8,
+          "identification": 4,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
           "condition": -3,
-          "bundle": -5,
-          "targetPriority": 4,
+          "bundle": 0,
+          "targetPriority": 2,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: high.",
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: medium.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
-          "Games-only buyer profile suppresses ordinary console hardware."
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "console",
+          "kind": "game",
           "specialHardware": false,
-          "allowAlert": false,
-          "reason": "ordinary-console-hardware",
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
           "gamesOnlyClass": null
         },
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "high",
+          "identificationConfidence": "medium",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "GameCube",
+          "targetPriority": "PS1/PS2",
           "inferredCondition": "Unknown",
           "mediaType": "optical",
           "conditionCompatible": false,
@@ -406998,14 +406203,14 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/3",
-          "cexIdentityMatchCoverage": "2/3",
-          "cexConditionMismatchCount": 2,
-          "pricechartingCoverage": "0/3",
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": true,
+          "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
@@ -407014,9 +406219,483 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "console",
-          "buyerProfileAllowsAlert": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
           "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "olx",
+      "id": "IDy8SDZ",
+      "url": "https://www.olx.pt/d/anuncio/dreamcast-jogos-IDy8SDZ.html",
+      "title": "Dreamcast/ jogos",
+      "description": "Teclado com caixa Sega Dreamcast Official Racing Controller- 70 Todos os jogos, encontram-se Completos Ready 2 Rumble Boxing - 25 euros UEFA Dream Soccer - VENDIDO Daytona USA 2001/ Raro- VENDIDO Sega Rally Championship - 50 euros. Toy Commander- 45 euros. 102 Dalmatians/ Raro -70 euros. Quake III Arena - 30 euros. Dino Crisis/ Raro - 70 euros. Maken X / Raro - 170 euros. Extreme Sports - 25 euros. MSR Metropolis Street Racer - 50 euros. Sonic Adventure - VENDIDO",
+      "platform": "Dreamcast",
+      "price": 25,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "dealType": "Single",
+        "confidence": null,
+        "score": 15,
+        "verdict": "REVIEW",
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "olx:IDy8SDZ",
+      "availability": "https://schema.org/InStock",
+      "lookups": [
+        {
+          "query": "Dreamcast/ jogos",
+          "platform": "Dreamcast",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T11:36:38.379Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SSEGDREG060AB",
+              "boxName": "Giga Wing, + Manual, Caixa",
+              "categoryName": "Dreamcast Jogos",
+              "sellPrice": 78,
+              "cashPrice": 42,
+              "exchangePrice": 53,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGDREG060AB"
+            },
+            {
+              "boxId": "SSEGDREG210AB",
+              "boxName": "Wacky Races, + Manual, Caixa",
+              "categoryName": "Dreamcast Jogos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGDREG210AB"
+            },
+            {
+              "boxId": "SSEGDREG153AB",
+              "boxName": "Sonic Adventure, + Manual, Caixa",
+              "categoryName": "Dreamcast Jogos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGDREG153AB"
+            },
+            {
+              "boxId": "SSEGDREG106A",
+              "boxName": "Phantasy Star Online, Perfeito",
+              "categoryName": "Dreamcast Jogos",
+              "sellPrice": 42,
+              "cashPrice": 18,
+              "exchangePrice": 24,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGDREG106A"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 25,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Dreamcast",
+              "queryTitle": "Dreamcast/ jogos",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "other",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Dreamcast/ jogos",
+              "platform": "Dreamcast",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 4,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 0,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "other supported target priority contributes 0 points.",
+          "Identification confidence: medium.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "medium",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other supported target",
+          "inferredCondition": "Unknown",
+          "mediaType": "other",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
         }
       },
       "pricechartingDeferred": false,
@@ -407025,5 +406704,5 @@
     }
   ],
   "errors": [],
-  "generationId": "6ff6dc0d-ca16-496f-a1fd-b09bf403bbfd"
+  "generationId": "811344ce-4c0d-4bf1-bad1-b6262de0ed9e"
 }
