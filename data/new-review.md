@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T12:23:03.213Z
+Generated: 2027-01-01T13:22:47.104Z
 Detail provider: direct-browser
-New candidates received: 289
+New candidates received: 196
 Carried from previous queue: 299
-Review queue considered: 588
-Uncached candidates before retention: 587
+Review queue considered: 495
+Uncached candidates before retention: 495
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 287 (0 stale + 287 over capacity)
+Evicted by queue retention: 195 (0 stale + 195 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies | 38.00 EUR | — | GameCube explicit/inferred in search listing | Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies - 🧟 LOT COLLECTOR BIOHAZARD (RESIDENT EVIL) 1 & BIOHAZARD 0 – NINTENDO GAMECUBE – IMPORT JAPON (NTSC-J) – CAPCOM – ARCHI… | — | [Open on Vinted](https://www.vinted.pt/items/11234157692-lot-biohazard-1-biohazard-0-gamecube-japon-ntsc-j-archicomplets-cib-goodies) |
+| GameCube | Puntos VIP Odama Nintendo GameCube | 3.95 EUR | — | GameCube explicit/inferred in search listing | Puntos VIP Odama Nintendo GameCube - Se pueden facilitar más imágenes en caso de precisarlas. | — | [Open on Vinted](https://www.vinted.pt/items/11297828008-puntos-vip-odama-nintendo-gamecube) |
 
 ## Deferred
 
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
-- Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2005 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Support Gameboy advance SP — Obvious non-game/accessory/packaging listing
+- 3 jeux Ps1 en loose — remains in bounded persistent queue; detail budget exhausted for this run
