@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T09:24:54.540Z",
+    "generatedAt": "2027-01-01T10:25:21.713Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,35 +13,35 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 721,
-    "queryCount": 4,
-    "newRequestCount": 4,
+    "listingCount": 722,
+    "queryCount": 3,
+    "newRequestCount": 3,
     "cacheHitCount": 0,
     "errorCount": 0,
-    "freshVintedSelected": 2,
+    "freshVintedSelected": 3,
     "dealDescriptions": {
-      "wanted": 1,
-      "attempted": 1,
-      "read": 1,
+      "wanted": 2,
+      "attempted": 2,
+      "read": 2,
       "failed": 0
     },
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 4,
-      "selectedCount": 4,
-      "currentRunPriorityEligible": 4,
-      "currentRunPrioritySelected": 4,
+      "eligibleCount": 3,
+      "selectedCount": 3,
+      "currentRunPriorityEligible": 3,
+      "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 4,
+      "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
       "retrySelectedTotal": 0,
       "retrySelectedShare": 0,
       "byRetryState": {
-        "pending": 4
+        "pending": 3
       },
       "bySource": {
-        "vinted": 4
+        "vinted": 3
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -52,7 +52,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 4
+        "pending": 3
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -65,7 +65,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 4,
+      "candidateCount": 3,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -74,8 +74,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 4,
-      "cacheSkips": 4,
+      "httpAttemptsSaved": 3,
+      "cacheSkips": 3,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -46466,6 +46466,325 @@
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": true,
           "cexCashSupportsAsk": true,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11390093094",
+      "url": "https://www.vinted.pt/items/11390093094-fifa-23-nintendo-switch",
+      "title": "Fifa 23 Nintendo switch",
+      "description": "Fifa 23 Nintendo switch - Nintendo Switch game – €4.49 Vaste prijs.\n\nGetest en werkt goed. \n\nBekijk ook mijn andere advertenties voor meer Nintendo Switch-games!",
+      "platform": "Switch",
+      "price": 4.49,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11390093094",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Fifa 23 Nintendo switch",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T10:25:13.956Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030949124289",
+            "boxName": "FIFA 23",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 18,
+            "cashPrice": 4,
+            "exchangePrice": 6,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Alegro Sintra",
+              "Braga Avenida Central",
+              "Vila Nova de Gaia Republica",
+              "Porto Alameda",
+              "Guimaraes Shopping",
+              "Almada Forum",
+              "Rio Sul Shopping",
+              "Braga Parque",
+              "Forum Montijo",
+              "Aqua Portimao Shopping Centre",
+              "Telheiras",
+              "Centro Vasco Da Gama",
+              "Leiria Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "23"
+            ],
+            "resultNumbering": [
+              "23"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030949124289"
+          },
+          "baseline": null,
+          "alternatives": [],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 18,
+      "cexCashTotal": 4,
+      "cexVoucherTotal": 6,
+      "cexBaselineSellTotal": 18,
+      "cexDiscountPct": 75.1,
+      "cexBaselineDiscountPct": 75.1,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 4.49,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "FIFA 23",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 18,
+          "cashTotal": 4,
+          "voucherTotal": 6,
+          "identitySellTotal": 18,
+          "identityCashTotal": 4,
+          "identityVoucherTotal": 6
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Fifa 23 Nintendo switch",
+              "platform": "Switch",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 18,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 18,
+          "source": "CeX sell",
+          "askSpreadEur": 13.51,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 4,
+          "voucherEur": 6,
+          "cashSpreadEur": -0.49,
+          "voucherSpreadEur": 1.51,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": true,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": true
+        }
+      },
+      "dealScore": {
+        "score": 77,
+        "class": "🔥 Strong Deal",
+        "askReferenceRatio": 0.2494,
+        "absoluteSpreadEur": 13.51,
+        "components": {
+          "economics": 62,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 24.9% of the conservative reference (13.51 EUR spread).",
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": true,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
           "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
@@ -102264,6 +102583,329 @@
     },
     {
       "source": "vinted",
+      "id": "11390089163",
+      "url": "https://www.vinted.pt/items/11390089163-fc-25-nintendo-switch",
+      "title": "FC 25 Nintendo switch",
+      "description": "FC 25 Nintendo switch - Nintendo Switch game – €12.49 Vaste prijs.\n\nGetest en werkt goed. \n\nBekijk ook mijn andere advertenties voor meer Nintendo Switch-games!",
+      "platform": "Switch",
+      "price": 12.49,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11390089163",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "FC 25 Nintendo switch",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T10:25:14.335Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5035223125358",
+            "boxName": "EA Sports FC 25 (Sem DLC)",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 30,
+            "cashPrice": 7,
+            "exchangePrice": 11,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Loures Shopping",
+              "Rio Sul Shopping",
+              "Ubbo",
+              "Guimaraes Shopping",
+              "LA Vie Guarda",
+              "Porto Santa Catarina",
+              "Vila Real Nosso",
+              "Vila Nova de Gaia Republica",
+              "Porto Alameda",
+              "Braga Parque",
+              "Torres Vedras Arena Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Glicínias Plaza",
+              "Telheiras",
+              "Centro Vasco Da Gama",
+              "Oeiras Parque",
+              "Forum Castelo Branco"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "25"
+            ],
+            "resultNumbering": [
+              "25"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5035223125358"
+          },
+          "baseline": null,
+          "alternatives": [],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 30,
+      "cexCashTotal": 7,
+      "cexVoucherTotal": 11,
+      "cexBaselineSellTotal": 30,
+      "cexDiscountPct": 58.4,
+      "cexBaselineDiscountPct": 58.4,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 12.49,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "EA Sports FC 25 (Sem DLC)",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 30,
+          "cashTotal": 7,
+          "voucherTotal": 11,
+          "identitySellTotal": 30,
+          "identityCashTotal": 7,
+          "identityVoucherTotal": 11
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "FC 25 Nintendo switch",
+              "platform": "Switch",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 30,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 30,
+          "source": "CeX sell",
+          "askSpreadEur": 17.51,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 7,
+          "voucherEur": 11,
+          "cashSpreadEur": -5.49,
+          "voucherSpreadEur": -1.49,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 60,
+        "class": "🔥 Strong Deal",
+        "askReferenceRatio": 0.4163,
+        "absoluteSpreadEur": 17.51,
+        "components": {
+          "economics": 45,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 41.6% of the conservative reference (17.51 EUR spread).",
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": true,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
       "id": "11383690498",
       "url": "https://www.vinted.pt/items/11383690498-tetris-nintendo-gameboy",
       "title": "Tetris Nintendo Gameboy",
@@ -147445,6 +148087,574 @@
           "componentConditions": [
             {
               "query": "Super Mario Maker 2 Nintendo Switch #E532",
+              "platform": "Switch",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 38,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 38,
+          "source": "CeX sell",
+          "askSpreadEur": 18,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 18,
+          "voucherEur": 22,
+          "cashSpreadEur": -2,
+          "voucherSpreadEur": 2,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": true,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": true
+        }
+      },
+      "dealScore": {
+        "score": 49,
+        "class": "👀 Watch",
+        "askReferenceRatio": 0.5263,
+        "absoluteSpreadEur": 18,
+        "components": {
+          "economics": 34,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 52.6% of the conservative reference (18.00 EUR spread).",
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": true,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11390093312",
+      "url": "https://www.vinted.pt/items/11390093312-jeu-switch-super-mario-maker-2",
+      "title": "Jeu switch super Mario maker 2",
+      "description": "",
+      "platform": "Switch",
+      "price": 20,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "Switch",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11390093312",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Jeu switch super Mario maker 2",
+          "platform": "Switch",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2027-01-01T10:25:14.739Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "045496424343",
+            "boxName": "Super Mario Maker 2 (Sem DLC)",
+            "categoryName": "Switch Jogos",
+            "sellPrice": 38,
+            "cashPrice": 18,
+            "exchangePrice": 22,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Oeiras Parque",
+              "Porto Santa Catarina",
+              "Braga Avenida Central",
+              "Lisboa Almirante",
+              "Alegro Sintra",
+              "Guimaraes Shopping",
+              "Lisboa Chiado",
+              "Loures Shopping",
+              "Forum Castelo Branco",
+              "Aqua Portimao Shopping Centre",
+              "Telheiras",
+              "Forum Coimbra",
+              "Centro Vasco Da Gama",
+              "Avenida Sao Joao Da Madeira"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496424343"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "0873124009019C",
+              "boxName": "Hori Nintendo Switch Horipad Mini - Super Mario, C",
+              "categoryName": "Switch Comandos",
+              "sellPrice": 15,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0873124009019C"
+            },
+            {
+              "boxId": "045496513122",
+              "boxName": "Super Mario Galaxy + Super Mario Galaxy 2",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 60,
+              "cashPrice": 33,
+              "exchangePrice": 40,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Forum Montijo",
+                "La Vie Funchal",
+                "Lisboa Chiado",
+                "Rio Sul Shopping",
+                "Maia Shopping",
+                "Torres Vedras Arena Shopping",
+                "Serra Shopping",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Coimbra",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496513122"
+            },
+            {
+              "boxId": "0873124006926",
+              "boxName": "Hori Nintendo Switch Super Mario Capa em Aluminio",
+              "categoryName": "Switch Acessorios",
+              "sellPrice": 10,
+              "cashPrice": 4,
+              "exchangePrice": 5,
+              "availability": [],
+              "stores": [],
+              "score": 66.4,
+              "titleScore": 0.364,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0873124006926"
+            },
+            {
+              "boxId": "045496313951",
+              "boxName": "Super Mario Bros. Wonder - Nintendo Switch 2 Edition",
+              "categoryName": "Switch 2 Jogos",
+              "sellPrice": 55,
+              "cashPrice": 26,
+              "exchangePrice": 33,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "La Vie Funchal",
+                "Estacao Viana"
+              ],
+              "score": 60,
+              "titleScore": 0.6,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496313951"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 38,
+      "cexCashTotal": 18,
+      "cexVoucherTotal": 22,
+      "cexBaselineSellTotal": 38,
+      "cexDiscountPct": 47.4,
+      "cexBaselineDiscountPct": 47.4,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 20,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.94473
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Switch",
+              "queryTitle": "Super Mario Maker 2 (Sem DLC)",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 38,
+          "cashTotal": 18,
+          "voucherTotal": 22,
+          "identitySellTotal": 38,
+          "identityCashTotal": 18,
+          "identityVoucherTotal": 22
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Jeu switch super Mario maker 2",
               "platform": "Switch",
               "condition": "Unknown",
               "mediaType": "cartridge",
@@ -403433,860 +404643,8 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11294285013",
-      "url": "https://www.vinted.pt/items/11294285013-sim-2-game-cube",
-      "title": "Sim 2 Game Cube",
-      "description": "Sim 2 Game Cube - Jeu en parfait état avec notice et fonctionnel.\nN’hésitez pas à allez voir mon dressing, d’autres jeux Game Cube sont disponibles pour faire des lots.",
-      "platform": "GameCube",
-      "price": 3,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "category": "gamecube",
-        "confidence": "high",
-        "score": 70,
-        "isBundle": false,
-        "isConsoleLead": false,
-        "reasons": [
-          "GameCube is explicit in title",
-          "GameCube is explicit in title evidence"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ]
-      },
-      "bundleParse": null,
-      "queueKey": "vinted:11294285013",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "Sim 2 Game Cube",
-          "platform": "GameCube",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2027-01-01T09:24:49.008Z",
-          "confidence": "low",
-          "match": {
-            "boxId": "5030930046187",
-            "boxName": "Sims 2, The",
-            "categoryName": "GameCube Jogos",
-            "sellPrice": 10,
-            "cashPrice": 2,
-            "exchangePrice": 3,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Oeiras Parque"
-            ],
-            "score": 80,
-            "titleScore": 0.5,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "2"
-            ],
-            "resultNumbering": [
-              "2"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=5030930046187"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "5030930051792",
-              "boxName": "Sims 2 Pets",
-              "categoryName": "GameCube Jogos",
-              "sellPrice": 12,
-              "cashPrice": 2,
-              "exchangePrice": 4,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Algarve"
-              ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "2"
-              ],
-              "resultNumbering": [
-                "2"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5030930051792"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 10,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": 70,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 3,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.94473
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Unknown",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "GameCube",
-              "queryTitle": "Sim 2 Game Cube",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "Sim 2 Game Cube",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 4,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "GameCube",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "unknown"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11389660090",
-      "url": "https://www.vinted.pt/items/11389660090-resident-evil-code-veronica-x-nintendo-gamecube-neuf-sous-blister-dorigine",
-      "title": "Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine",
-      "description": "",
-      "platform": "GameCube",
-      "price": 160,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "category": "gamecube",
-        "confidence": "high",
-        "score": 70,
-        "isBundle": false,
-        "isConsoleLead": false,
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "vinted:11389660090",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine",
-          "platform": "GameCube",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2027-01-01T09:24:50.111Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SLEGGCS321C",
-              "boxName": "Resident Evil Code Veronica X, Sem Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 70,
-              "cashPrice": 38,
-              "exchangePrice": 47,
-              "availability": [],
-              "stores": [],
-              "score": 91.5,
-              "titleScore": 0.615,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321C"
-            },
-            {
-              "boxId": "SLEGGCS321B",
-              "boxName": "Resident Evil Code Veronica X, + Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 100,
-              "cashPrice": 55,
-              "exchangePrice": 68,
-              "availability": [],
-              "stores": [],
-              "score": 91.5,
-              "titleScore": 0.615,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321B"
-            },
-            {
-              "boxId": "SLEGGCS321A",
-              "boxName": "Resident Evil Code Veronica X, Perfeito",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 120,
-              "cashPrice": 66,
-              "exchangePrice": 81,
-              "availability": [],
-              "stores": [],
-              "score": 91.5,
-              "titleScore": 0.615,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321A"
-            },
-            {
-              "boxId": "5055060980040",
-              "boxName": "Resident Evil - Code Veronica X",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 40,
-              "cashPrice": 9,
-              "exchangePrice": 15,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Montijo",
-                "Barreiro B Planet",
-                "Coimbra",
-                "Glicínias Plaza",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Algarve",
-                "Forum Coimbra",
-                "Rio Sul Shopping"
-              ],
-              "score": 81.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "x"
-              ],
-              "resultNumbering": [
-                "x"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5055060980040"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 160,
-        "currency": "EUR",
-        "inferredCondition": "New",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "New",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.94473
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "New",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "GameCube",
-              "queryTitle": "Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "New",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine",
-              "platform": "GameCube",
-              "condition": "New",
-              "mediaType": "optical",
-              "pricechartingCondition": "New"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": 2,
-          "bundle": 0,
-          "targetPriority": 4,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "GameCube",
-          "inferredCondition": "New",
-          "mediaType": "optical",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "sealed"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "22ab48a7-37da-4f4f-aec2-5308f3ca4bf3"
+  "generationId": "94459fc6-542f-4582-98fe-53a07e12110b"
 }

@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T09:24:40.480Z",
-    "sourceReviewGeneratedAt": "2027-01-01T09:22:52.969Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T09:21:19.909Z",
+    "generatedAt": "2027-01-01T10:25:07.054Z",
+    "sourceReviewGeneratedAt": "2027-01-01T10:23:12.887Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T10:21:27.301Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 28,
-    "visualInputCount": 29,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 27,
+    "visualInputCount": 27,
     "enabled": true,
-    "eligibleCount": 29,
+    "eligibleCount": 27,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 9,
+      "gamecube": 21,
       "ps1-ps2": 0,
-      "bundle": 20,
+      "bundle": 6,
       "other": 0
     },
     "selectedByBucket": {
@@ -31,21 +31,21 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
+      "gamecube": 16,
       "ps1-ps2": 0,
-      "bundle": 19,
+      "bundle": 5,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 23,
+    "deferredByBudget": 21,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,199 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 3,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 4
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11294285013",
-      "title": "Sim 2 Game Cube",
-      "price": "3.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11294285013-sim-2-game-cube",
-      "components": [
-        {
-          "label": "Les Sims 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sim 2 Game Cube - Jeu en parfait état avec notice et fonctionnel.",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "N’hésitez pas à allez voir mon dressing, d’autres jeux Game Cube sont disponibles pour faire des lots.",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Les Sims 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": 2,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": 2,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
-            "componentListMatchesTitle": false,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6e9aa7796672a6467ab302f7aa11f2b1ba2f95a9d5d987072701b11d5a429310"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11389660090",
-      "title": "Resident Evil Code Veronica X Nintendo Gamecube neuf sous blister d'origine",
-      "price": "160.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11389660090-resident-evil-code-veronica-x-nintendo-gamecube-neuf-sous-blister-dorigine",
-      "components": [
-        {
-          "label": "Resident Evil Code: Veronica X",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil Code: Veronica X",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 160,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 160,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0063
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 160,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "312e205131475c07cb756ccc0997b2068327c7a03d4965861129e8a9f425626f"
-    }
-  ]
+  "items": []
 }
