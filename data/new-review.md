@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T20:23:07.606Z
+Generated: 2027-01-01T21:23:04.018Z
 Detail provider: direct-browser
-New candidates received: 172
+New candidates received: 189
 Carried from previous queue: 299
-Review queue considered: 471
-Uncached candidates before retention: 470
+Review queue considered: 488
+Uncached candidates before retention: 488
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 170 (0 stale + 170 over capacity)
+Evicted by queue retention: 188 (0 stale + 188 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Lot cartes VIP grattées Nintendo Gamecube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot cartes VIP grattées Nintendo Gamecube - Je mets en vente ce lot de cartes VIP gamecube grattées. Resident Evil 4 Baten Kaitos Animal Crossing Super Mario DS Vente UNIQUEMENT en lot, merci ! Plus … | — | [Open on Vinted](https://www.vinted.pt/items/11389615116-lot-cartes-vip-grattees-nintendo-gamecube) |
+| GameCube | 2 cartes mémoire pour Nintendo gamecube | 14.00 EUR | — | GameCube explicit/inferred in search listing | 2 cartes mémoire pour Nintendo gamecube - Lot de 2 cartes mémoire 59 blocs pour Nintendo gamecube Prix ferme merci | — | [Open on Vinted](https://www.vinted.pt/items/11389663656-2-cartes-memoire-pour-nintendo-gamecube) |
 
 ## Deferred
 
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
 - PlayStation 2 games bundel - 12 verschillende games — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Chargeur gameboy advance sp ou ds tank — Obvious non-game/accessory/packaging listing
+- Lot van 6 PlayStation 1 (PS1) Memory Cards – 15 Blocks / 2MB (o.a. Thrustmaster & Gamester) — remains in bounded persistent queue; detail budget exhausted for this run
