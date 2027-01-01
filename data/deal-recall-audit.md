@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2027-01-01T21:24:08.058Z
+Generated: 2027-01-01T22:24:17.853Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 5; selected 5; deferred 0
+Queue selection: eligible 12; selected 12; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -32,7 +32,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogos Raros Demos de revistas oficiais ps2 e ps3, lançamento PS1](https://www.olx.pt/d/anuncio/jogos-raros-demos-de-revistas-oficiais-ps2-e-ps3-lanamento-ps1-IDHTJLU.html) | PS1/PS2, Bundles, High Priority | 2026-09-26T11:24:01.467Z | 2026-12-23T14:30:14.733Z | 2115.104 | 396 | — | detail-queue-capacity |
 | [Jogos Wii (familia)](https://www.olx.pt/d/anuncio/jogos-wii-familia-IDIJlkp.html) | Bundles, High Priority | 2026-09-28T23:24:02.734Z | 2026-12-23T20:30:34.057Z | 2061.109 | 388 | Pass | detail-queue-capacity |
 | [Jogos PS2 usados e seminovos](https://www.olx.pt/d/anuncio/jogos-ps2-usados-e-seminovos-IDJ2Fn4.html) | PS1/PS2, High Priority | 2026-09-30T17:24:12.578Z | 2026-12-23T23:30:19.340Z | 2022.102 | 382 | Pass | detail-queue-capacity |
-| [Master System jogos para venda X 5](https://www.olx.pt/d/anuncio/master-system-jogos-para-venda-x-5-IDJCgpd.html) | Bundles, High Priority | 2026-10-03T15:15:37.499Z | 2026-12-24T02:28:09.520Z | 1955.209 | 374 | Pass | partial-bundle-coverage |
+| [Master System jogos para venda X 5](https://www.olx.pt/d/anuncio/master-system-jogos-para-venda-x-5-IDJCgpd.html) | Bundles, High Priority | 2026-10-03T15:15:37.499Z | 2026-12-24T02:28:09.520Z | 1955.209 | 374 | — | detail-queue-capacity |
 | [Jogos de game boy](https://www.olx.pt/d/anuncio/jogos-de-game-boy-IDIPPhk.html) | Bundles, High Priority | 2026-10-06T03:22:00.493Z | 2026-12-24T02:28:09.520Z | 1895.103 | 370 | — | detail-queue-capacity |
 | [Jogo StarFox Adventures (Nintendo GameCube)](https://www.olx.pt/d/anuncio/jogo-starfox-adventures-nintendo-gamecube-IDJCPnG.html) | GameCube, High Priority | 2026-10-08T03:01:16.515Z | 2026-12-24T05:28:13.200Z | 1850.449 | 367 | Pass | detail-queue-capacity |
 | [Consola retro ao estilo do Game Boy](https://www.olx.pt/d/anuncio/consola-retro-ao-estilo-do-game-boy-IDJD7gV.html) | Bundles, High Priority | 2026-10-09T17:34:29.916Z | 2026-12-24T08:31:57.301Z | 1814.958 | 365 | — | detail-queue-capacity |
@@ -660,27 +660,27 @@ Reconciled: eligible true; selected true; deferred true
 - **Current known timing rows:** 1
 - **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1900
-- **Known timing timelines (historical + rigorous):** 1478
+- **Known timing timelines (historical + rigorous):** 1479
 - **Excluded pre-deploy timing timelines:** 340
-- **Unique post-deploy instrumented timelines:** 1138
+- **Unique post-deploy instrumented timelines:** 1139
 - **Complete T0 → T4 timelines:** 138 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 1138 | 138 | 27.9% | 1215.111 | 1850.502 |
-| High Priority | 934 | 91 | 31.4% | 531.102 | 531.172 |
+| All eligible | 1139 | 138 | 28.0% | 1215.111 | 1850.502 |
+| High Priority | 935 | 91 | 31.4% | 531.102 | 531.172 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 234 | 75 | 61.1% | 6.144 | 12.128 |
 | GameCube | 11 | 1 | 27.3% | 1530.14 | 1850.502 |
 | PS1/PS2 | 379 | 0 | 22.7% | 1011.038 | 2184.125 |
-| Bundles | 634 | 18 | 25.2% | 453.092 | 51.194 |
+| Bundles | 635 | 18 | 25.4% | 453.092 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 12
+- **selected_total:** 12
 - **deferred_total:** 0
 - **fresh_unattempted_total:** 4
 - **fresh_unattempted_selected:** 4
@@ -697,24 +697,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 4
+- **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 8
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.2
+- **retry_selected_total:** 8
+- **retry_selected_share:** 0.6667
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 5 | 0 | 0 | 3.04 | 3.04 |
-| queue_to_first_valuation_attempt | 5 | 0.01 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 9 | 0 | 0.01 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 12 | 0 | 0.01 | 0.02 | 0.02 |
 | discovery_to_first_reference_found | 138 | 3.17 | 30.23 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
-| t0_to_t1_detail_selection | 1138 | 6.13 | 75.09 | 1215.11 | 2444.9 |
-| t1_to_t2_detail_fetch | 1138 | 0.03 | 0.04 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 1139 | 6.13 | 75.09 | 1215.11 | 2444.9 |
+| t1_to_t2_detail_fetch | 1139 | 0.03 | 0.04 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 138 | 0.05 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 138 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 525 | 14.64 | 288.17 | 1850.5 | 2446.82 |
