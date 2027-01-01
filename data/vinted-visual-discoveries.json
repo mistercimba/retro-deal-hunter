@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T19:24:51.458Z",
-    "sourceReviewGeneratedAt": "2027-01-01T19:23:55.404Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T19:21:48.551Z",
+    "generatedAt": "2027-01-01T20:23:48.168Z",
+    "sourceReviewGeneratedAt": "2027-01-01T20:23:07.606Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T20:21:36.430Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 146,
-    "visualInputCount": 147,
+    "freshCandidateInputCount": 145,
+    "visualInputCount": 146,
     "enabled": true,
-    "eligibleCount": 147,
+    "eligibleCount": 146,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 135,
-      "bundle": 11,
+      "ps1-ps2": 140,
+      "bundle": 5,
       "other": 0
     },
     "selectedByBucket": {
@@ -32,15 +32,15 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 131,
-      "bundle": 10,
+      "ps1-ps2": 136,
+      "bundle": 4,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 141,
+    "deferredByBudget": 140,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,121 +73,67 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 0
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11381742197",
-      "title": "Lot 2 jeux Playstation ps1 Moto Racer 2 + Wacky Races Les Fous du volant",
-      "price": "7.90",
+      "listingId": "11389615116",
+      "title": "Lot cartes VIP grattées Nintendo Gamecube",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11381742197-lot-2-jeux-playstation-ps1-moto-racer-2-wacky-races-les-fous-du-volant",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11389615116-lot-cartes-vip-grattees-nintendo-gamecube",
       "components": [
         {
-          "label": "Moto Racer 2",
-          "type": "game",
-          "platform": "PS1",
+          "label": "Animal Crossing VIP Card",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Moto Racer 2",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 7.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1266
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3bc640507e0f1519c5a984f9e774dafdf91c4af9126e7532b97992add9c57a27"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11396316401",
-      "title": "lot 2 jeux cultes playstation 1 ps1 oddworld abe's oddysee + destruction derby complets pal",
-      "price": "32.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11396316401-lot-2-jeux-cultes-playstation-1-ps1-oddworld-abes-oddysee-destruction-derby-complets-pal",
-      "components": [
-        {
-          "label": "Destruction Derby",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Oddworld: Abe's Oddysee",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
+          "label": "Baten Kaitos VIP Card",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "Resident Evil 4 VIP Card",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Super Mario DS VIP Card",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
@@ -197,50 +143,76 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Destruction Derby",
-            "platform": "PS1",
-            "edition": "Platinum",
+            "title": "Animal Crossing VIP Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Oddworld: Abe's Oddysee",
-            "platform": "PS1",
-            "edition": "Value Series",
+            "title": "Baten Kaitos VIP Card",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
+            ]
+          },
+          {
+            "title": "Resident Evil 4 VIP Card",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Super Mario DS VIP Card",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 32,
+        "effectiveListingPrice": 20,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0625
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -249,7 +221,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 32,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -257,165 +229,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fd5ccae8ce7050511b592fe6fac50f5b005fc2047012a8f4c30a237c22b65c7a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11395995879",
-      "title": "Resident Evil 3 Nemesis PS1 – Promo Press Collection.",
-      "price": "150.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11395995879-resident-evil-3-nemesis-ps1-promo-press-collection",
-      "components": [
-        {
-          "label": "Resident Evil 3: Nemesis",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Promo",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil 3: Nemesis",
-            "platform": "PS1",
-            "edition": "Promo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 150,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 150,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0067
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 150,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1334a1af43b60958d1bf986454fa91e32ae1035a06d256fa4950c217cefb383e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11396316848",
-      "title": "Golden axe 2 gold collection sega mega drive",
-      "price": "59.00",
-      "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11396316848-golden-axe-2-gold-collection-sega-mega-drive",
-      "components": [
-        {
-          "label": "Golden Axe II",
-          "type": "game",
-          "platform": "Mega Drive",
-          "edition": "Gold Collection",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Golden Axe II",
-            "platform": null,
-            "edition": "Gold Collection",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 59,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 59,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0169
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4cc26c31360f64dcd4c2b7a9b028bd3d21282490dea63cfeaa9751d43e7c74f7"
+      "visualInputFingerprint": "30e73346475a9ca4ddd068c1866b8c728b8d7c20802189fde0946071b7d43194"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T19:23:55.404Z
+Generated: 2027-01-01T20:23:07.606Z
 Detail provider: direct-browser
-New candidates received: 196
+New candidates received: 172
 Carried from previous queue: 299
-Review queue considered: 495
-Uncached candidates before retention: 495
+Review queue considered: 471
+Uncached candidates before retention: 470
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 195 (0 stale + 195 over capacity)
+Evicted by queue retention: 170 (0 stale + 170 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Fifa 2004 nintendo gamecube | 4.00 EUR | — | GameCube explicit/inferred in search listing | Fifa 2004 nintendo gamecube - Jeu dans sa boîte d origine | — | [Open on Vinted](https://www.vinted.pt/items/11360714328-fifa-2004-nintendo-gamecube) |
+| GameCube | Lot cartes VIP grattées Nintendo Gamecube | 20.00 EUR | — | GameCube explicit/inferred in search listing | Lot cartes VIP grattées Nintendo Gamecube - Je mets en vente ce lot de cartes VIP gamecube grattées. Resident Evil 4 Baten Kaitos Animal Crossing Super Mario DS Vente UNIQUEMENT en lot, merci ! Plus … | — | [Open on Vinted](https://www.vinted.pt/items/11389615116-lot-cartes-vip-grattees-nintendo-gamecube) |
 
 ## Deferred
 
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -43,6 +42,7 @@ Terminal detail failures evicted: 0
 - Jeu Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube – Worms 3D — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte memoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Shrek 2 gamecube spel — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Care Kit (novo/selado) - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True crime New York City gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -73,7 +73,6 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- Shrek 2 gamecube spel — remains in bounded persistent queue; detail budget exhausted for this run
 - Uefa Champions League 2004-2005 – GameCube complet – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,9 +318,14 @@ Terminal detail failures evicted: 0
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Playstation ps1 Moto Racer 2 + Wacky Races Les Fous du volant — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
 - PlayStation 2 games bundel - 12 verschillende games — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Chargeur gameboy advance sp ou ds tank — Obvious non-game/accessory/packaging listing
