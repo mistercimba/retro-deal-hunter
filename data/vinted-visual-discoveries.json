@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T18:23:48.930Z",
-    "sourceReviewGeneratedAt": "2027-01-01T18:23:08.301Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T18:21:25.705Z",
+    "generatedAt": "2027-01-01T19:24:51.458Z",
+    "sourceReviewGeneratedAt": "2027-01-01T19:23:55.404Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T19:21:48.551Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 164,
-    "visualInputCount": 165,
+    "freshCandidateInputCount": 146,
+    "visualInputCount": 147,
     "enabled": true,
-    "eligibleCount": 165,
+    "eligibleCount": 147,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 163,
-      "bundle": 0,
+      "gamecube": 1,
+      "ps1-ps2": 135,
+      "bundle": 11,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 5,
-      "bundle": 0,
+      "ps1-ps2": 4,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 158,
-      "bundle": 0,
+      "gamecube": 0,
+      "ps1-ps2": 131,
+      "bundle": 10,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 159,
+    "deferredByBudget": 141,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,31 +73,31 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
     "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11360751867",
-      "title": "F1 career challenge nintendo gamecube",
-      "price": "4.00",
+      "listingId": "11381742197",
+      "title": "Lot 2 jeux Playstation ps1 Moto Racer 2 + Wacky Races Les Fous du volant",
+      "price": "7.90",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11360751867-f1-career-challenge-nintendo-gamecube",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11381742197-lot-2-jeux-playstation-ps1-moto-racer-2-wacky-races-les-fous-du-volant",
       "components": [
         {
-          "label": "F1 Career Challenge",
+          "label": "Moto Racer 2",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
         }
       ],
@@ -107,17 +107,17 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "F1 Career Challenge",
-            "platform": "GameCube",
+            "title": "Moto Racer 2",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
             ]
           }
         ],
@@ -132,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 4,
+        "effectiveListingPrice": 7.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4,
+          "bundleUnitPrice": 7.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
+          "identifiedValueDensity": 0.1266
         },
         "evidence": {
           "positive": {
@@ -147,7 +147,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4,
+            "listingWideAskingPrice": 7.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -155,48 +155,36 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "372f5362a7c72bc53afd084d706c68266ade87f38aca4dd371c32ee4e360e973"
+      "visualInputFingerprint": "3bc640507e0f1519c5a984f9e774dafdf91c4af9126e7532b97992add9c57a27"
     },
     {
       "source": "vinted",
-      "listingId": "11395539044",
-      "title": "Lot 3 jeux PS1 PAL : Tekken 3 Platinum, V-Rally 2, Syphon Filter",
-      "price": "15.00",
+      "listingId": "11396316401",
+      "title": "lot 2 jeux cultes playstation 1 ps1 oddworld abe's oddysee + destruction derby complets pal",
+      "price": "32.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11395539044-lot-3-jeux-ps1-pal-tekken-3-platinum-v-rally-2-syphon-filter",
+      "url": "https://www.vinted.pt/items/11396316401-lot-2-jeux-cultes-playstation-1-ps1-oddworld-abes-oddysee-destruction-derby-complets-pal",
       "components": [
         {
-          "label": "Syphon Filter",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tekken 3",
+          "label": "Destruction Derby",
           "type": "game",
           "platform": "PS1",
           "edition": "Platinum",
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "V-Rally 2",
+          "label": "Oddworld: Abe's Oddysee",
           "type": "game",
           "platform": "PS1",
-          "edition": null,
+          "edition": "Value Series",
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -209,21 +197,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Syphon Filter",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tekken 3",
+            "title": "Destruction Derby",
             "platform": "PS1",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -231,41 +205,42 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "V-Rally 2",
+            "title": "Oddworld: Abe's Oddysee",
             "platform": "PS1",
+            "edition": "Value Series",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 32,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 16,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0625
         },
         "evidence": {
           "positive": {
@@ -274,7 +249,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 32,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -282,22 +257,22 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7d0ce7362222d8a6a1d7bcc255a861ea147a4d1eb8d4861d25c71a6edb10f884"
+      "visualInputFingerprint": "fd5ccae8ce7050511b592fe6fac50f5b005fc2047012a8f4c30a237c22b65c7a"
     },
     {
       "source": "vinted",
-      "listingId": "11395483299",
-      "title": "Lot Jeux Pes PS2",
-      "price": "16.00",
+      "listingId": "11395995879",
+      "title": "Resident Evil 3 Nemesis PS1 – Promo Press Collection.",
+      "price": "150.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11395483299-lot-jeux-pes-ps2",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11395995879-resident-evil-3-nemesis-ps1-promo-press-collection",
       "components": [
         {
-          "label": "Pro Evolution Soccer",
+          "label": "Resident Evil 3: Nemesis",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "platform": "PS1",
+          "edition": "Promo",
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -312,8 +287,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pro Evolution Soccer",
-            "platform": "PS2",
+            "title": "Resident Evil 3: Nemesis",
+            "platform": "PS1",
+            "edition": "Promo",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -337,13 +313,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 16,
+        "effectiveListingPrice": 150,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16,
+          "bundleUnitPrice": 150,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0625
+          "identifiedValueDensity": 0.0067
         },
         "evidence": {
           "positive": {
@@ -352,7 +328,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
+            "listingWideAskingPrice": 150,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -360,39 +336,86 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7f0ce5d3f22f0b46e5d08f1b11c27bdcfacc8887301a54c57843fdc3461cb96f"
+      "visualInputFingerprint": "1334a1af43b60958d1bf986454fa91e32ae1035a06d256fa4950c217cefb383e"
     },
     {
       "source": "vinted",
-      "listingId": "11395504977",
-      "title": "Lote carátulas y manuales PS1 Playstation",
-      "price": "125.00",
+      "listingId": "11396316848",
+      "title": "Golden axe 2 gold collection sega mega drive",
+      "price": "59.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11395504977-lote-caratulas-y-manuales-ps1-playstation",
-      "components": [],
-      "risks": [
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11396316848-golden-axe-2-gold-collection-sega-mega-drive",
+      "components": [
         {
-          "type": "packaging-only",
-          "label": "PS1 manual and cover art lot",
-          "platform": "PS1",
-          "edition": null,
+          "label": "Golden Axe II",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": "Gold Collection",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
+      "risks": [],
+      "blockingAutomatedValuation": false,
       "visualBundleValuable": false,
-      "visualBundleParse": null,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Golden Axe II",
+            "platform": null,
+            "edition": "Gold Collection",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 59,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 59,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0169
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 59,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "40f3a6da2724e6b92ee40a9a8d2a1cf7d5aec0c17899fa66b6316529b68e6bac"
+      "visualInputFingerprint": "4cc26c31360f64dcd4c2b7a9b028bd3d21282490dea63cfeaa9751d43e7c74f7"
     }
   ]
 }
