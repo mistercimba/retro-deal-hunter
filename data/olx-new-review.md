@@ -1,36 +1,30 @@
 # New OLX retro candidates
 
-Generated: 2026-12-31T23:27:49.931Z
-Candidates: 27
+Generated: 2027-01-01T02:24:01.278Z
+Candidates: 21
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | PS2 | Vários Jogos PS2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDJ8tV7.html) |
-| Bundle | PS2 | Vários jogos PS2 | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDJ8tWE.html) |
-| Single | PS2 | Jogo "Spindrive Ping Pong" para a PS2/Completo! | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-spindrive-ping-pong-para-a-ps2-completo-IDGDOsH.html) |
-| Single | PS2 | "X-Treme Express: World Grand Prix" PS2/Completo/Raro | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/x-treme-express-world-grand-prix-ps2-completo-raro-IDABLAh.html) |
-| Single | PS2 | PS2 - LMA Manager 2006 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-lma-manager-2006-IDJnLOJ.html) |
-| Single | PS2 | PS2 - SmackDown! vs. Raw 2006 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-smackdown-vs-raw-2006-IDJnLOW.html) |
-| Single | PS2 | PS2 - SOCOM II: U.S. Navy Seals | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-socom-ii-u-s-navy-seals-IDJnM1M.html) |
-| Single | PS2 | PS2 - Smuggler's Run | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-smugglers-run-IDJnM2f.html) |
-| Single | PS2 | PS2 - Formula One 2003 | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-formula-one-2003-IDJnLP7.html) |
-| Single | PS2 | PS2 - Next Generation Tennis | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-next-generation-tennis-IDJnLQM.html) |
-| Single | PS2 | PS2 - Pirates of the Caribbean At World's End | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-pirates-of-the-caribbean-at-worlds-end-IDJnLwr.html) |
-| Single | PS2 | PS2 - Star Wars Bounty Hunter | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-star-wars-bounty-hunter-IDJnM11.html) |
-| Single | PS2 | PS2 - TOCA Race Driver | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-toca-race-driver-IDJnM8W.html) |
-| Single | PS2 | PS2 - WRC 3 The Official Game of the FIA World Rally Championship | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-wrc-3-the-official-game-of-the-fia-world-rally-championship-IDJnMSa.html) |
-| Single | PS2 | PS2 - Test Drive Unlimited | 17,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-test-drive-unlimited-IDJnMQ1.html) |
-| Single | PS2 | PS2 - Killzone (em bom estado) | 18,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-killzone-em-bom-estado-IDJnLZE.html) |
-| Single | PS1 | PS1 - Tunguska: Legends Of Faith | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps1-tunguska-legends-of-faith-IDJnLr6.html) |
-| Single | PS2 | PS2 - Max Payne (completo) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-max-payne-completo-IDJnLuU.html) |
-| Single | Master System | Desert Speedtrap Jogo Sega Master System | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/desert-speedtrap-jogo-sega-master-system-IDI46rP.html) |
-| Single | PS2 | PS2 - The Sims (completo) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-the-sims-completo-IDJnMRO.html) |
-| Bundle | GBC | Cartucho 2000 em 1 para Game Boy Color Advance SP 4GB NOVO | 24,99 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/cartucho-2000-em-1-para-game-boy-color-advance-sp-4gb-novo-IDIX6Bz.html) |
-| Bundle | DS | Jogos Nintendo DS | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-IDHO3qF.html) |
-| Single | DS | B Team - Metal Cartoon Squad - Nintendo DS | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/b-team-metal-cartoon-squad-nintendo-ds-IDJr5MM.html) |
-| Single | Switch | Just Dance 2022 - Nintendo Switch - Jogo - 24H Envio | 23,99 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/just-dance-2022-nintendo-switch-jogo-24h-envio-IDJaNHq.html) |
-| Single | Switch | Pokemon Sword, Dragon Quest XI Ultra Street Fighter 2 Nintendo Switch | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pokemon-sword-dragon-quest-xi-ultra-street-fighter-2-nintendo-switch-IDIHgII.html) |
-| Bundle | PS1 | 3 Jogos PS1 completos - Playstation 1 | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/3-jogos-ps1-completos-playstation-1-IDGHoau.html) |
-| Single | Dreamcast | Jogo Sega Dreamcast Toy Racer completo | 18,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-sega-dreamcast-toy-racer-completo-IDJrBja.html) |
+| Single | PS2 | Capas de jogos PS2 vazias com manuais | 1,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/capas-de-jogos-ps2-vazias-com-manuais-IDJ5er1.html) |
+| Single | PS2 | PS2 - SBK-07 (playstation 2) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-sbk-07-playstation-2-IDJnN6k.html) |
+| Single | PS2 | PS2 - The Golden Compass | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-the-golden-compass-IDJnN72.html) |
+| Single | Master System | Jogo "Enduro Racer" para Sega Master System! | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-enduro-racer-para-sega-master-system-IDJzuMx.html) |
+| Single | PS2 | PS2 - TT Superbikes | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-tt-superbikes-IDJnMSS.html) |
+| Single | PS2 | PS2 - Kessen II (em perfeito estado) | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-kessen-ii-em-perfeito-estado-IDJnMXD.html) |
+| Single | PS2 | PS2 - Kessen (playstation 2) | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-kessen-playstation-2-IDJnMZV.html) |
+| Single | PS2 | PS2 - Pilot Down: Behind Enemy Line | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-pilot-down-behind-enemy-line-IDFRBLv.html) |
+| Single | PS2 | PS2 - Myth Makers Super Kart GP | 18,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-myth-makers-super-kart-gp-IDJnMXl.html) |
+| Single | PS2 | PS2 - Maximo (playstation 2) | 18,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-maximo-playstation-2-IDJnN5e.html) |
+| Single | PS2 | PS2 - The Hobbit | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-the-hobbit-IDJnMWC.html) |
+| Single | PS2 | PS2 - TimeSplitters | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-timesplitters-IDJnN0x.html) |
+| Single | PS2 | PS2 - Crash Tag Team Racing | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-crash-tag-team-racing-IDJnN7C.html) |
+| Single | Master System | Jogo "Desert Strike" para Sega Master System! | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-desert-strike-para-sega-master-system-IDJzuKV.html) |
+| Single | Master System | Jogo "Shinobi" para Sega Master System! | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-shinobi-para-sega-master-system-IDJzuLI.html) |
+| Single | Game Boy | Game boy botão controlo de volume | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/game-boy-boto-controlo-de-volume-IDHLvt2.html) |
+| Single | Game Boy | Game boy Clássico tampa das pilhas | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/game-boy-clssico-tampa-das-pilhas-IDHcF0c.html) |
+| Single | Game Boy | Game boy pocket tampa das pilhas | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/game-boy-pocket-tampa-das-pilhas-IDIT8ox.html) |
+| Single | Wii | Base arrefecimento Nintendo Wii | 17,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/base-arrefecimento-nintendo-wii-IDJunhW.html) |
+| Bundle | PS2 | 5 Jogos para Ps2 | 32,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/5-jogos-para-ps2-IDJMlxv.html) |
+| Single | GBC | Jogos gameboy color/advance | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-gameboy-color-advance-IDIhdLk.html) |
