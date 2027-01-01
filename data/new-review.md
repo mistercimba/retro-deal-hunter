@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T15:23:06.299Z
+Generated: 2027-01-01T16:23:15.785Z
 Detail provider: direct-browser
-New candidates received: 150
+New candidates received: 191
 Carried from previous queue: 299
-Review queue considered: 449
-Uncached candidates before retention: 444
+Review queue considered: 490
+Uncached candidates before retention: 489
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 144 (0 stale + 144 over capacity)
+Evicted by queue retention: 189 (0 stale + 189 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 5
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 2005 GameCube | 4.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2005 GameCube - Jeu Nintendo Game Cube FIFA 2005 Bon état complet avec notice Testé et fonctionnel | — | [Open on Vinted](https://www.vinted.pt/items/11381260779-fifa-2005-gamecube) |
+| GameCube | FIFA 2003 GameCube | 4.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 2003 GameCube - Jeu Nintendo Game Cube FIFA 2003 Bon état complet avec notice Testé et fonctionnel | — | [Open on Vinted](https://www.vinted.pt/items/11381259165-fifa-2003-gamecube) |
 
 ## Deferred
 
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
-- FIFA 2003 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - VIP Gamecube Mario Party 6 — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 career challenge nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa 2004 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,11 +324,8 @@ Terminal detail failures evicted: 0
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux Ps1 en loose — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 cartes mémoire PlayStation 1 (PS1 / PSone) - 1 Mega — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 manettes Nintendo 64 officielles (5) — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes Nintendo 64 officielles (4) — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes Nintendo 64 officielles (3) — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes Nintendo 64 officielles (2) — Obvious non-game/accessory/packaging listing
-- Lot manettes ps2 Street Fighter — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo DS Lite — Obvious non-game/accessory/packaging listing
