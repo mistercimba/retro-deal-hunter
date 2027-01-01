@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T05:44:50.356Z",
+    "generatedAt": "2027-01-01T05:49:25.372Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -37,6 +37,25 @@
         "partitionStrategy": "numeric-range:sellPrice",
         "observedNbHitsMin": 325,
         "observedNbHitsMax": 2159,
+        "complete": true,
+        "incompleteReason": null
+      },
+      {
+        "categoryFriendlyName": "Super NES Jogos",
+        "platform": "SNES",
+        "nbHits": 1690,
+        "fetchedHits": 1690,
+        "uniqueHits": 1690,
+        "duplicateHits": 0,
+        "firstPageHits": 1000,
+        "pagesFetched": 5,
+        "totalRequests": 5,
+        "partitionRequests": 4,
+        "partitionCount": 3,
+        "maxPartitionDepth": 2,
+        "partitionStrategy": "numeric-range:sellPrice",
+        "observedNbHitsMin": 263,
+        "observedNbHitsMax": 1690,
         "complete": true,
         "incompleteReason": null
       },
@@ -136,25 +155,6 @@
         "incompleteReason": null
       },
       {
-        "categoryFriendlyName": "Super NES Jogos",
-        "platform": "SNES",
-        "nbHits": 1690,
-        "fetchedHits": 1690,
-        "uniqueHits": 1690,
-        "duplicateHits": 0,
-        "firstPageHits": 1000,
-        "pagesFetched": 5,
-        "totalRequests": 5,
-        "partitionRequests": 4,
-        "partitionCount": 3,
-        "maxPartitionDepth": 2,
-        "partitionStrategy": "numeric-range:sellPrice",
-        "observedNbHitsMin": 263,
-        "observedNbHitsMax": 1690,
-        "complete": true,
-        "incompleteReason": null
-      },
-      {
         "categoryFriendlyName": "Wii Jogos",
         "platform": "Wii",
         "nbHits": 1224,
@@ -174,25 +174,6 @@
         "incompleteReason": null
       },
       {
-        "categoryFriendlyName": "Nintendo 64 Jogos",
-        "platform": "N64",
-        "nbHits": 936,
-        "fetchedHits": 936,
-        "uniqueHits": 936,
-        "duplicateHits": 0,
-        "firstPageHits": 936,
-        "pagesFetched": 1,
-        "totalRequests": 1,
-        "partitionRequests": 0,
-        "partitionCount": 0,
-        "maxPartitionDepth": 0,
-        "partitionStrategy": "normal-pagination",
-        "observedNbHitsMin": 936,
-        "observedNbHitsMax": 936,
-        "complete": true,
-        "incompleteReason": null
-      },
-      {
         "categoryFriendlyName": "NES Jogos",
         "platform": "NES",
         "nbHits": 940,
@@ -208,6 +189,25 @@
         "partitionStrategy": "normal-pagination",
         "observedNbHitsMin": 940,
         "observedNbHitsMax": 940,
+        "complete": true,
+        "incompleteReason": null
+      },
+      {
+        "categoryFriendlyName": "Nintendo 64 Jogos",
+        "platform": "N64",
+        "nbHits": 936,
+        "fetchedHits": 936,
+        "uniqueHits": 936,
+        "duplicateHits": 0,
+        "firstPageHits": 936,
+        "pagesFetched": 1,
+        "totalRequests": 1,
+        "partitionRequests": 0,
+        "partitionCount": 0,
+        "maxPartitionDepth": 0,
+        "partitionStrategy": "normal-pagination",
+        "observedNbHitsMin": 936,
+        "observedNbHitsMax": 936,
         "complete": true,
         "incompleteReason": null
       },
@@ -346,27 +346,23 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2027-01-01T05:44:50.356Z",
+    "cexLocalCatalogGeneratedAt": "2027-01-01T05:49:25.372Z",
     "cexLocalCatalogGameCount": 16538,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2027-01-01T01:49:32.413Z",
+      "previousGeneratedAt": "2027-01-01T05:44:50.356Z",
       "addedOnlineCount": 0,
       "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 3,
-      "changedProductCount": 3,
+      "availabilityChangedCount": 0,
+      "changedProductCount": 0,
       "addedOnlineKeys": [],
       "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": [
-        "PS2|5030944064085",
-        "PS2|711719674856",
-        "Switch|045496421489"
-      ]
+      "availabilityChangedKeys": []
     },
     "pricechartingLookups": 5106,
     "pricechartingHttpRequests": 0,
@@ -380,7 +376,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.94473,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2027-01-01T05:40:56.623Z",
+    "fxFetchedAt": "2027-01-01T05:45:37.188Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -8604,6 +8600,61 @@
       "platform": "PS2"
     },
     {
+      "boxId": "083717150039C",
+      "boxName": "Super Probotector, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "021481601036C",
+      "boxName": "Barts Nightmare, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "SSNEEMAR001C",
+      "boxName": "Mario Paint W/ Mouse, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "735009703002C",
+      "boxName": "Double Dragon 5 - The Shadow Falls, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "083717150039B",
+      "boxName": "Super Probotector, Sem Manual, Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "045496830168C",
+      "boxName": "Battle Clash (Scope Game), Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "023582087092C",
+      "boxName": "Crash Dummies, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "013388130078C",
+      "boxName": "Magical Quest, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "083717150046C",
+      "boxName": "Teenage Mutant Ninja Turtles IV: Turtles In Time, Sem Caixa",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "045496830038A",
+      "boxName": "Sim City, Perfeito",
+      "platform": "SNES"
+    },
+    {
+      "boxId": "083717150053A",
+      "boxName": "Axelay, Perfeito",
+      "platform": "SNES"
+    },
+    {
       "boxId": "5030949124289",
       "boxName": "FIFA 23",
       "platform": "Switch"
@@ -9336,61 +9387,6 @@
     {
       "boxId": "4020628694920",
       "boxName": "Big Rumble Boxing - Creed Champions",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4012927086650",
-      "boxName": "Suikoden 1 & 2 HD Remaster",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760415190075",
-      "boxName": "Metal Slugs Tactics",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760328370809",
-      "boxName": "Record of Lodoss War: Deedlit in Wonderland Labyrinth",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760156482354",
-      "boxName": "Toki Retrollector Ed. w/Arcade Machine, Prints & Comic",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529520174",
-      "boxName": "My Universe: 2 in 1 Culinary Collection",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529518713",
-      "boxName": "Asterix Maxi Collection 6 Games in 1",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529518379",
-      "boxName": "My Universe: 2 In 1 Style Pack",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529517334",
-      "boxName": "Double Dragon Revive",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529503696",
-      "boxName": "House of the Dead 2 Remake, The",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529502095",
-      "boxName": "My Universe: Pet Clinic Cats & Dogs + Puppies & Kittens",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529501395",
-      "boxName": "Smurfs Kart",
       "platform": "Switch"
     }
   ],
