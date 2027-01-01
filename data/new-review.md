@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T13:22:47.104Z
+Generated: 2027-01-01T14:23:37.227Z
 Detail provider: direct-browser
-New candidates received: 196
+New candidates received: 207
 Carried from previous queue: 299
-Review queue considered: 495
-Uncached candidates before retention: 495
+Review queue considered: 506
+Uncached candidates before retention: 503
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 195 (0 stale + 195 over capacity)
+Evicted by queue retention: 203 (0 stale + 203 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Puntos VIP Odama Nintendo GameCube | 3.95 EUR | — | GameCube explicit/inferred in search listing | Puntos VIP Odama Nintendo GameCube - Se pueden facilitar más imágenes en caso de precisarlas. | — | [Open on Vinted](https://www.vinted.pt/items/11297828008-puntos-vip-odama-nintendo-gamecube) |
+| GameCube | Puntos VIP Donkey Konga Nintendo GameCube | 3.95 EUR | — | GameCube explicit/inferred in search listing | Puntos VIP Donkey Konga Nintendo GameCube - Se pueden facilitar más imágenes en caso de precisarlas. | — | [Open on Vinted](https://www.vinted.pt/items/11297720916-puntos-vip-donkey-konga-nintendo-gamecube) |
 
 ## Deferred
 
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
-- Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2005 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2003 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - VIP Gamecube Mario Party 6 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,11 @@ Terminal detail failures evicted: 0
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux Ps1 en loose — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot de 2 manettes Nintendo 64 officielles — Obvious non-game/accessory/packaging listing
+- lot 2 manettes ps one ps1 , playstation 1 fonctionnent parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
+- Accessoires pour PlayStation 2 — Obvious non-game/accessory/packaging listing

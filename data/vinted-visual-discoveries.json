@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T13:24:34.988Z",
-    "sourceReviewGeneratedAt": "2027-01-01T13:22:47.104Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T13:21:16.037Z",
+    "generatedAt": "2027-01-01T14:24:24.869Z",
+    "sourceReviewGeneratedAt": "2027-01-01T14:23:37.227Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T14:21:30.593Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 144,
-    "visualInputCount": 145,
+    "freshCandidateInputCount": 152,
+    "visualInputCount": 153,
     "enabled": true,
-    "eligibleCount": 145,
+    "eligibleCount": 153,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 140,
-      "bundle": 4,
+      "ps1-ps2": 149,
+      "bundle": 3,
       "other": 0
     },
     "selectedByBucket": {
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 136,
-      "bundle": 3,
+      "ps1-ps2": 145,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 2,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 139,
+    "deferredByBudget": 147,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 1,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,67 +73,43 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11391568041",
-      "title": "Jeux PlayStation 2 ps2 (unité ou lot)",
-      "price": "40.00",
+      "listingId": "11297720916",
+      "title": "Puntos VIP Donkey Konga Nintendo GameCube",
+      "price": "3.95",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11391568041-jeux-playstation-2-ps2-unite-ou-lot",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11297720916-puntos-vip-donkey-konga-nintendo-gamecube",
       "components": [
         {
-          "label": "Code Lyoko: Plongez Vers L'Infini",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo VIP 24:7 Card - Donkey Konga",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Disney-Pixar WALL-E",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo VIP 24:7 Card - Donkey Konga (Back)",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 2,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Smash Court Tennis Pro Tournament 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Underground",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            2
           ]
         }
       ],
@@ -143,76 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Code Lyoko: Plongez Vers L'Infini",
-            "platform": "PS2",
+            "title": "Nintendo VIP 24:7 Card - Donkey Konga",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Disney-Pixar WALL-E",
-            "platform": "PS2",
+            "title": "Nintendo VIP 24:7 Card - Donkey Konga (Back)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Smash Court Tennis Pro Tournament 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Underground",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              2
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 3.95,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 1.98,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.5063
         },
         "evidence": {
           "positive": {
@@ -221,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 3.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -229,23 +177,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f4c1c3468a257e32f48de67fb65e37ed4cc6d3eadcb415a758f1c1002e8e91f7"
+      "visualInputFingerprint": "7118c27e7ab15e0ae6c12f39c0766b9a03b671cf9e48b5a45f9919324218b6d6"
     },
     {
       "source": "vinted",
-      "listingId": "11391741322",
-      "title": "Lot de jeux megadrive à partir de 15€",
-      "price": "115.00",
+      "listingId": "11392202081",
+      "title": "Lot de 2 jeux Nintendo Game Boy Advance Beyblade VForce & Yu-Gi-Oh! Retrogaming",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11391741322-lot-de-jeux-megadrive-a-partir-de-15eur",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11392202081-lot-de-2-jeux-nintendo-game-boy-advance-beyblade-vforce-yu-gi-oh-retrogaming",
       "components": [
         {
-          "label": "Asterix and the Great Rescue",
+          "label": "Beyblade VForce",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -253,11 +201,147 @@
           ]
         },
         {
-          "label": "Batman Returns",
+          "label": "Yu-Gi-Oh! The Eternal Duelist Soul",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Beyblade VForce",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b50975b8628fa4a82ce8c10cca55b110f819ff6f97e43b14c7fa97a8922cb2c4"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11391890149",
+      "title": "Lot 10x games PlayStation 1 NTSC-J import Japan",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11391890149-lot-10x-games-playstation-1-ntsc-j-import-japan",
+      "components": [
+        {
+          "label": "Arc The Lad III",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Macross Digital Mission VF-X",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "One Piece Grand Battle! 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "One Piece Mansion / One Piece game",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tekken 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -265,35 +349,203 @@
           ]
         },
         {
-          "label": "Light Crusader",
+          "label": "Tenchi Muyo!",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "PlayStation",
           "edition": null,
-          "region": "FR",
-          "confidence": 0.98,
+          "region": "NTSC-J",
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Arc The Lad III",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Macross Digital Mission VF-X",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "One Piece Grand Battle! 2",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "One Piece Mansion / One Piece game",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tekken 2",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tenchi Muyo!",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 11.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0857
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "71b7ff0cc32ff006da2cff02073574a3f2316db701368f5bb675105d98f7e142"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11391878671",
+      "title": "Lot 10x games PlayStation 1 NTSC-J import Japan",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11391878671-lot-10x-games-playstation-1-ntsc-j-import-japan",
+      "components": [
+        {
+          "label": "Allumer / Airburst Force",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Mickey Mania",
+          "label": "Ganbare Goemon",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "PlayStation",
           "edition": null,
-          "region": null,
-          "confidence": 0.98,
+          "region": "NTSC-J",
+          "confidence": 0.85,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Street Fighter II' : Special Champion Edition",
+          "label": "Jikkyou Powerful Pro Yakyuu / Baseball game",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "PlayStation",
           "edition": null,
-          "region": null,
+          "region": "NTSC-J",
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pretty Samy",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tokimeki Memorial Forever With You",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -307,63 +559,63 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Asterix and the Great Rescue",
+            "title": "Allumer / Airburst Force",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Batman Returns",
+            "title": "Ganbare Goemon",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Light Crusader",
+            "title": "Jikkyou Powerful Pro Yakyuu / Baseball game",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Mickey Mania",
+            "title": "Pretty Samy",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Street Fighter II' : Special Champion Edition",
+            "title": "Tokimeki Memorial Forever With You",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -384,13 +636,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 115,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 23,
+          "bundleUnitPrice": 14,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0435
+          "identifiedValueDensity": 0.0714
         },
         "evidence": {
           "positive": {
@@ -399,7 +651,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 115,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -407,7 +659,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1f9e35183be65071d899f7c58276827a1cced33ac3dd14a9f7b61ff579e7704b"
+      "visualInputFingerprint": "63fe1e0342205f02399a1e7fcd64604a6d18737012a2f6ef8f0428b4e2c389d7"
     }
   ]
 }
