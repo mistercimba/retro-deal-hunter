@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T10:25:07.054Z",
-    "sourceReviewGeneratedAt": "2027-01-01T10:23:12.887Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T10:21:27.301Z",
+    "generatedAt": "2027-01-01T11:23:58.410Z",
+    "sourceReviewGeneratedAt": "2027-01-01T11:22:55.105Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T11:21:20.329Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 27,
-    "visualInputCount": 27,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 35,
+    "visualInputCount": 36,
     "enabled": true,
-    "eligibleCount": 27,
+    "eligibleCount": 36,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 21,
+      "gamecube": 15,
       "ps1-ps2": 0,
-      "bundle": 6,
+      "bundle": 21,
       "other": 0
     },
     "selectedByBucket": {
@@ -31,16 +31,16 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 16,
+      "gamecube": 10,
       "ps1-ps2": 0,
-      "bundle": 5,
+      "bundle": 20,
       "other": 0
     },
     "completedCount": 0,
     "failedCount": 0,
     "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 21,
+    "deferredByBudget": 30,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 4,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 2
     },
     "itemCount": 0,
     "promotedVisualOnlyReviewCount": 0

@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T10:23:12.887Z
+Generated: 2027-01-01T11:22:55.105Z
 Detail provider: direct-browser
-New candidates received: 200
+New candidates received: 225
 Carried from previous queue: 299
-Review queue considered: 499
-Uncached candidates before retention: 497
+Review queue considered: 524
+Uncached candidates before retention: 522
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 197 (0 stale + 197 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 222 (0 stale + 222 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs | 22.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs - Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs 📂 Retrouvez tous mes accessoires Nintendo ici : #RQ21_Access… | — | [Open on Vinted](https://www.vinted.pt/items/11385040081-lot-2-cartes-memoire-officielles-nintendo-gamecube-251-59-blocs) |
 
 ## Deferred
 
@@ -28,7 +30,6 @@ No queued candidates have item details available yet.
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de sortir – GameCube – boîtier cassé – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 Cartes Mémoire Officielles Nintendo GameCube – 251 + 59 Blocs — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Odama Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Donkey Konga Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA 2005 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -162,6 +163,7 @@ No queued candidates have item details available yet.
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madagascar Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Splinter Cell Pandora Tomorrow – GameCube complet – non testé — remains in bounded persistent queue; detail budget exhausted for this run
+- Le Seigneur des Anneaux: Le Retour du Roi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Jeu GameCube (FR) - Complet - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -196,6 +198,7 @@ No queued candidates have item details available yet.
 - X-Men 2: Wolverine's Revenge – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tony Hawk's Underground – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - True Crime: Streets of LA – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Cars (Gamecube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de voiture, GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Naruto game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - FIFA Football 2005 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +325,8 @@ No queued candidates have item details available yet.
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Mortal Kombat : Deadly Alliance - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 13 boîtes de jeu gamecube officielles Nintendo — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur officiel Nintendo DS Lite – Bloc secteur USG-002(EUR) — Obvious non-game/accessory/packaging listing
-- Accessoire de wii — Obvious non-game/accessory/packaging listing
+- Nunchuk Nintendo wii noir — Obvious non-game/accessory/packaging listing
+- Ensemble accessoires nintendo switch oled — Obvious non-game/accessory/packaging listing
