@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T23:23:07.258Z",
-    "sourceReviewGeneratedAt": "2026-12-31T23:22:36.196Z",
-    "sourceCandidatesGeneratedAt": "2026-12-31T23:21:20.401Z",
+    "generatedAt": "2027-01-01T07:24:22.164Z",
+    "sourceReviewGeneratedAt": "2027-01-01T07:23:43.771Z",
+    "sourceCandidatesGeneratedAt": "2027-01-01T07:21:36.252Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 4,
-    "visualInputCount": 5,
+    "freshCandidateInputCount": 61,
+    "visualInputCount": 62,
     "enabled": true,
-    "eligibleCount": 5,
-    "selectedCount": 5,
+    "eligibleCount": 62,
+    "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 33,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 29,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
+      "gamecube": 5,
       "ps1-ps2": 0,
-      "bundle": 4,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
+      "gamecube": 28,
       "ps1-ps2": 0,
-      "bundle": 0,
+      "bundle": 28,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 0,
+    "deferredByBudget": 56,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,7 +57,7 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 5,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -72,7 +72,7 @@
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
-      "listingCalls": 5,
+      "listingCalls": 6,
       "listingTimeouts": 0
     },
     "itemCount": 5,
@@ -81,25 +81,23 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11312932993",
-      "title": "FIFA 2004 Gamecube",
+      "listingId": "11309790874",
+      "title": "Bouton Reset Nintendo GameCube Original",
       "price": "3.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11312932993-fifa-2004-gamecube",
+      "url": "https://www.vinted.pt/items/11309790874-bouton-reset-nintendo-gamecube-original",
       "components": [
         {
-          "label": "FIFA Football 2004",
-          "type": "game",
+          "label": "Nintendo GameCube Reset Button",
+          "type": "accessory",
           "platform": "GameCube",
-          "edition": "Le Choix des Joueurs",
-          "region": "PAL",
-          "confidence": 0.99,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            1,
-            2,
-            3
+            1
           ]
         }
       ],
@@ -109,20 +107,17 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA Football 2004",
+            "title": "Nintendo GameCube Reset Button",
             "platform": "GameCube",
-            "edition": "Le Choix des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              1,
-              2,
-              3
+              1
             ]
           }
         ],
@@ -159,60 +154,29 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6e278ee4ba9bc267d8828513f565e2367a720dfd139c27e241476ad15c9eeaae"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ff6cbe146e1007b4b8c3afe74c069e5d4a5c37d08861e2d1a3d75bd7134188a3"
     },
     {
       "source": "vinted",
-      "listingId": "11388049857",
-      "title": "Lot jeux game boy Pokémon japonais",
-      "price": "59.99",
+      "listingId": "11383533370",
+      "title": "console nintendo gamecube grise + jeu",
+      "price": "45.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11388049857-lot-jeux-game-boy-pokemon-japonais",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11383533370-console-nintendo-gamecube-grise-jeu",
       "components": [
         {
-          "label": "Pokémon Gold Version (Japanese)",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pokémon Red Version (Japanese)",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pokémon Silver Version (Japanese)",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pokémon Yellow Version (Japanese)",
-          "type": "game",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "NTSC-J",
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -222,54 +186,13 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pokémon Gold Version (Japanese)",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Red Version (Japanese)",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Silver Version (Japanese)",
-            "platform": "Game Boy",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Yellow Version (Japanese)",
-            "platform": "Game Boy",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -282,20 +205,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 59.99,
+        "effectiveListingPrice": 45,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 45,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -304,30 +231,167 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59.99,
+            "listingWideAskingPrice": 45,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4ecbf35e1a40bb0a39d71c6e1ab3ad2795a820729c00e4ac13d3b5f1162f5576"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11384823002",
+      "title": "Nintendo GameCube Silver argentée + manette + 2 jeux Need for Speed",
+      "price": "79.99",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11384823002-nintendo-gamecube-silver-argentee-manette-2-jeux-need-for-speed",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Underground 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube",
+            "platform": "GameCube",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Underground 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 79.99,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 26.66,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0375
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 79.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ab47022d51e9d46d182554c01b88718f610fdd30b90cb65bb8af7a6810c11e3c"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2a9167ed28784660963c8695cf0c5993667595670f387b05f6d78efb5bb039cf"
     },
     {
       "source": "vinted",
-      "listingId": "11303912592",
-      "title": "Console Nintendo game boy rouge",
-      "price": "70.00",
+      "listingId": "11384514737",
+      "title": "Console game cube",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11303912592-console-nintendo-game-boy-rouge",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11384514737-console-game-cube",
       "components": [
         {
-          "label": "Nintendo Game Boy",
+          "label": "Nintendo GameCube Console",
           "type": "console",
-          "platform": "Game Boy",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Indigo",
           "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -342,8 +406,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Game Boy",
-            "platform": "Game Boy",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Indigo",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -367,13 +432,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 80,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 70,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0143
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
@@ -382,7 +447,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -390,26 +455,26 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "2860d61e96c9d7d201052d436368c129789c67596dee0bf596ad2ffe3e23c4d5"
+      "visualInputFingerprint": "1e968132fd8f22207f47a57e8d4d36789ebcca28d0b6086f7457a36b2d98cd2f"
     },
     {
       "source": "vinted",
-      "listingId": "11388122463",
-      "title": "Nintendo Switch avec 2 jeux, carte SD 128 Go et accessoires",
-      "price": "210.00",
+      "listingId": "11384577635",
+      "title": "Console Nintendo GameCube Violette en boîte + 2 manettes + 3 cartes mémoire",
+      "price": "170.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11388122463-nintendo-switch-avec-2-jeux-carte-sd-128-go-et-accessoires",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11384577635-console-nintendo-gamecube-violette-en-boite-2-manettes-3-cartes-memoire",
       "components": [
         {
-          "label": "Nintendo Switch Console Box",
-          "type": "console",
-          "platform": "Switch",
+          "label": "Nintendo GameCube Controller (Black)",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -417,85 +482,26 @@
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Switch Console Box",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 210,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 210,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0048
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 210,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e4211f37025d027f2bd52a0d743823f816978446edf1a74a7acdaca044f5395b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "8044551284",
-      "title": "Winter Olympics Lillehammer 94 Sega Master System Game - Pal Cib",
-      "price": "19.99",
-      "currency": "EUR",
-      "platform": "Master System",
-      "url": "https://www.vinted.pt/items/8044551284",
-      "components": [
         {
-          "label": "Winter Olympics: Lillehammer 94",
-          "type": "game",
-          "platform": "Master System",
+          "label": "Nintendo GameCube Controller (Indigo)",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console (Indigo)",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -504,12 +510,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Winter Olympics: Lillehammer 94",
-            "platform": null,
+            "title": "Nintendo GameCube Controller (Black)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -520,26 +526,50 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Nintendo GameCube Controller (Indigo)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console (Indigo)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19.99,
+        "effectiveListingPrice": 170,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 19.99,
+          "bundleUnitPrice": 56.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0176
         },
         "evidence": {
           "positive": {
@@ -548,15 +578,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.99,
+            "listingWideAskingPrice": 170,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8c5cd37eac30d9ef142e84e4f9dcb43a3ccc62793cec6f76dddd0c88ca0f1219"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "9d9b9cde65f56c2702ae663add4da2dd3435c59c8f5a580065e98bbbd2aa48da"
     }
   ]
 }
