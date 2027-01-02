@@ -68,7 +68,8 @@ const normalize = (text) => String(text ?? '').normalize('NFD').replace(/[\u0300
 export const platformKey = (value) => PLATFORM_ALIASES[normalize(value)] ?? null;
 /** The Collection may write «Sony PlayStation 2». */
 export const consoleKey = (platform) => platformKey(platform) ?? platformKey(String(platform ?? '').replace(/^\s*sony\s+/i, ''));
-const titleTokens = (title) => normalize(title).split(' ').filter((t) => t && !STOPWORDS.has(t) && (t.length >= 2 || /\d/.test(t)));
+// A lone F, V or X is part of the name: «Mega Man» is not «Mega Man V», «Project Zero» is not «F-Zero».
+const titleTokens = (title) => normalize(title).split(' ').filter((t) => t && !STOPWORDS.has(t) && (t.length >= 2 || /[\dfvx]/.test(t)));
 
 // The owner asked for no Magic: The Gathering alerts (02/12). General searches can still
 // catch a card lot, so the digest drops them too.
@@ -84,7 +85,7 @@ export function compileWishlist(targets = []) {
 
 // A number right after the whole title names another game: «Dino Crisis 2» is not the wanted «Dino Crisis».
 // Only when every mention has one, so a lot with both games still counts, and not when it counts things («2 discos»).
-const SERIES_NUMBER = /^(?:[2-9]|ii|iii|iv|vi|vii|viii|ix)$/;
+const SERIES_NUMBER = /^(?:[2-9]|ii|iii|iv|v|vi|vii|viii|ix)$/;
 const COUNTED = /^(?:cds?|dvds?|dis[ckq]\w*|dischi|jo[ug]\w*|jeux|juegos|giochi|games|players?|spelers?|spieler|manettes?|comandos?|mandos?|controllers?)$/;
 export function isOtherNumber(wanted, title) {
   const words = normalize(title).split(' ');
@@ -93,13 +94,38 @@ export function isOtherNumber(wanted, title) {
   return own[0] !== '' && ends.length > 0 && ends.every((end) => SERIES_NUMBER.test(words[end] ?? '') && !COUNTED.test(words[end + 1] ?? ''));
 }
 
+/** The title names the game only to say it is not there: «Metal Slug X PS1 (no tombi, no suikoden)». */
+const DENIED = new Set(['no', 'not', 'nao', 'sem', 'sin', 'sans', 'senza', 'ohne', 'geen', 'zonder', 'pas']);
+function isDenied(words, tokens) {
+  const mentions = words.flatMap((word, at) => (word === tokens[0] ? [at] : []));
+  return mentions.length > 0 && mentions.every((at) => DENIED.has(words[at - 1]));
+}
+
+/** «gran turismo - air land battle - ddr 2» is not Gran Turismo 2: the number must come near the word before it. */
+function isScattered(words, tokens) {
+  return tokens.some((token, index) => index > 0 && (token === 'v' || SERIES_NUMBER.test(token))
+    && !words.some((word, at) => word === token && words.slice(Math.max(0, at - 4), at).includes(tokens[index - 1])));
+}
+
+// Wishlist only: releases the owner does not collect and things that share a game's name.
+const OTHER_RELEASE = /\bntsc\b|\bmario story\b|\brockman\b|\bhoshi no kirby\b|\bsuper famicom\b/;
+const GAME_AND_WATCH = /\bgame (?:and |e |et |y |n )?watch\b/;
+// Limited Run reissues and merchandising of old games; on Switch they are ordinary games.
+const REISSUE = /\blimited run\b/;
+function isOtherProduct(target, text) {
+  return (OTHER_RELEASE.test(text) && !/\bpal\b/.test(text)) || (GAME_AND_WATCH.test(text) && !/\bwatch\b/.test(normalize(target.title)))
+    || (REISSUE.test(text) && target.platform !== 'switch');
+}
+
 /** Conservative: every significant word of the Wishlist title must appear, no other number of the series, and platforms must agree when both are known. */
 export function wishlistMatch(wishlist, title, platform) {
   if (!wishlist?.length) return null;
-  const words = new Set(normalize(title).split(' '));
+  const text = normalize(title);
+  const list = text.split(' ');
+  const words = new Set(list);
   const listingPlatform = platformKey(platform);
   return wishlist.find((t) => t.tokens.every((token) => words.has(token)) && !(t.platform && listingPlatform && t.platform !== listingPlatform)
-    && !isOtherNumber(t.title, title)) ?? null;
+    && !isOtherNumber(t.title, title) && !isDenied(list, t.tokens) && !isScattered(list, t.tokens) && !isOtherProduct(t, text)) ?? null;
 }
 
 /** 'hit' | 'confirm' (title does not name the console) | null */

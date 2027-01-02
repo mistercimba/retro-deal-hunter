@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {
-  buildCexDigest, buildOlxDigest, buildVintedDigest, compileFeedback, compileWishlist, DISCORD_LIMIT, fitDiscord, isMagicCards,
+  buildCexDigest, buildOlxDigest, buildVintedDigest, compileFeedback, compileWishlist, DISCORD_LIMIT, fitDiscord, isMagicCards, isPackagingOnly,
   platformKey, producerSearched, QUIET_WHEN_EMPTY, readFeedbackDecisions, sendDigest, sourceForWorkflow, wishlistMatch,
 } from './discord-digest.mjs';
 
@@ -300,4 +300,26 @@ console.log('Discord digest report-link tests passed.');
   assert.equal(finds('Dino Crisis', 'Dino Crisis PlayStation 2'), 'Dino Crisis', 'the number of the console is not a sequel');
   assert.equal(isOtherNumber('The Getaway', 'Getaway 2 PS2'), true, 'listings leave the article out');
 }
+// Same words, other thing (#78).
+{
+  const match = (wanted, title, platform = 'PS1') => Boolean(wishlistMatch(compileWishlist([{ title: wanted, platform }]), title, null));
+  assert.equal(match('Tombi!', 'Metal slug X PS1 ITA ( no tombi, no suikoden,no hogs of war)'), false, 'named only to say it is not there');
+  assert.ok(match('Tombi!', 'Tombi PS1 sem caixa'));
+  assert.ok(match('No More Heroes', 'No More Heroes Wii', 'Wii'));
+  assert.equal(match('Mega Man V', 'Mega Man – Game Boy', 'Game Boy'), false);
+  assert.ok(match('Mega Man V', 'Mega Man V Game Boy', 'Game Boy'));
+  assert.equal(match('Mega Man', 'Mega Man V Game Boy', 'Game Boy'), false);
+  assert.equal(match('F-Zero', 'Project Zero', 'SNES'), false);
+  assert.equal(match('Gran Turismo 2', 'gran turismo - air land battle - super robot wars - ddr 2'), false, 'the number belongs to another game');
+  assert.ok(match('Gran Turismo 2', 'Gran Turismo 2 PS1'));
+  assert.equal(match('Syphon Filter', 'Syphon Filter PS1 Ntsc-U'), false);
+  assert.ok(match('Syphon Filter', 'Syphon Filter PS1 PAL (não NTSC)'));
+  assert.equal(match('Paper Mario', 'Mario Story / Paper Mario – Nintendo 64', 'N64'), false);
+  assert.equal(match('The Legend of Zelda', 'Game & Watch The Légende Of Zelda', 'NES'), false);
+  assert.ok(match('Game & Watch Gallery', 'Game & Watch Gallery Game Boy', 'Game Boy'));
+  assert.equal(match('Tombi!', 'Tomba tombi limited run games ps1'), false);
+  for (const title of ['Libretto castlevania', 'Inserto originale Gran Turismo 2 PS1 PAL', 'Folheto jogo Ps2 Onimusha 3', 'Jaquette Grand Theft Auto PS1']) assert.ok(isPackagingOnly(title), title);
+  for (const title of ['Libretto e gioco Castlevania NES', 'Jaquette + jeu PS1', 'Notice et jeu Zelda', 'Insert Coin PS2 completo']) assert.ok(!isPackagingOnly(title), title);
+}
+
 console.log('Discord digest other-sequel tests passed.');
