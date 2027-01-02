@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T16:24:33.609Z",
-    "sourceReviewGeneratedAt": "2027-01-02T16:23:55.666Z",
-    "sourceCandidatesGeneratedAt": "2027-01-02T16:21:31.171Z",
+    "generatedAt": "2027-01-02T17:34:30.890Z",
+    "sourceReviewGeneratedAt": "2027-01-02T17:33:02.514Z",
+    "sourceCandidatesGeneratedAt": "2027-01-02T17:21:34.305Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 88,
-    "visualInputCount": 88,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 105,
+    "visualInputCount": 106,
     "enabled": true,
-    "eligibleCount": 88,
+    "eligibleCount": 106,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 32,
-      "ps1-ps2": 39,
-      "bundle": 17,
+      "gamecube": 21,
+      "ps1-ps2": 53,
+      "bundle": 32,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 1,
+      "gamecube": 3,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 28,
-      "ps1-ps2": 38,
-      "bundle": 16,
+      "gamecube": 18,
+      "ps1-ps2": 51,
+      "bundle": 31,
       "other": 0
     },
     "completedCount": 4,
     "failedCount": 0,
     "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 82,
+    "deferredByBudget": 100,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,280 +73,23 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 2
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11408100952",
-      "title": "Lot de 5jeux Sony Playstation 1",
-      "price": "24.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11408100952-lot-de-5jeux-sony-playstation-1",
-      "components": [
-        {
-          "label": "C-12: Final Resistance",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Eagle One: Harrier Attack",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 2",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Men in Black: The Series - Crashdown",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman Rush",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "C-12: Final Resistance",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Eagle One: Harrier Attack",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 2",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Men in Black: The Series - Crashdown",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman Rush",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 24,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4.8,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2083
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dd6c4a99af2657afb1e77ae56d5b5c3df8f27f8ae4b99f6d3a4ba8d1d20cbaa4"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11407721454",
-      "title": "Five Nights At Freddy's Core Collection - Switch",
-      "price": "37.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11407721454-five-nights-at-freddys-core-collection-switch",
-      "components": [
-        {
-          "label": "Five Nights at Freddy's: Core Collection",
-          "type": "game",
-          "platform": "Switch",
-          "edition": "Core Collection",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Five Nights at Freddy's: Core Collection",
-            "platform": "Switch",
-            "edition": "Core Collection",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 37,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 37,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.027
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 37,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4d48cd8bac7101a5e6591a44ccc423def8fbd0e4ccf6475317e02d97fe45dcce"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11408166164",
-      "title": "Lot de 2 jeux game cube le seigneur des anneaux",
-      "price": "39.00",
+      "listingId": "11409638537",
+      "title": "Lot 2 jeux Nintendo GameCube : Les Sims 2 + Les Sims Permis de Sortir (Complets VF)",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11408166164-lot-de-2-jeux-game-cube-le-seigneur-des-anneaux",
+      "url": "https://www.vinted.pt/items/11409638537-lot-2-jeux-nintendo-gamecube-les-sims-2-les-sims-permis-de-sortir-complets-vf",
       "components": [
         {
-          "label": "Le Seigneur des Anneaux: Le Retour du Roi",
+          "label": "Les Sims 2",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -358,7 +101,7 @@
           ]
         },
         {
-          "label": "Le Seigneur des Anneaux: Le Tiers-Age",
+          "label": "Les Sims: Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -376,7 +119,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Le Seigneur des Anneaux: Le Retour du Roi",
+            "title": "Les Sims 2",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -390,7 +133,7 @@
             ]
           },
           {
-            "title": "Le Seigneur des Anneaux: Le Tiers-Age",
+            "title": "Les Sims: Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -411,13 +154,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 39,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 19.5,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0513
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -426,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -434,60 +177,72 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d0046983392e2be998cf58d1b7ced55b17cde463669cc0f921d7c720722887ea"
+      "visualInputFingerprint": "52acf77857da2cc08f20c2a173c0b925e1e4165e323c16f83e3a1a773b3067e2"
     },
     {
       "source": "vinted",
-      "listingId": "11408246285",
-      "title": "Lot 4 jeux game cube call of duty et medal of honor",
-      "price": "43.00",
+      "listingId": "11409760456",
+      "title": "Lot de 5 jeux game cube James Bond",
+      "price": "45.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11408246285-lot-4-jeux-game-cube-call-of-duty-et-medal-of-honor",
+      "url": "https://www.vinted.pt/items/11409760456-lot-de-5-jeux-game-cube-james-bond",
       "components": [
         {
-          "label": "Call of Duty 2 Big Red One",
+          "label": "007: Agent Under Fire",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Call of Duty Le Jour de Gloire",
+          "label": "007: Nightfire",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Medal of Honor En Premiere Ligne",
+          "label": "007: Quitte ou Double",
           "type": "game",
           "platform": "GameCube",
-          "edition": "Player's Choice",
+          "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Medal of Honor Les Faucons de Guerre",
+          "label": "Bons Baisers de Russie",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "GoldenEye: Rogue Agent",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -500,77 +255,90 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Call of Duty 2 Big Red One",
+            "title": "007: Agent Under Fire",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Call of Duty Le Jour de Gloire",
+            "title": "007: Nightfire",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Medal of Honor En Premiere Ligne",
+            "title": "007: Quitte ou Double",
             "platform": "GameCube",
-            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Medal of Honor Les Faucons de Guerre",
+            "title": "Bons Baisers de Russie",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "GoldenEye: Rogue Agent",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 43,
+        "effectiveListingPrice": 45,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10.75,
+          "bundleUnitPrice": 9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.093
+          "identifiedValueDensity": 0.1111
         },
         "evidence": {
           "positive": {
@@ -579,7 +347,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 43,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -587,7 +355,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2964d5f2f1eb37f8cd707bf4ab402692209f3dd9853bd0db1836218ab358718d"
+      "visualInputFingerprint": "b907d5460c64ff0e1f826e85c6757ca1084d93a2c6a2c5ee972b4e20bf1f41db"
     }
   ]
 }
