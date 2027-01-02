@@ -1,27 +1,40 @@
 # New OLX retro candidates
 
-Generated: 2027-01-01T23:27:46.556Z
-Candidates: 18
+Generated: 2027-01-02T02:24:04.076Z
+Candidates: 31
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | GameCube | StarFox GameCube | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/starfox-gamecube-IDJkCkj.html) |
-| Single | PS2 | Jogo PS2 "Athens 2004" | 3,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-athens-2004-IDIx5xK.html) |
-| Single | PS2 | Jogo PS2 "Virtual Pro Football" | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-virtual-pro-football-IDIx5u0.html) |
-| Single | PS2 | Jogo PS2 "Isto é futebol 2002" | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-isto-futebol-2002-IDIx5vf.html) |
-| Single | PS2 | Jogo PS2 "Champions League 2004/2005" | 4,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-champions-league-2004-2005-IDIx5ys.html) |
-| Single | PS1 | Jogos playstation 1 , 2 , 3 , 4 / ps1 ps2 ps3 ps4 | 5,00 EUR (Descrição indica preços desde 5 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-playstation-1-2-3-4-ps1-ps2-ps3-ps4-IDJMn3u.html) |
-| Bundle | PS2 | Jogos PS2 Playstation 2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-ps2-playstation-2-IDHxhJB.html) |
-| Single | PS2 | Jogo PS2 "Pro Evolution Soccer 6" | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-ps2-pro-evolution-soccer-6-IDIx5wW.html) |
-| Single | PS2 | PS2 - Go Go Golf | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-go-go-golf-IDJnNUb.html) |
-| Single | PS2 | PS2 - Energy Airforce | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-energy-airforce-IDJnNQf.html) |
-| Single | PS2 | PS2 - Full Spectrum Warrior Ten Hammers | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-full-spectrum-warrior-ten-hammers-IDJnNTT.html) |
-| Single | PS2 | RoadKill PlayStation 2 [PS2] | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/roadkill-playstation-2-ps2-IDJgqJa.html) |
-| Bundle | PS2 | 6 Jogos para ps2 | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/6-jogos-para-ps2-IDJlCTT.html) |
-| Single | PS2 | NBA Street Vol.2 PlayStation2 [PS2] | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nba-street-vol-2-playstation2-ps2-IDJgqsw.html) |
-| Bundle | Master System | 3 Jogos Sega Master System | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/3-jogos-sega-master-system-IDIOz7P.html) |
-| Bundle | Switch | [NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom | 577,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/novo-bundle-completo-edio-nintendo-switch-oled-zelda-tears-of-the-kingdom-IDJGhiQ.html) |
-| Bundle | PS1 | Pack Jogos PSX.. | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-jogos-psx-IDz8hnP.html) |
-| Single | Game Boy | Jogo dois em um tipo game Boy, não respondo a mensagem | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-dois-em-um-tipo-game-boy-no-respondo-a-mensagem-IDJ5txm.html) |
+| Single | PS2 | PS2 - TNA Impact Total Nonstop Action Wrestling | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-tna-impact-total-nonstop-action-wrestling-IDJnOUs.html) |
+| Single | PS2 | PS2 - LMA Manager 2003 | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-lma-manager-2003-IDJnP2S.html) |
+| Single | PS2 | PS2 - Tiger Woods PGA Tour 07 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-tiger-woods-pga-tour-07-IDJnOUE.html) |
+| Single | PS1 | Grudge Warriors PS1 Completo | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/grudge-warriors-ps1-completo-IDJzwD1.html) |
+| Single | PS2 | PS2 - World Rally Championship | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-world-rally-championship-IDJnOZ8.html) |
+| Single | Mega Drive | VR Troopers - Sega (Mega Drive) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vr-troopers-sega-mega-drive-IDJ2pyM.html) |
+| Single | PS2 | PS2 - GoDai Elemental Force | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-godai-elemental-force-IDJnNVF.html) |
+| Single | PS2 | PS2 - Tom Clancy's Ghost Recon | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-tom-clancys-ghost-recon-IDJnO7S.html) |
+| Single | PS2 | PS2 - Smackdown VS Raw 2007 | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-smackdown-vs-raw-2007-IDJnOV7.html) |
+| Single | PS2 | PS2 - Thrillville: Off The Rails | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-thrillville-off-the-rails-IDJnNXh.html) |
+| Single | PS2 | PS2 - Ford Street Racing | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-ford-street-racing-IDJnNY2.html) |
+| Single | PS1 | Music PS1 Completo | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/music-ps1-completo-IDJzwE3.html) |
+| Single | PS2 | PS2 - Hitman 2: Silent Assassin | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-hitman-2-silent-assassin-IDJnOW6.html) |
+| Single | PS2 | PS2 - Need For Speed Prostreet | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-need-for-speed-prostreet-IDJnOZH.html) |
+| Single | Mega Drive | Aladdin - Sega (Mega Drive) | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/aladdin-sega-mega-drive-IDJ2pyI.html) |
+| Single | Mega Drive | The Lion King - Sega (Mega Drive) | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/the-lion-king-sega-mega-drive-IDJ2pz1.html) |
+| Single | PS2 | PS2 - Raging Blades | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-raging-blades-IDGCEXP.html) |
+| Single | PS2 | PS2 - SEGA Mega Drive Collection | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-sega-mega-drive-collection-IDHaHnW.html) |
+| Single | PS2 | PS2 - SSX 3 (completo) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-ssx-3-completo-IDJnOXa.html) |
+| Single | PS2 | PS2 - MotoGP2 (completo) | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-motogp2-completo-IDJnOXT.html) |
+| Single | PS2 | PS2 - Virtua Cop Elite Edition | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-virtua-cop-elite-edition-IDJnOWp.html) |
+| Bundle | PS2 | 2 jogos PlayStation 2 | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-playstation-2-IDAL2jo.html) |
+| Single | GBC | Jogo Monsters, Inc. - Nintendo Game Boy Color \| Original (CGB-B4QP-UKV) | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-monsters-inc-nintendo-game-boy-color-original-cgb-b4qp-ukv-IDJr8WK.html) |
+| Single | Wii | Jogos Nintendo Wii | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-wii-IDJMnXa.html) |
+| Single | Wii U | Jogo dvd para Wii U | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-dvd-para-wii-u-IDHiE07.html) |
+| Single | Switch | jogo lego ninjago (the movie) nintendo switch | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-lego-ninjago-the-movie-nintendo-switch-IDIuvBo.html) |
+| Single | Switch | Nintendo Switch \| ARK: Survival Evolved | 29,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-switch-ark-survival-evolved-IDJf1Jx.html) |
+| Bundle | PS1 | 2 Jogos para PS1 "Tomb Raider" | 32,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-para-ps1-tomb-raider-IDJMo7d.html) |
+| Bundle | Switch | Combo Pack Nintendo Switch 3 Jogos + Extras | 72,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/combo-pack-nintendo-switch-3-jogos-extras-IDITnQz.html) |
+| Bundle | Saturn | Jogos Sega Saturn | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-sega-saturn-IDIH5dZ.html) |
+| Single | PS1 | Jogo Card Shark PlayStation 1 | 12,50 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-card-shark-playstation-1-IDEZPSm.html) |
