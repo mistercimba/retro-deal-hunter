@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T23:23:30.873Z",
-    "sourceReviewGeneratedAt": "2027-01-01T23:22:51.526Z",
-    "sourceCandidatesGeneratedAt": "2027-01-01T23:21:21.787Z",
+    "generatedAt": "2027-01-02T07:24:25.551Z",
+    "sourceReviewGeneratedAt": "2027-01-02T07:23:46.980Z",
+    "sourceCandidatesGeneratedAt": "2027-01-02T07:21:36.780Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 80,
-    "visualInputCount": 81,
+    "freshCandidateInputCount": 51,
+    "visualInputCount": 52,
     "enabled": true,
-    "eligibleCount": 81,
+    "eligibleCount": 52,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 79,
-      "bundle": 1,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 49,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 75,
-      "bundle": 0,
+      "ps1-ps2": 0,
+      "bundle": 46,
       "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 75,
+    "deferredByBudget": 46,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,21 +75,21 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11390090668",
-      "title": "FIFA 06 Nintendo GameCube pal fr",
+      "listingId": "11389932852",
+      "title": "Charlie’s Angels les anges se déchaînent – GameCube – non testé",
       "price": "4.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11390090668-fifa-06-nintendo-gamecube-pal-fr",
+      "url": "https://www.vinted.pt/items/11389932852-charlies-angels-les-anges-se-dechainent-gamecube-non-teste",
       "components": [
         {
-          "label": "FIFA 06",
+          "label": "Charlie's Angels: Les Anges se déchaînent",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -99,15 +99,27 @@
           "sourceImageIndexes": [
             1
           ]
+        },
+        {
+          "label": "Charlie's Angels: Les Anges se déchaînent (Disc)",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 06",
+            "title": "Charlie's Angels: Les Anges se déchaînent",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -119,107 +131,19 @@
             "sourceImageIndexes": [
               1
             ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 4,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "12dd3bab85a399e14808d5a25f389e80b0939d74fafa856bf5c8759693b9881e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11399634246",
-      "title": "Lote Batería Y Cargador Para Game Boy Advance SP",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/11399634246-lote-bateria-y-cargador-para-game-boy-advance-sp",
-      "components": [
-        {
-          "label": "Game Boy Advance SP Battery Pack",
-          "type": "accessory",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Game Boy Advance SP Charger",
-          "type": "accessory",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "Game Boy Advance SP Battery Pack",
-            "platform": "GBA",
+            "title": "Charlie's Angels: Les Anges se déchaînent (Disc)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Game Boy Advance SP Charger",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              3
             ]
           }
         ],
@@ -230,76 +154,71 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 4,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 4,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GBA SP",
-        "category": "gba-sp",
-        "label": "GBA SP",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a59fb54c153bf521405b9b00f8f1ebab33657132cfa293910d5248b497a9f6e4"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4b47dfa7194cd4325c05643b0659621ee5151437d033db393fb1158e1258c2f4"
     },
     {
       "source": "vinted",
-      "listingId": "11399425423",
-      "title": "ps2 fifa football 2002 2003 2005 game bundle",
-      "price": "19.00",
+      "listingId": "11385279171",
+      "title": "Vintage Original Nintendo NES Console Bundle 2 Controllers, Zapper & 4 Classic Games",
+      "price": "120.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11399425423-ps2-fifa-football-2002-2003-2005-game-bundle",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11385279171-vintage-original-nintendo-nes-console-bundle-2-controllers-zapper-4-classic-games",
       "components": [
         {
-          "label": "FIFA Football 2002",
-          "type": "game",
-          "platform": "PS2",
+          "label": "NES Controller",
+          "type": "accessory",
+          "platform": "NES",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA Football 2003",
-          "type": "game",
-          "platform": "PS2",
+          "label": "NES Zapper Light Gun",
+          "type": "accessory",
+          "platform": "NES",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA Football 2005",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo Entertainment System Console",
+          "type": "console",
+          "platform": "NES",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -312,42 +231,42 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA Football 2002",
-            "platform": "PS2",
+            "title": "NES Controller",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Football 2003",
-            "platform": "PS2",
+            "title": "NES Zapper Light Gun",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Football 2005",
-            "platform": "PS2",
+            "title": "Nintendo Entertainment System Console",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -361,13 +280,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19,
+        "effectiveListingPrice": 120,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.33,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1579
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -376,207 +295,34 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19,
+            "listingWideAskingPrice": 120,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9ad53445eb2efa491398c9405f01a5b2d651742dd10828e490e083989d4bf875"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11399471419",
-      "title": "Lote 5 Juegos Buzz! Junior para PS2",
-      "price": "70.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11399471419-lote-5-juegos-buzz-junior-para-ps2",
-      "components": [
-        {
-          "label": "Buzz! Junior: Carreras",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Buzz! Junior: Dinos",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Buzz! Junior: Locura en la Granja",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Buzz! Junior: Monsters",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Buzz! Junior: Robot Mania",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Buzz! Junior: Carreras",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Buzz! Junior: Dinos",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Buzz! Junior: Locura en la Granja",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Buzz! Junior: Monsters",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Buzz! Junior: Robot Mania",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 70,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 14,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0714
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4316196c1e1f0aee41ed696f19cf868ab65312a3a550865640868a2a5203a362"
+      "visualInputFingerprint": "dd9941bf03a7ddf8bb1ca1026ad4368e6533c81861c9f2453a46dd398d774987"
     },
     {
       "source": "vinted",
-      "listingId": "11289260716",
-      "title": "Lot Rétrogaming Sony PS1 + PSone fonctionnelles + 3 manettes + sacoche PS3",
-      "price": "90.00",
+      "listingId": "11393354893",
+      "title": "Lot Nes et super Nes",
+      "price": "199.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11289260716-lot-retrogaming-sony-ps1-psone-fonctionnelles-3-manettes-sacoche-ps3",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11393354893-lot-nes-et-super-nes",
       "components": [
         {
-          "label": "PlayStation Controller",
+          "label": "NES Zapper",
           "type": "accessory",
-          "platform": "PS1",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -586,9 +332,9 @@
           ]
         },
         {
-          "label": "PS3 Carrying Bag",
+          "label": "Super Nintendo Controller",
           "type": "accessory",
-          "platform": "PS3",
+          "platform": "SNES",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -598,9 +344,9 @@
           ]
         },
         {
-          "label": "PlayStation",
+          "label": "Nintendo Entertainment System",
           "type": "console",
-          "platform": "PS1",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.99,
@@ -610,9 +356,9 @@
           ]
         },
         {
-          "label": "PlayStation One",
+          "label": "Super Nintendo Entertainment System",
           "type": "console",
-          "platform": "PS1",
+          "platform": "SNES",
           "edition": null,
           "region": null,
           "confidence": 0.99,
@@ -628,8 +374,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation Controller",
-            "platform": "PS1",
+            "title": "NES Zapper",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -642,8 +388,8 @@
             ]
           },
           {
-            "title": "PS3 Carrying Bag",
-            "platform": null,
+            "title": "Super Nintendo Controller",
+            "platform": "SNES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -656,8 +402,8 @@
             ]
           },
           {
-            "title": "PlayStation",
-            "platform": "PS1",
+            "title": "Nintendo Entertainment System",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -670,8 +416,8 @@
             ]
           },
           {
-            "title": "PlayStation One",
-            "platform": "PS1",
+            "title": "Super Nintendo Entertainment System",
+            "platform": "SNES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -691,13 +437,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 199,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 22.5,
+          "bundleUnitPrice": 49.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0444
+          "identifiedValueDensity": 0.0201
         },
         "evidence": {
           "positive": {
@@ -706,20 +452,281 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 199,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "944f6d2f775a7c4ad8e2473cf5ab6794d530a1298bc16a6af312562fd7632707"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11390901864",
+      "title": "Titre : DS Lite tactile HS + 11 jeux GBA testés – Pokémon Émeraude – Lot ou unité",
+      "price": "230.00",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11390901864-titre-ds-lite-tactile-hs-11-jeux-gba-testes-pokemon-emeraude-lot-ou-unite",
+      "components": [
+        {
+          "label": "Nintendo DS Lite",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS Lite",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 230,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 230,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0043
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 230,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": {
-        "platform": "PS1",
-        "category": "ps1",
-        "label": "PS1",
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "9b97ee656567e147d668f573c2c1a6009ac698c8f818c9ae83193b190423197a"
+      "visualInputFingerprint": "c546a627b105c020528307c72342b3cea13b598040263c1009910380b3fe141d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11401134828",
+      "title": "Expositor juegos game cube",
+      "price": "6.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11401134828-expositor-juegos-game-cube",
+      "components": [
+        {
+          "label": "Nintendo GameCube Game Stand / Display",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Game Stand / Display",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 6,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 6,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "bf6bf323243fb8a16d7c157a366cc7bcb81d79ecd10748db182cc3fc44a2761e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11401970184",
+      "title": "GameCube édition Resident Evil 4",
+      "price": "130.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11401970184-gamecube-edition-resident-evil-4",
+      "components": [
+        {
+          "label": "Game Boy Player",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Player",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 130,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 65,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0154
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 130,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a21aa9884639488ec459c0117f8c5a821326e8c70be09160ba6c4e1f7ac5badc"
     }
   ]
 }

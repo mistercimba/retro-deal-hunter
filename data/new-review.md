@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-01T23:22:51.526Z
+Generated: 2027-01-02T07:23:46.980Z
 Detail provider: direct-browser
-New candidates received: 92
+New candidates received: 274
 Carried from previous queue: 299
-Review queue considered: 391
-Uncached candidates before retention: 391
+Review queue considered: 573
+Uncached candidates before retention: 571
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 91 (0 stale + 91 over capacity)
+Evicted by queue retention: 271 (0 stale + 271 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | FIFA 06 Nintendo GameCube pal fr | 4.00 EUR | — | GameCube explicit/inferred in search listing | FIFA 06 Nintendo GameCube pal fr - 🕹️💾 N’hésitez pas à parcourir mes annonces, il y en a pour tous les goûts : rétro, next-gen, collectors… 🎮 Article : FIFA 06 sur Nintendo GameCube ✨ État : très … | — | [Open on Vinted](https://www.vinted.pt/items/11390090668-fifa-06-nintendo-gamecube-pal-fr) |
+| GameCube | Charlie’s Angels les anges se déchaînent – GameCube – non testé | 4.00 EUR | — | GameCube explicit/inferred in search listing | Charlie’s Angels les anges se déchaînent – GameCube – non testé - Charlie’s Angels : Les Anges se déchaînent, Nintendo GameCube, édition PAL-FRA (jaquette française DOL-GCGP-FRA, EAN 3307210142733). … | — | [Open on Vinted](https://www.vinted.pt/items/11389932852-charlies-angels-les-anges-se-dechainent-gamecube-non-teste) |
 
 ## Deferred
 
-- Charlie’s Angels les anges se déchaînent – GameCube – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
@@ -99,6 +98,7 @@ Terminal detail failures evicted: 0
 - Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Expositor juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - La somme de toutes les peurs – GameCube sans notice – non testé — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,6 +316,7 @@ Terminal detail failures evicted: 0
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- GameCube édition Resident Evil 4 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PS2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,8 @@ Terminal detail failures evicted: 0
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
-- PlayStation 2 games bundel - 12 verschillende games — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Soporte nintendo switch 2 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
