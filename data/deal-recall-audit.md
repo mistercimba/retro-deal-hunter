@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2027-01-02T02:31:47.064Z
+Generated: 2027-01-02T05:30:37.716Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 44; selected 44; deferred 0
+Queue selection: eligible 24; selected 24; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -412,8 +412,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Zelda Ocarina of Time Switch 2](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-switch-2-IDJHV9I.html) | Zelda, High Priority | 2026-11-12T17:24:31.435Z | 2026-11-12T23:33:11.187Z | 6.144 | 1 | Pass | detail-queue-capacity |
 | [Lote de Comandos PS2](https://www.olx.pt/d/anuncio/lote-de-comandos-ps2-IDJHVCK.html) | PS1/PS2, Bundles, High Priority | 2026-11-12T17:24:31.435Z | 2026-11-12T23:33:11.187Z | 6.144 | 1 | Pass | detail-queue-capacity |
 | [Jogo The Legend of Zelda totk](https://www.olx.pt/d/anuncio/jogo-the-legend-of-zelda-totk-IDJFnXz.html) | Zelda, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | Pass | detail-queue-capacity |
-| [Lote de jogos Nintendo DS](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-ds-IDJFmCr.html) | Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | Pass | detail-queue-capacity |
 | [Lote 4 Jogos PS2 WWE SmackDown / vs Raw (Apenas Discos)](https://www.olx.pt/d/anuncio/lote-4-jogos-ps2-wwe-smackdown-vs-raw-apenas-discos-IDJFjxs.html) | PS1/PS2, Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | — | detail-queue-capacity |
+| [Lote de jogos Nintendo DS](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-ds-IDJFmCr.html) | Bundles, High Priority | 2026-10-24T23:23:55.347Z | 2026-10-25T05:32:28.843Z | 6.143 | 1 | Pass | detail-queue-capacity |
 | [Zelda tears of the kingdom](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJFrwf.html) | Zelda, High Priority | 2026-10-25T23:24:00.032Z | 2026-10-26T05:32:32.089Z | 6.142 | 1 | Pass | detail-queue-capacity |
 | [2 Jogos de Ténis para a Super Nintendo (SNES)](https://www.olx.pt/d/anuncio/2-jogos-de-tnis-para-a-super-nintendo-snes-IDFFc4e.html) | Bundles, High Priority | 2026-09-24T11:24:03.343Z | 2026-09-24T17:32:16.629Z | 6.137 | 1 | — | detail-queue-capacity |
 | [5 Jogos Hockey NHL e Golf Super Nintendo SNES](https://www.olx.pt/d/anuncio/5-jogos-hockey-nhl-e-golf-super-nintendo-snes-IDISyw0.html) | Bundles, High Priority | 2026-09-24T11:24:03.343Z | 2026-09-24T17:32:16.629Z | 6.137 | 1 | — | detail-queue-capacity |
@@ -657,11 +657,11 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 28
-- **Current post-deploy instrumented rows:** 4
-- **Persisted snapshot/history rows considered:** 1913
-- **Known timing timelines (historical + rigorous):** 1517
-- **Excluded pre-deploy timing timelines:** 376
+- **Current known timing rows:** 12
+- **Current post-deploy instrumented rows:** 2
+- **Persisted snapshot/history rows considered:** 1940
+- **Known timing timelines (historical + rigorous):** 1528
+- **Excluded pre-deploy timing timelines:** 387
 - **Unique post-deploy instrumented timelines:** 1141
 - **Complete T0 → T4 timelines:** 138 / 30 minimum
 - **Volume gate:** MET
@@ -679,11 +679,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 44
-- **selected_total:** 44
+- **eligible_total:** 24
+- **selected_total:** 24
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 27
-- **fresh_unattempted_selected:** 27
+- **fresh_unattempted_total:** 13
+- **fresh_unattempted_selected:** 13
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -697,20 +697,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 6
+- **bundle_deferred:** 5
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 15
+- **eligible_retry_state_partial_bundle:** 6
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 17
-- **retry_selected_share:** 0.3864
+- **retry_selected_total:** 11
+- **retry_selected_share:** 0.4583
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 40 | 0.03 | 0.04 | 0.04 | 3.05 |
-| queue_to_first_valuation_attempt | 44 | 0.01 | 0.01 | 0.01 | 0.02 |
+| discovery_to_queue | 20 | 0.02 | 0.02 | 3.04 | 3.05 |
+| queue_to_first_valuation_attempt | 24 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 138 | 3.17 | 30.23 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1141 | 6.13 | 75.07 | 1206.09 | 2444.9 |
