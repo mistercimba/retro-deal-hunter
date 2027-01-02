@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T08:35:38.943Z",
-    "sourceGeneratedAt": "2027-01-02T08:35:38.389Z",
+    "generatedAt": "2027-01-02T09:24:44.287Z",
+    "sourceGeneratedAt": "2027-01-02T09:24:43.451Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,32 +12,137 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 738,
+    "evaluatedCount": 740,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "53271764169",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "53277647044",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 2,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11402466379",
+      "url": "https://www.vinted.pt/items/11402466379-the-legend-of-zelda-a-link-to-the-past-four-swords-game-boy-advance",
+      "title": "The Legend of Zelda – A Link to the Past & Four Swords – Game Boy Advance",
+      "platform": "GBA",
+      "askPrice": 25,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4808,
+      "absoluteSpreadEur": 27,
+      "score": 75,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 48.1% of the conservative reference (27.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11402466379",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2027-01-02T09:24:43.451Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11402471560",
+      "url": "https://www.vinted.pt/items/11402471560-nintendo-ds-de-sims-3",
+      "title": "Nintendo DS de Sims 3",
+      "platform": "DS",
+      "askPrice": 7.5,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 18,
+        "cashEur": 6,
+        "voucherEur": 8
+      },
+      "conservativeReferenceEur": 18,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4167,
+      "absoluteSpreadEur": 10.5,
+      "score": 65,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 41.7% of the conservative reference (10.50 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11402471560",
+        "deltas": [
+          "first-deal"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2027-01-02T09:24:43.451Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "olx",
       "id": "IDJfyML",
@@ -456,168 +561,6 @@
           "kind": "game",
           "specialHardware": false
         }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11271953734",
-      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
-      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
-      "platform": "GBA",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": false
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 52,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1921,
-      "absoluteSpreadEur": 42.01,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11271953734",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-20T12:21:24.152Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11330114697",
-      "url": "https://www.vinted.pt/items/11330114697-kirby-planet-robobot-nintendo-3ds",
-      "title": "Kirby Planet Robobot Nintendo 3ds",
-      "platform": "3DS",
-      "askPrice": 8,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": 34.26
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 15,
-        "voucherEur": 21
-      },
-      "conservativeReferenceEur": 34.26,
-      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
-      "askReferenceRatio": 0.2335,
-      "absoluteSpreadEur": 26.26,
-      "score": 93,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 23.4% of the conservative reference (26.26 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11330114697",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-27T12:25:27.809Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "3ds:kirby-planet-robobot",
-          "priority": "P2",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "region-unverified"
-          ],
-          "matchedName": "Kirby: Planet Robobot",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "CIB",
-              "maxPayEur": 34,
-              "dealTargetEur": 27,
-              "basis": "PAL CIB preferred",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "3ds:kirby-planet-robobot",
-            "priority": "P2",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "region-unverified"
-            ],
-            "matchedName": "Kirby: Planet Robobot",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "CIB",
-                "maxPayEur": 34,
-                "dealTargetEur": 27,
-                "basis": "PAL CIB preferred",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     }
   ]
