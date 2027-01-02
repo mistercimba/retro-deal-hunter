@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:49:39.105Z",
+  "generatedAt": "2027-01-02T05:44:46.817Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -458254,11 +458254,10 @@
       "sellPrice": 6,
       "cashPrice": 1.4,
       "exchangePrice": 2,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Montijo"
@@ -734359,19 +734358,23 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2027-01-02T01:44:54.370Z",
+    "previousGeneratedAt": "2027-01-02T01:49:39.105Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 1,
+    "changedProductCount": 1,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|5060040050033"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "PS2|5060040050033"
+    ]
   }
 }

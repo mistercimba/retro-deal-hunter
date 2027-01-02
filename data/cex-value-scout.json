@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T01:49:39.105Z",
+    "generatedAt": "2027-01-02T05:44:46.817Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 1000,
     "cexConfiguredDelayMs": 4000,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5100,
+    "cexInStockCount": 5099,
     "cexReferenceCatalogCount": 16538,
     "cexCategoryStats": [
       {
@@ -346,29 +346,33 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2027-01-02T01:49:39.105Z",
+    "cexLocalCatalogGeneratedAt": "2027-01-02T05:44:46.817Z",
     "cexLocalCatalogGameCount": 16538,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2027-01-02T01:44:54.370Z",
+      "previousGeneratedAt": "2027-01-02T01:49:39.105Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 1,
+      "changedProductCount": 1,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5060040050033"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "PS2|5060040050033"
+      ]
     },
-    "pricechartingLookups": 5100,
+    "pricechartingLookups": 5099,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3795,
     "pricechartingLocalMatchCount": 3820,
-    "pricechartingLocalMissCount": 1280,
+    "pricechartingLocalMissCount": 1279,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,7 +380,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.94473,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2027-01-02T01:45:46.573Z",
+    "fxFetchedAt": "2027-01-02T05:40:54.965Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +388,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 487,
+      "observationCount": 491,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -397,7 +401,7 @@
         "2027-01-01T23:21:23.452Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2027-01-01T23:27:46.556Z"
+        "2027-01-02T05:23:57.792Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -8077,11 +8081,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5060040050033",
-      "boxName": "Lethal Skies",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5060031061901",
       "boxName": "Carmen Sandiego",
       "platform": "PS2"
@@ -9389,6 +9388,11 @@
     {
       "boxId": "3760328370809",
       "boxName": "Record of Lodoss War: Deedlit in Wonderland Labyrinth",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3760156482354",
+      "boxName": "Toki Retrollector Ed. w/Arcade Machine, Prints & Comic",
       "platform": "Switch"
     }
   ],
