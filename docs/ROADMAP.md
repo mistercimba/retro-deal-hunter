@@ -508,14 +508,25 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — abrir o anúncio antes de um 🎯 muito barato (#80, 02/01)
+
+**Priority:** P2 — reproduções avisadas como se fossem pechinchas
+**State:** em PR
+
+**Facto:** os 🎯 do Vinted saíam só com o título. **Mudança:** a metade do preço da CeX ou menos, a página é aberta primeiro (até 8 por pesquisa, até 3 minutos). Reprodução, japonês ou outra consola: não avisa. Cartucho sem o vendedor dizer que é original: avisa com uma nota. Página que não abre: avisa como antes. O resumo do Vinted passa a correr no Windows com Edge, como a pesquisa pelo nome.
+
+**Hipótese:** os três casos duvidosos da análise de #78 são reproduções; só se confirma a ler os anúncios.
+
+**Reversão:** reverter o PR; nada fica guardado em `data/`.
+
 ## EM CURSO — qualidade dos avisos 🎯 (#78, 02/01)
 
 **Priority:** P2 — preços em falta ou errados e anúncios que não são o jogo
-**State:** em PR
+**State:** integrado (`21eb822`, PR #79)
 
 **Facto:** em 72 linhas 🎯 de 24 horas, 29 tinham falhas. **Mudança:** nomes da CeX comparados sem espaços, subtítulos nem «(2 Discos)», com uma tabela de nomes regionais (`cex-title-aliases.mjs`); edição Platinum e capa de cartão separadas; um jogo só citado («no tombi»), manuais, folhetos, Game & Watch, NTSC e reedições Limited Run deixam de contar. Com os mesmos dados, 18 das 29 desaparecem e 8 passam a ter o preço certo.
 
-**Por fazer:** abrir o anúncio Vinted antes de um 🎯 muito barato (repros, hipótese por confirmar); poupança mínima (decisão do owner). Três jogos de Wii continuam sem preço porque a CeX os lista em «Wii Raridades», que o catálogo não marca como jogo.
+**Por fazer:** abrir o anúncio Vinted antes de um 🎯 muito barato (#80); poupança mínima (decisão do owner). Três jogos de Wii continuam sem preço porque a CeX os lista em «Wii Raridades», que o catálogo não marca como jogo.
 
 ## EM CURSO — avisos 🎯 e sequelas (#76, 29/12)
 
