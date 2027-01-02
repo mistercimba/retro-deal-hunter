@@ -11,7 +11,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
-import { buildNameSearchMessage, compileFeedback, compileWishlist, consoleKey, judgeListing, looksLikeTheGame, readFeedbackDecisions, sendDigest, sourceForWorkflow } from './discord-digest.mjs';
+import { buildNameSearchMessage, compileFeedback, compileWishlist, consoleKey, contradictedByDetail, judgeListing, looksLikeTheGame, readFeedbackDecisions, sendDigest, sourceForWorkflow } from './discord-digest.mjs';
 import { consoleVerdict, consolesIn } from './listing-console.mjs';
 import { isJapanese } from './listing-cut.mjs';
 import { isReproduction } from './listing-text-signals.mjs';
@@ -105,12 +105,6 @@ export function selectTargets(targets, searched, limit, now) {
 export const confirmedByDetail = (target, detail) => {
   const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
   return !isJapanese(text) && !isReproduction(detail?.title, detail?.description) && consoleVerdict(target, text) === 'confirmed';
-};
-
-/** Unlike `confirmedByDetail`, a page that names no console is fine: the title already did. */
-export const contradictedByDetail = (target, detail) => {
-  const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
-  return isJapanese(text) || isReproduction(detail?.title, detail?.description) || !['confirmed', 'unknown'].includes(consoleVerdict(target, text));
 };
 
 // --- Price reference -----------------------------------------------------------------------

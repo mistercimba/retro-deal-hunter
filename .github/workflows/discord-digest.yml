@@ -19,8 +19,12 @@ permissions:
 jobs:
   digest:
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
+    # Vinted pages open only in the Windows Edge its searches use (#80); the others need no browser.
+    runs-on: ${{ github.event.workflow.name == 'Vinted Retro Search' && 'windows-latest' || 'ubuntu-latest' }}
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
     steps:
       - name: Check out published data
         uses: actions/checkout@v5
@@ -37,6 +41,12 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: '20'
+
+      # Without it the digest still goes out, from the titles alone.
+      - name: Install browser controller
+        if: github.event.workflow.name == 'Vinted Retro Search'
+        continue-on-error: true
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
 
       - name: Build and send the digest
         env:

@@ -323,3 +323,55 @@ console.log('Discord digest report-link tests passed.');
 }
 
 console.log('Discord digest other-sequel tests passed.');
+
+// #80: the page of a very cheap Vinted listing is read before the alert.
+{
+  const { compileWishlist: compile, buildVintedDigest: build, readCheapPages } = await import('./discord-digest.mjs');
+  const games = compile([
+    { title: 'Metroid Fusion', platform: 'GBA', priority: 'Alta', ceilingEur: null },
+    { title: 'Max Payne', platform: 'PS2', priority: 'Alta', ceilingEur: null },
+  ]);
+  const input = {
+    delta: { meta: { generatedAt: after }, items: [
+      { changeType: 'new', listingId: 'm1', title: 'Metroid Fusion GBA', platform: 'GBA', price: 20, url: 'https://www.vinted.pt/items/m1' },
+      { changeType: 'new', listingId: 'm2', title: 'Metroid Fusion GBA', platform: 'GBA', price: 45, url: 'https://www.vinted.pt/items/m2' },
+      { changeType: 'new', listingId: 'p1', title: 'Max Payne PS2', platform: 'PS2', price: 3, url: 'https://www.vinted.pt/items/p1' }] },
+    raw: { meta: { generatedAt: after }, items: [{ id: 'r1', title: 'Metroid Fusion', price: '10.00', currency: 'EUR', searchMatches: ['GBA'], url: 'https://www.vinted.pt/items/r1' }] },
+    priceDrops: null, runStartedAt: started, wishlist: games, reference: (target) => (target.platform === 'gba' ? 60 : 10) };
+  const cheap = [];
+  const before80 = build({ ...input, onCheap: (row) => cheap.push(row) });
+  assert.deepEqual(cheap.map((row) => row.item.id).sort(), ['m1', 'p1', 'r1'], 'only at half the CeX price or less, console named or not');
+  assert.equal(build(input), before80, 'collecting them changes nothing');
+  const withPages = (pages) => build({ ...input, pages: new Map(Object.entries(pages)) });
+  const line = (text, id) => text.split('\n').find((row) => row.includes(`/items/${id}>`));
+
+  for (const description of ['Repro, funciona bem', 'Versão japonesa', 'Jogo para Nintendo DS']) {
+    assert.equal(line(withPages({ m1: { title: 'Metroid Fusion', description } }), 'm1'), undefined, description);
+  }
+  assert.equal(line(withPages({ r1: { title: 'Metroid Fusion', description: 'reprodução' } }), 'r1'), undefined, 'also when the title names no console');
+  assert.match(line(withPages({ m1: { title: 'Metroid Fusion GBA', description: 'Como novo' } }), 'm1'), /⚠️ não diz ser original/);
+  assert.match(line(withPages({ m1: { title: 'Metroid Fusion GBA', description: 'Não sei se é repro' } }), 'm1'), /⚠️ (?:pode ser reprodução|não diz ser original)/);
+  assert.doesNotMatch(line(withPages({ m1: { title: 'Metroid Fusion GBA', description: 'Cartucho original' } }), 'm1'), /⚠️/);
+  assert.doesNotMatch(line(withPages({ p1: { title: 'Max Payne PS2', description: 'Como novo' } }), 'p1'), /⚠️/, 'discs are not copied this way');
+  assert.match(line(withPages({ r1: { title: 'Metroid Fusion', description: 'Original, Game Boy Advance' } }), 'r1'), /\[[^\]]*(?:GBA|Game Boy Advance)[^\]]*\] —/, 'the page can confirm the console');
+  assert.equal(line(withPages({}), 'm1'), line(before80, 'm1'), 'an unread page keeps the alert');
+
+  const provider = (fetch, state = {}) => ({ state, createProvider: ({ budget }) => { state.budget = budget; return { fetch: async ({ url }) => { (state.urls ??= []).push(url.split('/').pop()); return fetch(url); }, close: async () => { state.closed = true; } }; } });
+  const fail = (status) => () => { throw Object.assign(new Error('https://secret'), { status }); };
+  const ok = provider(async () => ({ title: 'x', description: '' }));
+  assert.equal((await readCheapPages([...cheap, cheap[0]], { ...ok, budget: 2 })).meta.read, 2);
+  assert.deepEqual(ok.state.urls, ['r1', 'p1'], 'cheapest against CeX first, each once, within the budget');
+  assert.equal(ok.state.closed, true);
+  const gone = provider(fail(404));
+  await readCheapPages(cheap, gone);
+  assert.equal(gone.state.urls.length, 3, 'a removed listing does not stop the others');
+  const blocked = provider(fail(403));
+  assert.equal((await readCheapPages(cheap, blocked)).pages.size, 0);
+  assert.equal(blocked.state.urls.length, 1, 'a block stops at once');
+  const stuck = provider(() => new Promise(() => {}));
+  assert.equal((await readCheapPages(cheap, { ...stuck, deadlineMs: 20 })).pages.size, 0, 'a stuck browser never holds the digest');
+
+  assert.match(workflow, /runs-on: \$\{\{ github\.event\.workflow\.name == 'Vinted Retro Search' && 'windows-latest' \|\| 'ubuntu-latest' \}\}/);
+  assert.match(workflow, /continue-on-error: true\s+run: npm install[^\n]*playwright-core@/, 'no browser still sends the digest');
+}
+console.log('Discord digest page-check tests passed.');

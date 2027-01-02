@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { consoleVerdict, searchedConsoles } from './listing-console.mjs';
 import { isCutListing, isJapanese, isPackagingOnly } from './listing-cut.mjs';
-import { isReproduction } from './listing-text-signals.mjs';
+import { isReproduction, listingAuthenticity } from './listing-text-signals.mjs';
 import { normalize as normalizeListing } from './targets/vinted-text.mjs';
 import { obviousNoise } from './triage.mjs';
 import { qualityRejectReason } from './olx-quality-filter.mjs';
@@ -207,6 +207,65 @@ export function olxLeftOut(candidates, queue, seen, runStartedAt) {
   return [...opened.map((item) => row(item, false)), ...waiting.map((entry) => row(entry, true))];
 }
 
+// --- Opening the page of a very cheap Vinted listing (#80) ----------------------------------
+// Vinted searches give only the title, and what gives a reproduction away is in the description.
+// Opened before the alert when the price is at most half of CeX's; a page that cannot be read changes nothing.
+export const MAX_PAGES = 8;
+const PAGES_DEADLINE_MS = 3 * 60_000;
+const CHEAP_SHARE = 0.5;
+const CARTRIDGE = new Set(['gb', 'gbc', 'gba', 'ds', 'nes', 'snes', 'n64']);
+
+/** The page says it is a reproduction, Japanese or for another console. Naming no console is fine. */
+export const contradictedByDetail = (target, detail) => {
+  const text = `${detail?.title ?? ''}\n${detail?.description ?? ''}`;
+  return isJapanese(text) || isReproduction(detail?.title, detail?.description) || !['confirmed', 'unknown'].includes(consoleVerdict(target, text));
+};
+
+/** A cheap cartridge whose seller never says it is original deserves a look before buying. */
+const originNote = (item, match) => {
+  if (!item.page || !CARTRIDGE.has(match.platform)) return '';
+  return { unstated: ' · ⚠️ não diz ser original', uncertain: ' · ⚠️ pode ser reprodução' }[listingAuthenticity(item.title, item.description).status] ?? '';
+};
+
+/** `pages`: id → { title, description } read from the listing's page. */
+const withPage = (pages) => (item) => {
+  const page = pages?.get(String(item.id));
+  return page ? { ...item, description: page.description ?? '', page } : item;
+};
+const pageAgrees = ({ item, match }) => !item.page || !contradictedByDetail(match, item.page);
+
+/** Opens the pages, cheapest against CeX first. Returns what could be read, and counts for the log. */
+export async function readCheapPages(rows, { createProvider, budget = MAX_PAGES, deadlineMs = PAGES_DEADLINE_MS }) {
+  const wanted = [...new Map(rows.map((row) => [String(row.item.id), row])).values()].sort((a, b) => a.share - b.share);
+  const pages = new Map();
+  const meta = { wanted: wanted.length, read: 0, failed: 0 };
+  if (!wanted.length) return { pages, meta };
+  const provider = createProvider({ budget });
+  let expired = false;
+  let timer;
+  const deadline = new Promise((resolve) => { timer = setTimeout(() => { expired = true; resolve(); }, deadlineMs); });
+  const readAll = async () => {
+    for (const { item } of wanted.slice(0, budget)) {
+      if (expired) return;
+      try {
+        const page = await provider.fetch({ url: item.url });
+        if (expired) return;
+        pages.set(String(item.id), page);
+        meta.read += 1;
+      } catch (error) {
+        meta.failed += 1;
+        // A block or a missing browser will not get better within the run; a removed listing is only itself.
+        if (![404, 410].includes(Number(error?.status))) return;
+      }
+    }
+  };
+  // The digest never waits for a stuck browser.
+  await Promise.race([readAll(), deadline]);
+  clearTimeout(timer);
+  await Promise.race([Promise.resolve(provider.close?.()).catch(() => {}), new Promise((resolve) => { setTimeout(resolve, 10_000).unref(); })]);
+  return { pages, meta };
+}
+
 const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '🎯 ' : '');
 
 // --- Owner decisions (Acompanhar / Ignorar in the Collection's Ofertas page) --------------
@@ -256,7 +315,7 @@ function priceCheck(match, item, price, reference) {
   if (match.ceilingEur != null || !reference) return { ok: underCeiling(match, price), note: ceilingNote(match) };
   const cex = reference(match, item.title, item.description);
   if (cex == null) return { ok: true, note: ' (sem preço CeX)' };
-  return { ok: Number.isFinite(Number(price)) && Number(price) <= cex, note: ` (CeX ${euro(cex)})` };
+  return { ok: Number.isFinite(Number(price)) && Number(price) <= cex, note: ` (CeX ${euro(cex)})`, share: Number(price) / cex };
 }
 // The title itself is the link (masked link, preview suppressed): no long URL on screen.
 const titleLink = (title, url, max = 60) => {
@@ -290,7 +349,7 @@ function affordableRows(wishlist, items, reference) {
     .sort((a, b) => Number(b.confirmed) - Number(a.confirmed) || Number(a.item.price) - Number(b.item.price));
 }
 
-const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
+const leftOutLine = ({ item, match, confirmed, check }) => `🎯 ${titleLink(item.title, item.url)}${confirmed ? ` [${match.platformName}]` : ''} — **${euro(item.price)}**${check.note}${originNote(item, match)}${confirmed ? '' : ` · ${match.platformName}${UNCONFIRMED_NOTE}`}`;
 
 /** False for an accessory or another number of the series: «every word of the title» lets those through. */
 export const looksLikeTheGame = (target, title) => !NOT_THE_GAME.test(title) && !otherSequel(target, title);
@@ -304,7 +363,12 @@ export function buildNameSearchMessage({ source, at, rows }) {
 }
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
-function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [] }) {
+function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback, reference, leftOut = [], onCheap = null }) {
+  // First pass only: what is cheap enough for its page to be read before the alert.
+  const noteCheap = (rows) => {
+    for (const { item, check } of rows) if (onCheap && check.share <= CHEAP_SHARE) onCheap({ item, share: check.share });
+    return rows;
+  };
   const shown = new Set();
   const lines = [];
   const counts = { wishlist: 0, watched: 0, deals: 0 };
@@ -318,21 +382,21 @@ function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wis
   counts.watched = watched.length;
 
   // Above the owner's ceiling the listing is not wanted at that price, so it is not shown.
-  const wished = open.filter((item) => !shown.has(String(item.id)) && !item.repeated)
+  const wished = noteCheap(open.filter((item) => !shown.has(String(item.id)) && !item.repeated)
     .map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) }))
-    .filter((w) => w.match)
+    .filter((w) => w.match && pageAgrees(w))
     .map((w) => ({ ...w, check: priceCheck(w.match, w.item, w.item.price, reference) }))
-    .filter((w) => w.check.ok)
+    .filter((w) => w.check.ok))
     .sort((a, b) => Number(a.item.price) - Number(b.item.price))
     .slice(0, MAX_WISHLIST);
-  for (const { item, check } of wished) {
+  for (const { item, match, check } of wished) {
     shown.add(String(item.id));
-    lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${check.note}${report(source, item.id)}`);
+    lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${check.note}${originNote(item, match)}${report(source, item.id)}`);
   }
   counts.wishlist = wished.length;
 
   // After the certain ones, so they never take their place. Not in the Ofertas page: no «reportar» link.
-  const withoutConsole = affordableRows(wishlist, leftOut.filter((item) => !shown.has(String(item.id)) && !isHidden(feedback, keyOf(source, item.id))), reference)
+  const withoutConsole = noteCheap(affordableRows(wishlist, leftOut.filter((item) => !shown.has(String(item.id)) && !isHidden(feedback, keyOf(source, item.id))), reference).filter(pageAgrees))
     .slice(0, MAX_WISHLIST - counts.wishlist);
   for (const row of withoutConsole) {
     shown.add(String(row.item.id));
@@ -369,11 +433,11 @@ export function vintedDeltaItems(delta) {
 }
 
 // --- Digests per source ------------------------------------------------------------------------
-export function buildVintedDigest({ delta, raw = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
+export function buildVintedDigest({ delta, raw = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null, pages = null, onCheap = null }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
-  const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id)));
+  const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id))).map(withPage(pages));
   return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reference,
-    leftOut: vintedLeftOut(raw, delta, runStartedAt) });
+    leftOut: vintedLeftOut(raw, delta, runStartedAt).map(withPage(pages)), onCheap });
 }
 
 export function buildOlxDigest({ candidates, queue = null, seen = null, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reference = null }) {
@@ -453,11 +517,19 @@ async function readJson(root, file) {
   try { return JSON.parse(await fs.readFile(path.join(root, file), 'utf8')); } catch { return null; }
 }
 
-export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
+export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map(), createProvider = null }) {
   const reference = source !== 'cex' && wishlist.length ? await loadCexReference(path.join(root, 'data/reference/cex-pt-catalog.json')) : null;
   if (source === 'vinted') {
-    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), raw: await readJson(root, 'data/new.json'),
-      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reference });
+    const input = { delta: await readJson(root, 'data/fresh-delta-vinted.json'), raw: await readJson(root, 'data/new.json'),
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reference };
+    const cheap = [];
+    const first = buildVintedDigest({ ...input, onCheap: (row) => cheap.push(row) });
+    if (!first || !createProvider || !cheap.length) return first;
+    try {
+      const { pages, meta } = await readCheapPages(cheap, { createProvider });
+      console.log(`Very cheap listings: ${meta.wanted}, pages read: ${meta.read}, failed: ${meta.failed}.`); // counts only
+      return buildVintedDigest({ ...input, pages });
+    } catch { console.log('Very cheap listings: pages not read; alerts sent from the titles.'); return first; }
   }
   if (source === 'olx') {
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'),
@@ -554,7 +626,8 @@ async function main([command, ...args]) {
     if (decisions.status === 'ok') feedback = decisions.feedback;
     console.log(`Owner decisions read: ${decisions.status}${decisions.reason ? ` (${decisions.reason})` : ''}, ${feedback.size} decisions.`); // counts only
   }
-  const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist, feedback });
+  const createProvider = source === 'vinted' ? (await import('./vinted-detail-provider.mjs')).createVintedDetailProvider : null;
+  const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist, feedback, createProvider });
   if (content === null) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
   if (!content) { console.log(`Nothing from the Wishlist, followed or very cheap in this ${source} run; nothing sent.`); return; }
   if (process.env.DIGEST_DRY_RUN === 'true') { console.log(splitDiscord(content).join('\n───\n')); return; }
