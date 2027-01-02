@@ -1,12 +1,15 @@
 # New OLX retro candidates
 
-Generated: 2027-01-02T08:28:22.582Z
-Candidates: 3
+Generated: 2027-01-02T11:30:16.191Z
+Candidates: 6
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | Game Boy | The Castlevania Adventure Nintendo Game Boy Original dmg-cv-fah Testado e Funcional | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/the-castlevania-adventure-nintendo-game-boy-original-dmg-cv-fah-testado-e-funcional-IDJGfLv.html) |
-| Bundle | DS | Envio gratis Jogos nintendo DS disney dança e aqua panic | 6,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/envio-gratis-jogos-nintendo-ds-disney-dana-e-aqua-panic-IDHbJeW.html) |
-| Bundle | DS | Lote de jogos Nintendo DS | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-ds-IDJFmCr.html) |
+| Bundle | PS2 | Vários Jogos PS2 | 1,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDIjhQh.html) |
+| Bundle | PS2 | Vários Jogos PS2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vrios-jogos-ps2-IDIlBOO.html) |
+| Bundle | PS2 | Jogos para PS2 em excelente estado | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-ps2-em-excelente-estado-IDDkWDs.html) |
+| Single | DS | Nintendo DS Jogos | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-ds-jogos-IDIjyaw.html) |
+| Bundle | Switch | Jogos Nintendo Switch e Switch 2 (Zelda, Mario, FC26, etc.) | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-switch-e-switch-2-zelda-mario-fc26-etc-IDIHUQ4.html) |
+| Bundle | PS1 | Sony PlayStation 1 jogos | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/sony-playstation-1-jogos-IDIj7i1.html) |

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T11:25:24.662Z",
-    "sourceGeneratedAt": "2027-01-02T11:25:23.848Z",
+    "generatedAt": "2027-01-02T11:38:11.446Z",
+    "sourceGeneratedAt": "2027-01-02T11:38:10.774Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,86 +12,32 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 748,
+    "evaluatedCount": 744,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "53290136057",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "53290433653",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 0,
-      "matchedTargetCount": 0
+      "matchedItemCount": 1,
+      "matchedTargetCount": 1
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11403532863",
-      "url": "https://www.vinted.pt/items/11403532863-the-mummy-game-boy-color",
-      "title": "The mummy game boy color",
-      "platform": "GBC",
-      "askPrice": 7,
-      "condition": "Unknown",
-      "listingText": {
-        "completeness": null,
-        "authenticity": "unstated",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 20,
-        "cashEur": 4,
-        "voucherEur": 7
-      },
-      "conservativeReferenceEur": 20,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.35,
-      "absoluteSpreadEur": 13,
-      "score": 69,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 35% of the conservative reference (13.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11403532863",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2027-01-02T11:25:23.848Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
     {
       "source": "olx",
       "id": "IDJfyML",
@@ -563,6 +509,115 @@
           "kind": "game",
           "specialHardware": false
         }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11330114697",
+      "url": "https://www.vinted.pt/items/11330114697-kirby-planet-robobot-nintendo-3ds",
+      "title": "Kirby Planet Robobot Nintendo 3ds",
+      "platform": "3DS",
+      "askPrice": 8,
+      "condition": "Loose",
+      "listingText": {
+        "completeness": "Loose",
+        "authenticity": "unstated",
+        "descriptionRead": true
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 34.26
+      },
+      "cex": {
+        "sellEur": 45,
+        "cashEur": 15,
+        "voucherEur": 21
+      },
+      "conservativeReferenceEur": 34.26,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2335,
+      "absoluteSpreadEur": 26.26,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 23.4% of the conservative reference (26.26 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11330114697",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-27T12:25:27.809Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "3ds:kirby-planet-robobot",
+          "priority": "P2",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "Kirby: Planet Robobot",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "CIB",
+              "maxPayEur": 34,
+              "dealTargetEur": 27,
+              "basis": "PAL CIB preferred",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "3ds:kirby-planet-robobot",
+            "priority": "P2",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "Kirby: Planet Robobot",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "CIB",
+                "maxPayEur": 34,
+                "dealTargetEur": 27,
+                "basis": "PAL CIB preferred",
+                "confidence": null
+              }
+            ]
+          }
+        ]
       }
     }
   ]

@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2027-01-02T11:25:23.848Z
+Generated: 2027-01-02T11:38:10.774Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 4; selected 4; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -657,9 +657,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
+- **Current known timing rows:** 0
 - **Current post-deploy instrumented rows:** 0
-- **Persisted snapshot/history rows considered:** 1953
+- **Persisted snapshot/history rows considered:** 1954
 - **Known timing timelines (historical + rigorous):** 1530
 - **Excluded pre-deploy timing timelines:** 387
 - **Unique post-deploy instrumented timelines:** 1143
@@ -679,8 +679,8 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 4
+- **selected_total:** 4
 - **deferred_total:** 0
 - **fresh_unattempted_total:** 4
 - **fresh_unattempted_selected:** 4
@@ -700,17 +700,17 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 0.5556
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0.02 | 3.05 | 3.05 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 4 | 0.03 | 0.03 | 3.08 | 3.08 |
+| queue_to_first_valuation_attempt | 4 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 138 | 3.17 | 30.23 | 1008.18 | 2446.82 |
 | discovery_to_shortlist_watch_or_better | 28 | 6.08 | 15.18 | 77.04 | 2130.18 |
 | t0_to_t1_detail_selection | 1143 | 6.13 | 75.07 | 1206.09 | 2444.9 |
