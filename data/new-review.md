@@ -1,32 +1,34 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T14:23:54.277Z
+Generated: 2027-01-02T15:23:47.486Z
 Detail provider: direct-browser
-New candidates received: 276
+New candidates received: 264
 Carried from previous queue: 299
-Review queue considered: 575
-Uncached candidates before retention: 573
+Review queue considered: 563
+Uncached candidates before retention: 557
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 273 (0 stale + 273 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 257 (0 stale + 257 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 6
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| GameCube | Prince of Persia : Les Deux Royaumes - Gamecube | 4.00 EUR | — | GameCube explicit/inferred in search listing | Prince of Persia : Les Deux Royaumes - Gamecube - Jeu d’action/plate-forme sur Gamecube issue de la franchise Prince of Persia. Petites traces a l’arrière du disque. Manuel non-inclus. Envoie rapide … | — | [Open on Vinted](https://www.vinted.pt/items/11308739819-prince-of-persia-les-deux-royaumes-gamecube) |
 
 ## Deferred
 
+- carte memoire officielle console de jeu nintendo gamecube 251 blcoks — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Adattatore microsd per gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter y el Cáliz de Fuego (GameCube) — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube FIFA 06 PAL Complet Boîte Notice Néerlandais — remains in bounded persistent queue; detail budget exhausted for this run
@@ -68,6 +70,9 @@ No queued candidates have item details available yet.
 - Beyblade Vforce - Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Seigneur des Anneaux le Retour du Roi / GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Soporte expositor mando game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Fifa 2003 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- de sims 2 nintendo gamecube. — remains in bounded persistent queue; detail budget exhausted for this run
+- Medal of Honor – Les Faucons de guerre – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,15 +325,12 @@ No queued candidates have item details available yet.
 - MX Superfly Gamecube Complet — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
-- Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 Jikkyou Powerful Pro Yakyuu 11 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Prince of Persia: Warrior Within – Nintendo GameCube PAL — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia Switch 1 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Pack accessoires complet Nintendo 3DS – Bigben Natural (Noir) — Obvious non-game/accessory/packaging listing
+- Accesorios para Nintendo switch — Obvious non-game/accessory/packaging listing
+- Soporte-cargador para mandos de WII — Obvious non-game/accessory/packaging listing
+- Nunchuk wii — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo Switch. — Obvious non-game/accessory/packaging listing
+- Custodia Bolsa transporte Nintendo Switch 2 Zelda Legend Ocarina — Obvious non-game/accessory/packaging listing
