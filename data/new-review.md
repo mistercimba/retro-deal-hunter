@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T13:23:29.374Z
+Generated: 2027-01-02T14:23:54.277Z
 Detail provider: direct-browser
-New candidates received: 288
+New candidates received: 276
 Carried from previous queue: 299
-Review queue considered: 587
-Uncached candidates before retention: 583
+Review queue considered: 575
+Uncached candidates before retention: 573
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 283 (0 stale + 283 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 273 (0 stale + 273 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| GameCube | Jeu gamecube - les sims | 4.00 EUR | — | GameCube explicit/inferred in search listing | Jeu gamecube - les sims - Vends jeu de game cube - les sims | — | [Open on Vinted](https://www.vinted.pt/items/11315437871-jeu-gamecube-les-sims) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Lot Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Adattatore microsd per gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter y el Cáliz de Fuego (GameCube) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -69,6 +66,8 @@ Terminal detail failures evicted: 0
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Beyblade Vforce - Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Le Seigneur des Anneaux le Retour du Roi / GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Soporte expositor mando game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte VIP Mario Smash Football GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - Puntos VIP Dancing Stage Mario Mix Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -100,6 +99,8 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Expositor juegos game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Folleto promocional Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Harry Potter et la chambre des secrets GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Soporte expositor para mando de Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Cache arrière Nintendo GameCube – Port Serial 1 – Violet – Bon état — remains in bounded persistent queue; detail budget exhausted for this run
 - Ghost Recon GameCube Nintendo tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
 - enter the matrix gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -123,6 +124,7 @@ Terminal detail failures evicted: 0
 - cache port serial 2 nintendo gamecube original — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube Beyblade VForce : Super Tournament Battle (Boîte + Jeu - VF) — remains in bounded persistent queue; detail budget exhausted for this run
+- Shrek 2 / GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Vintage 2004 Nintendo Gamecube Players choice booklet — remains in bounded persistent queue; detail budget exhausted for this run
 - Manette Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,14 +323,12 @@ Terminal detail failures evicted: 0
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 Jikkyou Powerful Pro Yakyuu 11 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Super Mario sunshine gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Mariokart double dash gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Marioparty 5 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Prince of Persia: Warrior Within – Nintendo GameCube PAL — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire bon état — Obvious non-game/accessory/packaging listing
-- Soporte estilo ps1 para mando ps5 — Obvious non-game/accessory/packaging listing
-- Accessoires Nintendo 3DS/DS lite/DSi — Obvious non-game/accessory/packaging listing
-- Wii Remote Plus - Libretto di istruzioni / Instruction manual - Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Custodia Switch 1 — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo 3DS — Obvious non-game/accessory/packaging listing
