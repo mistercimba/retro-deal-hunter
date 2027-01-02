@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T12:24:32.581Z
+Generated: 2027-01-02T13:23:29.374Z
 Detail provider: direct-browser
-New candidates received: 369
+New candidates received: 288
 Carried from previous queue: 299
-Review queue considered: 668
-Uncached candidates before retention: 660
+Review queue considered: 587
+Uncached candidates before retention: 583
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 360 (0 stale + 360 over capacity)
+Evicted by queue retention: 283 (0 stale + 283 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 8
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Jeu Burnout Gamecube | 4.00 EUR | — | GameCube explicit/inferred in search listing | Jeu Burnout Gamecube - Je vend ce jeu de GameCube, Burnout. CD en excellent état et parfaitement fonctionnel. Le boîtier est esthétiquement usager mais ferme très bien | — | [Open on Vinted](https://www.vinted.pt/items/11320684457-jeu-burnout-gamecube) |
+| GameCube | Jeu gamecube - les sims | 4.00 EUR | — | GameCube explicit/inferred in search listing | Jeu gamecube - les sims - Vends jeu de game cube - les sims | — | [Open on Vinted](https://www.vinted.pt/items/11315437871-jeu-gamecube-les-sims) |
 
 ## Deferred
 
-- Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Adattatore microsd per gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Fifa Football 2004 - GameCube PAL FR avec notice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -124,6 +125,7 @@ Terminal detail failures evicted: 0
 - Jeu GameCube Beyblade VForce : Super Tournament Battle (Boîte + Jeu - VF) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de Jeux Nintendo Gamecube, Fifa, Madden — remains in bounded persistent queue; detail budget exhausted for this run
 - Vintage 2004 Nintendo Gamecube Players choice booklet — remains in bounded persistent queue; detail budget exhausted for this run
+- Manette Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Le Monde de Narnia : Chapitre 1 : Le Lion, la Sorcière Blanche et l'Armoire Magique - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - GUN – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Splinter Cell – Nintendo GameCube – Player's Choice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -156,6 +158,8 @@ Terminal detail failures evicted: 0
 - Need for speed underground 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Harry Potter coupe de feu gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Monstres et Cie : Crazy Balls - Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Memory kaart GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Fight Night Round 2 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Madden NFL 2004 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Dora l'Exploratrice : Voyage sur la Planète Violette GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia : Les Deux Royaumes - Jeu GameCube (FR) - Complet - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -267,6 +271,7 @@ Terminal detail failures evicted: 0
 - Shrek extra large Nintendo gamecube fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Tom Clancy's Rainbow Six 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Mario party 5 - Nintendo gamecube - IDXB17 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spider-Man 2 – GameCube complet VF – non testé — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Bob l'éponge : Silence on tourne ! gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -282,7 +287,6 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia - Nintendo GameCube Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Call of Duty : Le Jour de Gloire – GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Spartan GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,23 +320,15 @@ Terminal detail failures evicted: 0
 - Manette game cube non officiel bigben — remains in bounded persistent queue; detail budget exhausted for this run
 - Die hard, Vendetta GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Rayman 3 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 Jikkyou Powerful Pro Yakyuu 11 – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Mario sunshine gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mariokart double dash gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Marioparty 5 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Medal of Honor European Assault Nintendo GameCube pal esp 🇪🇸 ita 🇮🇹 sealed rare — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu vidéo Dairantō Smash Brothers DX Nintendo game cube Japon - IDXB15 — remains in bounded persistent queue; detail budget exhausted for this run
-- Ty 2 Bush Rescue GameCube Nintendo complete with manual tested (112) — remains in bounded persistent queue; detail budget exhausted for this run
-- XIII – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Final Fantasy Crystal Chronicles – Nintendo GameCube – Complet – FR — remains in bounded persistent queue; detail budget exhausted for this run
-- Livre mode d'emploi GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu soulcalibur 2 gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube, Dragon Ball, Z. Carte, mémoire. — remains in bounded persistent queue; detail budget exhausted for this run
-- Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche bon état — Obvious non-game/accessory/packaging listing
-- Support de Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Stand Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Custodia sacchetto ufficiale Nintendo 3DS / DS Lite / DSi – PowerA nuova — Obvious non-game/accessory/packaging listing
-- Accessoires LOSC Nintendo 3ds xl — Obvious non-game/accessory/packaging listing
-- Soporte para juegos Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo 3DS / 2DS / DSi XL — Obvious non-game/accessory/packaging listing
-- Accessoires Wii U noir — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle noire bon état — Obvious non-game/accessory/packaging listing
+- Soporte estilo ps1 para mando ps5 — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 3DS/DS lite/DSi — Obvious non-game/accessory/packaging listing
+- Wii Remote Plus - Libretto di istruzioni / Instruction manual - Nintendo Wii — Obvious non-game/accessory/packaging listing
