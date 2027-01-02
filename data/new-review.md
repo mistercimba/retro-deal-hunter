@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T09:22:43.784Z
+Generated: 2027-01-02T10:23:56.726Z
 Detail provider: direct-browser
-New candidates received: 171
+New candidates received: 211
 Carried from previous queue: 299
-Review queue considered: 470
-Uncached candidates before retention: 470
+Review queue considered: 510
+Uncached candidates before retention: 508
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 170 (0 stale + 170 over capacity)
+Evicted by queue retention: 208 (0 stale + 208 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | F1 2002 Nintendo Gamecube | 4.00 EUR | — | GameCube explicit/inferred in search listing | F1 2002 Nintendo Gamecube - Le jeu a été testé le 28 Décembre 2026, Il fonctionne parfaitement. Les photos que vous voyez sont exactement celle du jeu en vente ainsi que de son test sur console. Envo… | — | [Open on Vinted](https://www.vinted.pt/items/11341685499-f1-2002-nintendo-gamecube) |
+| GameCube | Gamecube geheugenkaart 16mb | 4.00 EUR | — | GameCube explicit/inferred in search listing | Gamecube geheugenkaart 16mb - Goede staat. | — | [Open on Vinted](https://www.vinted.pt/items/11340854655-gamecube-geheugenkaart-16mb) |
 
 ## Deferred
 
-- Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube sims 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Burnout Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +312,8 @@ Terminal detail failures evicted: 0
 - Star Wars The Clone Wars Nintendo GameCube PAL LucasArts 2002 Jeu vidéo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu GameCube - Need for speed underground 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Super Smash Bros. Melee – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart: Double Dash – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - GameCube édition Resident Evil 4 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,8 @@ Terminal detail failures evicted: 0
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Formula 1 97 sony ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
-- Myst sony ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Pack accessoires Nintendo DS / DS Lite bleu pailleté Bigben 💙 — Obvious non-game/accessory/packaging listing
+- Soporte expositor para sega Dreamcast — Obvious non-game/accessory/packaging listing

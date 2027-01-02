@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T09:24:28.399Z",
-    "sourceReviewGeneratedAt": "2027-01-02T09:22:43.784Z",
-    "sourceCandidatesGeneratedAt": "2027-01-02T09:21:22.119Z",
+    "generatedAt": "2027-01-02T10:25:54.663Z",
+    "sourceReviewGeneratedAt": "2027-01-02T10:23:56.726Z",
+    "sourceCandidatesGeneratedAt": "2027-01-02T10:21:38.956Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 25,
-    "visualInputCount": 26,
+    "freshCandidateInputCount": 28,
+    "visualInputCount": 29,
     "enabled": true,
-    "eligibleCount": 26,
+    "eligibleCount": 29,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
-      "bundle": 22,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 26,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
-      "bundle": 2,
+      "gamecube": 3,
+      "ps1-ps2": 0,
+      "bundle": 3,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 20,
+      "bundle": 23,
       "other": 0
     },
-    "completedCount": 0,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 20,
+    "deferredByBudget": 23,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,18 +55,18 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 3,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,8 +75,197 @@
       "listingCalls": 6,
       "listingTimeouts": 4
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11402619046",
+      "title": "Pokémon Stadium + notice / livret / manuel + Transfer Pack 🇫🇷 Nintendo 64",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "N64",
+      "url": "https://www.vinted.pt/items/11402619046-pokemon-stadium-notice-livret-manuel-transfer-pack-nintendo-64",
+      "components": [
+        {
+          "label": "Nintendo 64 Transfer Pak",
+          "type": "accessory",
+          "platform": "N64",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Stadium",
+          "type": "game",
+          "platform": "N64",
+          "edition": null,
+          "region": "FRA",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo 64 Transfer Pak",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Stadium",
+            "platform": "N64",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.04
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "N64",
+        "category": "n64",
+        "label": "N64",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d41a669baa61820012b34915451cca918cec92e060fc92b40e6999d7309f3369"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11402601680",
+      "title": "Pack console Nintendo 64 Edition Clear Blue + Super Mario avec crystal box",
+      "price": "359.90",
+      "currency": "EUR",
+      "platform": "N64",
+      "url": "https://www.vinted.pt/items/11402601680-pack-console-nintendo-64-edition-clear-blue-super-mario-avec-crystal-box",
+      "components": [
+        {
+          "label": "Nintendo 64 Clear Blue Console",
+          "type": "console",
+          "platform": "N64",
+          "edition": "Clear Blue",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo 64 Clear Blue Console",
+            "platform": "N64",
+            "edition": "Clear Blue",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 359.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 359.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0028
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 359.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "N64",
+        "category": "n64",
+        "label": "N64",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6ea1959139e5121577e09793a0976f3388c6a605258ec731bebb85a6ce370f31"
+    }
+  ]
 }

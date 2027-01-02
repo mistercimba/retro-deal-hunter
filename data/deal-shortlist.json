@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T09:24:44.287Z",
-    "sourceGeneratedAt": "2027-01-02T09:24:43.451Z",
+    "generatedAt": "2027-01-02T10:26:12.083Z",
+    "sourceGeneratedAt": "2027-01-02T10:26:11.247Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 740,
+    "evaluatedCount": 747,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "53277647044",
+      "runId": "53283867057",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -40,15 +40,15 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11402466379",
-      "url": "https://www.vinted.pt/items/11402466379-the-legend-of-zelda-a-link-to-the-past-four-swords-game-boy-advance",
-      "title": "The Legend of Zelda – A Link to the Past & Four Swords – Game Boy Advance",
-      "platform": "GBA",
-      "askPrice": 25,
+      "id": "11402866851",
+      "url": "https://www.vinted.pt/items/11402866851-wario-land-super-mario-land-3-game-boy-originale-non-testato",
+      "title": "Wario Land Super Mario Land 3 Game Boy originale non testato",
+      "platform": "Game Boy",
+      "askPrice": 6,
       "condition": "Loose",
       "listingText": {
         "completeness": "Loose",
-        "authenticity": "unstated",
+        "authenticity": "original",
         "descriptionRead": true
       },
       "pricecharting": {
@@ -56,48 +56,49 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 52,
-        "cashEur": 28,
-        "voucherEur": 35
+        "sellEur": 22,
+        "cashEur": 9,
+        "voucherEur": 12
       },
-      "conservativeReferenceEur": 52,
+      "conservativeReferenceEur": 22,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4808,
-      "absoluteSpreadEur": 27,
-      "score": 75,
+      "askReferenceRatio": 0.2727,
+      "absoluteSpreadEur": 16,
+      "score": 87,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 48.1% of the conservative reference (27.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
+        "Ask is 27.3% of the conservative reference (16.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
+        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
       ],
       "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11402466379",
+        "key": "vinted:11402866851",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2027-01-02T09:24:43.451Z",
+        "notifiedAt": "2027-01-02T10:26:11.247Z",
         "buyerProfile": {
           "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
+          "reason": "games-alone-justify-alert",
+          "kind": "mixed-bundle",
           "specialHardware": false
         }
       }
     },
     {
       "source": "vinted",
-      "id": "11402471560",
-      "url": "https://www.vinted.pt/items/11402471560-nintendo-ds-de-sims-3",
-      "title": "Nintendo DS de Sims 3",
-      "platform": "DS",
-      "askPrice": 7.5,
+      "id": "11402809250",
+      "url": "https://www.vinted.pt/items/11402809250-golf-game-boy",
+      "title": "Golf game boy",
+      "platform": "Game Boy",
+      "askPrice": 5,
       "condition": "Loose",
       "listingText": {
         "completeness": "Loose",
@@ -110,17 +111,17 @@
       },
       "cex": {
         "sellEur": 18,
-        "cashEur": 6,
-        "voucherEur": 8
+        "cashEur": 4,
+        "voucherEur": 6
       },
       "conservativeReferenceEur": 18,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4167,
-      "absoluteSpreadEur": 10.5,
-      "score": 65,
+      "askReferenceRatio": 0.2778,
+      "absoluteSpreadEur": 13,
+      "score": 82,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 41.7% of the conservative reference (10.50 EUR spread).",
+        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
@@ -128,13 +129,13 @@
       "warnings": [],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11402471560",
+        "key": "vinted:11402809250",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2027-01-02T09:24:43.451Z",
+        "notifiedAt": "2027-01-02T10:26:11.247Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
