@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2027-01-02T09:49:14.102Z",
-    "catalogGeneratedAt": "2027-01-02T09:49:12.880Z",
+    "generatedAt": "2027-01-02T13:44:46.026Z",
+    "catalogGeneratedAt": "2027-01-02T13:44:44.835Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5099,
+    "currentOnlineCount": 5096,
     "trackedProductCount": 16544,
-    "eventCount": 0,
+    "eventCount": 17,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 7,
+      "OUT_OF_STOCK": 10,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,176 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|3307215702796",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "3307215702796",
+      "boxName": "The Smurfs 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307215702796"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Game Boy|SGBOS410C",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS410C",
+      "boxName": "Tetris, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS410C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GBC|SGBCG118C",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG118C",
+      "boxName": "Dukes Of Hazzard, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG118C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "NES|974299009273C",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "974299009273C",
+      "boxName": "Donkey Kong Jr., Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=974299009273C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1644B",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1644B",
+      "boxName": "MediEvil, Platinum Ed., Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1644B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|3455192331918",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3455192331918",
+      "boxName": "Beach Volleyball Summer Heat",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3455192331918"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5603625188112",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5603625188112",
+      "boxName": "James Pond - Codename Robocod",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625188112"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|711719647652",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719647652",
+      "boxName": "Eyetoy Monkey Mania",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719647652"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "SNES|5013156610202C",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "5013156610202C",
+      "boxName": "Exhaust Heat, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5013156610202C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3499550370485",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550370485",
+      "boxName": "Rollercoaster Tycoon Adventures",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550370485"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3499550376760",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550376760",
+      "boxName": "Overpass",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550376760"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4020628717131",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628717131",
+      "boxName": "Lets Sing 2021 (Só Jogo)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628717131"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5016488131773",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5016488131773",
+      "boxName": "Nickelodeon Kart Racers",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488131773"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5030934125383",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5030934125383",
+      "boxName": "My Sims: Cosy Bundle",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030934125383"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|045496401733",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "045496401733",
+      "boxName": "Disney Princes - My Fairytale Adventure",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496401733"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|3307210327185",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3307210327185",
+      "boxName": "CSI: Hard Evidence",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210327185"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|4005209124034",
+      "at": "2027-01-02T13:44:46.026Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4005209124034",
+      "boxName": "World Zoo",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209124034"
+    }
+  ]
 }
