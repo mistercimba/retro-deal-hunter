@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T11:25:11.216Z",
-    "sourceReviewGeneratedAt": "2027-01-02T11:23:21.278Z",
-    "sourceCandidatesGeneratedAt": "2027-01-02T11:21:31.864Z",
+    "generatedAt": "2027-01-02T12:25:45.860Z",
+    "sourceReviewGeneratedAt": "2027-01-02T12:24:32.581Z",
+    "sourceCandidatesGeneratedAt": "2027-01-02T12:21:44.676Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 19,
-    "visualInputCount": 20,
+    "freshCandidateInputCount": 123,
+    "visualInputCount": 124,
     "enabled": true,
-    "eligibleCount": 20,
+    "eligibleCount": 124,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 1,
+      "gamecube": 50,
+      "ps1-ps2": 59,
       "bundle": 15,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 1,
+      "gamecube": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 0,
+      "gamecube": 48,
+      "ps1-ps2": 56,
       "bundle": 14,
       "other": 0
     },
-    "completedCount": 2,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 14,
+    "deferredByBudget": 118,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 2,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 4,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,105 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 2
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11403809502",
-      "title": "Español super smash bros melee nintendo gamecube",
-      "price": "33.00",
+      "listingId": "11404593499",
+      "title": "Lot de 8 jeux game cube",
+      "price": "70.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11403809502-espanol-super-smash-bros-melee-nintendo-gamecube",
+      "url": "https://www.vinted.pt/items/11404593499-lot-de-8-jeux-game-cube",
       "components": [
         {
-          "label": "Super Smash Bros. Melee",
+          "label": "F1 2002",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Smash Bros. Melee",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 33,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0303
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 33,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3dafbc13a3671bb00025c5771c2eb947552e466a5e93721c9538141e5b670f66"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11403803849",
-      "title": "Game Cube PAL Negra",
-      "price": "110.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11403803849-game-cube-pal-negra",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -179,20 +101,80 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Power Supply and AV Cable",
-          "type": "accessory",
+          "label": "Largo Winch: Empire Under Threat",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
+          "label": "Looney Tunes: Back in Action",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman 3: Hoodlum Havoc",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Shrek SuperSlam",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Sims: Bustin' Out",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wave Race: Blue Storm",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Yu-Gi-Oh! The Falsebound Kingdom",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
@@ -209,7 +191,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
+            "title": "F1 2002",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -223,21 +205,91 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Power Supply and AV Cable",
+            "title": "Largo Winch: Empire Under Threat",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo GameCube Console",
+            "title": "Looney Tunes: Back in Action",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Rayman 3: Hoodlum Havoc",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek SuperSlam",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Sims: Bustin' Out",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wave Race: Blue Storm",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Yu-Gi-Oh! The Falsebound Kingdom",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -251,20 +303,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 8,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 110,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 8,
           "boxedUnits": 0,
-          "bundleUnitPrice": 36.67,
+          "bundleUnitPrice": 8.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0273
+          "identifiedValueDensity": 0.1143
         },
         "evidence": {
           "positive": {
@@ -273,20 +325,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "c42942dafc4450fdbba551de083cd09e2cda8aaa6d2189d02f9fe3f71fd25c15"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d02004acfbc888393183eb3a08c190d4beb9543684c0fb060828b61bf81245bc"
     }
   ]
 }
