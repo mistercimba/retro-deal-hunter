@@ -1,31 +1,31 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T07:24:25.551Z",
-    "sourceReviewGeneratedAt": "2027-01-02T07:23:46.980Z",
-    "sourceCandidatesGeneratedAt": "2027-01-02T07:21:36.780Z",
+    "generatedAt": "2027-01-02T08:24:09.790Z",
+    "sourceReviewGeneratedAt": "2027-01-02T08:23:15.487Z",
+    "sourceCandidatesGeneratedAt": "2027-01-02T08:21:39.152Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 51,
-    "visualInputCount": 52,
+    "freshCandidateInputCount": 9,
+    "visualInputCount": 10,
     "enabled": true,
-    "eligibleCount": 52,
+    "eligibleCount": 10,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 0,
-      "bundle": 49,
+      "gamecube": 1,
+      "ps1-ps2": 1,
+      "bundle": 8,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 0,
-      "bundle": 3,
+      "gamecube": 1,
+      "ps1-ps2": 1,
+      "bundle": 4,
       "other": 0
     },
     "deferredByBucket": {
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 0,
-      "bundle": 46,
+      "bundle": 4,
       "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 46,
+    "deferredByBudget": 4,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,18 +55,18 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,92 +75,69 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11389932852",
-      "title": "Charlie’s Angels les anges se déchaînent – GameCube – non testé",
+      "listingId": "11360199922",
+      "title": "Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR",
       "price": "4.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11389932852-charlies-angels-les-anges-se-dechainent-gamecube-non-teste",
+      "url": "https://www.vinted.pt/items/11360199922-les-sims-permis-de-sortir-nintendo-gamecube-complet-pal-fr",
       "components": [
         {
-          "label": "Charlie's Angels: Les Anges se déchaînent",
+          "label": "Les Sims Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
-          "edition": null,
+          "edition": "Le Choix Des Joueurs",
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
-          ]
-        },
-        {
-          "label": "Charlie's Angels: Les Anges se déchaînent (Disc)",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 3,
-          "sourceImageIndexes": [
-            3
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Charlie's Angels: Les Anges se déchaînent",
+            "title": "Les Sims Permis de Sortir",
             "platform": "GameCube",
+            "edition": "Le Choix Des Joueurs",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
-          },
-          {
-            "title": "Charlie's Angels: Les Anges se déchaînent (Disc)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 3,
-            "sourceImageIndexes": [
-              3
-            ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
         "effectiveListingPrice": 4,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -171,310 +148,27 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 4,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4b47dfa7194cd4325c05643b0659621ee5151437d033db393fb1158e1258c2f4"
+      "visualInputFingerprint": "1427d3e80512e35d67fa80db7c2b5ddd37747ade78bf7f06a20e84e3190ccc43"
     },
     {
       "source": "vinted",
-      "listingId": "11385279171",
-      "title": "Vintage Original Nintendo NES Console Bundle 2 Controllers, Zapper & 4 Classic Games",
-      "price": "120.00",
+      "listingId": "11382360051",
+      "title": "Pack completo funda y accesorios Nintendo Switch azul pastel - Nuevo",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11385279171-vintage-original-nintendo-nes-console-bundle-2-controllers-zapper-4-classic-games",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11382360051-pack-completo-funda-y-accesorios-nintendo-switch-azul-pastel-nuevo",
       "components": [
         {
-          "label": "NES Controller",
+          "label": "Nintendo Switch Accessory Bundle (Carrying Case, Grip Covers, Screen Protector, Stand)",
           "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NES Zapper Light Gun",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Entertainment System Console",
-          "type": "console",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NES Controller",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NES Zapper Light Gun",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Entertainment System Console",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "dd9941bf03a7ddf8bb1ca1026ad4368e6533c81861c9f2453a46dd398d774987"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11393354893",
-      "title": "Lot Nes et super Nes",
-      "price": "199.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11393354893-lot-nes-et-super-nes",
-      "components": [
-        {
-          "label": "NES Zapper",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Nintendo Controller",
-          "type": "accessory",
-          "platform": "SNES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Entertainment System",
-          "type": "console",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Nintendo Entertainment System",
-          "type": "console",
-          "platform": "SNES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NES Zapper",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Nintendo Controller",
-            "platform": "SNES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Entertainment System",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Nintendo Entertainment System",
-            "platform": "SNES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 199,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 49.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0201
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "944f6d2f775a7c4ad8e2473cf5ab6794d530a1298bc16a6af312562fd7632707"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11390901864",
-      "title": "Titre : DS Lite tactile HS + 11 jeux GBA testés – Pokémon Émeraude – Lot ou unité",
-      "price": "230.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11390901864-titre-ds-lite-tactile-hs-11-jeux-gba-testes-pokemon-emeraude-lot-ou-unite",
-      "components": [
-        {
-          "label": "Nintendo DS Lite",
-          "type": "console",
-          "platform": "DS",
+          "platform": "Switch",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -490,7 +184,323 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo DS Lite",
+            "title": "Nintendo Switch Accessory Bundle (Carrying Case, Grip Covers, Screen Protector, Stand)",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0833
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "6dee979a12cd874ce5c516de14f8dacb0e072c3f3d56a66a4050e34468f03165"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11393430332",
+      "title": "Lot Nintendo DS Lite grise + 5 jeux + chargeurs + pochette (vente à l'unité possible)",
+      "price": "79.90",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11393430332-lot-nintendo-ds-lite-grise-5-jeux-chargeurs-pochette-vente-a-lunite-possible",
+      "components": [
+        {
+          "label": "Nintendo DS Car Charger",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite AC Adapter Charger",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite Case / Pouch",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite Stylus",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Lite Silver",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "101 in 1 Games",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "42 Jeux Indémodables",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims 2 Naufragés",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Meteos: Disney Magic",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendogs: Dachshund & Friends",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS Car Charger",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite AC Adapter Charger",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite Case / Pouch",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite Stylus",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Lite Silver",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "101 in 1 Games",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "42 Jeux Indémodables",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims 2 Naufragés",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Meteos: Disney Magic",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendogs: Dachshund & Friends",
             "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -504,24 +514,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 10,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 230,
+        "effectiveListingPrice": 79.9,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 230,
+          "bundleUnitPrice": 7.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0043
+          "identifiedValueDensity": 0.1252
         },
         "evidence": {
           "positive": {
@@ -530,9 +536,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 230,
+            "listingWideAskingPrice": 79.9,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -543,23 +549,59 @@
         "label": "DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "c546a627b105c020528307c72342b3cea13b598040263c1009910380b3fe141d"
+      "visualInputFingerprint": "d9b88109d9ce34f4b581fb0a82a3d037faa5d7773208c02fd15bfaee3d82ad87"
     },
     {
       "source": "vinted",
-      "listingId": "11401134828",
-      "title": "Expositor juegos game cube",
-      "price": "6.00",
+      "listingId": "11402016902",
+      "title": "🎮 Lot Nintendo Switch + jeux + accessoires",
+      "price": "350.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11401134828-expositor-juegos-game-cube",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11402016902-lot-nintendo-switch-jeux-accessoires",
       "components": [
         {
-          "label": "Nintendo GameCube Game Stand / Display",
+          "label": "Joy-Con Pair (Pastel Purple / Pastel Green)",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "Switch",
           "edition": null,
           "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Splatoon 3 Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.92,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch",
+          "type": "console",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic Frontiers",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -569,12 +611,54 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Game Stand / Display",
-            "platform": "GameCube",
+            "title": "Joy-Con Pair (Pastel Purple / Pastel Green)",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Splatoon 3 Carrying Case",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.92",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic Frontiers",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -587,24 +671,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 6,
+        "effectiveListingPrice": 350,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 87.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.0114
         },
         "evidence": {
           "positive": {
@@ -613,47 +693,83 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
+            "listingWideAskingPrice": 350,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
         "source": "visual"
       },
-      "visualInputFingerprint": "bf6bf323243fb8a16d7c157a366cc7bcb81d79ecd10748db182cc3fc44a2761e"
+      "visualInputFingerprint": "61aada2485f56db8201bd71c085df1c67dbec57d6c19102ea34f662e97247a45"
     },
     {
       "source": "vinted",
-      "listingId": "11401970184",
-      "title": "GameCube édition Resident Evil 4",
+      "listingId": "11402148427",
+      "title": "Playstation 2 Phat Limited edition Aqua Blue",
       "price": "130.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11401970184-gamecube-edition-resident-evil-4",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11402148427-playstation-2-phat-limited-edition-aqua-blue",
       "components": [
         {
-          "label": "Game Boy Player",
+          "label": "AV Cable with SCART adapter",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.85,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo GameCube",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
           "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Power Cable",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Aqua Blue Console",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Aqua Blue",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -668,22 +784,65 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Player",
-            "platform": "GameCube",
+            "title": "AV Cable with SCART adapter",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo GameCube",
-            "platform": "GameCube",
+            "title": "DualShock 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Power Cable",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Aqua Blue Console",
+            "platform": "PS2",
+            "edition": "Aqua Blue",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -696,7 +855,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -705,11 +864,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 130,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 65,
+          "bundleUnitPrice": 26,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
+          "identifiedValueDensity": 0.0385
         },
         "evidence": {
           "positive": {
@@ -725,8 +884,13 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a21aa9884639488ec459c0117f8c5a821326e8c70be09160ba6c4e1f7ac5badc"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "df8b1cf2a3417ab1321415407acfb976c7a4a329e1a805a34360d32243b16754"
     }
   ]
 }

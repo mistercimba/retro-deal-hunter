@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T07:23:46.980Z
+Generated: 2027-01-02T08:23:15.487Z
 Detail provider: direct-browser
-New candidates received: 274
+New candidates received: 121
 Carried from previous queue: 299
-Review queue considered: 573
-Uncached candidates before retention: 571
+Review queue considered: 420
+Uncached candidates before retention: 416
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 271 (0 stale + 271 over capacity)
+Evicted by queue retention: 116 (0 stale + 116 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Charlie’s Angels les anges se déchaînent – GameCube – non testé | 4.00 EUR | — | GameCube explicit/inferred in search listing | Charlie’s Angels les anges se déchaînent – GameCube – non testé - Charlie’s Angels : Les Anges se déchaînent, Nintendo GameCube, édition PAL-FRA (jaquette française DOL-GCGP-FRA, EAN 3307210142733). … | — | [Open on Vinted](https://www.vinted.pt/items/11389932852-charlies-angels-les-anges-se-dechainent-gamecube-non-teste) |
+| GameCube | Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR | 4.00 EUR | — | GameCube explicit/inferred in search listing | Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR - État général : Très Bon Version : PAL Contenu inclus : Complet Fonctionnement : Testé et 100 % fonctionnel. Envoi : Rapide et soigné (… | — | [Open on Vinted](https://www.vinted.pt/items/11360199922-les-sims-permis-de-sortir-nintendo-gamecube-complet-pal-fr) |
 
 ## Deferred
 
-- Les Sims Permis de Sortir - Nintendo GameCube - Complet Pal FR — remains in bounded persistent queue; detail budget exhausted for this run
 - F1 2002 Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube geheugenkaart 16mb — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu game cube sims 2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,11 @@ Terminal detail failures evicted: 0
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
+- Playstation 2 Phat Limited edition Aqua Blue — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Soporte nintendo switch 2 — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia protettiva Nintendo Switch (Cod. 2510766) - Ottime condizioni — Obvious non-game/accessory/packaging listing
+- Soporte expositor Nintendo DS / DS Lite (Base / Stand impresión 3D) — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo switch — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo switch — Obvious non-game/accessory/packaging listing
