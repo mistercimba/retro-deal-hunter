@@ -508,6 +508,15 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ---
 
+## EM CURSO — qualidade dos avisos 🎯 (#78, 02/01)
+
+**Priority:** P2 — preços em falta ou errados e anúncios que não são o jogo
+**State:** em PR
+
+**Facto:** em 72 linhas 🎯 de 24 horas, 29 tinham falhas. **Mudança:** nomes da CeX comparados sem espaços, subtítulos nem «(2 Discos)», com uma tabela de nomes regionais (`cex-title-aliases.mjs`); edição Platinum e capa de cartão separadas; um jogo só citado («no tombi»), manuais, folhetos, Game & Watch, NTSC e reedições Limited Run deixam de contar. Com os mesmos dados, 18 das 29 desaparecem e 8 passam a ter o preço certo.
+
+**Por fazer:** abrir o anúncio Vinted antes de um 🎯 muito barato (repros, hipótese por confirmar); poupança mínima (decisão do owner). Três jogos de Wii continuam sem preço porque a CeX os lista em «Wii Raridades», que o catálogo não marca como jogo.
+
 ## EM CURSO — avisos 🎯 e sequelas (#76, 29/12)
 
 **Priority:** P2 — aviso de um jogo que não é o procurado

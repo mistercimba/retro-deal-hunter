@@ -14,11 +14,16 @@ const PACKAGING_ONLY = [
   /\b(?:boites?|boitiers?)\s+(?:noires?|grises?|vides?)\b|\bcaixas?\s+vazias?\b|\bempty\s+(?:box|boxes|case|cases)\b|\b(?:box|case)\s+only\b|\blege\s+doos\b/,
 ];
 
+// «Libretto castlevania», «Inserto originale Gran Turismo 2»: the title opens with the part for sale.
+const STARTS_WITH_PART = /^(?:(?:solo|only|just|apenas|so|seulement|nur) )?(?:librett[oi]|insert[oi]?|inserts|jaquettes?|copertin[ae]|folhetos?|booklet|livret|notice)\b/;
+const WITH_GAME = /\b(?:com|with|avec|con|e|et|and|y|plus)\s+(?:o |a |le |il |el |the )?(?:jogo|jeu|game|gioco|juego|cartucho|cartouche|cartuccia|cartridge|disco|cd|disque)\b|\b(?:completo|complet|complete)\b/;
+
 export function isJapanese(title) { return JAPANESE.test(normalize(title)); }
 
 export function isPackagingOnly(title) {
   const t = normalize(title);
   if (PACKAGING_ONLY.some((re) => re.test(t))) return true;
+  if (STARTS_WITH_PART.test(t) && !WITH_GAME.test(t) && !String(title).includes('+')) return true;
   return MANUAL_WORD.test(t) && !GAME_INCLUDED.test(String(title ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase());
 }
 
