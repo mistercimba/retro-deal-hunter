@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T10:26:12.083Z",
-    "sourceGeneratedAt": "2027-01-02T10:26:11.247Z",
+    "generatedAt": "2027-01-02T11:25:24.662Z",
+    "sourceGeneratedAt": "2027-01-02T11:25:23.848Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 747,
+    "evaluatedCount": 748,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "53283867057",
+      "runId": "53290136057",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 2,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -40,68 +40,14 @@
   "items": [
     {
       "source": "vinted",
-      "id": "11402866851",
-      "url": "https://www.vinted.pt/items/11402866851-wario-land-super-mario-land-3-game-boy-originale-non-testato",
-      "title": "Wario Land Super Mario Land 3 Game Boy originale non testato",
-      "platform": "Game Boy",
-      "askPrice": 6,
-      "condition": "Loose",
+      "id": "11403532863",
+      "url": "https://www.vinted.pt/items/11403532863-the-mummy-game-boy-color",
+      "title": "The mummy game boy color",
+      "platform": "GBC",
+      "askPrice": 7,
+      "condition": "Unknown",
       "listingText": {
-        "completeness": "Loose",
-        "authenticity": "original",
-        "descriptionRead": true
-      },
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 22,
-        "cashEur": 9,
-        "voucherEur": 12
-      },
-      "conservativeReferenceEur": 22,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2727,
-      "absoluteSpreadEur": 16,
-      "score": 87,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27.3% of the conservative reference (16.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
-        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
-      ],
-      "warnings": [],
-      "notification": {
-        "shouldNotify": true,
-        "key": "vinted:11402866851",
-        "deltas": [
-          "first-deal"
-        ],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2027-01-02T10:26:11.247Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-alone-justify-alert",
-          "kind": "mixed-bundle",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11402809250",
-      "url": "https://www.vinted.pt/items/11402809250-golf-game-boy",
-      "title": "Golf game boy",
-      "platform": "Game Boy",
-      "askPrice": 5,
-      "condition": "Loose",
-      "listingText": {
-        "completeness": "Loose",
+        "completeness": null,
         "authenticity": "unstated",
         "descriptionRead": true
       },
@@ -110,32 +56,34 @@
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 18,
+        "sellEur": 20,
         "cashEur": 4,
-        "voucherEur": 6
+        "voucherEur": 7
       },
-      "conservativeReferenceEur": 18,
+      "conservativeReferenceEur": 20,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2778,
+      "askReferenceRatio": 0.35,
       "absoluteSpreadEur": 13,
-      "score": 82,
+      "score": 69,
       "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 27.8% of the conservative reference (13.00 EUR spread).",
+        "Ask is 35% of the conservative reference (13.00 EUR spread).",
         "supported Nintendo priority contributes 1 point.",
         "Identification confidence: high.",
         "Identity confirmation: confirmed via triage+high-cex."
       ],
-      "warnings": [],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
       "notification": {
         "shouldNotify": true,
-        "key": "vinted:11402809250",
+        "key": "vinted:11403532863",
         "deltas": [
           "first-deal"
         ],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2027-01-02T10:26:11.247Z",
+        "notifiedAt": "2027-01-02T11:25:23.848Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -556,6 +504,59 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T12:21:24.515Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11271953734",
+      "url": "https://www.vinted.pt/items/11271953734-zelda-link-past-four-swords-nintendo-gba-multiidioma",
+      "title": "Zelda Link Past Four Swords Nintendo GBA multiidioma",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "listingText": {
+        "completeness": null,
+        "authenticity": "unstated",
+        "descriptionRead": false
+      },
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11271953734",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-20T12:21:24.152Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

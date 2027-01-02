@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2027-01-02T10:23:56.726Z
+Generated: 2027-01-02T11:23:21.278Z
 Detail provider: direct-browser
-New candidates received: 211
+New candidates received: 223
 Carried from previous queue: 299
-Review queue considered: 510
-Uncached candidates before retention: 508
+Review queue considered: 522
+Uncached candidates before retention: 520
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 208 (0 stale + 208 over capacity)
+Evicted by queue retention: 220 (0 stale + 220 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| GameCube | Gamecube geheugenkaart 16mb | 4.00 EUR | — | GameCube explicit/inferred in search listing | Gamecube geheugenkaart 16mb - Goede staat. | — | [Open on Vinted](https://www.vinted.pt/items/11340854655-gamecube-geheugenkaart-16mb) |
+| GameCube | Jeu game cube sims 2 | 4.00 EUR | — | GameCube explicit/inferred in search listing | Jeu game cube sims 2 - Bonjour Je vend un jeu game cube sims 2 animaux & cie complet. | — | [Open on Vinted](https://www.vinted.pt/items/11320913355-jeu-game-cube-sims-2) |
 
 ## Deferred
 
-- Jeu game cube sims 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Burnout Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu gamecube - les sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Prince of Persia: Warrior Within – Nintendo GameCube PAL — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,7 +313,10 @@ Terminal detail failures evicted: 0
 - Zoocube Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Super Smash Bros. Melee – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart: Double Dash – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Español super smash bros melee nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart Double Dash – Nintendo GameCube pal – complet boîte notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Resident Evil Code: Veronica X – Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Game Cube PAL Negra — remains in bounded persistent queue; detail budget exhausted for this run
 - GameCube édition Resident Evil 4 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,10 +325,8 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux Playstation ps1 Moto Racer 2 + Wacky Races Les Fous du volant — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot FIFA 2005 PS2 FIFA 11 PS3 disque démo PS2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Conjunto de dois microfones SingStar PS2 e PS3 — remains in bounded persistent queue; detail budget exhausted for this run
-- Formula 1 97 sony ps1 jap — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Pack accessoires Nintendo DS / DS Lite bleu pailleté Bigben 💙 — Obvious non-game/accessory/packaging listing
-- Soporte expositor para sega Dreamcast — Obvious non-game/accessory/packaging listing
+- Pack accessoires Bigben Natural Nintendo 3DS bleu – Neuf complet — Obvious non-game/accessory/packaging listing
+- Custodia rigida Mario Kart 8 per Nintendo Switch — Obvious non-game/accessory/packaging listing
