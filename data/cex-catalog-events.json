@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2027-01-02T05:44:48.108Z",
-    "catalogGeneratedAt": "2027-01-02T05:44:46.817Z",
+    "generatedAt": "2027-01-02T05:49:27.296Z",
+    "catalogGeneratedAt": "2027-01-02T05:49:26.114Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5099,
     "trackedProductCount": 16544,
-    "eventCount": 1,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 1,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,16 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5060040050033",
-      "at": "2027-01-02T05:44:48.108Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5060040050033",
-      "boxName": "Lethal Skies",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060040050033"
-    }
-  ]
+  "events": []
 }
